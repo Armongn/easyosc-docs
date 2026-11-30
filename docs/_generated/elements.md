@@ -2,12 +2,12 @@
 | --- | --- |
 | **TRIGGER** | press / release |
 | **TOGGLE** | on/off |
-| **FADER** |  |
+| **FADER** | slider |
 | **KNOB** | potentiometer |
 | **WHEEL** | full turn |
 | **ENCODER** | steps and turns |
 | **X/Y PAD** | trackpad |
-| **POLAR PAD** |  |
+| **POLAR PAD** | distance + orientation |
 | **COLOUR** | r g b |
 | **SPHERE** | 3d orientation |
 | **FIXTURE TEST** | DMX colour or value on a range |

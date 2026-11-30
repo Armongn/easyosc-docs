@@ -1,0 +1,9 @@
+/* A TABLE'S HEADER READS AS ITS TITLE (his words 2026-11-30: « faire le tableau avec l'entete différente que l'on comprenne que
+   c'est le titre »): every table the same - the amber of the site, dark words, capitals. */
+.md-typeset table:not([class]) th {
+  background-color: var(--md-primary-fg-color);
+  color: var(--md-primary-bg-color);
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  font-weight: 700;
+}
