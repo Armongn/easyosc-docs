@@ -1,0 +1,62 @@
+site_name: easyOSC documentation
+site_url: https://docs.vincentlemoigne.com/
+site_description: How to use easyOSC, the phone remote that sends OSC, DMX and more.
+copyright: easyOSC by Vincent Le Moigne
+
+theme:
+  name: material
+  language: en
+  palette:
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: amber
+      accent: amber
+      toggle:
+        icon: material/weather-sunny
+        name: Light
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: amber
+      accent: amber
+      toggle:
+        icon: material/weather-night
+        name: Dark
+  features:
+    - navigation.sections
+    - navigation.top
+    - navigation.footer
+    - search.suggest
+    - search.highlight
+    - content.code.copy
+
+plugins:
+  - search
+
+# The pieces tools/docs.py writes from the app's own words: included in the pages (--8<--), never pages of their own.
+exclude_docs: |
+  _generated/
+
+markdown_extensions:
+  - admonition
+  - attr_list
+  - md_in_html
+  - tables
+  - toc:
+      permalink: true
+  - pymdownx.details
+  - pymdownx.superfences
+  - pymdownx.tabbed:
+      alternate_style: true
+  - pymdownx.snippets:
+      base_path: docs
+      check_paths: true
+
+nav:
+  - Home: index.md
+  - Getting started:
+      - Install easyOSC: getting-started/install.md
+      - Send OSC to a program: getting-started/connect.md
+      - Your first layout: getting-started/first-layout.md
+  - OSC messages: osc/messages.md
+  - Layouts and EDIT: layouts/edit.md
+  - Elements: elements/index.md
