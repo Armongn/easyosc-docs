@@ -10,9 +10,9 @@
 | ![](../images/en/add/polar-pad.png){ .add-icon } [**POLAR PAD**](polar-pad.md) | distance + orientation |
 | ![](../images/en/add/colour.png){ .add-icon } [**COLOUR**](colour.md) | r g b |
 | ![](../images/en/add/sphere.png){ .add-icon } [**SPHERE**](sphere.md) | 3d orientation |
-| [**FIXTURE TEST**](fixture-test.md) | DMX colour or value on a range |
-| [**TIMECODE**](timecode.md) | 24/25/30 fps clock |
-| [**RAW TEXT**](raw-text.md) | text and UDP packets |
+| ![](../images/en/add/fixture-test.png){ .add-icon } [**FIXTURE TEST**](fixture-test.md) | DMX colour or value on a range |
+| ![](../images/en/add/timecode.png){ .add-icon } [**TIMECODE**](timecode.md) | 24/25/30 fps clock |
+| ![](../images/en/add/raw-text.png){ .add-icon } [**RAW TEXT**](raw-text.md) | text and UDP packets |
 | [**LFO**](lfo.md) | tempo, a curve per beat |
 | [**KEYBOARD**](keyboard.md) | types text |
 | [**KEYS**](keys.md) | key combos over Bluetooth |
