@@ -5,6 +5,10 @@ copyright: easyOSC by Vincent Le Moigne
 
 theme:
   name: material
+  # The easyOSC icon at the top and in the browser's tab, his VLM logo at the header's right (overrides/partials/header.html).
+  custom_dir: overrides
+  logo: assets/easyosc.png
+  favicon: assets/favicon.png
   language: en
   palette:
     - media: "(prefers-color-scheme: dark)"

@@ -44,3 +44,9 @@
 @media screen and (max-width: 44.9375em) {
   .md-typeset img.phone-shot { float: none; display: block; margin: 0.6em auto; }
 }
+
+/* THE TWO LOGOS AT THE TOP (his answers of 2026-11-30): easyOSC's icon a little bigger than Material's default, his VLM logo at
+   the header's right end - a round black badge, as his own file draws it. */
+.md-header__button.md-logo img { height: 1.9rem; width: auto; }
+.md-header__button.vlm-logo { margin-left: 0.4rem; padding: 0.2rem; }
+.md-header__button.vlm-logo img { display: block; height: 1.9rem; width: 1.9rem; }
