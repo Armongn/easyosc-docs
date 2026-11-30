@@ -38,6 +38,10 @@ extra_css:
 plugins:
   - search
 
+# A picture not taken yet left out of its page (hooks/missing_pictures.py): never a broken image on the site.
+hooks:
+  - hooks/missing_pictures.py
+
 # The pieces tools/docs.py writes from the app's own words: included in the pages (--8<--), never pages of their own.
 exclude_docs: |
   _generated/
