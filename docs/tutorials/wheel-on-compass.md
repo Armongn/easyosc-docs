@@ -7,6 +7,9 @@ checked: 3725c96f
 
 # A wheel that follows the compass
 
+!!! abstract \"Tutorial\"
+    Step by step, from start to end. Every setting it uses is explained in the [documentation](../index.md).
+
 A **WHEEL** turned by the phone itself: it points where the phone points, clockwise from magnetic north, 0 to 360°.
 
 ## Steps

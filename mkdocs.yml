@@ -22,6 +22,8 @@ theme:
         icon: material/weather-night
         name: Dark
   features:
+    - navigation.tabs
+    - navigation.tabs.sticky
     - navigation.sections
     - navigation.top
     - navigation.footer
@@ -55,16 +57,18 @@ markdown_extensions:
       check_paths: true
 
 nav:
-  - Home: index.md
-  - Getting started:
-      - Install easyOSC: getting-started/install.md
-      - Send OSC to a program: getting-started/connect.md
-      - Your first layout: getting-started/first-layout.md
-  - OSC messages: osc/messages.md
-  - Layouts and EDIT: layouts/edit.md
-  - Elements: elements/index.md
-  - Step by step:
-      - A fader with three arguments: guides/fader-three-arguments.md
-      - A wheel on the compass: guides/wheel-on-compass.md
-      - The same signal in OSC and DMX: guides/osc-and-dmx.md
+  - Documentation:
+      - Home: index.md
+      - Getting started:
+          - Install easyOSC: getting-started/install.md
+          - Send OSC to a program: getting-started/connect.md
+          - Your first layout: getting-started/first-layout.md
+      - OSC messages: osc/messages.md
+      - Layouts and EDIT: layouts/edit.md
+      - Elements: elements/index.md
+  - Tutorials:
+      - Tutorials: tutorials/index.md
+      - A fader with three arguments: tutorials/fader-three-arguments.md
+      - A wheel on the compass: tutorials/wheel-on-compass.md
+      - The same signal in OSC and DMX: tutorials/osc-and-dmx.md
   - About: about.md

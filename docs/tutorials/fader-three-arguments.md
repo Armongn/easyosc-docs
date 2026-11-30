@@ -7,6 +7,9 @@ checked: 3725c96f
 
 # A fader that sends three arguments
 
+!!! abstract \"Tutorial\"
+    Step by step, from start to end. Every setting it uses is explained in the [documentation](../index.md).
+
 One fader, one message: an **integer from 0 to 360**, the same position as a **float from 0 to 1**, and **TRUE** with
 every message.
 

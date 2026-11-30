@@ -15,11 +15,9 @@ and **DMX** (Art-Net or sACN) to lights.
 - [Layouts and EDIT](layouts/edit.md): add, move, resize and set the elements.
 - [Elements](elements/index.md): the list of everything you can put on a layout.
 
-## Step by step
+## Tutorials
 
-- [A fader with three arguments](guides/fader-three-arguments.md): an integer, a float and TRUE in one message.
-- [A wheel on the compass](guides/wheel-on-compass.md): the phone turns it.
-- [The same signal in OSC and DMX](guides/osc-and-dmx.md): a program and a light together.
+Step by step, one thing made from start to end: see the [tutorials](tutorials/index.md).
 
 !!! note "In the Demo"
     The free Demo has one layout of your own and a few limits, said on each page where they apply.
