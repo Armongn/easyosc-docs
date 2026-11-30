@@ -22,7 +22,7 @@
         
       
       
-      <link rel="icon" href="../../assets/images/favicon.png">
+      <link rel="icon" href="../../assets/favicon.png">
       <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.2">
     
     
@@ -98,8 +98,7 @@
   <nav class="md-header__inner md-grid" aria-label="Header">
     <a href="../.." title="easyOSC documentation" class="md-header__button md-logo" aria-label="easyOSC documentation" data-md-component="logo">
       
-  
-  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+  <img src="../../assets/easyosc.png" alt="logo">
 
     </a>
     <label class="md-header__button md-icon" for="__drawer">
@@ -196,7 +195,10 @@
 </div>
       
     
-    
+    <a href="https://vincentlemoigne.com" class="md-header__button vlm-logo" title="Vincent Le Moigne" target="_blank"
+       rel="noopener">
+      <img src="../../assets/vlm.png" alt="VLM">
+    </a>
   </nav>
   
     
@@ -300,8 +302,7 @@
   <label class="md-nav__title" for="__drawer">
     <a href="../.." title="easyOSC documentation" class="md-nav__button md-logo" aria-label="easyOSC documentation" data-md-component="logo">
       
-  
-  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+  <img src="../../assets/easyosc.png" alt="logo">
 
     </a>
     easyOSC documentation
@@ -2053,13 +2054,16 @@
 
 
 
-<h1 id="trigger">TRIGGER<a class="headerlink" href="#trigger" title="Permanent link">&para;</a></h1>
+<h1 id="trigger"><img alt="" class="add-icon" src="../../images/en/add/trigger.png" /> TRIGGER<a class="headerlink" href="#trigger" title="Permanent link">&para;</a></h1>
+<p><img alt="The TRIGGER" class="element-shot" src="../../images/en/elements/trigger.webp" /></p>
 <p>A button that sends when you press it and again when you let go: a GO, a cue, a flash. A trigger always has a border, so
 it never looks like a <a href="../toggle/">TOGGLE</a>.</p>
 <h2 id="play-it">Play it<a class="headerlink" href="#play-it" title="Permanent link">&para;</a></h2>
 <p>Press it: it lights while your finger is on it. Let go: it goes out.</p>
 <h2 id="what-it-sends">What it sends<a class="headerlink" href="#what-it-sends" title="Permanent link">&para;</a></h2>
-<p>By default, <code>1.0</code> on press and <code>0.0</code> on release, at its <a href="../../osc/messages/#the-address">address</a>.</p>
+<p>By default, <code>1.0</code> on press and <code>0.0</code> on release, at its <a href="../../osc/messages/#the-address">address</a>. <strong>WHAT GOES OUT</strong>
+shows both: <em>PRESS <code>/easyOSC/TRIGGER ,f 1.0</code>, RELEASE <code>/easyOSC/TRIGGER ,f 0.0</code></em>.</p>
+<p>With its VALUE sent as an <strong>INTEGER</strong> or a <strong>FLOAT</strong> (<a href="../../osc/messages/#the-values-form">its forms</a>), two more boxes:</p>
 <table>
 <thead>
 <tr>
@@ -2078,9 +2082,9 @@ it never looks like a <a href="../toggle/">TOGGLE</a>.</p>
 </tr>
 </tbody>
 </table>
-<p>The VALUE's form (normalised, integer or float) is on <a href="../../osc/messages/#the-values-form">OSC messages</a>. A fixed
-argument added with <strong>+ ARGUMENT</strong> carries its own <strong>PRESS</strong>, <strong>RELEASE</strong> or <strong>BOTH</strong>: tap it to say when it goes. With
-only press or only release chosen, <strong>WHAT GOES OUT</strong> says it: <em>Sent on press only - nothing on release</em>.</p>
+<p>A fixed argument added with <strong>+ ARGUMENT</strong> carries its own <strong>PRESS</strong>, <strong>RELEASE</strong> or <strong>BOTH</strong>: tap it to say when it
+goes. The VALUE goes at both. With only press or only release chosen, WHAT GOES OUT says it: <em>Sent on press only - nothing
+on release</em>.</p>
 <h2 id="dmx-midi-and-sensors">DMX, MIDI and sensors<a class="headerlink" href="#dmx-midi-and-sensors" title="Permanent link">&para;</a></h2>
 <table>
 <thead>
@@ -2097,6 +2101,10 @@ only press or only release chosen, <strong>WHAT GOES OUT</strong> says it: <em>S
 <tr>
 <td><strong>MIDI</strong></td>
 <td>a NOTE through easyOSCNode: on at press, off at release</td>
+</tr>
+<tr>
+<td><strong>SENSORS</strong></td>
+<td><strong>ASSIGN TO A SENSOR</strong>: a sensor can drive it</td>
 </tr>
 <tr>
 <td><strong>GET OSC FEEDBACK</strong></td>

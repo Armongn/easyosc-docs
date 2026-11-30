@@ -9,10 +9,14 @@
 }
 
 /* AN ELEMENT'S PICTURE at the top of its page (his answer 2 / 5 of 2026-11-30: « L'élément seul, recadré »): the element
-   cut out of the screen, its default name and colours, on the app's dark ground. */
+   cut out of the screen, its default name and colours, on the app's dark ground - EVERY ONE AT THE TOGGLE'S HEIGHT (his words
+   2026-12-01: « les images doivent toutes avoir la même hauteur (celle de toggle) »: 180 px). */
 .md-typeset img.element-shot {
   display: block;
-  max-width: min(100%, 360px);
+  height: 180px;
+  width: auto;
+  max-width: 100%;
+  object-fit: contain;
   border-radius: 6px;
   margin: 0.4em 0 1.2em;
 }
@@ -23,14 +27,6 @@
   height: 1.6em;
   vertical-align: middle;
   margin-right: 0.45em;
-}
-
-/* An element's picture in the ELEMENTS table, beside its name. */
-.md-typeset img.element-thumb {
-  max-height: 64px;
-  max-width: 120px;
-  border-radius: 4px;
-  vertical-align: middle;
 }
 
 /* THE PHONE'S PICTURES (his answer 3 / 5: « Réduites, à côté du texte »): ~280 px beside the step, a click enlarges; under the
@@ -44,3 +40,9 @@
 @media screen and (max-width: 44.9375em) {
   .md-typeset img.phone-shot { float: none; display: block; margin: 0.6em auto; }
 }
+
+/* THE TWO LOGOS AT THE TOP (his answers of 2026-11-30): easyOSC's icon a little bigger than Material's default, his VLM logo at
+   the header's right end - a round black badge, as his own file draws it. */
+.md-header__button.md-logo img { height: 1.9rem; width: auto; }
+.md-header__button.vlm-logo { margin-left: 0.4rem; padding: 0.2rem; }
+.md-header__button.vlm-logo img { display: block; height: 1.9rem; width: 1.9rem; }
