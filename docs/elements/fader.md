@@ -26,13 +26,13 @@ integer or a float, choose the VALUE's form: see [OSC messages](../osc/messages.
 
 | Setting | What it does |
 | --- | --- |
-| **MIN**, **MAX** | the range shown on the fader, and sent with the INTEGER or FLOAT forms |
+| **MIN**, **MAX** | the range shown on the fader (0 and 100 for a new one), and sent with the INTEGER or FLOAT forms |
 | **DEFAULT** | where it starts, and where RESET brings it back |
-| **SPRING BACK ON RELEASE** | it returns to its DEFAULT as soon as you let go, in the time set beside it (**instant**, or longer). Off: it stays where you leave it. |
+| **SPRING BACK ON RELEASE** | on: it returns to its DEFAULT as soon as you let go. Off: it stays exactly where you leave it. |
 | **GRAB FOCUS** | on: the fader keeps a finger that started on it. Off: a finger sliding across sets each element it passes (the **⊙** of the selection bar). |
-| **GET OSC FEEDBACK** | what comes back at its address moves it, never sent back |
+| **GET OSC FEEDBACK** | what comes back at its address moves it, never sent back. The RECEIVE PORT of [⚙️ OSC](../settings/osc.md) must be on. |
 
-**WHAT GOES OUT** shows an example, not a setting: *at 50 %, the screen reads ...*
+**WHAT GOES OUT** shows what goes, `/easyOSC/FADER ,f 0.0`, and a **PREVIEW**, not a setting: *at 0 %, the screen reads 0*.
 
 ## DMX, MIDI and sensors
 

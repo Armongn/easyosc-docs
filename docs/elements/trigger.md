@@ -20,16 +20,19 @@ Press it: it lights while your finger is on it. Let go: it goes out.
 
 ## What it sends
 
-By default, `1.0` on press and `0.0` on release, at its [address](../osc/messages.md#the-address).
+By default, `1.0` on press and `0.0` on release, at its [address](../osc/messages.md#the-address). **WHAT GOES OUT**
+shows both: *PRESS `/easyOSC/TRIGGER ,f 1.0`, RELEASE `/easyOSC/TRIGGER ,f 0.0`*.
+
+With its VALUE sent as an **INTEGER** or a **FLOAT** ([its forms](../osc/messages.md#the-values-form)), two more boxes:
 
 | Setting | Sent |
 | --- | --- |
 | **MAX · ON PRESS** | the value sent on press |
 | **MIN · ON RELEASE** | the value sent on release |
 
-The VALUE's form (normalised, integer or float) is on [OSC messages](../osc/messages.md#the-values-form). A fixed
-argument added with **+ ARGUMENT** carries its own **PRESS**, **RELEASE** or **BOTH**: tap it to say when it goes. With
-only press or only release chosen, **WHAT GOES OUT** says it: *Sent on press only - nothing on release*.
+A fixed argument added with **+ ARGUMENT** carries its own **PRESS**, **RELEASE** or **BOTH**: tap it to say when it
+goes. The VALUE goes at both. With only press or only release chosen, WHAT GOES OUT says it: *Sent on press only - nothing
+on release*.
 
 ## DMX, MIDI and sensors
 
@@ -37,6 +40,7 @@ only press or only release chosen, **WHAT GOES OUT** says it: *Sent on press onl
 | --- | --- |
 | **DMX** | one channel (two in **16-BIT**): see [⚙️ DMX](../settings/dmx.md) |
 | **MIDI** | a NOTE through easyOSCNode: on at press, off at release |
+| **SENSORS** | **ASSIGN TO A SENSOR**: a sensor can drive it |
 | **GET OSC FEEDBACK** | not offered: a trigger holds nothing between two presses |
 
 ## Several at once

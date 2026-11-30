@@ -38,6 +38,7 @@ or **BOTH**: tap it to say when it goes.
 | --- | --- |
 | **DMX** | one channel (two in **16-BIT**): see [⚙️ DMX](../settings/dmx.md) |
 | **MIDI** | a NOTE through easyOSCNode: on when it lights, off when it goes out |
+| **SENSORS** | **ASSIGN TO A SENSOR**: a sensor can drive it |
 
 ## EXCLUSIVE TOGGLES
 
