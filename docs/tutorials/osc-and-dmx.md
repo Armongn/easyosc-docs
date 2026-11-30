@@ -7,7 +7,7 @@ checked: 3725c96f
 
 # The same signal in OSC and DMX
 
-!!! abstract \"Tutorial\"
+!!! abstract "Tutorial"
     Step by step, from start to end. Every setting it uses is explained in the [documentation](../index.md).
 
 Every element can send OSC and DMX at once: OSC to your program, DMX (Art-Net or sACN) to the lights. Here, the
