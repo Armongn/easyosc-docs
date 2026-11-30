@@ -11,8 +11,11 @@ easyOSC is on Google Play in two versions:
 
 1. Open easyOSC.
 2. Choose its language. You can change it later in ⚙️, on the first line of **MISC**.
-3. easyOSC opens on ⚙️, its settings. Four tabs sit along the top: **STAGE**, **SHOW CONTROL** and **GAMEPAD**, ready
-   to use, and **MY LAYOUT**, empty, for your own controls.
+3. easyOSC opens on ⚙️, its settings, in tiles. A slide shows the way, once: the **round buttons** send (OSC, DMX,
+   Bluetooth) or connect the NODE; tap a tile to set its section up. See [⚙️ OSC](../settings/osc.md) and
+   [⚙️ DMX](../settings/dmx.md).
+4. Four tabs sit along the top: **STAGE**, **SHOW CONTROL** and **GAMEPAD**, ready to use, and **MY LAYOUT**, empty, for
+   your own controls.
 
 Next: [send OSC to a program](connect.md).
 
