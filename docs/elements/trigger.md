@@ -9,7 +9,11 @@ checked: c8d15ec5
 
 # ![](../images/en/add/trigger.png){ .add-icon } TRIGGER
 
+<div class="element-top" markdown>
 ![The TRIGGER](../images/en/elements/trigger.webp){ .element-shot }
+[![Its EDIT window: OSC](../images/en/elements/trigger-osc.webp){ .window-part }](../images/en/elements/trigger-osc.webp)
+[![Its EDIT window: MISC SETTINGS](../images/en/elements/trigger-misc.webp){ .window-part }](../images/en/elements/trigger-misc.webp)
+</div>
 
 A button that sends when you press it and again when you let go: a GO, a cue, a flash. A trigger always has a border, so
 it never looks like a [TOGGLE](toggle.md).

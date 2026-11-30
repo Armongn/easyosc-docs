@@ -8,7 +8,11 @@ checked: c8d15ec5
 
 # ![](../images/en/add/colour.png){ .add-icon } COLOUR
 
+<div class="element-top" markdown>
 ![The COLOUR](../images/en/elements/colour.webp){ .element-shot }
+[![Its EDIT window: OSC](../images/en/elements/colour-osc.webp){ .window-part }](../images/en/elements/colour-osc.webp)
+[![Its EDIT window: MISC SETTINGS](../images/en/elements/colour-misc.webp){ .window-part }](../images/en/elements/colour-misc.webp)
+</div>
 
 A colour picker for a light or a program: a square for the shade and a strip for the hue. You choose a colour; it sends
 red, green and blue.

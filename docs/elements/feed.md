@@ -8,7 +8,11 @@ checked: c8d15ec5
 
 # ![](../images/en/add/feed.png){ .add-icon } FEED
 
+<div class="element-top" markdown>
 ![The FEED](../images/en/elements/feed.webp){ .element-shot }
+[![Its EDIT window: OSC](../images/en/elements/feed-osc.webp){ .window-part }](../images/en/elements/feed-osc.webp)
+[![Its EDIT window: MISC SETTINGS](../images/en/elements/feed-misc.webp){ .window-part }](../images/en/elements/feed-misc.webp)
+</div>
 
 Reads a page on the internet and shows it, or sends what it reads: the news, the weather, a score, a calendar, a value
 from a JSON. In BETA.

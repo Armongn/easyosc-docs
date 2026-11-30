@@ -7,7 +7,11 @@ checked: c8d15ec5
 
 # ![](../images/en/add/receiver.png){ .add-icon } RECEIVER
 
+<div class="element-top" markdown>
 ![The RECEIVER](../images/en/elements/receiver.webp){ .element-shot }
+[![Its EDIT window: OSC](../images/en/elements/receiver-osc.webp){ .window-part }](../images/en/elements/receiver-osc.webp)
+[![Its EDIT window: MISC SETTINGS](../images/en/elements/receiver-misc.webp){ .window-part }](../images/en/elements/receiver-misc.webp)
+</div>
 
 A screen for what your programs send back: a cue's name, a level, a clock. It sends nothing.
 

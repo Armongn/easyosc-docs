@@ -8,7 +8,11 @@ checked: c8d15ec5
 
 # ![](../images/en/add/timecode.png){ .add-icon } TIMECODE
 
+<div class="element-top" markdown>
 ![The TIMECODE](../images/en/elements/timecode.webp){ .element-shot }
+[![Its EDIT window: OSC](../images/en/elements/timecode-osc.webp){ .window-part }](../images/en/elements/timecode-osc.webp)
+[![Its EDIT window: MISC SETTINGS](../images/en/elements/timecode-misc.webp){ .window-part }](../images/en/elements/timecode-misc.webp)
+</div>
 
 A clock in hours, minutes, seconds and frames, at 24, 25 or 30 frames a second: a show's timeline, a video's position. It
 counts from the phone's own clock, so it does not drift.

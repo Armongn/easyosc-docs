@@ -8,7 +8,11 @@ checked: c8d15ec5
 
 # ![](../images/en/add/knob.png){ .add-icon } KNOB
 
+<div class="element-top" markdown>
 ![The KNOB](../images/en/elements/knob.webp){ .element-shot }
+[![Its EDIT window: OSC](../images/en/elements/knob-osc.webp){ .window-part }](../images/en/elements/knob-osc.webp)
+[![Its EDIT window: MISC SETTINGS](../images/en/elements/knob-misc.webp){ .window-part }](../images/en/elements/knob-misc.webp)
+</div>
 
 A potentiometer: one value on an arc with an end stop at each side, like a desk's rotary control.
 

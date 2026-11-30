@@ -7,7 +7,11 @@ checked: c8d15ec5
 
 # ![](../images/en/add/sensors.png){ .add-icon } SENSORS
 
+<div class="element-top" markdown>
 ![The SENSORS switch](../images/en/elements/sensors.webp){ .element-shot }
+[![Its EDIT window: OSC](../images/en/elements/sensors-osc.webp){ .window-part }](../images/en/elements/sensors-osc.webp)
+[![Its EDIT window: MISC SETTINGS](../images/en/elements/sensors-misc.webp){ .window-part }](../images/en/elements/sensors-misc.webp)
+</div>
 
 One switch for the whole tab: it arms every element of the tab that a sensor drives, and disarms them. One per tab.
 

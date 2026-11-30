@@ -7,7 +7,11 @@ checked: c8d15ec5
 
 # ![](../images/en/add/reset.png){ .add-icon } RESET
 
+<div class="element-top" markdown>
 ![The RESET](../images/en/elements/reset.webp){ .element-shot }
+[![Its EDIT window: OSC](../images/en/elements/reset-osc.webp){ .window-part }](../images/en/elements/reset-osc.webp)
+[![Its EDIT window: MISC SETTINGS](../images/en/elements/reset-misc.webp){ .window-part }](../images/en/elements/reset-misc.webp)
+</div>
 
 One button that puts every element of the tab back to its default: the faders home, the toggles at rest, the clocks at
 their start. One per tab. It sends nothing of its own: the elements it moves send as they move.

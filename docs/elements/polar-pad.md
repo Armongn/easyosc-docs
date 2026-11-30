@@ -8,7 +8,11 @@ checked: c8d15ec5
 
 # ![](../images/en/add/polar-pad.png){ .add-icon } POLAR PAD
 
+<div class="element-top" markdown>
 ![The POLAR PAD](../images/en/elements/polar-pad.webp){ .element-shot }
+[![Its EDIT window: OSC](../images/en/elements/polar-pad-osc.webp){ .window-part }](../images/en/elements/polar-pad-osc.webp)
+[![Its EDIT window: MISC SETTINGS](../images/en/elements/polar-pad-misc.webp){ .window-part }](../images/en/elements/polar-pad-misc.webp)
+</div>
 
 A round pad with two values: an **angle** around its centre and a **distance** from it. A sound turning around the
 audience, a light's direction and strength.

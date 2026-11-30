@@ -8,7 +8,11 @@ checked: c8d15ec5
 
 # ![](../images/en/add/infrared.png){ .add-icon } INFRARED
 
+<div class="element-top" markdown>
 ![The INFRARED](../images/en/elements/infrared.webp){ .element-shot }
+[![Its EDIT window: OSC](../images/en/elements/infrared-osc.webp){ .window-part }](../images/en/elements/infrared-osc.webp)
+[![Its EDIT window: MISC SETTINGS](../images/en/elements/infrared-misc.webp){ .window-part }](../images/en/elements/infrared-misc.webp)
+</div>
 
 A television remote, through the phone's own infrared emitter: the screens of a venue, without their remotes. Its
 default name is **REMOTE**; the name is only its label. In BETA.

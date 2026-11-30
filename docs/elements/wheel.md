@@ -8,7 +8,11 @@ checked: c8d15ec5
 
 # ![](../images/en/add/wheel.png){ .add-icon } WHEEL
 
+<div class="element-top" markdown>
 ![The WHEEL](../images/en/elements/wheel.webp){ .element-shot }
+[![Its EDIT window: OSC](../images/en/elements/wheel-osc.webp){ .window-part }](../images/en/elements/wheel-osc.webp)
+[![Its EDIT window: MISC SETTINGS](../images/en/elements/wheel-misc.webp){ .window-part }](../images/en/elements/wheel-misc.webp)
+</div>
 
 A ring that turns all the way round: a pan, a colour wheel, a position on a circle.
 

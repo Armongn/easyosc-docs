@@ -7,7 +7,11 @@ checked: c8d15ec5
 
 # ![](../images/en/add/keys.png){ .add-icon } KEYS
 
+<div class="element-top" markdown>
 ![The KEYS](../images/en/elements/keys.webp){ .element-shot }
+[![Its EDIT window: OSC](../images/en/elements/keys-osc.webp){ .window-part }](../images/en/elements/keys-osc.webp)
+[![Its EDIT window: MISC SETTINGS](../images/en/elements/keys-misc.webp){ .window-part }](../images/en/elements/keys-misc.webp)
+</div>
 
 One button, one shortcut: **CTRL+ALT+W**, a media key, a function key, sent to a computer over Bluetooth. A program's
 command on a button.

@@ -7,7 +7,11 @@ checked: c8d15ec5
 
 # ![](../images/en/add/raw-text.png){ .add-icon } RAW TEXT
 
+<div class="element-top" markdown>
 ![The RAW TEXT](../images/en/elements/raw-text.webp){ .element-shot }
+[![Its EDIT window: OSC](../images/en/elements/raw-text-osc.webp){ .window-part }](../images/en/elements/raw-text-osc.webp)
+[![Its EDIT window: MISC SETTINGS](../images/en/elements/raw-text-misc.webp){ .window-part }](../images/en/elements/raw-text-misc.webp)
+</div>
 
 A button that sends a text you typed once: a command line, a cue name. As an OSC string, or as plain text for a console
 that listens to text on its own port. Its default name is **STRING**.

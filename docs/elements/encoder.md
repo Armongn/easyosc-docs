@@ -8,7 +8,11 @@ checked: c8d15ec5
 
 # ![](../images/en/add/encoder.png){ .add-icon } ENCODER
 
+<div class="element-top" markdown>
 ![The ENCODER](../images/en/elements/encoder.webp){ .element-shot }
+[![Its EDIT window: OSC](../images/en/elements/encoder-osc.webp){ .window-part }](../images/en/elements/encoder-osc.webp)
+[![Its EDIT window: MISC SETTINGS](../images/en/elements/encoder-misc.webp){ .window-part }](../images/en/elements/encoder-misc.webp)
+</div>
 
 A ring with no end that sends steps, like a lighting desk's encoder: the program adds them up.
 

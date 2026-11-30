@@ -9,7 +9,11 @@ checked: c8d15ec5
 
 # ![](../images/en/add/toggle.png){ .add-icon } TOGGLE
 
+<div class="element-top" markdown>
 ![The TOGGLE](../images/en/elements/toggle.webp){ .element-shot }
+[![Its EDIT window: OSC](../images/en/elements/toggle-osc.webp){ .window-part }](../images/en/elements/toggle-osc.webp)
+[![Its EDIT window: MISC SETTINGS](../images/en/elements/toggle-misc.webp){ .window-part }](../images/en/elements/toggle-misc.webp)
+</div>
 
 A switch: one tap lights it, the next puts it out. A toggle has no border at rest, so it never looks like a
 [TRIGGER](trigger.md).

@@ -9,7 +9,11 @@ checked: c8d15ec5
 
 # ![](../images/en/add/lfo.png){ .add-icon } LFO
 
+<div class="element-top" markdown>
 ![The LFO](../images/en/elements/lfo.webp){ .element-shot }
+[![Its EDIT window: OSC](../images/en/elements/lfo-osc.webp){ .window-part }](../images/en/elements/lfo-osc.webp)
+[![Its EDIT window: MISC SETTINGS](../images/en/elements/lfo-misc.webp){ .window-part }](../images/en/elements/lfo-misc.webp)
+</div>
 
 A button that keeps a tempo and sends a curve on each beat: a pulse, a chase, a slow breathing of a light, in time with
 the music.

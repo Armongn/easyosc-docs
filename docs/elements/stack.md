@@ -7,7 +7,11 @@ checked: c8d15ec5
 
 # ![](../images/en/add/stack.png){ .add-icon } STACK
 
+<div class="element-top" markdown>
 ![The STACK](../images/en/elements/stack.webp){ .element-shot }
+[![Its EDIT window: OSC](../images/en/elements/stack-osc.webp){ .window-part }](../images/en/elements/stack-osc.webp)
+[![Its EDIT window: MISC SETTINGS](../images/en/elements/stack-misc.webp){ .window-part }](../images/en/elements/stack-misc.webp)
+</div>
 
 A cue list on one button: each press plays the next line. A line sets an element: a fader fades to a level, a toggle
 lights, a FIXTURE TEST's face comes back. Its face shows how many lines it holds. In BETA.

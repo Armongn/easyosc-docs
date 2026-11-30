@@ -7,7 +7,11 @@ checked: c8d15ec5
 
 # ![](../images/en/add/keyboard.png){ .add-icon } KEYBOARD
 
+<div class="element-top" markdown>
 ![The KEYBOARD](../images/en/elements/keyboard.webp){ .element-shot }
+[![Its EDIT window: OSC](../images/en/elements/keyboard-osc.webp){ .window-part }](../images/en/elements/keyboard-osc.webp)
+[![Its EDIT window: MISC SETTINGS](../images/en/elements/keyboard-misc.webp){ .window-part }](../images/en/elements/keyboard-misc.webp)
+</div>
 
 A keyboard on the layout: it types into a computer over Bluetooth, or sends each key as OSC.
 

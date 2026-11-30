@@ -9,7 +9,11 @@ checked: c8d15ec5
 
 # ![](../images/en/add/fixture-test.png){ .add-icon } FIXTURE TEST
 
+<div class="element-top" markdown>
 ![The FIXTURE TEST](../images/en/elements/fixture-test.webp){ .element-shot }
+[![Its EDIT window: OSC](../images/en/elements/fixture-test-osc.webp){ .window-part }](../images/en/elements/fixture-test-osc.webp)
+[![Its EDIT window: MISC SETTINGS](../images/en/elements/fixture-test-misc.webp){ .window-part }](../images/en/elements/fixture-test-misc.webp)
+</div>
 
 A DMX tester on your phone: find which fixture answers on which channel, or drive one light, channel by channel, to
 check it. **DMX only, no OSC.** Its DMX goes where [⚙️ DMX](../settings/dmx.md) sends it, Art-Net or sACN; with DMX off

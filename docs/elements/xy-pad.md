@@ -8,7 +8,11 @@ checked: c8d15ec5
 
 # ![](../images/en/add/xy-pad.png){ .add-icon } X/Y PAD
 
+<div class="element-top" markdown>
 ![The X/Y PAD](../images/en/elements/xy-pad.webp){ .element-shot }
+[![Its EDIT window: OSC](../images/en/elements/xy-pad-osc.webp){ .window-part }](../images/en/elements/xy-pad-osc.webp)
+[![Its EDIT window: MISC SETTINGS](../images/en/elements/xy-pad-misc.webp){ .window-part }](../images/en/elements/xy-pad-misc.webp)
+</div>
 
 A square with two values: **X** across, **Y** up and down (1 at the top). A camera's position, a sound's place on stage.
 Over Bluetooth it can also be the computer's trackpad.

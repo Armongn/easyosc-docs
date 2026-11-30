@@ -8,6 +8,8 @@ checked: c8d15ec5
 
 # The colour picker
 
+![The colour picker](../images/en/editors/colour-picker.webp){ .phone-shot }
+
 In an element's [EDIT window](edit-window.md), **COLOUR** sets its colour. Once it has one, **FILL**, **TEXT**, **ACCENT**
 and **BORDER** each get a square of their own: they come from COLOUR (the border as the accent), and each can be changed.
 COLOUR again resets all four.

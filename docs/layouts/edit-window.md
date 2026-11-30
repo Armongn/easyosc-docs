@@ -7,6 +7,8 @@ checked: c8d15ec5
 
 # The EDIT window
 
+![A FADER's EDIT window](../images/en/editors/edit-window.webp){ .phone-shot }
+
 Double-click an element in EDIT: its window opens. Every element's window has the same parts, in the same order, so a
 setting is always in the same place. A part an element does not use is not shown.
 

@@ -8,7 +8,11 @@ checked: c8d15ec5
 
 # ![](../images/en/add/fader.png){ .add-icon } FADER
 
+<div class="element-top" markdown>
 ![The FADER](../images/en/elements/fader.webp){ .element-shot }
+[![Its EDIT window: OSC](../images/en/elements/fader-osc.webp){ .window-part }](../images/en/elements/fader-osc.webp)
+[![Its EDIT window: MISC SETTINGS](../images/en/elements/fader-misc.webp){ .window-part }](../images/en/elements/fader-misc.webp)
+</div>
 
 A slider: one value, from its MIN to its MAX. Upright by default; **V|H** in the
 [selection bar](../layouts/edit.md#the-selection-bar) lays it on its side.

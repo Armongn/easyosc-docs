@@ -68,3 +68,10 @@
   text-transform: uppercase;
   letter-spacing: 0.05em;
 }
+
+/* AN ELEMENT'S PAGE'S TOP (his words 2026-12-01: « fais un screenshot de son edit window a la partie OSC et a la partie reglages
+   divers que tu mettra a droite de son image »): its picture, then its window's two parts beside it - each opens full size. */
+.md-typeset .element-top { display: flex; flex-wrap: wrap; align-items: flex-start; gap: 0.8rem; margin-bottom: 1rem; }
+.md-typeset .element-top p { display: contents; }
+.md-typeset .element-top img.element-shot { margin: 0; }
+.md-typeset img.window-part { width: 240px; height: auto; border-radius: 6px; border: 1px solid var(--md-default-fg-color--lightest); }

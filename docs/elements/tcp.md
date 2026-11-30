@@ -8,7 +8,11 @@ checked: c8d15ec5
 
 # ![](../images/en/add/tcp.png){ .add-icon } TCP
 
+<div class="element-top" markdown>
 ![The TCP](../images/en/elements/tcp.webp){ .element-shot }
+[![Its EDIT window: OSC](../images/en/elements/tcp-osc.webp){ .window-part }](../images/en/elements/tcp-osc.webp)
+[![Its EDIT window: MISC SETTINGS](../images/en/elements/tcp-misc.webp){ .window-part }](../images/en/elements/tcp-misc.webp)
+</div>
 
 A button that talks to a device in its own language: a projector's shutter, a video matrix's input, a recording in a
 streaming program. It sends no OSC: its name is only its label. In BETA.
