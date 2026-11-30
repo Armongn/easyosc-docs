@@ -16,8 +16,8 @@ Every new FADER you add can start with your own name, colours, range and message
 
 1. Open a layout of your own and tap **EDIT**.
 2. Tap **+ ADD…**.
-3. Tap the **⋯** at the right of the **FADER** row, then **DEFAULT SETTINGS**.
-4. The window **DEFAULTS · FADER** opens: *Each new one starts like this.* Set it as any [EDIT window](../layouts/edit-window.md):
+3. ![](../images/en/tutorials/element-defaults-1.webp){ .phone-shot } Tap the **⋯** at the right of the **FADER** row, then **DEFAULT SETTINGS**.
+4. ![](../images/en/tutorials/element-defaults-2.webp){ .phone-shot } The window **DEFAULTS · FADER** opens: *Each new one starts like this.* Set it as any [EDIT window](../layouts/edit-window.md):
    its name, its colours, MIN and MAX, what it sends.
 5. Tap **UPDATE**.
 

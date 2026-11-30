@@ -23,11 +23,11 @@ In EDIT, three ways:
 - **hold your finger still for half a second**, even on an element, then draw the box;
 - tap **+** in the selection bar, then each element, one after another.
 
-The order you select them in is the order they are numbered in.
+![](../images/en/tutorials/multiple-selection-1.webp){ .phone-shot } The order you select them in is the order they are numbered in.
 
 ## Set them
 
-Double-click one of the selected elements: the window says **EDITING EVERY SELECTED CONTROL**.
+![](../images/en/tutorials/multiple-selection-2.webp){ .phone-shot } Double-click one of the selected elements: the window says **EDITING EVERY SELECTED CONTROL**.
 
 | Setting | For several elements |
 | --- | --- |
