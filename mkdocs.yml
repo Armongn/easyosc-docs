@@ -64,6 +64,9 @@ nav:
           - Send OSC to a program: getting-started/connect.md
           - Your first layout: getting-started/first-layout.md
       - OSC messages: osc/messages.md
+      - Settings:
+          - "⚙️ OSC": settings/osc.md
+          - "⚙️ DMX": settings/dmx.md
       - Layouts and EDIT: layouts/edit.md
       - Elements: elements/index.md
   - Tutorials:

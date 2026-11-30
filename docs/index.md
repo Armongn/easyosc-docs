@@ -12,6 +12,7 @@ and **DMX** (Art-Net or sACN) to lights.
 ## Find out more
 
 - [OSC messages](osc/messages.md): what each element sends, and how to change it. One page for every element.
+- [⚙️ OSC](settings/osc.md) and [⚙️ DMX](settings/dmx.md): the addresses, how they work, the scan.
 - [Layouts and EDIT](layouts/edit.md): add, move, resize and set the elements.
 - [Elements](elements/index.md): the list of everything you can put on a layout.
 

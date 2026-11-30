@@ -1,0 +1,45 @@
+---
+sources:
+  - easyOSC/Views/SettingsPage.xaml
+  - easyOSC/Services/ArtNetSender.cs
+  - easyOSC/Lang/windows/settings.txt
+checked: 43046d5c
+---
+
+# ⚙️ DMX
+
+easyOSC sends DMX over the network, in **Art-Net** or **sACN**, to light the rig as well as sending OSC. The elements send
+nothing in DMX until you patch them: each one in its EDIT window, see
+[The same signal in OSC and DMX](../tutorials/osc-and-dmx.md).
+
+## Send DMX
+
+The **round button** on the DMX tile switches sending on and off. Lit, easyOSC sends; the tile says where to, and how
+many elements are patched.
+
+## Art-Net or sACN
+
+| | Art-Net | sACN |
+| --- | --- | --- |
+| Port | 6454 | 5568 |
+| Address left blank | - | the universe's multicast group: every receiver listening to that universe |
+| `255.255.255.255` | every Art-Net node of the network (broadcast) | - |
+| A node's own address | that node only | that receiver only, waiting on its own address |
+| Takes | most small rigs and every Art-Net node | receivers that listen to multicast |
+
+## Several receivers: MULTICAST
+
+As for OSC, tick **MULTICAST** to send the same DMX to several addresses at once, **+ ADD AN IP** for each one.
+
+## The universe
+
+The **UNIVERSE** set here is the one every element uses when its own DMX patch leaves it blank.
+
+## When it stops
+
+**Send a blackout when DMX is switched off or the app closes**: ticked, the lights go dark when DMX stops; unticked, they
+keep their last level.
+
+## Check it
+
+**CHECK THE CONNECTIONS**, at the top of ⚙️, says whether DMX is going out and whether a machine is at each address.
