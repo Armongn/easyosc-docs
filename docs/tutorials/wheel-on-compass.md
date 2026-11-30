@@ -5,7 +5,7 @@ sources:
 checked: 3725c96f
 ---
 
-# A wheel that follows the compass
+# Rig a sensor to an element (a compass on the wheel)
 
 !!! abstract "Tutorial"
     Step by step, from start to end. Every setting it uses is explained in the [documentation](../index.md).

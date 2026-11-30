@@ -6,5 +6,5 @@ Each tutorial makes one thing from start to end, step by step. What each setting
 | Tutorial | You make |
 | --- | --- |
 | [A fader with three arguments](fader-three-arguments.md) | one fader sending an integer, a float and TRUE in one message |
-| [A wheel on the compass](wheel-on-compass.md) | a wheel turned by the phone, pointing north |
+| [Rig a sensor to an element (a compass on the wheel)](wheel-on-compass.md) | a wheel turned by the phone, pointing north |
 | [The same signal in OSC and DMX](osc-and-dmx.md) | that wheel sent to a program and to a light at once |
