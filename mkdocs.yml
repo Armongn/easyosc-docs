@@ -60,3 +60,7 @@ nav:
   - OSC messages: osc/messages.md
   - Layouts and EDIT: layouts/edit.md
   - Elements: elements/index.md
+  - Step by step:
+      - A fader with three arguments: guides/fader-three-arguments.md
+      - A wheel on the compass: guides/wheel-on-compass.md
+      - The same signal in OSC and DMX: guides/osc-and-dmx.md

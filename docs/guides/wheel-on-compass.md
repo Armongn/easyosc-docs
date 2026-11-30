@@ -1,0 +1,38 @@
+---
+sources:
+  - easyOSC/Lang/windows/sensors.txt
+  - easyOSC/Services/SensorService.cs
+checked: 3725c96f
+---
+
+# A wheel that follows the compass
+
+A **WHEEL** turned by the phone itself: it points where the phone points, clockwise from magnetic north, 0 to 360°.
+
+## Steps
+
+1. Open **MY LAYOUT** and tap **EDIT**.
+2. Tap **+ ADD…**, then **WHEEL**.
+3. Double-click the wheel to open its window.
+4. **NAME**: type `HEADING`.
+5. In **SENSORS**, tap **ASSIGN TO A SENSOR** and choose **COMPASS**.
+6. Tap **UPDATE**, then **EDIT** to leave edit mode.
+
+Turn around with the phone flat: the wheel follows, and sends its value to `/easyOSC/HEADING` as it moves.
+
+!!! tip "A steady reading"
+    The compass reads the Earth's magnetic field: speakers and steel truss can throw it off, and magnetic north is a few
+    degrees to over 20° from true north, depending on where you are.
+
+## Switch it on and off
+
+Without a switch, the sensor is always on. To start and stop it on stage, either:
+
+- tick **ADD A SENSOR ON / OFF SWITCH TO THIS CONTROL** in the wheel's window: a switch appears on the wheel;
+- or add a **SENSORS** element to the tab: one switch for every sensor of the tab.
+
+!!! note "In the Demo"
+    The Demo's sensors drive the built-in tabs (their GYROSCOPE and ACCELEROMETER). A sensor on any element of your own is
+    easyOSC Pro.
+
+Next: [send it in OSC and DMX](osc-and-dmx.md).
