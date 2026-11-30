@@ -1,0 +1,52 @@
+---
+sources:
+  - easyOSC/Controls/StackSectionView.cs
+  - easyOSC/Lang/elements/stack.txt
+checked: c8d15ec5
+---
+
+# ![](../images/en/add/stack.png){ .add-icon } STACK
+
+![The STACK](../images/en/elements/stack.webp){ .element-shot }
+
+A cue list on one button: each press plays the next line. A line sets an element: a fader fades to a level, a toggle
+lights, a FIXTURE TEST's face comes back. Its face shows how many lines it holds. In BETA.
+
+## Play it
+
+Press it: the next line plays. With **EXPOSE RESET BUTTON**, the button splits 1/3 - 2/3: **RESET**, on the left, stops
+the list and clears its face.
+
+## The cue list
+
+Double-click it in EDIT: its window holds the **CUE LIST**, a line per cue. **+ ADD** below it adds a line: a new
+element, or **AN ELEMENT OF THIS TAB…** as a reference.
+
+| Where a line's element lives | |
+| --- | --- |
+| **from the tab** (a reference, in green) | the element stays on the tab: the stack plays it, your finger still can |
+| **lives in the stack** (in red) | the element is only in the stack: it is not on the tab |
+
+A line's **⋯** moves its element: **TO THE TAB, KEEP A REFERENCE**, **TO THE TAB, OUT OF THE STACK**, **UNLINK (it stays
+on the tab)**, **MOVE INTO THE STACK (it leaves the tab)**. Drag a line by its handle to change its place.
+
+## A line
+
+| Setting | What it does |
+| --- | --- |
+| **GO** | when it plays: **AT PRESS**, **AFTER ↑** (once the line above has ended) or **WITH ↑** (together with it) |
+| its ACTION | what it does to its element: a trigger's **PRESS**, **RELEASE** or **PRESS + RELEASE**, a toggle's state, a level |
+| **TIME**, **MIN**, **MAX**, **CURVE** | a fade: how long, from where, to where, and its shape |
+| **WAIT** | a pause before it plays |
+| **CAPTURE** | a FIXTURE TEST's face kept as it is now, put back when the line plays. **EDIT THE STATE** changes it live; CANCEL puts it back. |
+
+An element a sensor drives: while the stack plays its line, the stack drives it and the sensor waits; once the line has
+ended, the sensor drives it again.
+
+## Its settings in EDIT
+
+| Setting | What it does |
+| --- | --- |
+| **PRESSED WHILE IT RUNS** | **STOP**, **IGNORE** or **RESTART**: what a press does while lines are still playing |
+| **UNFOLD** / **FOLD ALL** | each line opened in full, or on one row |
+| **EXPOSE RESET BUTTON** | the RESET on the button's left third |

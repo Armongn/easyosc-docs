@@ -1,0 +1,44 @@
+---
+sources:
+  - easyOSC/Controls/PadButton.cs
+  - easyOSC/Models/ControlKinds.cs
+  - easyOSC/Lang/windows/edit.txt
+  - easyOSC/Lang/windows/arguments.txt
+checked: c8d15ec5
+---
+
+# ![](../images/en/add/trigger.png){ .add-icon } TRIGGER
+
+![The TRIGGER](../images/en/elements/trigger.webp){ .element-shot }
+
+A button that sends when you press it and again when you let go: a GO, a cue, a flash. A trigger always has a border, so
+it never looks like a [TOGGLE](toggle.md).
+
+## Play it
+
+Press it: it lights while your finger is on it. Let go: it goes out.
+
+## What it sends
+
+By default, `1.0` on press and `0.0` on release, at its [address](../osc/messages.md#the-address).
+
+| Setting | Sent |
+| --- | --- |
+| **MAX · ON PRESS** | the value sent on press |
+| **MIN · ON RELEASE** | the value sent on release |
+
+The VALUE's form (normalised, integer or float) is on [OSC messages](../osc/messages.md#the-values-form). A fixed
+argument added with **+ ARGUMENT** carries its own **PRESS**, **RELEASE** or **BOTH**: tap it to say when it goes. With
+only press or only release chosen, **WHAT GOES OUT** says it: *Sent on press only - nothing on release*.
+
+## DMX, MIDI and sensors
+
+| | |
+| --- | --- |
+| **DMX** | one channel (two in **16-BIT**): see [⚙️ DMX](../settings/dmx.md) |
+| **MIDI** | a NOTE through easyOSCNode: on at press, off at release |
+| **GET OSC FEEDBACK** | not offered: a trigger holds nothing between two presses |
+
+## Several at once
+
+**+ ADD… › GRID OF CONTROLS… › TRIGGER** puts a grid of them on the tab, up to 12 × 12, each with its own number.

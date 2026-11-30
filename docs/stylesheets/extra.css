@@ -7,3 +7,40 @@
   letter-spacing: 0.06em;
   font-weight: 700;
 }
+
+/* AN ELEMENT'S PICTURE at the top of its page (his answer 2 / 5 of 2026-11-30: « L'élément seul, recadré »): the element
+   cut out of the screen, its default name and colours, on the app's dark ground. */
+.md-typeset img.element-shot {
+  display: block;
+  max-width: min(100%, 360px);
+  border-radius: 6px;
+  margin: 0.4em 0 1.2em;
+}
+
+/* ITS + ADD ICON beside its name (his words: « ajouter aussi son icone du menu +ADD »): the row's own pictogram, as small as
+   in the menu. */
+.md-typeset img.add-icon {
+  height: 1.6em;
+  vertical-align: middle;
+  margin-right: 0.45em;
+}
+
+/* An element's picture in the ELEMENTS table, beside its name. */
+.md-typeset img.element-thumb {
+  max-height: 64px;
+  max-width: 120px;
+  border-radius: 4px;
+  vertical-align: middle;
+}
+
+/* THE PHONE'S PICTURES (his answer 3 / 5: « Réduites, à côté du texte »): ~280 px beside the step, a click enlarges; under the
+   text on a phone. */
+.md-typeset img.phone-shot {
+  float: right;
+  width: 280px;
+  margin: 0 0 1em 1.2em;
+  border-radius: 8px;
+}
+@media screen and (max-width: 44.9375em) {
+  .md-typeset img.phone-shot { float: none; display: block; margin: 0.6em auto; }
+}

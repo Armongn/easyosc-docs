@@ -1,0 +1,41 @@
+---
+sources:
+  - easyOSC/Controls/ColourPadView.cs
+  - easyOSC/Lang/elements/colour.txt
+  - easyOSC/Lang/windows/arguments.txt
+checked: c8d15ec5
+---
+
+# ![](../images/en/add/colour.png){ .add-icon } COLOUR
+
+![The COLOUR](../images/en/elements/colour.webp){ .element-shot }
+
+A colour picker for a light or a program: a square for the shade and a strip for the hue. You choose a colour; it sends
+red, green and blue.
+
+## Play it
+
+- the **strip** on its right: the hue, from red round to red again;
+- the **square**: how strong the colour is (across) and how bright (up and down).
+
+A finger keeps the part it started on: sliding off the square into the strip does not change the hue.
+
+## What it sends
+
+Red, green and blue in **one message**, three floats from 0 to 1 by default: `/easyOSC/COLOUR 1.0 0.5 0.0`. Each channel
+has its own VALUE: a float from 0 to 1, a DMX level (0 - 255) or a percentage. One message per channel is possible too:
+see [OSC messages](../osc/messages.md#the-values-form).
+
+## Its settings in EDIT
+
+| Setting | What it does |
+| --- | --- |
+| **DEFAULT** | the colour it starts on, and RESET returns it to. Blank means white. |
+| **GET OSC FEEDBACK** | what comes back at its address sets the colour, never sent back |
+
+## DMX and sensors
+
+| | |
+| --- | --- |
+| **DMX** | three channels from its CHANNEL. **ORDER** must match the fixture (RGB, GRB, BGR), or red and blue swap. See [⚙️ DMX](../settings/dmx.md). |
+| **SENSORS** | a sensor can drive it. Its name band is its SENSOR ON / OFF switch. |

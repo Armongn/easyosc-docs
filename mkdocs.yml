@@ -25,6 +25,7 @@ theme:
     - navigation.tabs
     - navigation.tabs.sticky
     - navigation.sections
+    - navigation.indexes
     - navigation.top
     - navigation.footer
     - search.suggest
@@ -70,7 +71,32 @@ nav:
       - Layouts and EDIT: layouts/edit.md
       - The EDIT window: layouts/edit-window.md
       - The colour picker: layouts/colour-picker.md
-      - Elements: elements/index.md
+      - Elements:
+          - elements/index.md
+          - "TRIGGER": elements/trigger.md
+          - "TOGGLE": elements/toggle.md
+          - "FADER": elements/fader.md
+          - "KNOB": elements/knob.md
+          - "WHEEL": elements/wheel.md
+          - "ENCODER": elements/encoder.md
+          - "X/Y PAD": elements/xy-pad.md
+          - "POLAR PAD": elements/polar-pad.md
+          - "COLOUR": elements/colour.md
+          - "SPHERE": elements/sphere.md
+          - "FIXTURE TEST": elements/fixture-test.md
+          - "TIMECODE": elements/timecode.md
+          - "RAW TEXT": elements/raw-text.md
+          - "LFO": elements/lfo.md
+          - "KEYBOARD": elements/keyboard.md
+          - "KEYS": elements/keys.md
+          - "RECEIVER": elements/receiver.md
+          - "FEED": elements/feed.md
+          - "TCP": elements/tcp.md
+          - "INFRARED": elements/infrared.md
+          - "SENSORS": elements/sensors.md
+          - "RESET": elements/reset.md
+          - "ENLARGE": elements/enlarge.md
+          - "STACK": elements/stack.md
   - Tutorials:
       - Tutorials: tutorials/index.md
       - A fader with three arguments: tutorials/fader-three-arguments.md

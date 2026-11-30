@@ -1,0 +1,26 @@
+---
+sources:
+  - easyOSC/Models/ControlCatalog.cs
+  - easyOSC/Lang/windows/edit.txt
+checked: c8d15ec5
+---
+
+# ![](../images/en/add/sensors.png){ .add-icon } SENSORS
+
+![The SENSORS switch](../images/en/elements/sensors.webp){ .element-shot }
+
+One switch for the whole tab: it arms every element of the tab that a sensor drives, and disarms them. One per tab.
+
+## Play it
+
+Tap it: on, the phone's sensors move the elements rigged to them; off, they stop and the fingers have them back.
+
+## With the elements' own switches
+
+An element rigged to a sensor can carry its own **SENSOR ON / OFF** switch (**ADD A SENSOR SWITCH TO THIS CONTROL**, in its
+window). Without one, its sensor is always armed, or armed by the tab's SENSORS switch when the tab has one.
+
+How to rig a sensor to an element: [the compass tutorial](../tutorials/wheel-on-compass.md).
+
+!!! note "In the Demo"
+    Rigging elements to the sensors needs easyOSC Pro: the Demo's + ADD has no SENSORS switch.
