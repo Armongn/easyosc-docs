@@ -1,0 +1,41 @@
+---
+sources:
+  - easyOSC/Views/EditControlPopup.xaml
+  - easyOSC/Lang/windows/edit.txt
+checked: c8d15ec5
+---
+
+# The EDIT window
+
+Double-click an element in EDIT: its window opens. Every element's window has the same parts, in the same order, so a
+setting is always in the same place. A part an element does not use is not shown.
+
+| Part | What it holds |
+| --- | --- |
+| **NAME** | the element's name, and so its [address](../osc/messages.md#the-address) |
+| **COLOUR** | its colour, then **FILL**, **TEXT**, **ACCENT** and **BORDER** each on its own square: see [the colour picker](colour-picker.md) |
+| the element's own part | what only this kind has: an LFO's tempo, a STACK's cue list, a TCP button's device... |
+| **OSC** | [what it sends](../osc/messages.md): MIN, MAX, DEFAULT, **WHAT GOES OUT**, **FORCE ADDRESS** and **LEARN** |
+| **BLUETOOTH** | what it sends to a computer over Bluetooth, for the elements that can |
+| **DMX** | its patch: **UNIVERSE**, **CHANNEL**, **16 BITS** - see [⚙️ DMX](../settings/dmx.md) |
+| **MIDI** | what it sends in MIDI through the NODE: CC or NOTE |
+| **SENSORS** | the phone's sensor that drives it - see [the compass tutorial](../tutorials/wheel-on-compass.md) |
+| **MISC** | the rest: a sensor switch on the element, what **RESET** does to it, **SPRING BACK ON RELEASE**, **GRAB FOCUS**, **GET OSC FEEDBACK** |
+
+At the bottom, **UPDATE** keeps every change and **CANCEL** leaves the element as it was. While the window is open, a
+sensor's settings already move the element live: UPDATE keeps them, CANCEL takes them back.
+
+## LEARN
+
+**LEARN**, beside FORCE ADDRESS, listens on the [RECEIVE PORT](../settings/osc.md#port-and-root-path) for up to 15
+seconds: send a message from your program, choose it in the list, and its address becomes the element's.
+
+## Several elements
+
+With several elements selected, the window sets all of them at once: see
+[Edit several elements at once](../tutorials/multiple-selection.md).
+
+## Every new element alike
+
+The window can also set what each new element of a kind starts with: see
+[An element's defaults](../tutorials/element-defaults.md).

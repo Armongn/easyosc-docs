@@ -68,10 +68,15 @@ nav:
           - "⚙️ OSC": settings/osc.md
           - "⚙️ DMX": settings/dmx.md
       - Layouts and EDIT: layouts/edit.md
+      - The EDIT window: layouts/edit-window.md
+      - The colour picker: layouts/colour-picker.md
       - Elements: elements/index.md
   - Tutorials:
       - Tutorials: tutorials/index.md
       - A fader with three arguments: tutorials/fader-three-arguments.md
       - "Rig a sensor to an element (a compass on the wheel)": tutorials/wheel-on-compass.md
       - The same signal in OSC and DMX: tutorials/osc-and-dmx.md
+      - An element's defaults: tutorials/element-defaults.md
+      - Edit several elements at once: tutorials/multiple-selection.md
+      - Your own background image: tutorials/background-image.md
   - About: about.md

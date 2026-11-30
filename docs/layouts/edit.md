@@ -53,8 +53,8 @@ Above the edit bar while something is selected.
 
 ## Set an element
 
-Double-click it: its window holds its name, its colours, [what it sends](../osc/messages.md), its DMX patch and its
-sensors. **UPDATE** keeps the changes, **CANCEL** leaves it as it was.
+Double-click it: [its window](edit-window.md) holds its name, its [colours](colour-picker.md),
+[what it sends](../osc/messages.md), its DMX patch and its sensors. **UPDATE** keeps the changes, **CANCEL** leaves it as it was.
 
 With several elements selected, their window sets all of them at once: the NAME becomes a prefix, each element keeps a
 number, in the order you selected them.
