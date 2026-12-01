@@ -20,7 +20,7 @@
 | ![](../images/en/add/feed.png){ .add-icon } [**FEED**](feed.md) | rss/xml/json/html |
 | ![](../images/en/add/tcp.png){ .add-icon } [**TCP**](tcp.md) | matrix, projector, screens |
 | [**INFRARED**](infrared.md) | tv remote |
-| ![](../images/en/add/sensors.png){ .add-icon } [**SENSORS**](sensors.md) | on / off for the tab |
+| [**SENSORS**](sensors.md) | on / off for the tab |
 | ![](../images/en/add/reset.png){ .add-icon } [**RESET**](reset.md) | all back to defaults |
 | ![](../images/en/add/enlarge.png){ .add-icon } [**ENLARGE**](enlarge.md) | this tab full screen |
 | ![](../images/en/add/stack.png){ .add-icon } [**STACK**](stack.md) | a cue list on one button |
