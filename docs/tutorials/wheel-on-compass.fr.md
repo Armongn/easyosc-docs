@@ -3,6 +3,7 @@ sources:
   - easyOSC/Lang/windows/sensors.txt
   - easyOSC/Services/SensorService.cs
 checked: 3725c96f
+translated: 8c86c61
 ---
 
 # Associer un capteur à un élément (une boussole sur la roue)

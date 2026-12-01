@@ -2,6 +2,7 @@
 sources:
   - easyOSC/Controls/LayoutPickerView.cs
 checked: c8d15ec5
+translated: 8c86c61
 ---
 
 !!! tip "Astuce"
