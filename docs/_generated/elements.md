@@ -20,7 +20,7 @@
 | ![](../images/en/add/feed.png){ .add-icon } [**FEED**](feed.md) | rss/xml/json/html | Reads a page on the internet and shows it, or sends what it reads: the news, the weather, a score, a calendar, a value from a JSON. |
 | ![](../images/en/add/tcp.png){ .add-icon } [**TCP**](tcp.md) | matrix, projector, screens | A button that talks to a device in its own language: a projector's shutter, a video matrix's input, a recording in a streaming program. |
 | [**INFRARED**](infrared.md) | tv remote | A television remote, through the phone's own infrared emitter: the screens of a venue, without their remotes. |
-| [**SENSORS**](sensors.md) | on / off for the tab | One switch for the whole tab: it arms every element of the tab that a sensor drives, and disarms them. |
+| ![](../images/en/add/sensors.png){ .add-icon } [**SENSORS**](sensors.md) | on / off for the tab | One switch for the whole tab: it arms every element of the tab that a sensor drives, and disarms them. |
 | ![](../images/en/add/reset.png){ .add-icon } [**RESET**](reset.md) | all back to defaults | One button that puts every element of the tab back to its default: the faders home, the toggles at rest, the clocks at their start. |
 | ![](../images/en/add/enlarge.png){ .add-icon } [**ENLARGE**](enlarge.md) | this tab full screen | The tab on the whole screen: the header, the tabs and the phone's own bars go away, the [layout](../layouts/edit.md) takes all the room. |
 | ![](../images/en/add/stack.png){ .add-icon } [**STACK**](stack.md) | a cue list on one button | A cue list on one button: each press plays the next line. |

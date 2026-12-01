@@ -20,7 +20,7 @@
 | ![](../images/en/add/feed.png){ .add-icon } [**FEED**](feed.md) | rss/xml/json/html | Lit une page sur internet et l'affiche, ou envoie ce qu'il lit : les infos, la météo, un score, un agenda, une valeur d'un JSON. |
 | ![](../images/en/add/tcp.png){ .add-icon } [**TCP**](tcp.md) | matrice, projecteur, écrans | Un bouton qui parle à un appareil dans sa propre langue : l'obturateur d'un vidéoprojecteur, l'entrée d'une matrice vidéo, un enregistrement dans un logiciel de streaming. |
 | [**INFRAROUGE**](infrared.md) | télécommande TV | Une télécommande de télévision, par l'émetteur infrarouge du téléphone lui-même : les écrans d'un lieu, sans leurs télécommandes. |
-| [**CAPTEURS**](sensors.md) | on / off de l'onglet | Un seul interrupteur pour tout l'onglet : il active chaque élément de l'onglet piloté par un capteur, et les désactive. |
+| ![](../images/en/add/sensors.png){ .add-icon } [**CAPTEURS**](sensors.md) | on / off de l'onglet | Un seul interrupteur pour tout l'onglet : il active chaque élément de l'onglet piloté par un capteur, et les désactive. |
 | ![](../images/en/add/reset.png){ .add-icon } [**RESET**](reset.md) | tout par défaut | Un bouton qui remet chaque élément de l'onglet à sa valeur par défaut : les faders à leur place, les toggles au repos, les horloges à leur départ. |
 | ![](../images/en/add/enlarge.png){ .add-icon } [**ENLARGE**](enlarge.md) | cet onglet en plein écran | L'onglet sur tout l'écran : l'en-tête, les onglets et les barres du téléphone s'en vont, le [layout](../layouts/edit.md) prend toute la place. |
 | ![](../images/en/add/stack.png){ .add-icon } [**STACK**](stack.md) | une cue list sur un bouton | Une cue list sur un seul bouton : chaque appui joue la ligne suivante. |
