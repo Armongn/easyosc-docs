@@ -29,7 +29,7 @@
   margin-right: 0.45em;
 }
 
-/* THE PHONE'S PICTURES (his answer 3 / 5: « Réduites, à côté du texte »): ~280 px beside the step, a click enlarges; under the
+/* THE PHONE'S PICTURES (his answer 3 / 5: « Réduites, à côté du texte »): ~280 px beside the step, a click zooms (zoom.js); under the
    text on a phone. */
 .md-typeset img.phone-shot {
   float: right;
@@ -118,3 +118,9 @@
 /* A BAR OF THE APP alone (the selection bar, his words 2026-12-01: « ajouter un screenshot de la selection bar »): its own width,
    on a line of its own. */
 .md-typeset img.bar-shot { display: block; width: 100%; max-width: 540px; border-radius: 6px; margin: 0.4em 0 0.8em; }
+
+/* THE ZOOM (assets/zoom.js, his words 2026-12-01): the picture big over a dimmed page; a click anywhere closes it. */
+.md-typeset img:not(.add-icon):not(.vlm-flag) { cursor: zoom-in; }
+.vlm-zoom { position: fixed; inset: 0; z-index: 1000; display: flex; align-items: center; justify-content: center;
+  background: rgba(0, 0, 0, 0.85); cursor: zoom-out; }
+.vlm-zoom img { max-width: 95vw; max-height: 95vh; object-fit: contain; border-radius: 8px; box-shadow: 0 0 2rem #000; }
