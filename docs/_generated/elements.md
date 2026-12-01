@@ -13,14 +13,14 @@
 | ![](../images/en/add/fixture-test.png){ .add-icon } [**FIXTURE TEST**](fixture-test.md) | DMX colour or value on a range |
 | ![](../images/en/add/timecode.png){ .add-icon } [**TIMECODE**](timecode.md) | 24/25/30 fps clock |
 | ![](../images/en/add/raw-text.png){ .add-icon } [**RAW TEXT**](raw-text.md) | text and UDP packets |
-| [**LFO**](lfo.md) | tempo, a curve per beat |
-| [**KEYBOARD**](keyboard.md) | types text |
-| [**KEYS**](keys.md) | key combos over Bluetooth |
-| [**RECEIVER**](receiver.md) | shows incoming OSC |
-| [**FEED**](feed.md) | rss/xml/json/html |
-| [**TCP**](tcp.md) | matrix, projector, screens |
+| ![](../images/en/add/lfo.png){ .add-icon } [**LFO**](lfo.md) | tempo, a curve per beat |
+| ![](../images/en/add/keyboard.png){ .add-icon } [**KEYBOARD**](keyboard.md) | types text |
+| ![](../images/en/add/keys.png){ .add-icon } [**KEYS**](keys.md) | key combos over Bluetooth |
+| ![](../images/en/add/receiver.png){ .add-icon } [**RECEIVER**](receiver.md) | shows incoming OSC |
+| ![](../images/en/add/feed.png){ .add-icon } [**FEED**](feed.md) | rss/xml/json/html |
+| ![](../images/en/add/tcp.png){ .add-icon } [**TCP**](tcp.md) | matrix, projector, screens |
 | [**INFRARED**](infrared.md) | tv remote |
-| [**SENSORS**](sensors.md) | on / off for the tab |
-| [**RESET**](reset.md) | all back to defaults |
-| [**ENLARGE**](enlarge.md) | this tab full screen |
-| [**STACK**](stack.md) | a cue list on one button |
+| ![](../images/en/add/sensors.png){ .add-icon } [**SENSORS**](sensors.md) | on / off for the tab |
+| ![](../images/en/add/reset.png){ .add-icon } [**RESET**](reset.md) | all back to defaults |
+| ![](../images/en/add/enlarge.png){ .add-icon } [**ENLARGE**](enlarge.md) | this tab full screen |
+| ![](../images/en/add/stack.png){ .add-icon } [**STACK**](stack.md) | a cue list on one button |

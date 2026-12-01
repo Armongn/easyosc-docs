@@ -104,6 +104,29 @@ nav:
           - "RESET": elements/reset.md
           - "ENLARGE": elements/enlarge.md
           - "STACK": elements/stack.md
+      # THE SENSORS (his words 2026-12-01: « la liste des sensors dans une page a part [...] Chaque sensor a également une
+      # page dédiée avec ses parametres. Fais les comme pour les éléments »).
+      - Sensors:
+          - sensors/index.md
+          - "ACCELEROMETER X": sensors/accelerometer-x.md
+          - "ACCELEROMETER Y": sensors/accelerometer-y.md
+          - "ACCELEROMETER Z": sensors/accelerometer-z.md
+          - "GYROSCOPE X": sensors/gyroscope-x.md
+          - "GYROSCOPE Y": sensors/gyroscope-y.md
+          - "GYROSCOPE Z": sensors/gyroscope-z.md
+          - "HEADING": sensors/heading.md
+          - "COMPASS": sensors/compass.md
+          - "MAGNETIC FIELD": sensors/magnetic-field.md
+          - "LIGHT": sensors/light.md
+          - "ULTRASOUND DOPPLER": sensors/ultrasound-doppler.md
+          - "SOUND": sensors/sound.md
+          - "FEED": sensors/feed.md
+          - "LFO": sensors/lfo.md
+          - "TILT": sensors/tilt.md
+          - "AIM": sensors/aim.md
+          - "ROTATION": sensors/rotation.md
+          - "PROXIMITY": sensors/proximity.md
+          - "PHONE CLOCK": sensors/phone-clock.md
   - Tutorials:
       - Tutorials: tutorials/index.md
       - A fader with three arguments: tutorials/fader-three-arguments.md

@@ -1,0 +1,29 @@
+---
+sources:
+  - easyOSC/Models/SensorRig.cs
+  - easyOSC/Controls/SensorSectionView.cs
+  - easyOSC/Lang/windows/sensors.txt
+checked: c8d15ec5
+---
+
+# ![](../images/en/sensors/icon-rotation.png){ .add-icon } ROTATION
+
+![Its settings in the EDIT window](../images/en/sensors/rotation.webp){ .phone-shot }
+
+*nod · aim · twist*
+
+The accelerometer and the gyroscope together: the phone's turns, nod about X (red), aim about Y (green), twist about Z (blue); the ball turns with the phone. It HOLDS where you stop. No north: a slow drift about the vertical, which point 0 re-centres.
+
+**Drives** a [SPHERE](../elements/sphere.md) (**ASSIGN TO PHONE MOTION**).
+
+## Its settings
+
+In the element's EDIT window, **SENSORS**, once ROTATION is chosen:
+
+| Setting | What it does |
+| --- | --- |
+| **POINT 0** | **SET**: SET HERE takes the current reading as point 0, then adjust it by hand. **ON ACTIVATION**: point 0 is taken each time the element is armed, by its sensor switch or the tab's [SENSORS](../elements/sensors.md). **NOT**: the reading is used as it comes. |
+| **INVERT** | turns an axis the other way: what the sphere shows and sends |
+
+!!! note "In the Demo"
+    The Demo's sensors drive the built-in tabs only. A sensor on any element of your own is easyOSC Pro.
