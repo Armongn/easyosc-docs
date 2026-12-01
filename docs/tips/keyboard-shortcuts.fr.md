@@ -27,7 +27,7 @@ déjà prise par une autre ligne est refusée. **TOUCHES PAR DÉFAUT** les remet
 | **Ctrl+C** | copie la sélection |
 | **Ctrl+V** | la colle |
 | **Delete** | supprime la sélection |
-| **Ctrl+A** | sélectionne tous les éléments du layout |
+| **Ctrl+A** | sélectionne tous les éléments du [layout](../layouts/edit.md) |
 
 ## + AJOUTER : la lettre de chaque élément { #add-each-elements-letter }
 

@@ -8,7 +8,7 @@ checked: d164d6d5
 
 # Les layouts et EDIT
 
-Un **layout** est une page de contrôles sur une grille. Chaque onglet en affiche un. **EDIT**, en haut à droite, passe
+Un [**layout**](edit.md) est une page de contrôles sur une grille. Chaque onglet en affiche un. **EDIT**, en haut à droite, passe
 l'onglet que vous regardez en mode édition ; cliquez à nouveau dessus pour jouer.
 
 ## Sélectionner

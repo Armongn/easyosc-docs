@@ -18,7 +18,7 @@ L'accéléromètre et le gyroscope ensemble : les rotations du téléphone, tang
 
 ## Ses réglages
 
-Dans la [fenêtre EDIT](../layouts/edit-window.md) de l'élément, **CAPTEURS**, une fois ROTATION choisie :
+Dans la [fenêtre EDIT](../layouts/edit-window.md) de l'élément, **CAPTEURS**, une fois [ROTATION](rotation.md) choisie :
 
 | Réglage | Ce qu'il fait |
 | --- | --- |

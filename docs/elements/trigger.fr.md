@@ -49,5 +49,5 @@ dit : *Envoyé à l'appui seulement - rien au relâchement*.
 
 ## Plusieurs à la fois
 
-**+ AJOUTER… › GRILLE DE CONTRÔLES… › TRIGGER** en pose une grille sur l'onglet, jusqu'à 12 × 12, chacun avec son propre
+**+ AJOUTER… › GRILLE DE CONTRÔLES… › [TRIGGER](trigger.md)** en pose une grille sur l'onglet, jusqu'à 12 × 12, chacun avec son propre
 numéro.

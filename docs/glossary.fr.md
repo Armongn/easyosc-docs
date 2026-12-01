@@ -46,7 +46,7 @@ arrive en retard et par paquets : préférez l'adresse propre de la machine pour
 
 ## Multicast { #multicast }
 
-Vers les machines qui ont rejoint une adresse de groupe (`239.x.x.x`). Le sACN envoie chaque univers à son propre groupe.
+Vers les machines qui ont rejoint une adresse de groupe (`239.x.x.x`). Le [sACN](glossary.md#sacn) envoie chaque univers à son propre groupe.
 
 ## Chemin racine { #root-path }
 
@@ -55,7 +55,7 @@ Le début de chaque adresse qu'envoie easyOSC : `/easyOSC`. L'adresse d'un élé
 ## DMX { #dmx }
 
 Le signal propre aux lumières : jusqu'à 512 **canaux** dans un **univers**, chacun un niveau de 0 à 255, envoyé de
-nombreuses fois par seconde dans un câble DMX. easyOSC l'envoie sur le réseau en Art-Net ou en sACN.
+nombreuses fois par seconde dans un câble DMX. easyOSC l'envoie sur le réseau en [Art-Net](glossary.md#art-net) ou en sACN.
 
 ## Univers { #universe }
 
@@ -73,12 +73,12 @@ mouvement fluide.
 
 ## Art-Net { #art-net }
 
-Du DMX sur le réseau, vers des nodes Art-Net qui le transforment en câbles DMX (port 6454). En broadcast, ou à l'adresse
+Du DMX sur le réseau, vers des nodes Art-Net qui le transforment en câbles DMX (port 6454). En [broadcast](glossary.md#broadcast), ou à l'adresse
 d'un node.
 
 ## sACN { #sacn }
 
-Streaming ACN (E1.31) : du DMX sur le réseau en multicast, chaque univers vers son propre groupe (port 5568), avec une
+Streaming ACN (E1.31) : du DMX sur le réseau en [multicast](glossary.md#multicast), chaque univers vers son propre groupe (port 5568), avec une
 **priorité** quand deux consoles envoient le même univers.
 
 ## Node (DMX) { #node-dmx }
@@ -88,13 +88,13 @@ Un boîtier qui transforme l'Art-Net ou le sACN du réseau en câbles DMX des lu
 
 ## easyOSCNode { #easyoscnode }
 
-Le NODE d'easyOSC : un programme Windows gratuit qui relaie le téléphone par un ordinateur, ses réseaux et son MIDI. Voir
+Le NODE d'easyOSC : un programme Windows gratuit qui relaie le téléphone par un ordinateur, ses réseaux et son [MIDI](glossary.md#midi). Voir
 [Connecter le NODE](tutorials/connect-node.md).
 
 ## MIDI { #midi }
 
 Le signal des instruments de musique : des **notes** (on, off) et des **CC** (contrôleurs, de 0 à 127) sur 16 canaux.
-easyOSC l'envoie par easyOSCNode.
+easyOSC l'envoie par [easyOSCNode](glossary.md#easyoscnode).
 
 ## CC { #cc }
 

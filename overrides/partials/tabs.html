@@ -10,17 +10,18 @@
       {% endfor %}
     </ul>
     {#- THE LANGUAGES' DROP-DOWN AT THE TABS' BAR'S RIGHT END (his words 2026-12-01: « ajoute un menu dépliant de langues ici »,
-        his picture: under the VLM logo). The rest of this file is Material 9.8.2's own partials/tabs.html. -#}
+        his picture: under the VLM logo); each name
+        after its flag (his answer « Devant le nom », 2026-12-01; the app's own flags, tools/node-render « flag »). The rest of this file is Material 9.8.2's own partials/tabs.html. -#}
     {% if config.extra.alternate %}
       <div class="md-select vlm-languages">
         <button class="md-tabs__link vlm-languages__button" aria-label="{{ lang.t('select.language') }}">
-          {% for alt in config.extra.alternate %}{% if alt.lang == config.theme.language %}{{ alt.name }}{% endif %}{% endfor %} ▾
+          {% for alt in config.extra.alternate %}{% if alt.lang == config.theme.language %}<img class="vlm-flag" src="{{ ('assets/flags/' ~ alt.lang ~ '.png') | url }}" alt="">{{ alt.name }}{% endif %}{% endfor %} ▾
         </button>
         <div class="md-select__inner">
           <ul class="md-select__list">
             {% for alt in config.extra.alternate %}
               <li class="md-select__item">
-                <a href="{{ alt.link | url }}" hreflang="{{ alt.lang }}" class="md-select__link">{{ alt.name }}</a>
+                <a href="{{ alt.link | url }}" hreflang="{{ alt.lang }}" class="md-select__link"><img class="vlm-flag" src="{{ ('assets/flags/' ~ alt.lang ~ '.png') | url }}" alt="">{{ alt.name }}</a>
               </li>
             {% endfor %}
           </ul>

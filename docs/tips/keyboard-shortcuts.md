@@ -27,7 +27,7 @@ is refused. **DEFAULT KEYS** puts them all back.
 | **Ctrl+C** | copies the selection |
 | **Ctrl+V** | pastes it |
 | **Delete** | deletes the selection |
-| **Ctrl+A** | selects every element of the layout |
+| **Ctrl+A** | selects every element of the [layout](../layouts/edit.md) |
 
 ## + ADD: each element's letter
 

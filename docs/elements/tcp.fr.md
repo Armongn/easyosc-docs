@@ -65,4 +65,4 @@ clic. Un appareil qu'on ne peut pas interroger garde ce qu'il a envoyé en derni
     qui sur le même réseau peut le lire.
 
 !!! note "Dans l'édition de base"
-    Deux boutons TCP. Un troisième demande easyOSC Pro.
+    Deux boutons [TCP](tcp.md). Un troisième demande easyOSC Pro.

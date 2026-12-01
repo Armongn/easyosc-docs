@@ -28,5 +28,5 @@ Dans la fenêtre de chaque élément, **DIVERS** :
 
 | Réglage | Ce qu'il fait |
 | --- | --- |
-| **LE BOUTON RESET REMET LES VALEURS PAR DÉFAUT** | activé : RESET le ramène. Désactivé : RESET le laisse exactement où il est. |
+| **LE BOUTON RESET REMET LES VALEURS PAR DÉFAUT** | activé : [RESET](reset.md) le ramène. Désactivé : RESET le laisse exactement où il est. |
 | **LE BOUTON RESET DÉSACTIVE LE CAPTEUR** | activé : RESET coupe son capteur, puis le ramène à sa valeur par défaut. Désactivé : RESET laisse son capteur actif. |

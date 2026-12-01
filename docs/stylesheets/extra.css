@@ -90,3 +90,6 @@
 /* THE ¶ « Permanent link » beside each heading: kept (mkdocs.yml, toc permalink), HIDDEN for now (his « garder dans le code,
    mais le masquer pour le moment », 2026-12-01). Take this line out to show it again. */
 .md-typeset .headerlink { display: none; }
+
+/* THE FLAGS before each language's name (his answer « Devant le nom », 2026-12-01). */
+.vlm-flag { height: 0.8em; width: auto; margin-right: 0.4em; vertical-align: -0.05em; border-radius: 2px; }

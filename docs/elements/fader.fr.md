@@ -49,4 +49,4 @@ pendant qu'il bouge.
 
 ## Plusieurs à la fois
 
-**+ AJOUTER… › GRILLE DE CONTRÔLES… › FADER** en pose une rangée ou une grille sur l'onglet, jusqu'à 12 × 12.
+**+ AJOUTER… › GRILLE DE CONTRÔLES… › [FADER](fader.md)** en pose une rangée ou une grille sur l'onglet, jusqu'à 12 × 12.

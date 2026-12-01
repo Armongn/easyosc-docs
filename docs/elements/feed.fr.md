@@ -50,4 +50,4 @@ Le premier nombre lu, entre son MIN (0) et son MAX (255), à chaque lecture ou, 
 canaux en [**16 BITS**](../glossary.md#16-bit). Voir [⚙️ DMX](../settings/dmx.md).
 
 !!! note "Dans l'édition de base"
-    Un seul FEED. Un deuxième demande easyOSC Pro.
+    Un seul [FEED](feed.md). Un deuxième demande easyOSC Pro.

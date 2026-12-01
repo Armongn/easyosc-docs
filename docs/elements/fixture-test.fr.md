@@ -67,4 +67,4 @@ Les deux types testent une rangée de projecteurs, pas seulement un :
 La fenêtre dit ce que cela couvre pendant que vous tapez : *24 canaux : de 1 à 24*.
 
 !!! note "Dans l'édition de base"
-    Un seul FIXTURE TEST. Un deuxième demande easyOSC Pro.
+    Un seul [FIXTURE TEST](fixture-test.md). Un deuxième demande easyOSC Pro.
