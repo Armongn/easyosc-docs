@@ -3583,7 +3583,7 @@
   
 
 
-<h1 id="a-fader-that-sends-three-arguments">A fader that sends three arguments<a class="headerlink" href="#a-fader-that-sends-three-arguments" title="Permanent link">&para;</a></h1>
+<h1 id="a-fader-that-sends-three-arguments"><img alt="" class="add-icon" src="../../images/en/add/fader.png" /> A fader that sends three arguments<a class="headerlink" href="#a-fader-that-sends-three-arguments" title="Permanent link">&para;</a></h1>
 <div class="admonition abstract">
 <p class="admonition-title">Tutorial</p>
 <p>Step by step, from start to end. Every setting it uses is explained in the <a href="../../">documentation</a>.</p>
@@ -3594,16 +3594,16 @@ every message.</p>
 <h2 id="steps">Steps<a class="headerlink" href="#steps" title="Permanent link">&para;</a></h2>
 <ol>
 <li>Open <strong>MY LAYOUT</strong> and tap <strong>EDIT</strong>.</li>
-<li>Tap <strong>+ ADD…</strong>, then <a href="../../elements/fader/"><strong>FADER</strong></a>.</li>
+<li><img alt="" class="phone-shot" src="../../images/en/tutorials/fader-three-arguments-1.webp" /> Tap <strong>+ ADD…</strong>, then <a href="../../elements/fader/"><strong>FADER</strong></a>.</li>
 <li>Double-click the fader to open its window.</li>
 <li><strong>NAME</strong>: type <code>ANGLE</code>. The address becomes <code>/easyOSC/ANGLE</code>.</li>
-<li><strong>MIN</strong> <code>0</code>, <strong>MAX</strong> <code>360</code>.</li>
+<li><img alt="" class="phone-shot" src="../../images/en/tutorials/fader-three-arguments-2.webp" /> <strong>MIN</strong> <code>0</code>, <strong>MAX</strong> <code>360</code>.</li>
 <li>In <strong>WHAT GOES OUT</strong>, tap the <strong>VALUE</strong> and choose <strong>INTEGER · MIN - MAX</strong>: the fader sends 0 to 360.</li>
 <li>Tap <strong>+ ARGUMENT</strong>, then <strong>VALUE</strong>: a second VALUE comes after the first. Leave it on <strong>0 - 1 · NORMALISED</strong>.</li>
-<li>Tap <strong>+ ARGUMENT</strong>, then <strong>TRUE (T)</strong>.</li>
+<li><img alt="" class="phone-shot" src="../../images/en/tutorials/fader-three-arguments-3.webp" /> Tap <strong>+ ARGUMENT</strong>, then <strong>TRUE (T)</strong>.</li>
 <li>Tap <strong>UPDATE</strong>, then <strong>EDIT</strong> to leave edit mode.</li>
 </ol>
-<p>Move the fader: at the middle it sends <code>/easyOSC/ANGLE 180 0.5 T</code>, at the top <code>/easyOSC/ANGLE 360 1.0 T</code>.</p>
+<p><img alt="" class="phone-shot" src="../../images/en/tutorials/fader-three-arguments-4.webp" /> Move the fader: at the middle it sends <code>/easyOSC/ANGLE 180 0.5 T</code>, at the top <code>/easyOSC/ANGLE 360 1.0 T</code>.</p>
 <p>A fixed argument on a fader goes with every message. On a button it says when it goes: see
 <a href="../../osc/messages/#when-a-message-goes">When a message goes</a>.</p>
 

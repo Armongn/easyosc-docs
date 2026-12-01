@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="2.5 3.5 19 17" width="57" height="51"><!-- The app's own picture icon (SettingsPage.Layouts LogoIcon / PaintedPicture: IMAGES… in the layouts' menu) -->
+<path d="M 4,5 L 20,5 L 20,19 L 4,19 Z" fill="#4FA3FF"/>
+<path d="M 4,15 L 9,10 L 13,14 L 16,11 L 20,15 L 20,19 L 4,19 Z" fill="#3FBF5A"/>
+<circle cx="16.2" cy="8.4" r="1.8" fill="#FFD23F"/>
+<path d="M 4,5 L 20,5 L 20,19 L 4,19 Z" fill="none" stroke="#FFE0A0" stroke-width="1.2" stroke-linejoin="round"/>
+</svg>

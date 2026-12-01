@@ -104,3 +104,7 @@
 @media screen and (max-width: 44.9375em) {
   .md-typeset img.pc-shot { float: none; display: block; width: 100%; margin: 0.6em auto; }
 }
+
+/* A BAR OF THE APP alone (the selection bar, his words 2026-12-01: « ajouter un screenshot de la selection bar »): its own width,
+   on a line of its own. */
+.md-typeset img.bar-shot { display: block; width: 100%; max-width: 540px; border-radius: 6px; margin: 0.4em 0 0.8em; }
