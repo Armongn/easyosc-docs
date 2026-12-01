@@ -9,8 +9,8 @@ checked: c8d15ec5
 
 # Edit several elements at once
 
-!!! abstract "Tutorial"
-    Step by step, from start to end. Every setting it uses is explained in the [documentation](../index.md).
+!!! tip "Tip"
+    A gesture or a shortcut worth knowing. The whole of it is in the [documentation](../index.md).
 
 Eight faders, named `CH_1` to `CH_8`, in one colour, on DMX channels 1 to 8, each sending its own cue number: one window
 for all of them.
@@ -21,13 +21,13 @@ In EDIT, three ways:
 
 - draw a box around them on an empty part of the grid;
 - **hold your finger still for half a second**, even on an element, then draw the box;
-- tap **+** in the selection bar, then each element, one after another.
+- tap **+** in the [selection bar](../layouts/edit-bar.md#the-selection-bar), then each element, one after another.
 
-![](../images/en/tutorials/multiple-selection-1.webp){ .phone-shot } The order you select them in is the order they are numbered in.
+![](../images/en/tips/multiple-selection-1.webp){ .phone-shot } The order you select them in is the order they are numbered in.
 
 ## Set them
 
-![](../images/en/tutorials/multiple-selection-2.webp){ .phone-shot } Double-click one of the selected elements: the window says **EDITING EVERY SELECTED CONTROL**.
+![](../images/en/tips/multiple-selection-2.webp){ .phone-shot } Double-click one of the selected elements: the window says **EDITING EVERY SELECTED CONTROL**.
 
 | Setting | For several elements |
 | --- | --- |

@@ -8,8 +8,8 @@ checked: 43046d5c
 
 # ⚙️ DMX
 
-easyOSC sends DMX over the network, in **Art-Net** or **sACN**, to light the rig as well as sending OSC. The elements send
-nothing in DMX until you patch them: each one in its EDIT window, see
+easyOSC sends DMX over the network, in [**Art-Net**](../glossary.md#art-net) or [**sACN**](../glossary.md#sacn), to light the rig as well as sending OSC. The elements send
+nothing in DMX until you patch them: each one in its [EDIT window](../layouts/edit-window.md), see
 [The same signal in OSC and DMX](../tutorials/osc-and-dmx.md).
 
 ## Send DMX
@@ -22,8 +22,8 @@ many elements are patched.
 | | Art-Net | sACN |
 | --- | --- | --- |
 | Port | 6454 | 5568 |
-| Address left blank | - | the universe's multicast group: every receiver listening to that universe |
-| `255.255.255.255` | every Art-Net node of the network (broadcast) | - |
+| Address left blank | - | the [universe](../glossary.md#universe)'s [multicast](../glossary.md#multicast) group: every receiver listening to that universe |
+| `255.255.255.255` | every Art-Net node of the network ([broadcast](../glossary.md#broadcast)) | - |
 | A node's own address | that node only | that receiver only, waiting on its own address |
 | Takes | most small rigs and every Art-Net node | receivers that listen to multicast |
 

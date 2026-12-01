@@ -8,8 +8,8 @@ checked: c8d15ec5
 # Sensors
 
 The phone's own sensors can move an element: tilt the phone and a fader follows, point it and a wheel turns. In an
-element's EDIT window, **SENSORS**, tap **ASSIGN TO A SENSOR AXIS** (a fader, a knob, a wheel), **ASSIGN TO PHONE MOTION**
-(a pad, a SPHERE) or **ASSIGN TO A SENSOR** (a button, a TIMECODE), then choose one. A sensor the phone lacks is greyed,
+element's [EDIT window](../layouts/edit-window.md), **SENSORS**, tap **ASSIGN TO A SENSOR AXIS** (a fader, a knob, a wheel), **ASSIGN TO PHONE MOTION**
+(a pad, a [SPHERE](../elements/sphere.md)) or **ASSIGN TO A SENSOR** (a button, a [TIMECODE](../elements/timecode.md)), then choose one. A sensor the phone lacks is greyed,
 *not on this phone*.
 
 | Sensor | What it reads | What it does |
@@ -39,6 +39,6 @@ one switch for the whole tab, the [SENSORS](../elements/sensors.md) element.
 
 Step by step: [Rig a sensor to an element (a compass on the wheel)](../tutorials/wheel-on-compass.md).
 
-!!! note "In the Demo"
-    The Demo's sensors drive the built-in tabs (their GYROSCOPE and ACCELEROMETER). A sensor on any element of your own is
+!!! note "In the basic edition"
+    The basic edition's sensors drive the built-in tabs (their GYROSCOPE and ACCELEROMETER). A sensor on any element of your own is
     easyOSC Pro.

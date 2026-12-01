@@ -14,11 +14,11 @@ checked: c8d15ec5
 </div>
 
 A cue list on one button: each press plays the next line. A line sets an element: a fader fades to a level, a toggle
-lights, a FIXTURE TEST's face comes back. Its face shows how many lines it holds. In BETA.
+lights, a [FIXTURE TEST](fixture-test.md)'s face comes back. Its face shows how many lines it holds. In BETA.
 
 ## Play it
 
-Press it: the next line plays. With **EXPOSE RESET BUTTON**, the button splits 1/3 - 2/3: **RESET**, on the left, stops
+Press it: the next line plays. With **EXPOSE RESET BUTTON**, the button splits 1/3 - 2/3: [**RESET**](reset.md), on the left, stops
 the list and clears its face.
 
 ## The cue list

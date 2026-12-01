@@ -14,11 +14,11 @@ checked: c8d15ec5
 
 The loudspeaker plays a steady tone the ear does not hear, and the microphone hears it bounce off your hand: higher while the hand comes closer, lower while it goes away. It measures the hand MOVING, not where it is. It may not work on every phone.
 
-**Drives** a [FADER](../elements/fader.md), a [KNOB](../elements/knob.md) or a [WHEEL](../elements/wheel.md), and one axis of a pad, a COLOUR or a SPHERE set to **AXIS · SEPARATE**.
+**Drives** a [FADER](../elements/fader.md), a [KNOB](../elements/knob.md) or a [WHEEL](../elements/wheel.md), and one axis of a pad, a COLOUR or a [SPHERE](../elements/sphere.md) set to **AXIS · SEPARATE**.
 
 ## Its settings
 
-In the element's EDIT window, **SENSORS**, once ULTRASOUND DOPPLER is chosen:
+In the element's [EDIT window](../layouts/edit-window.md), **SENSORS**, once ULTRASOUND DOPPLER is chosen:
 
 | Setting | What it does |
 | --- | --- |
@@ -37,5 +37,5 @@ The tone plays at the media volume: at 0, nothing comes out and the element does
 
 In BETA.
 
-!!! note "In the Demo"
-    The Demo's sensors drive the built-in tabs only. A sensor on any element of your own is easyOSC Pro.
+!!! note "In the basic edition"
+    The basic edition's sensors drive the built-in tabs only. A sensor on any element of your own is easyOSC Pro.

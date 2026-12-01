@@ -77,7 +77,10 @@ nav:
       # la bar d'editions sur la fenêtre, les medias. Ainsi que le layout organiser »; his answers « Editors », « Dans DOCUMENTATION »).
       - Editors:
           - The EDIT window: layouts/edit-window.md
+          - The edit bar: layouts/edit-bar.md
           - The colour picker: layouts/colour-picker.md
+          - MEDIA: layouts/media.md
+          - The layout organiser: layouts/layout-organiser.md
       - Elements:
           - elements/index.md
           - "TRIGGER": elements/trigger.md
@@ -127,16 +130,42 @@ nav:
           - "ROTATION": sensors/rotation.md
           - "PROXIMITY": sensors/proximity.md
           - "PHONE CLOCK": sensors/phone-clock.md
+      - Glossary: glossary.md
   - Tutorials:
       - Tutorials: tutorials/index.md
       - A fader with three arguments: tutorials/fader-three-arguments.md
       - "Rig a sensor to an element (a compass on the wheel)": tutorials/wheel-on-compass.md
       - The same signal in OSC and DMX: tutorials/osc-and-dmx.md
-      - An element's defaults: tutorials/element-defaults.md
-      - Edit several elements at once: tutorials/multiple-selection.md
       - Your own background image: tutorials/background-image.md
+      - Send DMX over Art-Net: tutorials/dmx-artnet.md
+      - Send DMX over sACN: tutorials/dmx-sacn.md
+      - Connect the NODE: tutorials/connect-node.md
+      - A Bluetooth keyboard and gamepad: tutorials/bluetooth.md
+      - Recall a preset of an MX2 matrix: tutorials/mx2-preset.md
+      - Lock the app for an installation: tutorials/lock-installation.md
+  # TIPS (his words 2026-12-01: « Ajout aussi une section tips »; his answers « Un onglet TIPS en haut », « Une page par astuce »).
+  - Tips:
+      - tips/index.md
+      - Change a value by sliding: tips/change-a-value.md
+      - Choose and order the tabs: tips/organise-tabs.md
+      - Copy a colour: tips/copy-colour.md
+      - Edit several elements at once: tips/multiple-selection.md
+      - An element's defaults: tips/element-defaults.md
+      - Rounded corners: tips/rounded-corners.md
+      - Sweep across a row: tips/sweep-a-row.md
+      - Undo: tips/undo.md
+      - Check before the show: tips/check-connections.md
+      - Keyboard shortcuts: tips/keyboard-shortcuts.md
   - "⚙️ Settings":
       - settings/index.md
       - OSC: settings/osc.md
       - DMX: settings/dmx.md
+      - NODE: settings/node.md
+      - BLUETOOTH: settings/bluetooth.md
+      - MISC: settings/misc.md
+      - LAYOUTS: settings/layouts.md
+      - SENSORS: settings/sensors.md
+      - THEME: settings/theme.md
+      - LOCK: settings/lock.md
+      - ABOUT: settings/about.md
   - About: about.md

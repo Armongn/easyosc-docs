@@ -40,7 +40,7 @@ All values go in one message by default; their forms are on [OSC messages](../os
 
 | Setting | What it does |
 | --- | --- |
-| **DEFAULT** | where it starts, and what RESET and a double tap return it to: roll the sphere, or type its turns |
+| **DEFAULT** | where it starts, and what [RESET](reset.md) and a double tap return it to: roll the sphere, or type its turns |
 | **LOCK AN AXIS** | a locked axis does not turn under the finger. A sensor still turns it. |
 | **FREE ROTATION** | the ball turns under the finger as a trackball and spins on when flicked. The rings stay drawn, as guides. |
 | **DOUBLE TAP TO RESET POSITION** | a double tap glides it back to its DEFAULT |
@@ -51,4 +51,4 @@ All values go in one message by default; their forms are on [OSC messages](../os
 | | |
 | --- | --- |
 | **DMX** | 3D: three channels, one turn each, in the **ORDER** set. 4D: four channels, the quaternion's parts read 0 to 255, W X Y Z or X Y Z W as the receiving software expects. See [⚙️ DMX](../settings/dmx.md). |
-| **SENSORS** | **ROTATION** turns it with the phone: then the fingers leave it alone. Its name band is its SENSOR ON / OFF switch. |
+| **SENSORS** | [**ROTATION**](../sensors/rotation.md) turns it with the phone: then the fingers leave it alone. Its name band is its SENSOR ON / OFF switch. |

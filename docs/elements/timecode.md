@@ -25,7 +25,7 @@ counts from the phone's own clock, so it does not drift.
 | a hold | sends it back to its DEFAULT, with **HOLD TO RESET** |
 | a drag sideways | fast forward or rewind, with **SWIPE TO FAST FORWARD / REWIND** |
 
-From three grid cells tall, it also shows **PLAY / PAUSE** and **RESET** buttons; the gestures still work.
+From three grid cells tall, it also shows **PLAY / PAUSE** and [**RESET**](reset.md) buttons; the gestures still work.
 
 ## What it sends
 
@@ -47,9 +47,9 @@ See [OSC messages](../osc/messages.md#the-values-form).
 | **DEFAULT** | where the clock starts and what RESET brings it back to. `1.2.3.4` is 1 h 2 min 3 s 4 frames; `1...` an hour, `1..` a minute, `1.` a second, `1` a frame. |
 | **SWIPE TO FAST FORWARD / REWIND** | seconds of transport for one grid cell dragged sideways. 0 turns the gesture off. |
 | **HOLD TO RESET** | holding the clock sends it back to its DEFAULT |
-| **Broadcast as Art-Net timecode** | the time also goes out as Art-Net timecode, at its rate |
+| **Broadcast as [Art-Net](../glossary.md#art-net) timecode** | the time also goes out as Art-Net timecode, at its rate |
 | **Keep the Art-Net signal active while the timecode is paused** | paused, it keeps saying its time, so a receiver does not lose it |
-| **Send as MIDI timecode** | the time also goes out as MIDI timecode, through easyOSCNode |
+| **Send as [MIDI](../glossary.md#midi) timecode** | the time also goes out as MIDI timecode, through [easyOSCNode](../glossary.md#easyoscnode) |
 | **MIDI timecode lead** | how many frames ahead of the clock the MIDI timecode runs |
 
 ## Sensors

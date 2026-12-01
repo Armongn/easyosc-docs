@@ -47,4 +47,4 @@ A fixed argument added with **+ ARGUMENT** says when it goes: **ALWAYS**, **POSI
 
 ## DMX
 
-One channel (two in **16-BIT**): its level moves by STEP % at each tick. See [⚙️ DMX](../settings/dmx.md).
+One channel (two in [**16-BIT**](../glossary.md#16-bit)): its level moves by STEP % at each tick. See [⚙️ DMX](../settings/dmx.md).

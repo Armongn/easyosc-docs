@@ -10,7 +10,7 @@ checked: 3725c96f
 !!! abstract "Tutorial"
     Step by step, from start to end. Every setting it uses is explained in the [documentation](../index.md).
 
-A **WHEEL** turned by the phone itself: it points where the phone points, clockwise from magnetic north, 0 to 360°.
+A [**WHEEL**](../elements/wheel.md) turned by the phone itself: it points where the phone points, clockwise from magnetic north, 0 to 360°.
 
 ## Steps
 
@@ -18,7 +18,7 @@ A **WHEEL** turned by the phone itself: it points where the phone points, clockw
 2. Tap **+ ADD…**, then **WHEEL**.
 3. Double-click the wheel to open its window.
 4. **NAME**: type `HEADING`.
-5. ![](../images/en/tutorials/wheel-on-compass-1.webp){ .phone-shot } In **SENSORS**, tap **ASSIGN TO A SENSOR AXIS** and choose **COMPASS**.
+5. ![](../images/en/tutorials/wheel-on-compass-1.webp){ .phone-shot } In **SENSORS**, tap **ASSIGN TO A SENSOR AXIS** and choose [**COMPASS**](../sensors/compass.md).
 6. ![](../images/en/tutorials/wheel-on-compass-2.webp){ .phone-shot } Tap **UPDATE**, then **EDIT** to leave edit mode.
 
 ![](../images/en/tutorials/wheel-on-compass-3.webp){ .phone-shot } Turn around with the phone flat: the wheel follows, and sends its value to `/easyOSC/HEADING` as it moves.
@@ -34,8 +34,8 @@ Without a switch, the sensor is always on. To start and stop it on stage, either
 - tick **ADD A SENSOR ON / OFF SWITCH TO THIS CONTROL** in the wheel's window: a switch appears on the wheel;
 - or add a **SENSORS** element to the tab: one switch for every sensor of the tab.
 
-!!! note "In the Demo"
-    The Demo's sensors drive the built-in tabs (their GYROSCOPE and ACCELEROMETER). A sensor on any element of your own is
+!!! note "In the basic edition"
+    The basic edition's sensors drive the built-in tabs (their GYROSCOPE and ACCELEROMETER). A sensor on any element of your own is
     easyOSC Pro.
 
 Next: [send it in OSC and DMX](osc-and-dmx.md).

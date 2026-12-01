@@ -26,5 +26,5 @@ window). Without one, its sensor is always armed, or armed by the tab's SENSORS 
 
 How to rig a sensor to an element: [the compass tutorial](../tutorials/wheel-on-compass.md).
 
-!!! note "In the Demo"
-    Rigging elements to the sensors needs easyOSC Pro: the Demo's + ADD has no SENSORS switch.
+!!! note "In the basic edition"
+    Rigging elements to the sensors needs easyOSC Pro: the basic edition's + ADD has no SENSORS switch.

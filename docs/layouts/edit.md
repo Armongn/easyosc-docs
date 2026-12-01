@@ -16,7 +16,7 @@ looking at into edit mode; tap it again to play.
 | To | Do |
 | --- | --- |
 | Select an element | tap it |
-| Select several | draw a box around them on an empty part of the grid, or tap **+** in the selection bar, then each element |
+| Select several | draw a box around them on an empty part of the grid, or tap **+** in the [selection bar](edit-bar.md#the-selection-bar), then each element |
 | Clear the selection | tap an empty part of the grid |
 | Open an element's window | double-click it |
 
@@ -39,7 +39,7 @@ Always on screen in EDIT, at the bottom. **⌃** moves it to the top, **⌄** ba
 
 ## The selection bar
 
-Above the edit bar while something is selected.
+Above the [edit bar](edit-bar.md) while something is selected.
 
 | Button | Does |
 | --- | --- |
@@ -62,7 +62,7 @@ number, in the order you selected them.
 ## The built-in tabs
 
 **STAGE**, **SHOW CONTROL** and **GAMEPAD** can be edited too: their elements' names and what they send. They cannot be
-copied into a layout of your own; a layout of your own starts from **+ NEW LAYOUT** in ⚙️ **LAYOUTS**.
+copied into a layout of your own; a layout of your own starts from **+ NEW LAYOUT** in [⚙️ **LAYOUTS**](../settings/layouts.md).
 
-!!! note "In the Demo"
-    The Demo keeps one layout of your own, MY LAYOUT. **SAVE AS…** and **+ NEW LAYOUT** need easyOSC Pro.
+!!! note "In the basic edition"
+    The basic edition keeps one layout of your own, MY LAYOUT. **SAVE AS…** and **+ NEW LAYOUT** need easyOSC Pro.

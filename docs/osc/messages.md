@@ -14,7 +14,7 @@ its own.
 
 ## The address
 
-An element sends to the **ROOT PATH** of ⚙️ OSC, then its **name**:
+An element sends to the **ROOT PATH** of [⚙️ OSC](../settings/osc.md), then its **name**:
 
 | ROOT PATH | Name | Address sent |
 | --- | --- | --- |
@@ -25,7 +25,7 @@ An element sends to the **ROOT PATH** of ⚙️ OSC, then its **name**:
 The name keeps its letters and numbers as you typed them, capitals included. Accents are dropped (`é` becomes `e`), and
 every other character, a space or a dash, becomes one `_`.
 
-**FORCE ADDRESS**, in the element's EDIT window, replaces the ROOT PATH and the name: the address is sent exactly as you
+**FORCE ADDRESS**, in the element's [EDIT window](../layouts/edit-window.md), replaces the ROOT PATH and the name: the address is sent exactly as you
 type it. Left empty, the address comes from the ROOT PATH and the name again.
 
 ## What a message carries
@@ -106,7 +106,7 @@ Tap the VALUE to choose how it is sent.
 
 === "X/Y pad"
 
-    One VALUE per axis, **X** and **Y** (on a POLAR PAD, the angle around the centre and the distance from it), each as a
+    One VALUE per axis, **X** and **Y** (on a [POLAR PAD](../elements/polar-pad.md), the angle around the centre and the distance from it), each as a
     fader's VALUE. By default both go in one message: two floats.
 
 === "Sphere"
@@ -156,7 +156,7 @@ button says when it goes: tap its badge to change it.
 | Trigger | **PRESS**, **RELEASE** or **BOTH** |
 | Toggle | **ON**, **OFF** or **BOTH** |
 | Encoder | **ALWAYS**, **POSITIVE** (a tick clockwise), **NEGATIVE** (a tick back) or **STEP** (signed: +5, then -5 back) |
-| LFO | **MIN**, **MAX** or **ALWAYS** |
+| [LFO](../elements/lfo.md) | **MIN**, **MAX** or **ALWAYS** |
 
 A VALUE goes at both. Without a VALUE, a toggle going out sends nothing: only the one turning on sends its number.
 
@@ -165,16 +165,16 @@ A VALUE goes at both. Without a VALUE, a toggle going out sends nothing: only th
 Tap **+ MESSAGE** to send more than one message at a time. Each message's **SUFFIX** is added to the element's address:
 type `/level` and that message goes to `/easyOSC/FADER/level`. The first message has none by default.
 
-A COLOUR's new message takes the next channel and its suffix by itself (`/r`, `/g`, `/b`), a SPHERE's the next part
+A COLOUR's new message takes the next channel and its suffix by itself (`/r`, `/g`, `/b`), a [SPHERE](../elements/sphere.md)'s the next part
 (`/w`, `/x`, `/y`, `/z`): one message with every value, or one message per value.
 
 ## Examples
 
 | You want | Set |
 | --- | --- |
-| A button that sends `/easyOSC/GO 5` | a TRIGGER named `GO`, its VALUE replaced by an **INTEGER** 5, sent on **PRESS** |
-| A switch read as true or false | a TOGGLE, its VALUE in the **T / F** form |
-| A fader sending 0 to 255 | a FADER, MIN 0 and MAX 255, its VALUE in **INTEGER · MIN - MAX** |
+| A button that sends `/easyOSC/GO 5` | a [TRIGGER](../elements/trigger.md) named `GO`, its VALUE replaced by an **INTEGER** 5, sent on **PRESS** |
+| A switch read as true or false | a [TOGGLE](../elements/toggle.md), its VALUE in the **T / F** form |
+| A fader sending 0 to 255 | a [FADER](../elements/fader.md), MIN 0 and MAX 255, its VALUE in **INTEGER · MIN - MAX** |
 | A cue number at a fixed address | **FORCE ADDRESS** `/cue/fire`, then an **INTEGER** with the cue's number |
 
 ## Several elements at once

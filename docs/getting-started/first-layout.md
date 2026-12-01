@@ -5,8 +5,8 @@ The **MY LAYOUT** tab starts empty. The first time you open it, two short slides
 ## Add a control
 
 1. Open the **MY LAYOUT** tab.
-2. Tap **EDIT**, at the top right. The edit bar appears at the bottom of the screen.
-3. Tap **+ ADD…** and choose an element, a **FADER** for example. It appears on the grid.
+2. Tap **EDIT**, at the top right. The [edit bar](../layouts/edit-bar.md) appears at the bottom of the screen.
+3. Tap **+ ADD…** and choose an element, a [**FADER**](../elements/fader.md) for example. It appears on the grid.
 4. Drag it to where you want it. Drag the handles on its sides to resize it.
 5. Double-click it to set it up: its name, its colours and [what it sends](../osc/messages.md).
 6. Tap **EDIT** again to leave EDIT and play.

@@ -18,7 +18,7 @@ The proximity sensor, by the earpiece: close is a press, far a release.
 
 ## Its settings
 
-In the element's EDIT window, **SENSORS**, once PROXIMITY is chosen:
+In the element's [EDIT window](../layouts/edit-window.md), **SENSORS**, once PROXIMITY is chosen:
 
 | Setting | What it does |
 | --- | --- |
@@ -26,5 +26,5 @@ In the element's EDIT window, **SENSORS**, once PROXIMITY is chosen:
 | **BEHAVIOUR** · ON WHILE NEAR | on while something is close, off when it goes |
 | **HOLD-OFF** | after each change the sensor is ignored this long, so a hand at the edge of its reach does not make it flicker |
 
-!!! note "In the Demo"
-    The Demo's sensors drive the built-in tabs only. A sensor on any element of your own is easyOSC Pro.
+!!! note "In the basic edition"
+    The basic edition's sensors drive the built-in tabs only. A sensor on any element of your own is easyOSC Pro.

@@ -16,13 +16,13 @@ setting is always in the same place. A part an element does not use is not shown
 | --- | --- |
 | **NAME** | the element's name, and so its [address](../osc/messages.md#the-address) |
 | **COLOUR** | its colour, then **FILL**, **TEXT**, **ACCENT** and **BORDER** each on its own square: see [the colour picker](colour-picker.md) |
-| the element's own part | what only this kind has: an LFO's tempo, a STACK's cue list, a TCP button's device... |
+| the element's own part | what only this kind has: an [LFO](../elements/lfo.md)'s tempo, a [STACK](../elements/stack.md)'s cue list, a [TCP](../elements/tcp.md) button's device... |
 | **OSC** | [what it sends](../osc/messages.md): MIN, MAX, DEFAULT, **WHAT GOES OUT**, **FORCE ADDRESS** and **LEARN** |
 | **BLUETOOTH** | what it sends to a computer over Bluetooth, for the elements that can |
 | **DMX** | its patch: **UNIVERSE**, **CHANNEL**, **16 BITS** - see [⚙️ DMX](../settings/dmx.md) |
-| **MIDI** | what it sends in MIDI through the NODE: CC or NOTE |
+| [**MIDI**](../glossary.md#midi) | what it sends in MIDI through the NODE: CC or NOTE |
 | **SENSORS** | the phone's sensor that drives it - see [the compass tutorial](../tutorials/wheel-on-compass.md) |
-| **MISC** | the rest: a sensor switch on the element, what **RESET** does to it, **SPRING BACK ON RELEASE**, **GRAB FOCUS**, **GET OSC FEEDBACK** |
+| **MISC** | the rest: a sensor switch on the element, what [**RESET**](../elements/reset.md) does to it, **SPRING BACK ON RELEASE**, **GRAB FOCUS**, **GET OSC FEEDBACK** |
 
 At the bottom, **UPDATE** keeps every change and **CANCEL** leaves the element as it was. While the window is open, a
 sensor's settings already move the element live: UPDATE keeps them, CANCEL takes them back.
@@ -35,9 +35,9 @@ seconds: send a message from your program, choose it in the list, and its addres
 ## Several elements
 
 With several elements selected, the window sets all of them at once: see
-[Edit several elements at once](../tutorials/multiple-selection.md).
+[Edit several elements at once](../tips/multiple-selection.md).
 
 ## Every new element alike
 
 The window can also set what each new element of a kind starts with: see
-[An element's defaults](../tutorials/element-defaults.md).
+[An element's defaults](../tips/element-defaults.md).

@@ -8,7 +8,7 @@ checked: c8d15ec5
 
 # Elements
 
-Everything **+ ADD…** puts on a layout, in its order: tap a name for its page. What each one sends is on
+Everything **+ ADD…** puts on a [layout](../layouts/edit.md), in its order: tap a name for its page. What each one sends is on
 [OSC messages](../osc/messages.md).
 
 --8<-- "_generated/elements.md"
@@ -22,10 +22,10 @@ At the end of the + ADD list:
 | **GRID OF CONTROLS…** | a grid of one element, up to 12 columns and 12 rows: how many of each is asked first |
 | **EXCLUSIVE TOGGLES (one at a time)** | a grid of toggles where only one is lit: see [TOGGLE](toggle.md#exclusive-toggles) |
 
-The ENCODER, SPHERE, LFO, KEYBOARD, RECEIVER, FEED, TCP, INFRARED, FIXTURE TEST, STACK, SENSORS, RESET and ENLARGE are added
+The [ENCODER](encoder.md), [SPHERE](sphere.md), [LFO](lfo.md), [KEYBOARD](keyboard.md), [RECEIVER](receiver.md), [FEED](feed.md), [TCP](tcp.md), [INFRARED](infrared.md), [FIXTURE TEST](fixture-test.md), [STACK](stack.md), SENSORS, [RESET](reset.md) and [ENLARGE](enlarge.md) are added
 one at a time.
 
-!!! note "In the Demo"
-    The Demo has every element but SENSORS. These need easyOSC Pro:
+!!! note "In the basic edition"
+    The basic edition has every element but SENSORS. These need easyOSC Pro:
 
     --8<-- "_generated/elements-demo.md"

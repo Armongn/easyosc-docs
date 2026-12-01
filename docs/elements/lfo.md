@@ -46,4 +46,4 @@ its beginning; **MIRROR REPEAT** plays every other cycle backwards; **CLAMP** pl
 
 ## DMX
 
-One channel (two in **16-BIT**): the curve as a level. See [⚙️ DMX](../settings/dmx.md).
+One channel (two in [**16-BIT**](../glossary.md#16-bit)): the curve as a level. See [⚙️ DMX](../settings/dmx.md).

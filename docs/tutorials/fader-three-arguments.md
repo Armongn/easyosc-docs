@@ -18,7 +18,7 @@ every message.
 ## Steps
 
 1. Open **MY LAYOUT** and tap **EDIT**.
-2. ![](../images/en/tutorials/fader-three-arguments-1.webp){ .phone-shot } Tap **+ ADD…**, then **FADER**.
+2. ![](../images/en/tutorials/fader-three-arguments-1.webp){ .phone-shot } Tap **+ ADD…**, then [**FADER**](../elements/fader.md).
 3. Double-click the fader to open its window.
 4. **NAME**: type `ANGLE`. The address becomes `/easyOSC/ANGLE`.
 5. ![](../images/en/tutorials/fader-three-arguments-2.webp){ .phone-shot } **MIN** `0`, **MAX** `360`.

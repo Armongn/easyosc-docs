@@ -13,7 +13,7 @@ checked: c8d15ec5
 [![Its EDIT window: MISC SETTINGS](../images/en/elements/enlarge-misc.webp){ .window-part }](../images/en/elements/enlarge-misc.webp)
 </div>
 
-The tab on the whole screen: the header, the tabs and the phone's own bars go away, the layout takes all the room. On
+The tab on the whole screen: the header, the tabs and the phone's own bars go away, the [layout](../layouts/edit.md) takes all the room. On
 Windows, the window goes full screen. The GAMEPAD's own **⛶**, on any tab. One per tab. It sends nothing.
 
 ## Play it

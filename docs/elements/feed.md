@@ -47,7 +47,7 @@ rounded). See [OSC messages](../osc/messages.md#the-values-form).
 ## DMX
 
 The first number read, between its MIN (0) and its MAX (255), at each read or, with SEND ON TAP, at a tap. Two channels in
-**16-BIT**. See [⚙️ DMX](../settings/dmx.md).
+[**16-BIT**](../glossary.md#16-bit). See [⚙️ DMX](../settings/dmx.md).
 
-!!! note "In the Demo"
+!!! note "In the basic edition"
     One FEED. A second needs easyOSC Pro.

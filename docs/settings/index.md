@@ -7,13 +7,33 @@ checked: c8d15ec5
 
 # ⚙️ Settings
 
-The **⚙️** tab holds every setting of the app, in **tiles**: tap a tile to open its settings, tap **BACK** (or the
-phone's back) to return to the tiles. The round buttons on the tiles switch a sending on or off at once (**SEND OSC**,
-**SEND DMX**, **BLUETOOTH**...) without opening anything.
+![⚙️ and its tiles](../images/en/settings/tiles.webp){ .phone-shot }
 
-A page per tile, every setting explained one by one:
+The **⚙️** tab holds every setting of the app, in **tiles**. Tap a tile to open its settings; **BACK**, or the phone's
+back, returns to the tiles.
+
+## The round buttons send at once
+
+![⚙️'s first opening: the round buttons](../images/en/settings/first-opening.webp){ .phone-shot }
+
+Some tiles carry a **round button**: tap it to switch that sending on or off at once, without opening the tile: **SEND
+OSC**, **SEND DMX**, **BLUETOOTH**, and the **NODE**'s link. Lit, it sends. The tile says what it is doing: *SENDING OSC*,
+*CONNECTED*... The first time ⚙️ opens, a slide shows it: *Tap a round button to send (OSC, DMX, Bluetooth) or to connect
+the NODE. Tap a section to set it up.*
+
+Above the tiles, **CHECK THE CONNECTIONS** tests everything before a show: see [Check before the show](../tips/check-connections.md).
+
+## The tiles
 
 | Tile | Holds |
 | --- | --- |
-| [**OSC**](osc.md) | where OSC goes, its ports, its root path |
-| [**DMX**](dmx.md) | Art-Net or sACN, the universe, where DMX goes |
+| [**OSC**](osc.md) | where OSC goes: the address, the ports, the root path |
+| [**DMX**](dmx.md) | [Art-Net](../glossary.md#art-net) or [sACN](../glossary.md#sacn), where DMX goes, the [universe](../glossary.md#universe) |
+| [**NODE**](node.md) | [easyOSCNode](../glossary.md#easyoscnode): pairing the phone with a computer, the computers known |
+| [**BLUETOOTH**](bluetooth.md) | the phone as a computer's game controller, keyboard and mouse; OSC over Bluetooth |
+| [**MISC**](misc.md) | the language, the screen, the touch, the Wi-Fi, the messages, the config |
+| [**LAYOUTS**](layouts.md) | the tabs and their [layouts](../layouts/edit.md), importing a layout |
+| [**SENSORS**](sensors.md) | the smoothing of the gyroscope and the accelerometer |
+| [**THEME**](theme.md) | the app's colours and skins |
+| [**LOCK**](lock.md) | locking the phone for a permanent installation |
+| [**ABOUT**](about.md) | the version, this phone's addresses, updates, the documentation |

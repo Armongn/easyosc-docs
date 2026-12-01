@@ -23,14 +23,14 @@ computer must be on the same network: the same Wi-Fi, or a cable.
 | Address | What it reaches |
 | --- | --- |
 | a machine's own address (`192.168.1.20`) | that machine only. The best choice over Wi-Fi. |
-| a broadcast address (ending in `.255`) | every machine of the network, but over Wi-Fi OSC then arrives late and in bursts: easyOSC warns you |
+| a [broadcast](../glossary.md#broadcast) address (ending in `.255`) | every machine of the network, but over Wi-Fi OSC then arrives late and in bursts: easyOSC warns you |
 
 **▾**, at the right of the field, opens the **recent IP addresses** you have sent to. **SENDING PORT**, **RECEIVE PORT**
 and **ROOT PATH** have their own **▾** too.
 
 ### Find the computer: the scan
 
-Do not know the computer's address? The **magnifier** beside the IP address scans the network:
+Do not know the computer's address? The **magnifier** beside the [IP address](../glossary.md#ip-address) scans the network:
 
 1. Tap the magnifier: **NETWORK SCAN** lists the machines it finds, with their name, address and maker.
 2. Double-click a machine, or long-press it.
@@ -52,7 +52,7 @@ and warns when the computer's address is not in the cable's range.
 | --- | --- |
 | **SENDING PORT** | the port your program listens on |
 | **ROOT PATH** | the start of every address, `/easyOSC` by default: see [the address](../osc/messages.md#the-address) |
-| **RECEIVE PORT** | the port the phone listens on, for the elements with **GET OSC FEEDBACK** ticked and the **RECEIVER**s |
+| **RECEIVE PORT** | the port the phone listens on, for the elements with **GET OSC FEEDBACK** ticked and the **[RECEIVER](../elements/receiver.md)**s |
 
 The phone listens on its RECEIVE PORT while SEND OSC is on and a tab has a RECEIVER, or an element with GET OSC FEEDBACK
 ticked. Set your program to send its OSC to the phone's address on that port.

@@ -13,7 +13,7 @@ checked: c8d15ec5
 [![Its EDIT window: MISC SETTINGS](../images/en/elements/keyboard-misc.webp){ .window-part }](../images/en/elements/keyboard-misc.webp)
 </div>
 
-A keyboard on the layout: it types into a computer over Bluetooth, or sends each key as OSC.
+A keyboard on the [layout](../layouts/edit.md): it types into a computer over Bluetooth, or sends each key as OSC.
 
 ## Play it
 
@@ -35,4 +35,4 @@ Tap its keys as on any keyboard.
     On: the keys type on the computer through **BLUETOOTH**, in the keyboard layout set in ⚙️. Grey keys and a blue
     outline show it. No OSC while on.
 
-For Bluetooth, the phone is paired with the computer as a keyboard first: see ⚙️ **BLUETOOTH**.
+For Bluetooth, the phone is paired with the computer as a keyboard first: see [⚙️ **BLUETOOTH**](../settings/bluetooth.md).

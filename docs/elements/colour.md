@@ -14,7 +14,7 @@ checked: c8d15ec5
 [![Its EDIT window: MISC SETTINGS](../images/en/elements/colour-misc.webp){ .window-part }](../images/en/elements/colour-misc.webp)
 </div>
 
-A colour picker for a light or a program: a square for the shade and a strip for the hue. You choose a colour; it sends
+A [colour picker](../layouts/colour-picker.md) for a light or a program: a square for the shade and a strip for the hue. You choose a colour; it sends
 red, green and blue.
 
 ## Play it
@@ -34,7 +34,7 @@ see [OSC messages](../osc/messages.md#the-values-form).
 
 | Setting | What it does |
 | --- | --- |
-| **DEFAULT** | the colour it starts on, and RESET returns it to. Blank means white. |
+| **DEFAULT** | the colour it starts on, and [RESET](reset.md) returns it to. Blank means white. |
 | **GET OSC FEEDBACK** | what comes back at its address sets the colour, never sent back |
 
 ## DMX and sensors

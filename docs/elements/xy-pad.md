@@ -33,7 +33,7 @@ X and Y in **one message**, two floats from 0 to 1 by default, so both always ar
 | Setting | What it does |
 | --- | --- |
 | **MIN**, **MAX** · **MIN Y**, **MAX Y** | each axis's range, shown on the pad and sent with the INTEGER or FLOAT forms |
-| **DEFAULT** · **DEFAULT Y** | where the point starts, and where RESET brings it back |
+| **DEFAULT** · **DEFAULT Y** | where the point starts, and where [RESET](reset.md) brings it back |
 | **SPRING BACK ON RELEASE** | the point returns to its DEFAULT as soon as you let go |
 | **GET OSC FEEDBACK** | what comes back at its address moves the point, never sent back |
 | **USE AS TRACKPAD** | on: it moves the computer's pointer over BLUETOOTH. Tap to click, two-finger tap to right-click, two-finger drag to scroll. No OSC while on. |
@@ -44,6 +44,6 @@ X and Y in **one message**, two floats from 0 to 1 by default, so both always ar
 
 | | |
 | --- | --- |
-| **DMX** | two channels, X then Y (four in **16-BIT**): see [⚙️ DMX](../settings/dmx.md) |
-| **MIDI** | two CCs through easyOSCNode: X on its number, Y on the next |
+| **DMX** | two channels, X then Y (four in [**16-BIT**](../glossary.md#16-bit)): see [⚙️ DMX](../settings/dmx.md) |
+| [**MIDI**](../glossary.md#midi) | two CCs through [easyOSCNode](../glossary.md#easyoscnode): X on its number, Y on the next |
 | **SENSORS** | the phone's tilt or motion can move the point. Its SENSOR ON / OFF switch sits under the pad. |

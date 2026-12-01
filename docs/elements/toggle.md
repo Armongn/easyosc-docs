@@ -33,15 +33,15 @@ or **BOTH**: tap it to say when it goes.
 
 | Setting | What it does |
 | --- | --- |
-| **DEFAULT** · ON / OFF | how it sits at rest, and where RESET brings it back. A toggle always snaps: it never eases. |
+| **DEFAULT** · ON / OFF | how it sits at rest, and where [RESET](reset.md) brings it back. A toggle always snaps: it never eases. |
 | **GET OSC FEEDBACK** | what comes back at its address lights it or puts it out, never sent back |
 
 ## DMX, MIDI and sensors
 
 | | |
 | --- | --- |
-| **DMX** | one channel (two in **16-BIT**): see [⚙️ DMX](../settings/dmx.md) |
-| **MIDI** | a NOTE through easyOSCNode: on when it lights, off when it goes out |
+| **DMX** | one channel (two in [**16-BIT**](../glossary.md#16-bit)): see [⚙️ DMX](../settings/dmx.md) |
+| [**MIDI**](../glossary.md#midi) | a NOTE through [easyOSCNode](../glossary.md#easyoscnode): on when it lights, off when it goes out |
 | **SENSORS** | **ASSIGN TO A SENSOR**: a sensor can drive it |
 
 ## EXCLUSIVE TOGGLES

@@ -1,0 +1,38 @@
+---
+sources:
+  - easyOSC/MainPage.xaml
+  - easyOSC/Lang/windows/main.txt
+checked: c8d15ec5
+---
+
+# The edit bar
+
+![The edit bar and the selection bar](../images/en/editors/edit-bar.webp){ .phone-shot }
+
+In [EDIT](edit.md), two bars at the bottom of the screen. **⌃** moves them to the top, **⌄** back down.
+
+## The edit bar
+
+Always on screen in EDIT.
+
+| Button | Does |
+| --- | --- |
+| **+ ADD…** | adds an element: the list of [elements](../elements/index.md) |
+| **SAVE** | confirms the layout is saved: every change is saved as you make it |
+| **SAVE AS…** | saves a copy of the layout under a new name |
+| **↶** | [undoes](../tips/undo.md) the last change |
+
+## The selection bar
+
+Above the edit bar while something is selected.
+
+| Button | Does |
+| --- | --- |
+| the name | the element selected, or how many |
+| **✎** | opens its [EDIT window](edit-window.md), as a double-click does |
+| **▢** | square or round; hold it for the [roundness of the corners](../tips/rounded-corners.md) |
+| **⊙** | lit (the default): the element keeps a finger that started on it. Unlit: [a thumb sweeps across a row](../tips/sweep-a-row.md) |
+| **V\|H** | turns a fader on its side, or back upright |
+| **⧉** | duplicates the selection |
+| **+** | adds the next elements you tap to the [selection](../tips/multiple-selection.md) |
+| **🗑** | deletes the selection |

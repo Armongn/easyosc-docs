@@ -51,7 +51,7 @@ PASSWORD**, **UNREACHABLE**...
 | **ON ONLY** / **OFF ONLY** | a button that only switches on, or only off |
 | **STATE · ASK THE DEVICE EVERY** | how often it asks the device its state, in seconds; 0 is never |
 | **SNIFF** | asks the device what it has: a projector's inputs, a matrix's inputs, outputs and presets by name |
-| **ON THE WIRE** | the command itself. Typed by hand, it is sent exactly as it stands; RESET puts the device's own command back. |
+| **ON THE WIRE** | the command itself. Typed by hand, it is sent exactly as it stands; [RESET](reset.md) puts the device's own command back. |
 | **QUERY NOW** | asks the device at once, and shows its answer |
 
 ## One shot, or a toggle
@@ -64,5 +64,5 @@ keeps what it last sent.
     HTTP devices send their password in clear (HTTP Basic) unless the address is `https://`: anyone on the same network
     can read it.
 
-!!! note "In the Demo"
+!!! note "In the basic edition"
     Two TCP buttons. A third needs easyOSC Pro.

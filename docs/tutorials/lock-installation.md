@@ -1,0 +1,41 @@
+---
+sources:
+  - easyOSC/Views/LockDevicePage.cs
+  - easyOSC/Lang/windows/lock.txt
+checked: c8d15ec5
+---
+
+!!! abstract "Tutorial"
+    Step by step, from start to end. Every setting it uses is explained in the [documentation](../index.md).
+
+# Lock the app for an installation
+
+A phone or a tablet left on a wall or a desk: a museum, a meeting room, a shop. Locked, it shows only the tabs you keep,
+no EDIT, until a PIN unlocks it.
+
+## Before: make it yours
+
+Its [layout](../layouts/edit.md), with its own background and its own elements: see [Your own background image](background-image.md) and
+[MEDIA](../layouts/media.md).
+
+## Lock it
+
+1. ![LOCK THIS DEVICE…](../images/en/tutorials/lock-installation-1.webp){ .phone-shot } Open ⚙️, then the **LOCK** tile, then
+   **LOCK THIS DEVICE…**.
+2. **THE TABS IT KEEPS**: tick the tabs the visitors see.
+3. **SHOW ⚙️**: unticked, no settings at all.
+4. **WHAT IT SENDS**: tick OSC, DMX, Bluetooth: switched on when it locks, and every time the app starts.
+5. **ON THE SCREEN**: **Full screen**; **EASYOSC AS THE HOME APP** and **PIN THE APP** for a full lock (home and recent
+   apps do nothing).
+6. ![The PIN](../images/en/tutorials/lock-installation-2.webp){ .phone-shot } **PIN** and **CONFIRM PIN**: 4 to 8 digits.
+7. Tap **LOCK**.
+
+## Unlock it
+
+Hold a tab for 3 s: **UNLOCK**, then the PIN. Everything comes back as it was before the lock.
+
+!!! warning "Keep the PIN"
+    A forgotten PIN: **FORGOTTEN THE PIN?** gives a DEVICE CODE for easyOSC's support. Otherwise the only way back is to
+    clear easyOSC's data, which deletes its layouts: export them first.
+
+All the settings: ⚙️ [LOCK](../settings/lock.md).

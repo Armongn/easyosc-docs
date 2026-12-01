@@ -3,8 +3,8 @@
 easyOSC is on Google Play in two versions:
 
 - [easyOSC Pro](https://play.google.com/store/apps/details?id=com.vincentlemoigne.easyosc.pro): everything, as many
-  layouts as you like.
-- [easyOSC Demo](https://play.google.com/store/apps/details?id=com.vincentlemoigne.easyosc): free, with one layout of
+  [layouts](../layouts/edit.md) as you like.
+- [easyOSC, the basic edition](https://play.google.com/store/apps/details?id=com.vincentlemoigne.easyosc): free, with one layout of
   your own and a few limits.
 
 ## The first start
@@ -19,5 +19,5 @@ easyOSC is on Google Play in two versions:
 
 Next: [send OSC to a program](connect.md).
 
-!!! note "In the Demo"
-    MY LAYOUT is the Demo's one layout of its own. Importing and exporting layouts are Pro only.
+!!! note "In the basic edition"
+    MY LAYOUT is the basic edition's one layout of its own. Importing and exporting layouts are Pro only.

@@ -42,8 +42,8 @@ on release*.
 
 | | |
 | --- | --- |
-| **DMX** | one channel (two in **16-BIT**): see [⚙️ DMX](../settings/dmx.md) |
-| **MIDI** | a NOTE through easyOSCNode: on at press, off at release |
+| **DMX** | one channel (two in [**16-BIT**](../glossary.md#16-bit)): see [⚙️ DMX](../settings/dmx.md) |
+| [**MIDI**](../glossary.md#midi) | a NOTE through [easyOSCNode](../glossary.md#easyoscnode): on at press, off at release |
 | **SENSORS** | **ASSIGN TO A SENSOR**: a sensor can drive it |
 | **GET OSC FEEDBACK** | not offered: a trigger holds nothing between two presses |
 

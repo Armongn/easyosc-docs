@@ -10,12 +10,12 @@ checked: c8d15ec5
 !!! abstract "Tutorial"
     Step by step, from start to end. Every setting it uses is explained in the [documentation](../index.md).
 
-The **GAMEPAD** tab is a picture of a gamepad with its buttons on top. Make your own: a screenshot of your layout as a
+The **GAMEPAD** tab is a picture of a gamepad with its buttons on top. Make your own: a screenshot of your [layout](../layouts/edit.md) as a
 template, your artwork drawn over it, then put back behind the elements, exactly in place.
 
 ## 1. The template
 
-1. ![](../images/en/tutorials/background-image-1.webp){ .phone-shot } In ⚙️ **LAYOUTS**, tap the square at the left of your layout's row: its **MEDIA** window opens.
+1. ![](../images/en/tutorials/background-image-1.webp){ .phone-shot } In [⚙️ **LAYOUTS**](../settings/layouts.md), tap the square at the left of your layout's row: its [**MEDIA**](../layouts/media.md) window opens.
 2. ![](../images/en/tutorials/background-image-2.webp){ .phone-shot } Tap **EXPORT TAB'S LAYOUT SCREENSHOT…**.
 3. ![](../images/en/tutorials/background-image-3.webp){ .phone-shot } Choose **WITHOUT BACKGROUND** (the elements alone, on transparency), **WITHOUT TABS** (the screen under the tabs), and
    the **SCREEN SIZE**: **STANDARD**, **FULL SCREEN** or **BOTH**.

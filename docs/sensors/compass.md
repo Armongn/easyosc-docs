@@ -14,11 +14,11 @@ checked: c8d15ec5
 
 The magnetometer: where the phone points, clockwise from magnetic north. Magnetic north is a few degrees to over 20° from true north, depending on where you are; speakers and steel truss can throw it off.
 
-**Drives** a [FADER](../elements/fader.md), a [KNOB](../elements/knob.md) or a [WHEEL](../elements/wheel.md), and one axis of a pad, a COLOUR or a SPHERE set to **AXIS · SEPARATE**.
+**Drives** a [FADER](../elements/fader.md), a [KNOB](../elements/knob.md) or a [WHEEL](../elements/wheel.md), and one axis of a pad, a COLOUR or a [SPHERE](../elements/sphere.md) set to **AXIS · SEPARATE**.
 
 ## Its settings
 
-In the element's EDIT window, **SENSORS**, once COMPASS is chosen:
+In the element's [EDIT window](../layouts/edit-window.md), **SENSORS**, once COMPASS is chosen:
 
 | Setting | What it does |
 | --- | --- |
@@ -28,5 +28,5 @@ In the element's EDIT window, **SENSORS**, once COMPASS is chosen:
 
 Step by step: [Rig a sensor to an element (a compass on the wheel)](../tutorials/wheel-on-compass.md).
 
-!!! note "In the Demo"
-    The Demo's sensors drive the built-in tabs only. A sensor on any element of your own is easyOSC Pro.
+!!! note "In the basic edition"
+    The basic edition's sensors drive the built-in tabs only. A sensor on any element of your own is easyOSC Pro.

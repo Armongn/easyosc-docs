@@ -7,7 +7,7 @@ same network.
 
 1. In your program, switch on its OSC input.
 2. Note the **port** it listens on.
-3. Note the computer's **IP address** on the network (for example `192.168.1.20`).
+3. Note the computer's [**IP address**](../glossary.md#ip-address) on the network (for example `192.168.1.20`).
 
 ## In easyOSC
 
@@ -21,16 +21,16 @@ same network.
    be better, red when it fails. For OSC, it checks that easyOSC sends and that a machine is at the address you typed.
 
 !!! tip "Type the computer's own address"
-    A broadcast address (one that ends in `.255`) reaches every machine, but over Wi-Fi OSC then arrives late and in
+    A [broadcast](../glossary.md#broadcast) address (one that ends in `.255`) reaches every machine, but over Wi-Fi OSC then arrives late and in
     bursts. easyOSC warns you when you type one.
 
 ## Messages back from the program
 
-Some elements can follow what the program sends back (**GET OSC FEEDBACK** in their EDIT window), and a **RECEIVER**
+Some elements can follow what the program sends back (**GET OSC FEEDBACK** in their [EDIT window](../layouts/edit-window.md)), and a [**RECEIVER**](../elements/receiver.md)
 shows the OSC that arrives. They listen on the **RECEIVE PORT** of the OSC tile: set your program to send its OSC to
 the phone's address on that port.
 
 ## No network, or a network that blocks OSC
 
-**easyOSCNode**, a small free Windows program, relays everything easyOSC sends through the computer, over Wi-Fi, a USB
+[**easyOSCNode**](../glossary.md#easyoscnode), a small free Windows program, relays everything easyOSC sends through the computer, over Wi-Fi, a USB
 cable or Bluetooth. Its page comes later in this documentation.

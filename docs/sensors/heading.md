@@ -14,15 +14,15 @@ checked: c8d15ec5
 
 The gyroscope: how far the phone has turned since point 0. No north and no trouble near metal, but a slow drift: point 0 resets it.
 
-**Drives** a [FADER](../elements/fader.md), a [KNOB](../elements/knob.md) or a [WHEEL](../elements/wheel.md), and one axis of a pad, a COLOUR or a SPHERE set to **AXIS · SEPARATE**.
+**Drives** a [FADER](../elements/fader.md), a [KNOB](../elements/knob.md) or a [WHEEL](../elements/wheel.md), and one axis of a pad, a COLOUR or a [SPHERE](../elements/sphere.md) set to **AXIS · SEPARATE**.
 
 ## Its settings
 
-In the element's EDIT window, **SENSORS**, once HEADING is chosen:
+In the element's [EDIT window](../layouts/edit-window.md), **SENSORS**, once HEADING is chosen:
 
 | Setting | What it does |
 | --- | --- |
 | **POINT 0** | **SET**: SET HERE takes the current reading as point 0, then adjust it by hand. **ON ACTIVATION**: point 0 is taken each time the element is armed, by its sensor switch or the tab's [SENSORS](../elements/sensors.md). **NOT**: the reading is used as it comes. |
 
-!!! note "In the Demo"
-    The Demo's sensors drive the built-in tabs only. A sensor on any element of your own is easyOSC Pro.
+!!! note "In the basic edition"
+    The basic edition's sensors drive the built-in tabs only. A sensor on any element of your own is easyOSC Pro.

@@ -18,7 +18,7 @@ The accelerometer, both axes: level is centred, and the tilt sets which way and 
 
 ## Its settings
 
-In the element's EDIT window, **SENSORS**, once TILT is chosen:
+In the element's [EDIT window](../layouts/edit-window.md), **SENSORS**, once TILT is chosen:
 
 | Setting | What it does |
 | --- | --- |
@@ -26,5 +26,5 @@ In the element's EDIT window, **SENSORS**, once TILT is chosen:
 
 Its readings are smoothed by ⚙️ **SMOOTH ACCELEROMETER**: 0 = raw readings, 100 = a slow, heavy average that irons out hand jitter.
 
-!!! note "In the Demo"
-    The Demo's sensors drive the built-in tabs only. A sensor on any element of your own is easyOSC Pro.
+!!! note "In the basic edition"
+    The basic edition's sensors drive the built-in tabs only. A sensor on any element of your own is easyOSC Pro.

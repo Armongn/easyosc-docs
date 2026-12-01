@@ -31,7 +31,7 @@ FLOAT forms. See [OSC messages](../osc/messages.md#the-values-form).
 | --- | --- |
 | **TURNS** | how many turns go from MIN to MAX. 1 is one full turn; 4 gives finer control. |
 | **MIN**, **MAX** | the range shown on the wheel, and sent with the INTEGER or FLOAT forms |
-| **DEFAULT** | where it starts, and where RESET brings it back |
+| **DEFAULT** | where it starts, and where [RESET](reset.md) brings it back |
 | **SPRING BACK ON RELEASE** | it returns to its DEFAULT as soon as you let go |
 | **GET OSC FEEDBACK** | what comes back at its address turns it, never sent back |
 
@@ -39,6 +39,6 @@ FLOAT forms. See [OSC messages](../osc/messages.md#the-values-form).
 
 | | |
 | --- | --- |
-| **DMX** | one channel (two in **16-BIT**): see [⚙️ DMX](../settings/dmx.md) |
-| **MIDI** | a CC through easyOSCNode, 0 to 127 |
-| **SENSORS** | the COMPASS turns it like a needle: see [the compass tutorial](../tutorials/wheel-on-compass.md). Its SENSOR ON / OFF switch is the round button in its centre. |
+| **DMX** | one channel (two in [**16-BIT**](../glossary.md#16-bit)): see [⚙️ DMX](../settings/dmx.md) |
+| [**MIDI**](../glossary.md#midi) | a CC through [easyOSCNode](../glossary.md#easyoscnode), 0 to 127 |
+| **SENSORS** | the [COMPASS](../sensors/compass.md) turns it like a needle: see [the compass tutorial](../tutorials/wheel-on-compass.md). Its SENSOR ON / OFF switch is the round button in its centre. |

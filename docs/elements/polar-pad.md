@@ -43,6 +43,6 @@ ON RELEASE**, it returns there. **WHAT GOES OUT** shows an example, not a settin
 
 | | |
 | --- | --- |
-| **DMX** | two channels, the angle then the distance (four in **16-BIT**): see [⚙️ DMX](../settings/dmx.md) |
-| **MIDI** | two CCs through easyOSCNode: the angle on its number, the distance on the next |
+| **DMX** | two channels, the angle then the distance (four in [**16-BIT**](../glossary.md#16-bit)): see [⚙️ DMX](../settings/dmx.md) |
+| [**MIDI**](../glossary.md#midi) | two CCs through [easyOSCNode](../glossary.md#easyoscnode): the angle on its number, the distance on the next |
 | **SENSORS** | the phone's tilt can move the point, as on an X/Y PAD. Its SENSOR ON / OFF switch sits under the dial. |

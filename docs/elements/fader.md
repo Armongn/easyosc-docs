@@ -31,9 +31,9 @@ integer or a float, choose the VALUE's form: see [OSC messages](../osc/messages.
 | Setting | What it does |
 | --- | --- |
 | **MIN**, **MAX** | the range shown on the fader (0 and 100 for a new one), and sent with the INTEGER or FLOAT forms |
-| **DEFAULT** | where it starts, and where RESET brings it back |
+| **DEFAULT** | where it starts, and where [RESET](reset.md) brings it back |
 | **SPRING BACK ON RELEASE** | on: it returns to its DEFAULT as soon as you let go. Off: it stays exactly where you leave it. |
-| **GRAB FOCUS** | on: the fader keeps a finger that started on it. Off: a finger sliding across sets each element it passes (the **⊙** of the selection bar). |
+| **GRAB FOCUS** | on: the fader keeps a finger that started on it. Off: a finger sliding across sets each element it passes (the **⊙** of the [selection bar](../layouts/edit-bar.md#the-selection-bar)). |
 | **GET OSC FEEDBACK** | what comes back at its address moves it, never sent back. The RECEIVE PORT of [⚙️ OSC](../settings/osc.md) must be on. |
 
 **WHAT GOES OUT** shows what goes, `/easyOSC/FADER ,f 0.0`, and a **PREVIEW**, not a setting: *at 0 %, the screen reads 0*.
@@ -42,8 +42,8 @@ integer or a float, choose the VALUE's form: see [OSC messages](../osc/messages.
 
 | | |
 | --- | --- |
-| **DMX** | one channel (two in **16-BIT**): see [⚙️ DMX](../settings/dmx.md) |
-| **MIDI** | a CC through easyOSCNode, 0 to 127 |
+| **DMX** | one channel (two in [**16-BIT**](../glossary.md#16-bit)): see [⚙️ DMX](../settings/dmx.md) |
+| [**MIDI**](../glossary.md#midi) | a CC through [easyOSCNode](../glossary.md#easyoscnode), 0 to 127 |
 | **SENSORS** | a sensor can move it: see [the compass tutorial](../tutorials/wheel-on-compass.md). Its SENSOR ON / OFF switch takes one grid cell at its end. |
 
 ## Several at once

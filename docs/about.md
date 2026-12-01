@@ -4,12 +4,12 @@
 
 easyOSC is made by **Vincent Le Moigne** - [www.vincentlemoigne.com](https://www.vincentlemoigne.com).
 
-I started developing easyOSC because I often need small, quick layouts to test things while I program shows, mappings or
+I started developing easyOSC because I often need small, quick [layouts](layouts/edit.md) to test things while I program shows, mappings or
 interactive installations. Then, project after project, I added the features I needed:
 
-- sending messages to video matrices to switch inputs and outputs over TCP;
+- sending messages to video matrices to switch inputs and outputs over [TCP](elements/tcp.md);
 - sending DMX fixtures to control lights;
-- routing DMX, OSC or MIDI messages in multicast to drive several media servers at once;
+- routing DMX, OSC or [MIDI](glossary.md#midi) messages in [multicast](glossary.md#multicast) to drive several media servers at once;
 - switching off video projectors or monitors with my phone's infrared diode, or over PJLink;
 - turning my phone's sensors into interactive tools, like the ultrasound Doppler that lets you play a theremin with your
   phone;

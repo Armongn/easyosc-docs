@@ -30,7 +30,7 @@ FLOAT forms. See [OSC messages](../osc/messages.md#the-values-form).
 | Setting | What it does |
 | --- | --- |
 | **MIN**, **MAX** | the range shown on the knob, and sent with the INTEGER or FLOAT forms |
-| **DEFAULT** | where it starts, and where RESET brings it back |
+| **DEFAULT** | where it starts, and where [RESET](reset.md) brings it back |
 | **SPRING BACK ON RELEASE** | it returns to its DEFAULT as soon as you let go. Off: it stays where you leave it. |
 | **GRAB FOCUS** | on: the knob keeps a finger that started on it |
 | **GET OSC FEEDBACK** | what comes back at its address turns it, never sent back |
@@ -39,6 +39,6 @@ FLOAT forms. See [OSC messages](../osc/messages.md#the-values-form).
 
 | | |
 | --- | --- |
-| **DMX** | one channel (two in **16-BIT**): see [⚙️ DMX](../settings/dmx.md) |
-| **MIDI** | a CC through easyOSCNode, 0 to 127 |
+| **DMX** | one channel (two in [**16-BIT**](../glossary.md#16-bit)): see [⚙️ DMX](../settings/dmx.md) |
+| [**MIDI**](../glossary.md#midi) | a CC through [easyOSCNode](../glossary.md#easyoscnode), 0 to 127 |
 | **SENSORS** | a sensor can turn it; its SENSOR ON / OFF switch is the round button in its centre |

@@ -18,11 +18,11 @@ The phone's clock: the time of day, in the phone's time zone, at the clock's RAT
 
 ## Its settings
 
-In the element's EDIT window, **SENSORS**, once PHONE CLOCK is chosen:
+In the element's [EDIT window](../layouts/edit-window.md), **SENSORS**, once PHONE CLOCK is chosen:
 
 | Setting | What it does |
 | --- | --- |
 | **OFFSET** | added to the phone's time: `-01:00:00:00` is an hour back. Blank: the phone's time itself. |
 
-!!! note "In the Demo"
-    The Demo's sensors drive the built-in tabs only. A sensor on any element of your own is easyOSC Pro.
+!!! note "In the basic edition"
+    The basic edition's sensors drive the built-in tabs only. A sensor on any element of your own is easyOSC Pro.

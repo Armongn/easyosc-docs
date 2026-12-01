@@ -24,7 +24,7 @@ Press it: the keys go down while you touch, and up when you let go, as a real ke
 
 | Setting | What it does |
 | --- | --- |
-| **KEYBOARD** / **MEDIA** | a keyboard's keys, or a media key (play, volume...) |
+| [**KEYBOARD**](keyboard.md) / [**MEDIA**](../layouts/media.md) | a keyboard's keys, or a media key (play, volume...) |
 | **HOLD** | the modifiers held: CTRL, ALT, SHIFT... |
 | **KEY**, **KEY 2** | the key, and a second one after it |
 | **DELAY** | off: the combination goes at once, as from a real keyboard. On: the modifiers first, the key after the delay, for software that reads a sequence. |
@@ -33,9 +33,9 @@ Press it: the keys go down while you touch, and up when you let go, as a real ke
 
 ## Before it works
 
-Turn on **BLUETOOTH** in ⚙️ and pair the phone with the computer; the keyboard layout is set there too. Keys are drawn for
+Turn on **BLUETOOTH** in ⚙️ and pair the phone with the computer; the keyboard [layout](../layouts/edit.md) is set there too. Keys are drawn for
 that layout: if the computer uses another, punctuation types other characters, like a real keyboard set to the wrong
 layout.
 
-!!! note "In the Demo"
+!!! note "In the basic edition"
     A grid of KEYS buttons (**GRID OF CONTROLS…**) needs easyOSC Pro.

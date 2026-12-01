@@ -16,7 +16,7 @@ checked: c8d15ec5
 </div>
 
 A DMX tester on your phone: find which fixture answers on which channel, or drive one light, channel by channel, to
-check it. **DMX only, no OSC.** Its DMX goes where [⚙️ DMX](../settings/dmx.md) sends it, Art-Net or sACN; with DMX off
+check it. **DMX only, no OSC.** Its DMX goes where [⚙️ DMX](../settings/dmx.md) sends it, [Art-Net](../glossary.md#art-net) or [sACN](../glossary.md#sacn); with DMX off
 there, it sends nothing.
 
 Its **TYPE**, in its window, makes it one of two things.
@@ -28,7 +28,7 @@ Two encoders on its face: **UNIVERSE** on the left, **CHANNEL** on the right. Ea
 
 | On its face | What it does |
 | --- | --- |
-| the universe bar | the universe drawn as a bar, the channels sent filled in |
+| the [universe](../glossary.md#universe) bar | the universe drawn as a bar, the channels sent filled in |
 | **CHANNELS** | 1, 3, or a number of your own (1 to 256) |
 | **VALUE** | with 1 channel: the level sent, 0 to 255 |
 | the colour | with 3 channels: a colour, its **ORDER** (RGB, GRB, BGR...), its **DIMMER**, and **RAINBOW**, animated or not |
@@ -42,7 +42,7 @@ One light, from its own DMX chart: its face gives each part its control.
 
 | On its face | Drives |
 | --- | --- |
-| the pad | PAN and TILT, in 16 bits, when the light has both |
+| the pad | PAN and [TILT](../sensors/tilt.md), in [16 bits](../glossary.md#16-bit), when the light has both |
 | the colour field | its colour: every cell the same, or, on a light of several cells, a **RAINBOW** or a **GRADIENT** |
 | the bars | every other channel, by its maker's name, 0 to 255. Drag up or down to scroll them, across to set one, or tap. |
 
@@ -66,5 +66,5 @@ Both types test a row of fixtures, not only one:
 
 The window says what this covers as you type: *24 channels: 1 to 24*.
 
-!!! note "In the Demo"
+!!! note "In the basic edition"
     One FIXTURE TEST. A second needs easyOSC Pro.
