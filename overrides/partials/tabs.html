@@ -11,22 +11,20 @@
     </ul>
     {#- THE LANGUAGES' DROP-DOWN AT THE TABS' BAR'S RIGHT END (his words 2026-12-01: « ajoute un menu dépliant de langues ici »,
         his picture: under the VLM logo); each name
-        after its flag (his answer « Devant le nom », 2026-12-01; the app's own flags, tools/node-render « flag »). The rest of this file is Material 9.8.2's own partials/tabs.html. -#}
+        after its flag (his answer « Devant le nom », 2026-12-01; the app's own flags, tools/node-render « flag »). A plain drop-down,
+        opened by a click (<details>: no script), his « Le menu actuel ne marche pas, fais juste un simple drop down menu qui
+        affiche les choix » (2026-12-01) - Material's hover menu dropped. The rest of this file is Material 9.8.2's own partials/tabs.html. -#}
     {% if config.extra.alternate %}
-      <div class="md-select vlm-languages">
-        <button class="md-tabs__link vlm-languages__button" aria-label="{{ lang.t('select.language') }}">
-          {% for alt in config.extra.alternate %}{% if alt.lang == config.theme.language %}<img class="vlm-flag" src="{{ ('assets/flags/' ~ alt.lang ~ '.png') | url }}" alt="">{{ alt.name }}{% endif %}{% endfor %} ▾
-        </button>
-        <div class="md-select__inner">
-          <ul class="md-select__list">
-            {% for alt in config.extra.alternate %}
-              <li class="md-select__item">
-                <a href="{{ alt.link | url }}" hreflang="{{ alt.lang }}" class="md-select__link"><img class="vlm-flag" src="{{ ('assets/flags/' ~ alt.lang ~ '.png') | url }}" alt="">{{ alt.name }}</a>
-              </li>
-            {% endfor %}
-          </ul>
-        </div>
-      </div>
+      <details class="vlm-lang">
+        <summary aria-label="{{ lang.t('select.language') }}">
+          {%- for alt in config.extra.alternate %}{% if alt.lang == config.theme.language %}<img class="vlm-flag" width="24" height="16" src="{{ ('assets/flags/' ~ alt.lang ~ '.png') | url }}" alt=""><span>{{ alt.name }}</span>{% endif %}{% endfor %} ▾
+        </summary>
+        <ul>
+          {% for alt in config.extra.alternate %}
+            <li><a href="{{ alt.link | url }}" hreflang="{{ alt.lang }}"><img class="vlm-flag" width="24" height="16" src="{{ ('assets/flags/' ~ alt.lang ~ '.png') | url }}" alt="">{{ alt.name }}</a></li>
+          {% endfor %}
+        </ul>
+      </details>
     {% endif %}
   </div>
 </nav>
