@@ -22,7 +22,7 @@ In the element's [EDIT window](../layouts/edit-window.md), **SENSORS**, once HEA
 
 | Setting | What it does |
 | --- | --- |
-| **POINT 0** | **SET**: SET HERE takes the current reading as point 0, then adjust it by hand. **ON ACTIVATION**: point 0 is taken each time the element is armed, by its sensor switch or the tab's [SENSORS](../elements/sensors.md). **NOT**: the reading is used as it comes. |
+| **POINT 0** | **SET**: SET HERE takes the current reading as point 0, then adjust it by hand.<br>**ON ACTIVATION**: point 0 is taken each time the element is armed, by its sensor switch or the tab's [SENSORS](../elements/sensors.md).<br>**NOT**: the reading is used as it comes. |
 
 !!! note "In the basic edition"
     The basic edition's sensors drive the built-in tabs only. A sensor on any element of your own is easyOSC Pro.

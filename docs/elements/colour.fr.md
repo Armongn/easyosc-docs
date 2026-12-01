@@ -42,4 +42,4 @@ possible aussi : voir [Les messages OSC](../osc/messages.md#the-values-form).
 | | |
 | --- | --- |
 | **DMX** | trois canaux à partir de son CANAL. **ORDRE** doit correspondre à l'appareil (RGB, GRB, BGR), sinon le rouge et le bleu sont inversés. Voir [⚙️ DMX](../settings/dmx.md). |
-| **CAPTEURS** | **ASSOCIER AUX MOUVEMENTS DU TÉLÉPHONE**. **AXE · TOUS** : une seule source fait bouger R, G et B ensemble ; **SÉPARÉS** : chacun son propre capteur. Sa bande de nom est son interrupteur CAPTEUR ON / OFF. |
+| **CAPTEURS** | **ASSOCIER AUX MOUVEMENTS DU TÉLÉPHONE**.<br>**AXE · TOUS** : une seule source fait bouger R, G et B ensemble ;<br>**SÉPARÉS** : chacun son propre capteur. Sa bande de nom est son interrupteur CAPTEUR ON / OFF. |

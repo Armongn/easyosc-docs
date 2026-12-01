@@ -23,7 +23,7 @@ In the element's [EDIT window](../layouts/edit-window.md), **SENSORS**, once LIG
 | Setting | What it does |
 | --- | --- |
 | **MIN**, **MAX** | the light, in lux, that reads 0 % and 100 % |
-| **POINT 0** | **SET**: SET HERE takes the current reading as MAX (100 %), so the range fits the room; the reading can then be typed by hand. **ON ACTIVATION**: the reading when the element is armed becomes MAX. |
+| **POINT 0** | **SET**: SET HERE takes the current reading as MAX (100 %), so the range fits the room; the reading can then be typed by hand.<br>**ON ACTIVATION**: the reading when the element is armed becomes MAX. |
 | the curve | LOG by default; tap it to change its shape |
 
 !!! note "In the basic edition"

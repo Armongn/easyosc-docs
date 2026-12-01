@@ -14,7 +14,7 @@ checked: c8d15ec5
 
 The phone's clock: the time of day, in the phone's time zone, at the clock's RATE, shifted by OFFSET. SENSOR ON: the clock shows it and PLAY sends it; OFF: the clock's own time.
 
-**Drives** a [TIMECODE](../elements/timecode.md).
+**Drives** a [TIMECODE](../elements/timecode.md), and only a TIMECODE.
 
 ## Its settings
 

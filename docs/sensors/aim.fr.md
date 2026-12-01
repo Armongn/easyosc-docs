@@ -14,7 +14,7 @@ checked: c8d15ec5
 
 Le gyroscope, les deux axes : visez à gauche et à droite, inclinez vers le haut et le bas. Il RESTE là où vous vous arrêtez au lieu de revenir. Il dérive lentement ; le point 0 le recentre.
 
-**Pilote** un [X/Y PAD](../elements/xy-pad.md) ou un [POLAR PAD](../elements/polar-pad.md) (**ASSOCIER AUX MOUVEMENTS DU TÉLÉPHONE**).
+Un capteur **2D**, pour les éléments en deux dimensions : il **pilote** un [X/Y PAD](../elements/xy-pad.md) ou un [POLAR PAD](../elements/polar-pad.md) (**ASSOCIER AUX MOUVEMENTS DU TÉLÉPHONE**).
 
 ## Ses réglages
 
@@ -22,7 +22,7 @@ Dans la [fenêtre EDIT](../layouts/edit-window.md) de l'élément, **CAPTEURS**,
 
 | Réglage | Ce qu'il fait |
 | --- | --- |
-| **POINT 0** | **FIXÉ** : SET HERE prend la lecture actuelle comme point 0, puis ajustez-la à la main. **À L'ACTIVATION** : le point 0 est pris chaque fois que l'élément s'active, par son interrupteur de capteur ou les [CAPTEURS](../elements/sensors.md) de l'onglet. **AUCUN** : la lecture est utilisée telle qu'elle arrive. |
+| **POINT 0** | **FIXÉ** : SET HERE prend la lecture actuelle comme point 0, puis ajustez-la à la main.<br>**À L'ACTIVATION** : le point 0 est pris chaque fois que l'élément s'active, par son interrupteur de capteur ou les [CAPTEURS](../elements/sensors.md) de l'onglet.<br>**AUCUN** : la lecture est utilisée telle qu'elle arrive. |
 
 Ses lectures sont lissées par ⚙️ **LISSER LE GYROSCOPE** : 0 = lectures brutes, 100 = une moyenne lente et lourde qui gomme les tremblements de la main.
 

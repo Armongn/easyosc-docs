@@ -14,7 +14,7 @@ checked: c8d15ec5
 
 The accelerometer and the gyroscope together: the phone's turns, nod about X (red), aim about Y (green), twist about Z (blue); the ball turns with the phone. It HOLDS where you stop. No north: a slow drift about the vertical, which point 0 re-centres.
 
-**Drives** a [SPHERE](../elements/sphere.md) (**ASSIGN TO PHONE MOTION**).
+A **3D** sensor, for the elements in three dimensions: it **drives** a [SPHERE](../elements/sphere.md) or a [COLOUR](../elements/colour.md), its R, G and B (**ASSIGN TO PHONE MOTION**).
 
 ## Its settings
 
@@ -22,7 +22,7 @@ In the element's [EDIT window](../layouts/edit-window.md), **SENSORS**, once ROT
 
 | Setting | What it does |
 | --- | --- |
-| **POINT 0** | **SET**: SET HERE takes the current reading as point 0, then adjust it by hand. **ON ACTIVATION**: point 0 is taken each time the element is armed, by its sensor switch or the tab's [SENSORS](../elements/sensors.md). **NOT**: the reading is used as it comes. |
+| **POINT 0** | **SET**: SET HERE takes the current reading as point 0, then adjust it by hand.<br>**ON ACTIVATION**: point 0 is taken each time the element is armed, by its sensor switch or the tab's [SENSORS](../elements/sensors.md).<br>**NOT**: the reading is used as it comes. |
 | **INVERT** | turns an axis the other way: what the sphere shows and sends |
 
 !!! note "In the basic edition"

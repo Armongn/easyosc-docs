@@ -22,7 +22,7 @@ Dans la [fenêtre EDIT](../layouts/edit-window.md) de l'élément, **CAPTEURS**,
 
 | Réglage | Ce qu'il fait |
 | --- | --- |
-| **POINT 0** | **FIXÉ** : SET HERE prend la lecture actuelle comme point 0, puis ajustez-la à la main. **À L'ACTIVATION** : le point 0 est pris chaque fois que l'élément s'active, par son interrupteur de capteur ou les [CAPTEURS](../elements/sensors.md) de l'onglet. **AUCUN** : la lecture est utilisée telle qu'elle arrive. |
+| **POINT 0** | **FIXÉ** : SET HERE prend la lecture actuelle comme point 0, puis ajustez-la à la main.<br>**À L'ACTIVATION** : le point 0 est pris chaque fois que l'élément s'active, par son interrupteur de capteur ou les [CAPTEURS](../elements/sensors.md) de l'onglet.<br>**AUCUN** : la lecture est utilisée telle qu'elle arrive. |
 | **GARDER LE CAP AU NORD** | activé : le pointeur reste sur le nord quand le téléphone tourne, comme l'aiguille d'une boussole, et ce qui sort le suit. Désactivé : la roue indique où pointe le téléphone, depuis le POINT 0. |
 | **OFFSET** | avec GARDER LE CAP AU NORD : de -180 à +180°, dans le sens horaire depuis le nord. 90 pointe l'aiguille à l'est. |
 

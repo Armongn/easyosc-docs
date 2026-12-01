@@ -14,7 +14,7 @@ checked: c8d15ec5
 
 L'horloge du téléphone : l'heure du jour, dans le fuseau horaire du téléphone, à la CADENCE de l'horloge, décalée de l'OFFSET. CAPTEUR ON : l'horloge l'affiche et PLAY l'envoie ; OFF : le temps propre de l'horloge.
 
-**Pilote** un [TIMECODE](../elements/timecode.md).
+**Pilote** un [TIMECODE](../elements/timecode.md), et seulement un TIMECODE.
 
 ## Ses réglages
 

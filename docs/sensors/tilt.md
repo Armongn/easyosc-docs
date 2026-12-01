@@ -14,7 +14,7 @@ checked: c8d15ec5
 
 The accelerometer, both axes: level is centred, and the tilt sets which way and how far the point rolls. Absolute and drift-free, but blind to twisting on the spot.
 
-**Drives** an [X/Y PAD](../elements/xy-pad.md) or a [POLAR PAD](../elements/polar-pad.md) (**ASSIGN TO PHONE MOTION**).
+A **2D** sensor, for the elements in two dimensions: it **drives** an [X/Y PAD](../elements/xy-pad.md) or a [POLAR PAD](../elements/polar-pad.md) (**ASSIGN TO PHONE MOTION**).
 
 ## Its settings
 
@@ -22,7 +22,7 @@ In the element's [EDIT window](../layouts/edit-window.md), **SENSORS**, once TIL
 
 | Setting | What it does |
 | --- | --- |
-| **POINT 0** | **SET**: SET HERE takes the current reading as point 0, then adjust it by hand. **ON ACTIVATION**: point 0 is taken each time the element is armed, by its sensor switch or the tab's [SENSORS](../elements/sensors.md). **NOT**: the reading is used as it comes. |
+| **POINT 0** | **SET**: SET HERE takes the current reading as point 0, then adjust it by hand.<br>**ON ACTIVATION**: point 0 is taken each time the element is armed, by its sensor switch or the tab's [SENSORS](../elements/sensors.md).<br>**NOT**: the reading is used as it comes. |
 
 Its readings are smoothed by ⚙️ **SMOOTH ACCELEROMETER**: 0 = raw readings, 100 = a slow, heavy average that irons out hand jitter.
 

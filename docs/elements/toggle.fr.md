@@ -57,7 +57,7 @@ dans **MATRICE**).
 | **CHAQUE BOUTON EST** · UN ARGUMENT | tous les boutons envoient à une seule adresse, leur numéro en premier |
 | **TOUS LES BOUTONS PEUVENT ÊTRE ÉTEINTS** | désactivé : un bouton est toujours allumé, et appuyer à nouveau dessus ne fait rien |
 | **PAR DÉFAUT · ALLUMÉ AU RESET** | le bouton que RESET allume, ou **aucun · tous éteints** |
-| **MATRICE** · COLONNES × LIGNES | la même emprise : les boutons se redimensionnent. Moins : les derniers de l'ORDRE DES BOUTONS partent. Plus : des copies du dernier, numérotées à la suite. |
+| **MATRICE** · COLONNES × LIGNES | la même emprise : les boutons se redimensionnent.<br>Moins : les derniers de l'ORDRE DES BOUTONS partent.<br>Plus : des copies du dernier, numérotées à la suite. |
 | **ORDRE DES BOUTONS · DÉPART** | où la numérotation commence (un coin) et comment elle avance : verticale, horizontale, ou en serpentin |
 | **PREMIER CANAL** | DMX : les boutons le suivent dans l'ORDRE DES BOUTONS, un canal chacun |
 

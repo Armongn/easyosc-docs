@@ -22,7 +22,7 @@ In the element's [EDIT window](../layouts/edit-window.md), **SENSORS**, once COM
 
 | Setting | What it does |
 | --- | --- |
-| **POINT 0** | **SET**: SET HERE takes the current reading as point 0, then adjust it by hand. **ON ACTIVATION**: point 0 is taken each time the element is armed, by its sensor switch or the tab's [SENSORS](../elements/sensors.md). **NOT**: the reading is used as it comes. |
+| **POINT 0** | **SET**: SET HERE takes the current reading as point 0, then adjust it by hand.<br>**ON ACTIVATION**: point 0 is taken each time the element is armed, by its sensor switch or the tab's [SENSORS](../elements/sensors.md).<br>**NOT**: the reading is used as it comes. |
 | **KEEP HEADING NORTH** | on: the pointer stays on north as the phone turns, like a compass needle, and what goes out follows it. Off: the wheel reads where the phone points, from POINT 0. |
 | **OFFSET** | with KEEP HEADING NORTH: -180 to +180°, clockwise from north. 90 points the needle east. |
 

@@ -56,7 +56,7 @@ preset. Double-click it in EDIT: its window sets the **WHOLE GRID**, or one butt
 | **EACH BUTTON IS** · AN ARGUMENT | every button sends to one address, its number first |
 | **ALL BUTTONS CAN BE OFF** | off: one button is always on, and pressing it again does nothing |
 | **DEFAULT · ON AT RESET** | the button RESET lights, or **none · all off** |
-| **ARRAY** · COLUMNS × ROWS | the same footprint: the buttons resize. Fewer: the last in BUTTON ORDER go. More: copies of the last, numbered on. |
+| **ARRAY** · COLUMNS × ROWS | the same footprint: the buttons resize.<br>Fewer: the last in BUTTON ORDER go.<br>More: copies of the last, numbered on. |
 | **BUTTON ORDER · START** | where the numbering starts (a corner) and how it runs: vertical, horizontal, or a snake |
 | **FIRST CHANNEL** | DMX: the buttons follow it in BUTTON ORDER, one channel each |
 

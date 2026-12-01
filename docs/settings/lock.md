@@ -27,8 +27,8 @@ Step by step: [Lock the app for an installation](../tutorials/lock-installation.
 | Setting | What it does |
 | --- | --- |
 | **THE TABS IT KEEPS** | one at least; they stay in their order, with their colours. The others leave the header while it is locked. |
-| **SHOW ⚙️** | unticked: no ⚙️ at all. Ticked: only what you tick (BLUETOOTH, SENSORS, MISC SETTINGS: each its whole section). |
-| **WHAT IT SENDS** | OSC, DMX, Bluetooth: ticked, switched on when you lock and every time the app starts; unticked, switched off. Unlocking puts everything back. |
+| **SHOW ⚙️** | Unticked: no ⚙️ at all.<br>Ticked: only what you tick (BLUETOOTH, SENSORS, MISC SETTINGS: each its whole section). |
+| **WHAT IT SENDS** | OSC, DMX, Bluetooth.<br>Ticked: switched on when you lock and every time the app starts.<br>Unticked: switched off.<br>Unlocking puts everything back. |
 | **AUTO CONNECT TO BLUETOOTH** | Bluetooth connected as it starts |
 | **ON THE SCREEN** · **Full screen** | the layouts on the whole screen |
 | **EASYOSC AS THE HOME APP** | while locked, the phone starts on easyOSC and the home button brings you back to it |

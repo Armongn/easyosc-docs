@@ -23,7 +23,7 @@ Dans la [fenêtre EDIT](../layouts/edit-window.md) de l'élément, **CAPTEURS**,
 | Réglage | Ce qu'il fait |
 | --- | --- |
 | **MIN**, **MAX** | la lumière, en lux, qui donne 0 % et 100 % |
-| **POINT 0** | **FIXÉ** : SET HERE prend la mesure actuelle comme MAX (100 %), pour que la plage s'adapte à la salle ; la valeur peut ensuite être saisie à la main. **À L'ACTIVATION** : la mesure prise quand l'élément s'active devient MAX. |
+| **POINT 0** | **FIXÉ** : SET HERE prend la mesure actuelle comme MAX (100 %), pour que la plage s'adapte à la salle ; la valeur peut ensuite être saisie à la main.<br>**À L'ACTIVATION** : la mesure prise quand l'élément s'active devient MAX. |
 | la courbe | LOG par défaut ; cliquez dessus pour changer sa forme |
 
 !!! note "Dans l'édition de base"

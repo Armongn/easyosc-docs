@@ -42,4 +42,4 @@ see [OSC messages](../osc/messages.md#the-values-form).
 | | |
 | --- | --- |
 | **DMX** | three channels from its CHANNEL. **ORDER** must match the fixture (RGB, GRB, BGR), or red and blue swap. See [⚙️ DMX](../settings/dmx.md). |
-| **SENSORS** | **ASSIGN TO PHONE MOTION**. **AXIS · ALL**: one source moves R, G and B together; **SEPARATE**: each its own sensor. Its name band is its SENSOR ON / OFF switch. |
+| **SENSORS** | **ASSIGN TO PHONE MOTION**.<br>**AXIS · ALL**: one source moves R, G and B together;<br>**SEPARATE**: each its own sensor. Its name band is its SENSOR ON / OFF switch. |

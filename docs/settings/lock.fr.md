@@ -28,8 +28,8 @@ Pas à pas : [Verrouiller l'app pour une installation](../tutorials/lock-install
 | Réglage | Ce qu'il fait |
 | --- | --- |
 | **LES ONGLETS QU'IL GARDE** | un au moins ; ils restent dans leur ordre, avec leurs couleurs. Les autres quittent l'en-tête tant que c'est verrouillé. |
-| **AFFICHER ⚙️** | décoché : pas de ⚙️ du tout. Coché : seulement ce que vous cochez (BLUETOOTH, CAPTEURS, RÉGLAGES DIVERS : chacun sa section entière). |
-| **CE QU'IL ENVOIE** | OSC, DMX, Bluetooth : cochés, activés au verrouillage et à chaque démarrage de l'app ; décochés, coupés. Le déverrouillage remet tout comme avant. |
+| **AFFICHER ⚙️** | Décoché : pas de ⚙️ du tout.<br>Coché : seulement ce que vous cochez (BLUETOOTH, CAPTEURS, RÉGLAGES DIVERS : chacun sa section entière). |
+| **CE QU'IL ENVOIE** | OSC, DMX, Bluetooth.<br>Cochés : activés au verrouillage et à chaque démarrage de l'app.<br>Décochés : coupés.<br>Le déverrouillage remet tout comme avant. |
 | **CONNEXION BLUETOOTH AUTOMATIQUE** | le Bluetooth connecté dès le démarrage |
 | **SUR L'ÉCRAN** · **Plein écran** | les layouts sur tout l'écran |
 | **EASYOSC COMME APP D'ACCUEIL** | tant que c'est verrouillé, le téléphone démarre sur easyOSC et le bouton d'accueil y ramène |
