@@ -2,178 +2,258 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
     <url>
          <loc>https://armongn.github.io/easyosc-docs/</loc>
-         <lastmod>2026-11-30</lastmod>
+         <lastmod>2026-12-01</lastmod>
     </url>
     <url>
          <loc>https://armongn.github.io/easyosc-docs/about/</loc>
-         <lastmod>2026-11-30</lastmod>
+         <lastmod>2026-12-01</lastmod>
     </url>
     <url>
          <loc>https://armongn.github.io/easyosc-docs/elements/</loc>
-         <lastmod>2026-11-30</lastmod>
+         <lastmod>2026-12-01</lastmod>
     </url>
     <url>
          <loc>https://armongn.github.io/easyosc-docs/elements/colour/</loc>
-         <lastmod>2026-11-30</lastmod>
+         <lastmod>2026-12-01</lastmod>
     </url>
     <url>
          <loc>https://armongn.github.io/easyosc-docs/elements/encoder/</loc>
-         <lastmod>2026-11-30</lastmod>
+         <lastmod>2026-12-01</lastmod>
     </url>
     <url>
          <loc>https://armongn.github.io/easyosc-docs/elements/enlarge/</loc>
-         <lastmod>2026-11-30</lastmod>
+         <lastmod>2026-12-01</lastmod>
     </url>
     <url>
          <loc>https://armongn.github.io/easyosc-docs/elements/fader/</loc>
-         <lastmod>2026-11-30</lastmod>
+         <lastmod>2026-12-01</lastmod>
     </url>
     <url>
          <loc>https://armongn.github.io/easyosc-docs/elements/feed/</loc>
-         <lastmod>2026-11-30</lastmod>
+         <lastmod>2026-12-01</lastmod>
     </url>
     <url>
          <loc>https://armongn.github.io/easyosc-docs/elements/fixture-test/</loc>
-         <lastmod>2026-11-30</lastmod>
+         <lastmod>2026-12-01</lastmod>
     </url>
     <url>
          <loc>https://armongn.github.io/easyosc-docs/elements/infrared/</loc>
-         <lastmod>2026-11-30</lastmod>
+         <lastmod>2026-12-01</lastmod>
     </url>
     <url>
          <loc>https://armongn.github.io/easyosc-docs/elements/keyboard/</loc>
-         <lastmod>2026-11-30</lastmod>
+         <lastmod>2026-12-01</lastmod>
     </url>
     <url>
          <loc>https://armongn.github.io/easyosc-docs/elements/keys/</loc>
-         <lastmod>2026-11-30</lastmod>
+         <lastmod>2026-12-01</lastmod>
     </url>
     <url>
          <loc>https://armongn.github.io/easyosc-docs/elements/knob/</loc>
-         <lastmod>2026-11-30</lastmod>
+         <lastmod>2026-12-01</lastmod>
     </url>
     <url>
          <loc>https://armongn.github.io/easyosc-docs/elements/lfo/</loc>
-         <lastmod>2026-11-30</lastmod>
+         <lastmod>2026-12-01</lastmod>
     </url>
     <url>
          <loc>https://armongn.github.io/easyosc-docs/elements/polar-pad/</loc>
-         <lastmod>2026-11-30</lastmod>
+         <lastmod>2026-12-01</lastmod>
     </url>
     <url>
          <loc>https://armongn.github.io/easyosc-docs/elements/raw-text/</loc>
-         <lastmod>2026-11-30</lastmod>
+         <lastmod>2026-12-01</lastmod>
     </url>
     <url>
          <loc>https://armongn.github.io/easyosc-docs/elements/receiver/</loc>
-         <lastmod>2026-11-30</lastmod>
+         <lastmod>2026-12-01</lastmod>
     </url>
     <url>
          <loc>https://armongn.github.io/easyosc-docs/elements/reset/</loc>
-         <lastmod>2026-11-30</lastmod>
+         <lastmod>2026-12-01</lastmod>
     </url>
     <url>
          <loc>https://armongn.github.io/easyosc-docs/elements/sensors/</loc>
-         <lastmod>2026-11-30</lastmod>
+         <lastmod>2026-12-01</lastmod>
     </url>
     <url>
          <loc>https://armongn.github.io/easyosc-docs/elements/sphere/</loc>
-         <lastmod>2026-11-30</lastmod>
+         <lastmod>2026-12-01</lastmod>
     </url>
     <url>
          <loc>https://armongn.github.io/easyosc-docs/elements/stack/</loc>
-         <lastmod>2026-11-30</lastmod>
+         <lastmod>2026-12-01</lastmod>
     </url>
     <url>
          <loc>https://armongn.github.io/easyosc-docs/elements/tcp/</loc>
-         <lastmod>2026-11-30</lastmod>
+         <lastmod>2026-12-01</lastmod>
     </url>
     <url>
          <loc>https://armongn.github.io/easyosc-docs/elements/timecode/</loc>
-         <lastmod>2026-11-30</lastmod>
+         <lastmod>2026-12-01</lastmod>
     </url>
     <url>
          <loc>https://armongn.github.io/easyosc-docs/elements/toggle/</loc>
-         <lastmod>2026-11-30</lastmod>
+         <lastmod>2026-12-01</lastmod>
     </url>
     <url>
          <loc>https://armongn.github.io/easyosc-docs/elements/trigger/</loc>
-         <lastmod>2026-11-30</lastmod>
+         <lastmod>2026-12-01</lastmod>
     </url>
     <url>
          <loc>https://armongn.github.io/easyosc-docs/elements/wheel/</loc>
-         <lastmod>2026-11-30</lastmod>
+         <lastmod>2026-12-01</lastmod>
     </url>
     <url>
          <loc>https://armongn.github.io/easyosc-docs/elements/xy-pad/</loc>
-         <lastmod>2026-11-30</lastmod>
+         <lastmod>2026-12-01</lastmod>
     </url>
     <url>
          <loc>https://armongn.github.io/easyosc-docs/getting-started/connect/</loc>
-         <lastmod>2026-11-30</lastmod>
+         <lastmod>2026-12-01</lastmod>
     </url>
     <url>
          <loc>https://armongn.github.io/easyosc-docs/getting-started/first-layout/</loc>
-         <lastmod>2026-11-30</lastmod>
+         <lastmod>2026-12-01</lastmod>
     </url>
     <url>
          <loc>https://armongn.github.io/easyosc-docs/getting-started/install/</loc>
-         <lastmod>2026-11-30</lastmod>
+         <lastmod>2026-12-01</lastmod>
     </url>
     <url>
          <loc>https://armongn.github.io/easyosc-docs/layouts/colour-picker/</loc>
-         <lastmod>2026-11-30</lastmod>
+         <lastmod>2026-12-01</lastmod>
     </url>
     <url>
          <loc>https://armongn.github.io/easyosc-docs/layouts/edit-window/</loc>
-         <lastmod>2026-11-30</lastmod>
+         <lastmod>2026-12-01</lastmod>
     </url>
     <url>
          <loc>https://armongn.github.io/easyosc-docs/layouts/edit/</loc>
-         <lastmod>2026-11-30</lastmod>
+         <lastmod>2026-12-01</lastmod>
     </url>
     <url>
          <loc>https://armongn.github.io/easyosc-docs/osc/messages/</loc>
-         <lastmod>2026-11-30</lastmod>
+         <lastmod>2026-12-01</lastmod>
+    </url>
+    <url>
+         <loc>https://armongn.github.io/easyosc-docs/sensors/</loc>
+         <lastmod>2026-12-01</lastmod>
+    </url>
+    <url>
+         <loc>https://armongn.github.io/easyosc-docs/sensors/accelerometer-x/</loc>
+         <lastmod>2026-12-01</lastmod>
+    </url>
+    <url>
+         <loc>https://armongn.github.io/easyosc-docs/sensors/accelerometer-y/</loc>
+         <lastmod>2026-12-01</lastmod>
+    </url>
+    <url>
+         <loc>https://armongn.github.io/easyosc-docs/sensors/accelerometer-z/</loc>
+         <lastmod>2026-12-01</lastmod>
+    </url>
+    <url>
+         <loc>https://armongn.github.io/easyosc-docs/sensors/aim/</loc>
+         <lastmod>2026-12-01</lastmod>
+    </url>
+    <url>
+         <loc>https://armongn.github.io/easyosc-docs/sensors/compass/</loc>
+         <lastmod>2026-12-01</lastmod>
+    </url>
+    <url>
+         <loc>https://armongn.github.io/easyosc-docs/sensors/feed/</loc>
+         <lastmod>2026-12-01</lastmod>
+    </url>
+    <url>
+         <loc>https://armongn.github.io/easyosc-docs/sensors/gyroscope-x/</loc>
+         <lastmod>2026-12-01</lastmod>
+    </url>
+    <url>
+         <loc>https://armongn.github.io/easyosc-docs/sensors/gyroscope-y/</loc>
+         <lastmod>2026-12-01</lastmod>
+    </url>
+    <url>
+         <loc>https://armongn.github.io/easyosc-docs/sensors/gyroscope-z/</loc>
+         <lastmod>2026-12-01</lastmod>
+    </url>
+    <url>
+         <loc>https://armongn.github.io/easyosc-docs/sensors/heading/</loc>
+         <lastmod>2026-12-01</lastmod>
+    </url>
+    <url>
+         <loc>https://armongn.github.io/easyosc-docs/sensors/lfo/</loc>
+         <lastmod>2026-12-01</lastmod>
+    </url>
+    <url>
+         <loc>https://armongn.github.io/easyosc-docs/sensors/light/</loc>
+         <lastmod>2026-12-01</lastmod>
+    </url>
+    <url>
+         <loc>https://armongn.github.io/easyosc-docs/sensors/magnetic-field/</loc>
+         <lastmod>2026-12-01</lastmod>
+    </url>
+    <url>
+         <loc>https://armongn.github.io/easyosc-docs/sensors/phone-clock/</loc>
+         <lastmod>2026-12-01</lastmod>
+    </url>
+    <url>
+         <loc>https://armongn.github.io/easyosc-docs/sensors/proximity/</loc>
+         <lastmod>2026-12-01</lastmod>
+    </url>
+    <url>
+         <loc>https://armongn.github.io/easyosc-docs/sensors/rotation/</loc>
+         <lastmod>2026-12-01</lastmod>
+    </url>
+    <url>
+         <loc>https://armongn.github.io/easyosc-docs/sensors/sound/</loc>
+         <lastmod>2026-12-01</lastmod>
+    </url>
+    <url>
+         <loc>https://armongn.github.io/easyosc-docs/sensors/tilt/</loc>
+         <lastmod>2026-12-01</lastmod>
+    </url>
+    <url>
+         <loc>https://armongn.github.io/easyosc-docs/sensors/ultrasound-doppler/</loc>
+         <lastmod>2026-12-01</lastmod>
     </url>
     <url>
          <loc>https://armongn.github.io/easyosc-docs/settings/</loc>
-         <lastmod>2026-11-30</lastmod>
+         <lastmod>2026-12-01</lastmod>
     </url>
     <url>
          <loc>https://armongn.github.io/easyosc-docs/settings/dmx/</loc>
-         <lastmod>2026-11-30</lastmod>
+         <lastmod>2026-12-01</lastmod>
     </url>
     <url>
          <loc>https://armongn.github.io/easyosc-docs/settings/osc/</loc>
-         <lastmod>2026-11-30</lastmod>
+         <lastmod>2026-12-01</lastmod>
     </url>
     <url>
          <loc>https://armongn.github.io/easyosc-docs/tutorials/</loc>
-         <lastmod>2026-11-30</lastmod>
+         <lastmod>2026-12-01</lastmod>
     </url>
     <url>
          <loc>https://armongn.github.io/easyosc-docs/tutorials/background-image/</loc>
-         <lastmod>2026-11-30</lastmod>
+         <lastmod>2026-12-01</lastmod>
     </url>
     <url>
          <loc>https://armongn.github.io/easyosc-docs/tutorials/element-defaults/</loc>
-         <lastmod>2026-11-30</lastmod>
+         <lastmod>2026-12-01</lastmod>
     </url>
     <url>
          <loc>https://armongn.github.io/easyosc-docs/tutorials/fader-three-arguments/</loc>
-         <lastmod>2026-11-30</lastmod>
+         <lastmod>2026-12-01</lastmod>
     </url>
     <url>
          <loc>https://armongn.github.io/easyosc-docs/tutorials/multiple-selection/</loc>
-         <lastmod>2026-11-30</lastmod>
+         <lastmod>2026-12-01</lastmod>
     </url>
     <url>
          <loc>https://armongn.github.io/easyosc-docs/tutorials/osc-and-dmx/</loc>
-         <lastmod>2026-11-30</lastmod>
+         <lastmod>2026-12-01</lastmod>
     </url>
     <url>
          <loc>https://armongn.github.io/easyosc-docs/tutorials/wheel-on-compass/</loc>
-         <lastmod>2026-11-30</lastmod>
+         <lastmod>2026-12-01</lastmod>
     </url>
 </urlset>
