@@ -43,6 +43,11 @@ theme:
 extra_css:
   - stylesheets/extra.css
 
+# THE PICTURES' ZOOM (his words 2026-12-01: « a chaque fois qu'on clique dans une image, en mode zoom, on clique dessus pour en
+# sortir »): a click opens a picture big over the page, a click closes it (assets/zoom.js).
+extra_javascript:
+  - assets/zoom.js
+
 plugins:
   - search
   # THE LANGUAGES (mkdocs-static-i18n): each page and its translation side by side - fader.md, fader.fr.md (his answer
