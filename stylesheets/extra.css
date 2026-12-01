@@ -82,6 +82,13 @@
 /* Its list was cut by the bar (his « le menu déroulant des langues est croppé par la barre », 2026-12-01): Material's tabs' bar
    clips what leaves it (overflow: auto); the tabs' own list keeps its sideways scroll. */
 .md-tabs { overflow: visible; }
+/* ITS SECOND PLACE, THE HEADER, on a narrow screen (his answer « Dans l'en-tête aussi », 2026-12-01): Material hides the whole
+   tabs' bar under 76.25em (a phone) - there the same drop-down stands in the header, its flag alone. */
+.vlm-lang--header { display: none; margin-left: 0; }
+@media screen and (max-width: 76.234375em) {
+  .vlm-lang--header { display: block; }
+  .vlm-lang--header summary > span { display: none; }
+}
 .md-tabs__list { flex: 1; }
 .vlm-lang { position: relative; margin-left: auto; font-size: 0.7rem; font-weight: 700; }
 .vlm-lang summary { list-style: none; cursor: pointer; padding: 0.4rem 0.6rem; display: flex; align-items: center; gap: 0.4em; }

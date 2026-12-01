@@ -155,6 +155,19 @@
     
       <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
     
+      <details class="vlm-lang vlm-lang--header">
+        <summary aria-label="Select language"><img class="vlm-flag" width="24" height="16" src="../../assets/flags/en.png" alt=""><span>English</span> ▾
+        </summary>
+        <ul>
+          
+            <li><a href="./" hreflang="en"><img class="vlm-flag" width="24" height="16" src="../../assets/flags/en.png" alt="">English</a></li>
+          
+            <li><a href="../../fr/layouts/media/" hreflang="fr"><img class="vlm-flag" width="24" height="16" src="../../assets/flags/fr.png" alt="">Français</a></li>
+          
+        </ul>
+      </details>
+    
+    
       
       
         <label class="md-header__button md-icon" for="__search">
@@ -318,7 +331,7 @@
 
       
     </ul>
-      <details class="vlm-lang">
+      <details class="vlm-lang vlm-lang--tabs">
         <summary aria-label="Select language"><img class="vlm-flag" width="24" height="16" src="../../assets/flags/en.png" alt=""><span>English</span> ▾
         </summary>
         <ul>
@@ -861,6 +874,24 @@
         
       
       
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    MEDIA
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
       <a href="./" class="md-nav__link md-nav__link--active">
         
   
@@ -877,6 +908,69 @@
   
 
       </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#your-media" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        YOUR MEDIA
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#put-on-the-tab" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        PUT ON THE TAB
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#put-on-the-screen" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        PUT ON THE SCREEN
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#custom-images-for-controls" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        CUSTOM IMAGES FOR CONTROLS
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
       
     </li>
   
@@ -3551,6 +3645,58 @@
     
   
   
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#your-media" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        YOUR MEDIA
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#put-on-the-tab" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        PUT ON THE TAB
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#put-on-the-screen" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        PUT ON THE SCREEN
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#custom-images-for-controls" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        CUSTOM IMAGES FOR CONTROLS
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
 </nav>
                   </div>
                 </div>
@@ -3578,38 +3724,169 @@
 <p><img alt="A layout's MEDIA window" class="phone-shot" src="../../images/en/editors/media.webp" /></p>
 <p>A <a href="../edit/">layout</a>'s pictures and videos: its background, its logo, the images on its elements. Open it from ⚙️
 <a href="../../settings/layouts/">LAYOUTS</a>: the square at the left of the layout's row.</p>
+<div class="admonition tip">
+<p class="admonition-title">Your own background image</p>
+<p>A picture drawn for your layout, behind its controls, step by step:
+<a href="../../tutorials/background-image/">Your own background image</a>.</p>
+</div>
+<h2 id="your-media">YOUR MEDIA<a class="headerlink" href="#your-media" title="Permanent link">&para;</a></h2>
+<p>Every image and video you imported, shared by all the layouts. <strong>+ IMPORT</strong> brings one from the phone: a video is
+converted by the phone first.</p>
+<p>Hold one (or its ⋯) for its menu: <strong>PUT ON THE TAB</strong>, <strong>PUT ON THE SCREEN</strong>, <strong>CROP IMAGE…</strong>, <strong>PREVIEW</strong>, <strong>RENAME</strong>,
+<strong>DELETE</strong>. Or drag it onto a <strong>LOAD MEDIA</strong> square.</p>
+<p><strong>EXPORT TAB'S LAYOUT SCREENSHOT…</strong>: a picture of the layout, to draw your own background on.</p>
 <table>
 <thead>
 <tr>
-<th>Part</th>
-<th>What it holds</th>
+<th>Choice</th>
+<th>Does</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td><strong>YOUR MEDIA</strong></td>
-<td>every image and video you imported, shared by all the layouts</td>
+<td><strong>BACKGROUND</strong></td>
+<td><strong>WITHOUT BACKGROUND</strong>: the controls alone.<br><strong>WITH BACKGROUND</strong>: over the layout's image</td>
 </tr>
 <tr>
-<td><strong>+ IMPORT</strong></td>
-<td>an image or a video from the phone: a video is converted by the phone and joins YOUR MEDIA</td>
+<td><strong>SCREEN SIZE</strong></td>
+<td><strong>STANDARD</strong>, <strong>FULL SCREEN</strong> (another resolution) or <strong>BOTH</strong></td>
 </tr>
 <tr>
-<td><strong>PUT ON THE TAB</strong>, <strong>PUT ON THE SCREEN</strong></td>
-<td>the picture behind the layout</td>
-</tr>
-<tr>
-<td><strong>STRETCH TO FIT</strong></td>
-<td>the image covers the screen under the tabs exactly</td>
-</tr>
-<tr>
-<td><strong>EXPORT TAB'S LAYOUT SCREENSHOT…</strong></td>
-<td>a picture of the layout to draw your own background on: <strong>WITHOUT BACKGROUND</strong>, <strong>WITHOUT TABS</strong>, <strong>SCREEN SIZE</strong> (STANDARD, FULL SCREEN, BOTH)</td>
+<td><strong>TABS BAR</strong></td>
+<td><strong>WITHOUT TABS</strong> or <strong>WITH TABS</strong></td>
 </tr>
 </tbody>
 </table>
-<p>A picture or a video of YOUR MEDIA: <strong>RENAME</strong>, <strong>DELETE</strong>; a video: <strong>PUT ON THE SCREEN</strong>.</p>
-<p>Step by step: <a href="../../tutorials/background-image/">Your own background image</a>.</p>
+<h2 id="put-on-the-tab">PUT ON THE TAB<a class="headerlink" href="#put-on-the-tab" title="Permanent link">&para;</a></h2>
+<p>Tick it: the image goes on the layout's tab, in the header. Its <strong>LOAD MEDIA</strong> square, at the section's right, takes the
+image.</p>
+<table>
+<thead>
+<tr>
+<th>Choice</th>
+<th>Does</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>BEFORE TITLE</strong></td>
+<td>the image before the tab's name</td>
+</tr>
+<tr>
+<td><strong>FULL</strong></td>
+<td>the image fills the tab.<br>Its fit: DEFAULT, FIT INSIDE, FIT OUTSIDE or STRETCH TO FIT.<br><strong>TITLE</strong>: the tab's name over the image, at this opacity (0 % at first)</td>
+</tr>
+</tbody>
+</table>
+<h2 id="put-on-the-screen">PUT ON THE SCREEN<a class="headerlink" href="#put-on-the-screen" title="Permanent link">&para;</a></h2>
+<p>Tick it: the image, or a video, on the layout's screen. Two squares: <strong>STANDARD</strong> and <strong>FULL SCREEN</strong> (the layout on the
+whole screen), each its own image. The preview at the section's foot shows the result.</p>
+<table>
+<thead>
+<tr>
+<th>Setting</th>
+<th>Does</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>BACKGROUND COLOUR</strong></td>
+<td>the layout's ground: its tab's colour until you choose one</td>
+</tr>
+<tr>
+<td><strong>IMAGE POSITION</strong></td>
+<td><strong>BACKGROUND</strong>: behind the controls.<br><strong>FOREGROUND</strong>: in front of them</td>
+</tr>
+<tr>
+<td><strong>BACKGROUND OPACITY</strong>, <strong>FOREGROUND OPACITY</strong></td>
+<td>how much of the image shows</td>
+</tr>
+<tr>
+<td><strong>BLEND</strong></td>
+<td><strong>NORMAL</strong>, <strong>ADDITIVE (LINEAR DODGE)</strong>, <strong>MULTIPLY</strong> or <strong>OVERLAY</strong>.<br>Image behind: the controls over the image.<br>Image in front: the image over the controls</td>
+</tr>
+<tr>
+<td><strong>CONTROLS OPACITY</strong></td>
+<td>the image behind: how much of the controls shows</td>
+</tr>
+<tr>
+<td><strong>FIT PIXEL PERFECT</strong></td>
+<td>the image at its own size</td>
+</tr>
+<tr>
+<td><strong>FIT INSIDE</strong></td>
+<td>the whole image, inside the screen</td>
+</tr>
+<tr>
+<td><strong>FIT OUTSIDE</strong></td>
+<td>the screen covered, the image cut at its edges</td>
+</tr>
+<tr>
+<td><strong>STRETCH TO FIT</strong></td>
+<td>the image covers the screen under the tabs exactly: for a picture drawn on the layout's screenshot</td>
+</tr>
+</tbody>
+</table>
+<h2 id="custom-images-for-controls">CUSTOM IMAGES FOR CONTROLS<a class="headerlink" href="#custom-images-for-controls" title="Permanent link">&para;</a></h2>
+<p>Tick it: your own pictures on the elements' moving parts, on every element of the layout. A line for each part, each with
+its <strong>LOAD IMAGE</strong> square; a part with no image is drawn by the theme.</p>
+<table>
+<thead>
+<tr>
+<th>Element</th>
+<th>Its parts</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="../../elements/fader/">FADER</a></td>
+<td><strong>BAR</strong></td>
+</tr>
+<tr>
+<td><a href="../../elements/xy-pad/">X/Y PAD</a></td>
+<td><strong>BARS</strong>, <strong>POINT</strong></td>
+</tr>
+<tr>
+<td><a href="../../elements/polar-pad/">POLAR PAD</a></td>
+<td><strong>LINE</strong>, <strong>POINT</strong></td>
+</tr>
+<tr>
+<td><a href="../../elements/knob/">KNOB</a>, <a href="../../elements/wheel/">WHEEL</a></td>
+<td><strong>HANDLE</strong></td>
+</tr>
+<tr>
+<td><a href="../../elements/encoder/">ENCODER</a></td>
+<td><strong>OUTER RING</strong>, <strong>INNER RING</strong> (<strong>SAME IMAGE FOR BOTH</strong>)</td>
+</tr>
+<tr>
+<td><a href="../../elements/trigger/">TRIGGER</a></td>
+<td><strong>PRESS</strong>, <strong>RELEASE</strong></td>
+</tr>
+<tr>
+<td><a href="../../elements/toggle/">TOGGLE</a></td>
+<td><strong>ON</strong>, <strong>OFF</strong></td>
+</tr>
+</tbody>
+</table>
+<p>Under the lines, for all the pictures:</p>
+<table>
+<thead>
+<tr>
+<th>Setting</th>
+<th>Does</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>OVER THE EDGES</strong></td>
+<td>pictures may go past their element's edges.<br>Unticked: kept inside</td>
+</tr>
+<tr>
+<td><strong>DROP SHADOW</strong></td>
+<td>a shadow under each picture: its colour, opacity, angle (0 up, 90 right), distance and size</td>
+</tr>
+</tbody>
+</table>
 
 
 

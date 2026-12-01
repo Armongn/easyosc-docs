@@ -155,6 +155,19 @@
     
       <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
     
+      <details class="vlm-lang vlm-lang--header">
+        <summary aria-label="Sélectionner la langue"><img class="vlm-flag" width="24" height="16" src="../../../assets/flags/fr.png" alt=""><span>Français</span> ▾
+        </summary>
+        <ul>
+          
+            <li><a href="../../../layouts/media/" hreflang="en"><img class="vlm-flag" width="24" height="16" src="../../../assets/flags/en.png" alt="">English</a></li>
+          
+            <li><a href="./" hreflang="fr"><img class="vlm-flag" width="24" height="16" src="../../../assets/flags/fr.png" alt="">Français</a></li>
+          
+        </ul>
+      </details>
+    
+    
       
       
         <label class="md-header__button md-icon" for="__search">
@@ -318,7 +331,7 @@
 
       
     </ul>
-      <details class="vlm-lang">
+      <details class="vlm-lang vlm-lang--tabs">
         <summary aria-label="Sélectionner la langue"><img class="vlm-flag" width="24" height="16" src="../../../assets/flags/fr.png" alt=""><span>Français</span> ▾
         </summary>
         <ul>
@@ -861,6 +874,24 @@
         
       
       
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    MÉDIAS
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
       <a href="./" class="md-nav__link md-nav__link--active">
         
   
@@ -877,6 +908,69 @@
   
 
       </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="Table des matières">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table des matières
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#your-media" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        VOS MÉDIAS
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#put-on-the-tab" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        METTRE SUR L'ONGLET
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#put-on-the-screen" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        METTRE SUR L'ÉCRAN
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#custom-images-for-controls" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        IMAGES PERSONNALISÉES DES CONTRÔLES
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
       
     </li>
   
@@ -3551,6 +3645,58 @@
     
   
   
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table des matières
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#your-media" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        VOS MÉDIAS
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#put-on-the-tab" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        METTRE SUR L'ONGLET
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#put-on-the-screen" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        METTRE SUR L'ÉCRAN
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#custom-images-for-controls" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        IMAGES PERSONNALISÉES DES CONTRÔLES
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
 </nav>
                   </div>
                 </div>
@@ -3578,38 +3724,169 @@
 <p><img alt="A layout's MEDIA window" class="phone-shot" src="../../../images/en/editors/media.webp" /></p>
 <p>Les images et les vidéos d'un <a href="../edit/">layout</a> : son fond, son logo, les images sur ses éléments. Ouvrez-la depuis ⚙️
 <a href="../../settings/layouts/">LAYOUTS</a> : le carré à gauche de la ligne du layout.</p>
+<div class="admonition tip">
+<p class="admonition-title">Votre propre image de fond</p>
+<p>Une image dessinée pour votre layout, derrière ses contrôles, pas à pas :
+<a href="../../tutorials/background-image/">Votre propre image de fond</a>.</p>
+</div>
+<h2 id="your-media">VOS MÉDIAS<a class="headerlink" href="#your-media" title="Permanent link">&para;</a></h2>
+<p>Toutes les images et vidéos que vous avez importées, partagées par tous les layouts. <strong>+ IMPORTER</strong> en fait venir une du
+téléphone : une vidéo est d'abord convertie par le téléphone.</p>
+<p>Gardez le doigt sur l'une d'elles (ou sur son ⋯) pour son menu : <strong>METTRE SUR L'ONGLET</strong>, <strong>METTRE SUR L'ÉCRAN</strong>,
+<strong>RECADRER L'IMAGE…</strong>, <strong>PRÉVISUALISER</strong>, <strong>RENOMMER</strong>, <strong>SUPPRIMER</strong>. Ou faites-la glisser sur un carré <strong>CHARGER MÉDIA</strong>.</p>
+<p><strong>EXPORTER LA CAPTURE DU LAYOUT DE L'ONGLET…</strong> : une image du layout, pour dessiner votre propre fond dessus.</p>
 <table>
 <thead>
 <tr>
-<th>Partie</th>
-<th>Ce qu'elle contient</th>
+<th>Choix</th>
+<th>Fait</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td><strong>VOS MÉDIAS</strong></td>
-<td>toutes les images et vidéos que vous avez importées, partagées par tous les layouts</td>
+<td><strong>FOND</strong></td>
+<td><strong>SANS FOND</strong> : les contrôles seuls.<br><strong>AVEC FOND</strong> : par-dessus l'image du layout</td>
 </tr>
 <tr>
-<td><strong>+ IMPORTER</strong></td>
-<td>une image ou une vidéo du téléphone : une vidéo est convertie par le téléphone et rejoint VOS MÉDIAS</td>
+<td><strong>TAILLE D'ÉCRAN</strong></td>
+<td><strong>STANDARD</strong>, <strong>PLEIN ÉCRAN</strong> (une autre résolution) ou <strong>LES DEUX</strong></td>
 </tr>
 <tr>
-<td><strong>METTRE SUR L'ONGLET</strong>, <strong>METTRE SUR L'ÉCRAN</strong></td>
-<td>l'image derrière le layout</td>
-</tr>
-<tr>
-<td><strong>ÉTIRER POUR REMPLIR</strong></td>
-<td>l'image couvre exactement l'écran sous les onglets</td>
-</tr>
-<tr>
-<td><strong>EXPORTER LA CAPTURE DU LAYOUT DE L'ONGLET…</strong></td>
-<td>une image du layout sur laquelle dessiner votre propre fond : <strong>SANS FOND</strong>, <strong>SANS ONGLETS</strong>, <strong>TAILLE D'ÉCRAN</strong> (STANDARD, PLEIN ÉCRAN, LES DEUX)</td>
+<td><strong>BARRE D'ONGLETS</strong></td>
+<td><strong>SANS ONGLETS</strong> ou <strong>AVEC ONGLETS</strong></td>
 </tr>
 </tbody>
 </table>
-<p>Une image ou une vidéo de VOS MÉDIAS : <strong>RENOMMER</strong>, <strong>SUPPRIMER</strong> ; une vidéo : <strong>METTRE SUR L'ÉCRAN</strong>.</p>
-<p>Pas à pas : <a href="../../tutorials/background-image/">Votre propre image de fond</a>.</p>
+<h2 id="put-on-the-tab">METTRE SUR L'ONGLET<a class="headerlink" href="#put-on-the-tab" title="Permanent link">&para;</a></h2>
+<p>Cochez-la : l'image va sur l'onglet du layout, dans l'en-tête. Son carré <strong>CHARGER MÉDIA</strong>, à droite de la section, prend
+l'image.</p>
+<table>
+<thead>
+<tr>
+<th>Choix</th>
+<th>Fait</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>AVANT LE TITRE</strong></td>
+<td>l'image avant le nom de l'onglet</td>
+</tr>
+<tr>
+<td><strong>ENTIER</strong></td>
+<td>l'image remplit l'onglet.<br>Son ajustement : PAR DÉFAUT, AJUSTER DEDANS, AJUSTER DEHORS ou ÉTIRER POUR REMPLIR.<br><strong>TITRE</strong> : le nom de l'onglet par-dessus l'image, à cette opacité (0 % au départ)</td>
+</tr>
+</tbody>
+</table>
+<h2 id="put-on-the-screen">METTRE SUR L'ÉCRAN<a class="headerlink" href="#put-on-the-screen" title="Permanent link">&para;</a></h2>
+<p>Cochez-la : l'image, ou une vidéo, sur l'écran du layout. Deux carrés : <strong>STANDARD</strong> et <strong>PLEIN ÉCRAN</strong> (le layout sur tout
+l'écran), chacun son image. L'aperçu, au bas de la section, montre le résultat.</p>
+<table>
+<thead>
+<tr>
+<th>Réglage</th>
+<th>Fait</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>COULEUR DE FOND</strong></td>
+<td>le fond du layout : la couleur de son onglet tant que vous n'en choisissez pas</td>
+</tr>
+<tr>
+<td><strong>POSITION DE L'IMAGE</strong></td>
+<td><strong>FOND</strong> : derrière les contrôles.<br><strong>PREMIER PLAN</strong> : devant eux</td>
+</tr>
+<tr>
+<td><strong>OPACITÉ DU FOND</strong>, <strong>OPACITÉ DU PREMIER PLAN</strong></td>
+<td>combien de l'image se voit</td>
+</tr>
+<tr>
+<td><strong>FUSION</strong></td>
+<td><strong>NORMAL</strong>, <strong>ADDITIVE (LINEAR DODGE)</strong>, <strong>MULTIPLY</strong> ou <strong>OVERLAY</strong>.<br>Image derrière : les contrôles sur l'image.<br>Image devant : l'image sur les contrôles</td>
+</tr>
+<tr>
+<td><strong>OPACITÉ DES CONTRÔLES</strong></td>
+<td>l'image derrière : combien des contrôles se voit</td>
+</tr>
+<tr>
+<td><strong>PIXEL PARFAIT</strong></td>
+<td>l'image à sa propre taille</td>
+</tr>
+<tr>
+<td><strong>AJUSTER DEDANS</strong></td>
+<td>toute l'image, dans l'écran</td>
+</tr>
+<tr>
+<td><strong>AJUSTER DEHORS</strong></td>
+<td>l'écran couvert, l'image coupée à ses bords</td>
+</tr>
+<tr>
+<td><strong>ÉTIRER POUR REMPLIR</strong></td>
+<td>l'image couvre exactement l'écran sous les onglets : pour une image dessinée sur la capture du layout</td>
+</tr>
+</tbody>
+</table>
+<h2 id="custom-images-for-controls">IMAGES PERSONNALISÉES DES CONTRÔLES<a class="headerlink" href="#custom-images-for-controls" title="Permanent link">&para;</a></h2>
+<p>Cochez-la : vos propres images sur les parties mobiles des éléments, sur chaque élément du layout. Une ligne par partie,
+chacune avec son carré <strong>CHARGER IMAGE</strong> ; une partie sans image est dessinée par le thème.</p>
+<table>
+<thead>
+<tr>
+<th>Élément</th>
+<th>Ses parties</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="../../elements/fader/">FADER</a></td>
+<td><strong>BARRE</strong></td>
+</tr>
+<tr>
+<td><a href="../../elements/xy-pad/">X/Y PAD</a></td>
+<td><strong>BARRES</strong>, <strong>POINT</strong></td>
+</tr>
+<tr>
+<td><a href="../../elements/polar-pad/">POLAR PAD</a></td>
+<td><strong>LIGNE</strong>, <strong>POINT</strong></td>
+</tr>
+<tr>
+<td><a href="../../elements/knob/">POTARD</a>, <a href="../../elements/wheel/">ROUE</a></td>
+<td><strong>POIGNÉE</strong></td>
+</tr>
+<tr>
+<td><a href="../../elements/encoder/">ENCODEUR</a></td>
+<td><strong>ANNEAU EXTÉRIEUR</strong>, <strong>ANNEAU INTÉRIEUR</strong> (<strong>MÊME IMAGE POUR LES DEUX</strong>)</td>
+</tr>
+<tr>
+<td><a href="../../elements/trigger/">TRIGGER</a></td>
+<td><strong>APPUI</strong>, <strong>RELÂCHEMENT</strong></td>
+</tr>
+<tr>
+<td><a href="../../elements/toggle/">TOGGLE</a></td>
+<td><strong>ON</strong>, <strong>OFF</strong></td>
+</tr>
+</tbody>
+</table>
+<p>Sous les lignes, pour toutes les images :</p>
+<table>
+<thead>
+<tr>
+<th>Réglage</th>
+<th>Fait</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>AU-DELÀ DES BORDS</strong></td>
+<td>les images peuvent dépasser les bords de leur élément.<br>Décoché : gardées dedans</td>
+</tr>
+<tr>
+<td><strong>OMBRE PORTÉE</strong></td>
+<td>une ombre sous chaque image : sa couleur, son opacité, son angle (0 en haut, 90 à droite), sa distance et sa taille</td>
+</tr>
+</tbody>
+</table>
 
 
 
