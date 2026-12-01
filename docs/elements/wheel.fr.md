@@ -6,12 +6,12 @@ sources:
 checked: c8d15ec5
 ---
 
-# ![](../images/en/add/wheel.png){ .add-icon } ROUE
+# ![](../images/fr/add/wheel.png){ .add-icon } ROUE
 
 <div class="element-top" markdown>
-![The WHEEL](../images/en/elements/wheel.webp){ .element-shot }
-[![Its EDIT window: OSC](../images/en/elements/wheel-osc.webp){ .window-part }](../images/en/elements/wheel-osc.webp)
-[![Its EDIT window: MISC SETTINGS](../images/en/elements/wheel-misc.webp){ .window-part }](../images/en/elements/wheel-misc.webp)
+![The WHEEL](../images/fr/elements/wheel.webp){ .element-shot }
+[![Its EDIT window: OSC](../images/fr/elements/wheel-osc.webp){ .window-part }](../images/fr/elements/wheel-osc.webp)
+[![Its EDIT window: MISC SETTINGS](../images/fr/elements/wheel-misc.webp){ .window-part }](../images/fr/elements/wheel-misc.webp)
 </div>
 
 Un anneau qui fait le tour complet : un pan, une roue de couleurs, une position sur un cercle.

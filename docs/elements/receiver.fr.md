@@ -5,12 +5,12 @@ sources:
 checked: c8d15ec5
 ---
 
-# ![](../images/en/add/receiver.png){ .add-icon } RECEIVER
+# ![](../images/fr/add/receiver.png){ .add-icon } RECEIVER
 
 <div class="element-top" markdown>
-![The RECEIVER](../images/en/elements/receiver.webp){ .element-shot }
-[![Its EDIT window: OSC](../images/en/elements/receiver-osc.webp){ .window-part }](../images/en/elements/receiver-osc.webp)
-[![Its EDIT window: MISC SETTINGS](../images/en/elements/receiver-misc.webp){ .window-part }](../images/en/elements/receiver-misc.webp)
+![The RECEIVER](../images/fr/elements/receiver.webp){ .element-shot }
+[![Its EDIT window: OSC](../images/fr/elements/receiver-osc.webp){ .window-part }](../images/fr/elements/receiver-osc.webp)
+[![Its EDIT window: MISC SETTINGS](../images/fr/elements/receiver-misc.webp){ .window-part }](../images/fr/elements/receiver-misc.webp)
 </div>
 
 Un écran pour ce que vos programmes renvoient : le nom d'une cue, un niveau, une horloge. Il n'envoie rien.

@@ -5,12 +5,12 @@ sources:
 checked: c8d15ec5
 ---
 
-# ![](../images/en/add/reset.png){ .add-icon } RESET
+# ![](../images/fr/add/reset.png){ .add-icon } RESET
 
 <div class="element-top" markdown>
-![The RESET](../images/en/elements/reset.webp){ .element-shot }
-[![Its EDIT window: OSC](../images/en/elements/reset-osc.webp){ .window-part }](../images/en/elements/reset-osc.webp)
-[![Its EDIT window: MISC SETTINGS](../images/en/elements/reset-misc.webp){ .window-part }](../images/en/elements/reset-misc.webp)
+![The RESET](../images/fr/elements/reset.webp){ .element-shot }
+[![Its EDIT window: OSC](../images/fr/elements/reset-osc.webp){ .window-part }](../images/fr/elements/reset-osc.webp)
+[![Its EDIT window: MISC SETTINGS](../images/fr/elements/reset-misc.webp){ .window-part }](../images/fr/elements/reset-misc.webp)
 </div>
 
 Un bouton qui remet chaque élément de l'onglet à sa valeur par défaut : les faders à leur place, les toggles au repos, les

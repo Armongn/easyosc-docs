@@ -9,7 +9,7 @@ checked: c8d15ec5
 
 # Coins arrondis
 
-![The selection bar's ▢](../images/en/tips/rounded-corners.webp){ .phone-shot }
+![The selection bar's ▢](../images/fr/tips/rounded-corners.webp){ .phone-shot }
 
 En EDIT, sélectionnez un élément : la [barre de sélection](../layouts/edit-bar.md#the-selection-bar) affiche **▢**.
 

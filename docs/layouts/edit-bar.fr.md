@@ -7,13 +7,13 @@ checked: c8d15ec5
 
 # La barre d'édition
 
-![The edit bar and the selection bar](../images/en/editors/edit-bar.webp){ .phone-shot }
+![The edit bar and the selection bar](../images/fr/editors/edit-bar.webp){ .phone-shot }
 
 En [EDIT](edit.md), deux barres en bas de l'écran. **⌃** les met en haut, **⌄** les remet en bas.
 
 ## La barre d'édition
 
-![La barre d'édition](../images/en/editors/edit-bar-strip.webp){ .bar-shot }
+![La barre d'édition](../images/fr/editors/edit-bar-strip.webp){ .bar-shot }
 
 Toujours à l'écran en EDIT.
 
@@ -26,7 +26,7 @@ Toujours à l'écran en EDIT.
 
 ## La barre de sélection { #the-selection-bar }
 
-![La barre de sélection](../images/en/editors/selection-bar.webp){ .bar-shot }
+![La barre de sélection](../images/fr/editors/selection-bar.webp){ .bar-shot }
 
 Au-dessus de la barre d'édition tant que quelque chose est sélectionné.
 

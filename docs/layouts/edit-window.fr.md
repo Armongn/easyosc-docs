@@ -7,7 +7,7 @@ checked: c8d15ec5
 
 # La fenêtre EDIT
 
-![A FADER's EDIT window](../images/en/editors/edit-window.webp){ .phone-shot }
+![A FADER's EDIT window](../images/fr/editors/edit-window.webp){ .phone-shot }
 
 Double clic sur un élément en EDIT : sa fenêtre s'ouvre. La fenêtre de chaque élément a les mêmes parties, dans le même
 ordre, si bien qu'un réglage est toujours au même endroit. Une partie qu'un élément n'utilise pas n'est pas affichée.

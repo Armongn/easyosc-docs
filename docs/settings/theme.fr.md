@@ -8,7 +8,7 @@ checked: c8d15ec5
 
 # THÈME
 
-![⚙️ THEME](../images/en/settings/theme.webp){ .phone-shot }
+![⚙️ THEME](../images/fr/settings/theme.webp){ .phone-shot }
 
 Les couleurs de l'app, et la façon dont ses éléments sont dessinés. S'applique tout de suite, sur tous les onglets.
 

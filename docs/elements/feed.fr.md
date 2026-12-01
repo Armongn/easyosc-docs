@@ -6,12 +6,12 @@ sources:
 checked: c8d15ec5
 ---
 
-# ![](../images/en/add/feed.png){ .add-icon } FEED
+# ![](../images/fr/add/feed.png){ .add-icon } FEED
 
 <div class="element-top" markdown>
-![The FEED](../images/en/elements/feed.webp){ .element-shot }
-[![Its EDIT window: OSC](../images/en/elements/feed-osc.webp){ .window-part }](../images/en/elements/feed-osc.webp)
-[![Its EDIT window: MISC SETTINGS](../images/en/elements/feed-misc.webp){ .window-part }](../images/en/elements/feed-misc.webp)
+![The FEED](../images/fr/elements/feed.webp){ .element-shot }
+[![Its EDIT window: OSC](../images/fr/elements/feed-osc.webp){ .window-part }](../images/fr/elements/feed-osc.webp)
+[![Its EDIT window: MISC SETTINGS](../images/fr/elements/feed-misc.webp){ .window-part }](../images/fr/elements/feed-misc.webp)
 </div>
 
 Lit une page sur internet et l'affiche, ou envoie ce qu'il lit : les infos, la météo, un score, un agenda, une valeur

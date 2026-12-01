@@ -5,12 +5,12 @@ sources:
 checked: c8d15ec5
 ---
 
-# ![](../images/en/add/keys.png){ .add-icon } TOUCHES
+# ![](../images/fr/add/keys.png){ .add-icon } TOUCHES
 
 <div class="element-top" markdown>
-![The KEYS](../images/en/elements/keys.webp){ .element-shot }
+![The KEYS](../images/fr/elements/keys.webp){ .element-shot }
 [![Its EDIT window: OSC](../images/en/elements/keys-osc.webp){ .window-part }](../images/en/elements/keys-osc.webp)
-[![Its EDIT window: MISC SETTINGS](../images/en/elements/keys-misc.webp){ .window-part }](../images/en/elements/keys-misc.webp)
+[![Its EDIT window: MISC SETTINGS](../images/fr/elements/keys-misc.webp){ .window-part }](../images/fr/elements/keys-misc.webp)
 </div>
 
 Un bouton, un raccourci : **CTRL+ALT+W**, une touche multimédia, une touche de fonction, envoyés à un ordinateur en

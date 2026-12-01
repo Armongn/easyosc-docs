@@ -28,7 +28,7 @@ l'onglet que vous regardez en mode édition ; cliquez à nouveau dessus pour jou
 
 ## La barre d'édition
 
-![La barre d'édition](../images/en/editors/edit-bar-strip.webp){ .bar-shot }
+![La barre d'édition](../images/fr/editors/edit-bar-strip.webp){ .bar-shot }
 
 Toujours à l'écran en EDIT, en bas. **⌃** la met en haut, **⌄** la remet en bas.
 
@@ -41,7 +41,7 @@ Toujours à l'écran en EDIT, en bas. **⌃** la met en haut, **⌄** la remet e
 
 ## La barre de sélection { #the-selection-bar }
 
-![La barre de sélection](../images/en/editors/selection-bar.webp){ .bar-shot }
+![La barre de sélection](../images/fr/editors/selection-bar.webp){ .bar-shot }
 
 Au-dessus de la [barre d'édition](edit-bar.md) tant que quelque chose est sélectionné.
 

@@ -7,14 +7,14 @@ checked: c8d15ec5
 
 # ⚙️ Réglages
 
-![⚙️ and its tiles](../images/en/settings/tiles.webp){ .phone-shot }
+![⚙️ and its tiles](../images/fr/settings/tiles.webp){ .phone-shot }
 
 L'onglet **⚙️** contient tous les réglages de l'app, en **tuiles**. Cliquez sur une tuile pour ouvrir ses réglages ;
 **RETOUR**, ou le retour du téléphone, ramène aux tuiles.
 
 ## Les pastilles envoient tout de suite { #the-round-buttons-send-at-once }
 
-![⚙️'s first opening: the round buttons](../images/en/settings/first-opening.webp){ .phone-shot }
+![⚙️'s first opening: the round buttons](../images/fr/settings/first-opening.webp){ .phone-shot }
 
 Certaines tuiles portent une **pastille** ronde : cliquez dessus pour activer ou couper cet envoi tout de suite, sans ouvrir
 la tuile : **ENVOYER L'OSC**, **ENVOYER LE DMX**, **BLUETOOTH**, et le lien du **NODE**. Allumée, elle envoie. La tuile dit

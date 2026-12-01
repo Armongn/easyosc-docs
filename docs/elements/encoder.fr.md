@@ -6,12 +6,12 @@ sources:
 checked: c8d15ec5
 ---
 
-# ![](../images/en/add/encoder.png){ .add-icon } ENCODEUR
+# ![](../images/fr/add/encoder.png){ .add-icon } ENCODEUR
 
 <div class="element-top" markdown>
-![The ENCODER](../images/en/elements/encoder.webp){ .element-shot }
-[![Its EDIT window: OSC](../images/en/elements/encoder-osc.webp){ .window-part }](../images/en/elements/encoder-osc.webp)
-[![Its EDIT window: MISC SETTINGS](../images/en/elements/encoder-misc.webp){ .window-part }](../images/en/elements/encoder-misc.webp)
+![The ENCODER](../images/fr/elements/encoder.webp){ .element-shot }
+[![Its EDIT window: OSC](../images/fr/elements/encoder-osc.webp){ .window-part }](../images/fr/elements/encoder-osc.webp)
+[![Its EDIT window: MISC SETTINGS](../images/fr/elements/encoder-misc.webp){ .window-part }](../images/fr/elements/encoder-misc.webp)
 </div>
 
 Un anneau sans fin qui envoie des pas, comme l'encodeur d'une console lumière : le programme en fait le compte.

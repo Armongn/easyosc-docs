@@ -5,12 +5,12 @@ sources:
 checked: c8d15ec5
 ---
 
-# ![](../images/en/add/raw-text.png){ .add-icon } TEXTE BRUT
+# ![](../images/fr/add/raw-text.png){ .add-icon } TEXTE BRUT
 
 <div class="element-top" markdown>
-![The RAW TEXT](../images/en/elements/raw-text.webp){ .element-shot }
-[![Its EDIT window: OSC](../images/en/elements/raw-text-osc.webp){ .window-part }](../images/en/elements/raw-text-osc.webp)
-[![Its EDIT window: MISC SETTINGS](../images/en/elements/raw-text-misc.webp){ .window-part }](../images/en/elements/raw-text-misc.webp)
+![The RAW TEXT](../images/fr/elements/raw-text.webp){ .element-shot }
+[![Its EDIT window: OSC](../images/fr/elements/raw-text-osc.webp){ .window-part }](../images/fr/elements/raw-text-osc.webp)
+[![Its EDIT window: MISC SETTINGS](../images/fr/elements/raw-text-misc.webp){ .window-part }](../images/fr/elements/raw-text-misc.webp)
 </div>
 
 Un bouton qui envoie un texte tapé une fois pour toutes : une ligne de commande, un nom de cue. En string OSC, ou en texte

@@ -9,7 +9,7 @@ checked: c8d15ec5
 
 # Balayer une rangée
 
-![⊙ in the selection bar](../images/en/tips/sweep-a-row.webp){ .phone-shot }
+![⊙ in the selection bar](../images/fr/tips/sweep-a-row.webp){ .phone-shot }
 
 Par défaut, un élément garde un doigt qui a commencé sur lui : un fader suit votre pouce même quand il glisse en dehors.
 Désactivez-le et un seul pouce balaie une rangée de faders, en réglant chacun au passage, comme une main sur les faders

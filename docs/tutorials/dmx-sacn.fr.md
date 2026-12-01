@@ -7,7 +7,7 @@ checked: c8d15ec5
 !!! abstract "Tutoriel"
     Pas à pas, du début à la fin. Chaque réglage utilisé est expliqué dans la [documentation](../index.md).
 
-# ![](../images/en/icons/dmx.png){ .add-icon } Envoyer du DMX en sACN
+# ![](../images/fr/icons/dmx.png){ .add-icon } Envoyer du DMX en sACN
 
 Le [sACN](../glossary.md#sacn) (E1.31) transporte lui aussi du [DMX](../glossary.md#dmx) sur le réseau, en
 [multicast](../glossary.md#multicast) : chaque univers a son propre groupe, et les récepteurs qui le veulent le rejoignent.
@@ -15,7 +15,7 @@ Les consoles, les serveurs média et beaucoup de nodes le prennent.
 
 ## Activer le sACN { #switch-on-sacn }
 
-1. ![⚙️ DMX, sACN](../images/en/tutorials/dmx-sacn-1.webp){ .phone-shot } Ouvrez ⚙️, puis la tuile **DMX**.
+1. ![⚙️ DMX, sACN](../images/fr/tutorials/dmx-sacn-1.webp){ .phone-shot } Ouvrez ⚙️, puis la tuile **DMX**.
 2. **PROTOCOLE** : **sACN**.
 3. **ADRESSE DU RÉCEPTEUR (facultatif)** : laissez-la vide pour envoyer au groupe multicast de l'univers. Tapez une adresse
    seulement pour un récepteur qui attend sur sa propre adresse.

@@ -6,12 +6,12 @@ sources:
 checked: c8d15ec5
 ---
 
-# ![](../images/en/add/tcp.png){ .add-icon } TCP
+# ![](../images/fr/add/tcp.png){ .add-icon } TCP
 
 <div class="element-top" markdown>
-![The TCP](../images/en/elements/tcp.webp){ .element-shot }
+![The TCP](../images/fr/elements/tcp.webp){ .element-shot }
 [![Its EDIT window: OSC](../images/en/elements/tcp-osc.webp){ .window-part }](../images/en/elements/tcp-osc.webp)
-[![Its EDIT window: MISC SETTINGS](../images/en/elements/tcp-misc.webp){ .window-part }](../images/en/elements/tcp-misc.webp)
+[![Its EDIT window: MISC SETTINGS](../images/fr/elements/tcp-misc.webp){ .window-part }](../images/fr/elements/tcp-misc.webp)
 </div>
 
 Un bouton qui parle à un appareil dans sa propre langue : l'obturateur d'un vidéoprojecteur, l'entrée d'une matrice

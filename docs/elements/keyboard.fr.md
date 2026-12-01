@@ -5,12 +5,12 @@ sources:
 checked: c8d15ec5
 ---
 
-# ![](../images/en/add/keyboard.png){ .add-icon } CLAVIER
+# ![](../images/fr/add/keyboard.png){ .add-icon } CLAVIER
 
 <div class="element-top" markdown>
-![The KEYBOARD](../images/en/elements/keyboard.webp){ .element-shot }
-[![Its EDIT window: OSC](../images/en/elements/keyboard-osc.webp){ .window-part }](../images/en/elements/keyboard-osc.webp)
-[![Its EDIT window: MISC SETTINGS](../images/en/elements/keyboard-misc.webp){ .window-part }](../images/en/elements/keyboard-misc.webp)
+![The KEYBOARD](../images/fr/elements/keyboard.webp){ .element-shot }
+[![Its EDIT window: OSC](../images/fr/elements/keyboard-osc.webp){ .window-part }](../images/fr/elements/keyboard-osc.webp)
+[![Its EDIT window: MISC SETTINGS](../images/fr/elements/keyboard-misc.webp){ .window-part }](../images/fr/elements/keyboard-misc.webp)
 </div>
 
 Un clavier sur le [layout](../layouts/edit.md) : il tape sur un ordinateur en Bluetooth, ou envoie chaque touche en OSC.

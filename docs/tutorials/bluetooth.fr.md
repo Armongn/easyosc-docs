@@ -7,7 +7,7 @@ checked: c8d15ec5
 !!! abstract "Tutoriel"
     Pas à pas, du début à la fin. Chaque réglage utilisé est expliqué dans la [documentation](../index.md).
 
-# ![](../images/en/icons/bluetooth.png){ .add-icon } Un clavier et une manette Bluetooth
+# ![](../images/fr/icons/bluetooth.png){ .add-icon } Un clavier et une manette Bluetooth
 
 Le téléphone comme manette de jeu, clavier et souris de l'ordinateur : l'onglet GAMEPAD joue à un jeu ou pilote un
 programme, les boutons [TOUCHES](../elements/keys.md) envoient des raccourcis, le [CLAVIER](../elements/keyboard.md) tape.

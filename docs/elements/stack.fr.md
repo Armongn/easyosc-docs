@@ -5,12 +5,12 @@ sources:
 checked: c8d15ec5
 ---
 
-# ![](../images/en/add/stack.png){ .add-icon } STACK
+# ![](../images/fr/add/stack.png){ .add-icon } STACK
 
 <div class="element-top" markdown>
-![The STACK](../images/en/elements/stack.webp){ .element-shot }
+![The STACK](../images/fr/elements/stack.webp){ .element-shot }
 [![Its EDIT window: OSC](../images/en/elements/stack-osc.webp){ .window-part }](../images/en/elements/stack-osc.webp)
-[![Its EDIT window: MISC SETTINGS](../images/en/elements/stack-misc.webp){ .window-part }](../images/en/elements/stack-misc.webp)
+[![Its EDIT window: MISC SETTINGS](../images/fr/elements/stack-misc.webp){ .window-part }](../images/fr/elements/stack-misc.webp)
 </div>
 
 Une cue list sur un seul bouton : chaque appui joue la ligne suivante. Une ligne règle un élément : un fader monte ou

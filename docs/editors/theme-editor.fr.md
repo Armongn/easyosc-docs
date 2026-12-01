@@ -8,7 +8,7 @@ checked: 8ab79c34
 
 # L'ÉDITEUR DE THÈME
 
-![L'ÉDITEUR DE THÈME](../images/en/editors/theme-editor.webp){ .phone-shot }
+![L'ÉDITEUR DE THÈME](../images/fr/editors/theme-editor.webp){ .phone-shot }
 
 Votre propre thème : la façon dont les éléments sont dessinés, et les couleurs de ⚙️ et de ses fenêtres. Dans ⚙️
 [THÈME](../settings/theme.md), cliquez sur **ÉDITEUR DE THÈME…**. Il est encore en **ALPHA** : ce qu'il contient peut changer.

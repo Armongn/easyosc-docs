@@ -6,12 +6,12 @@ sources:
 checked: c8d15ec5
 ---
 
-# ![](../images/en/add/timecode.png){ .add-icon } TIMECODE
+# ![](../images/fr/add/timecode.png){ .add-icon } TIMECODE
 
 <div class="element-top" markdown>
-![The TIMECODE](../images/en/elements/timecode.webp){ .element-shot }
-[![Its EDIT window: OSC](../images/en/elements/timecode-osc.webp){ .window-part }](../images/en/elements/timecode-osc.webp)
-[![Its EDIT window: MISC SETTINGS](../images/en/elements/timecode-misc.webp){ .window-part }](../images/en/elements/timecode-misc.webp)
+![The TIMECODE](../images/fr/elements/timecode.webp){ .element-shot }
+[![Its EDIT window: OSC](../images/fr/elements/timecode-osc.webp){ .window-part }](../images/fr/elements/timecode-osc.webp)
+[![Its EDIT window: MISC SETTINGS](../images/fr/elements/timecode-misc.webp){ .window-part }](../images/fr/elements/timecode-misc.webp)
 </div>
 
 Une horloge en heures, minutes, secondes et images, à 24, 25 ou 30 images par seconde : la timeline d'un spectacle, la

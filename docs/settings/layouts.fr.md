@@ -7,7 +7,7 @@ checked: c8d15ec5
 
 # LAYOUTS
 
-![⚙️ LAYOUTS](../images/en/settings/layouts.webp){ .phone-shot }
+![⚙️ LAYOUTS](../images/fr/settings/layouts.webp){ .phone-shot }
 
 Un **layout** est une page d'éléments ; chaque **onglet** de l'en-tête en montre un. Cette tuile contient les onglets et
 tous les layouts. Voir aussi [Les layouts et EDIT](../layouts/edit.md) et l'[organiseur de layouts](../layouts/layout-organiser.md), un clic long sur un onglet.

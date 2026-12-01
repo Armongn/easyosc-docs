@@ -6,12 +6,12 @@ sources:
 checked: c8d15ec5
 ---
 
-# ![](../images/en/add/fader.png){ .add-icon } FADER
+# ![](../images/fr/add/fader.png){ .add-icon } FADER
 
 <div class="element-top" markdown>
-![The FADER](../images/en/elements/fader.webp){ .element-shot }
-[![Its EDIT window: OSC](../images/en/elements/fader-osc.webp){ .window-part }](../images/en/elements/fader-osc.webp)
-[![Its EDIT window: MISC SETTINGS](../images/en/elements/fader-misc.webp){ .window-part }](../images/en/elements/fader-misc.webp)
+![The FADER](../images/fr/elements/fader.webp){ .element-shot }
+[![Its EDIT window: OSC](../images/fr/elements/fader-osc.webp){ .window-part }](../images/fr/elements/fader-osc.webp)
+[![Its EDIT window: MISC SETTINGS](../images/fr/elements/fader-misc.webp){ .window-part }](../images/fr/elements/fader-misc.webp)
 </div>
 
 Un curseur : une valeur, de son MIN à son MAX. Vertical par défaut ; **V|H** dans la

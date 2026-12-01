@@ -8,7 +8,7 @@ checked: c8d15ec5
 
 # Le sélecteur de couleur
 
-![The colour picker](../images/en/editors/colour-picker.webp){ .phone-shot }
+![The colour picker](../images/fr/editors/colour-picker.webp){ .phone-shot }
 
 Dans la [fenêtre EDIT](edit-window.md) d'un élément, **COULEUR** règle sa couleur. Dès qu'il en a une, **FOND**, **TEXTE**,
 **ACCENT** et **BORDURE** ont chacun leur propre carré : ils viennent de COULEUR (la bordure comme l'accent), et chacun peut

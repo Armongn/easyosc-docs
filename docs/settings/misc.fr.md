@@ -7,7 +7,7 @@ checked: c8d15ec5
 
 # RÉGLAGES DIVERS
 
-![⚙️ MISC](../images/en/settings/misc.webp){ .phone-shot }
+![⚙️ MISC](../images/fr/settings/misc.webp){ .phone-shot }
 
 La langue, l'écran, le toucher et le reste.
 

@@ -8,14 +8,14 @@ checked: c8d15ec5
 !!! abstract "Tutoriel"
     Pas à pas, du début à la fin. Chaque réglage utilisé est expliqué dans la [documentation](../index.md).
 
-# ![](../images/en/icons/dmx.png){ .add-icon } Envoyer du DMX en Art-Net
+# ![](../images/fr/icons/dmx.png){ .add-icon } Envoyer du DMX en Art-Net
 
 L'[Art-Net](../glossary.md#art-net) transporte du [DMX](../glossary.md#dmx) sur le réseau, vers un node Art-Net qui le
 transforme en câble DMX des lumières. Ici : le téléphone sur le même réseau que le node, un [FADER](../elements/fader.md) comme dimmer d'une lumière.
 
 ## Activer l'Art-Net { #switch-on-art-net }
 
-1. ![⚙️ DMX, Art-Net](../images/en/tutorials/dmx-artnet-1.webp){ .phone-shot } Ouvrez ⚙️, puis la tuile **DMX**.
+1. ![⚙️ DMX, Art-Net](../images/fr/tutorials/dmx-artnet-1.webp){ .phone-shot } Ouvrez ⚙️, puis la tuile **DMX**.
 2. **PROTOCOLE** : **Art-Net**.
 3. L'adresse : celle du node, ou `255.255.255.255` pour atteindre tous les nodes du réseau
    ([broadcast](../glossary.md#broadcast)).
@@ -25,7 +25,7 @@ transforme en câble DMX des lumières. Ici : le téléphone sur le même résea
 ## Patcher un fader { #patch-a-fader }
 
 1. Sur un [layout](../layouts/edit.md) à vous, cliquez sur **EDIT**, puis sur **+ AJOUTER… › FADER**.
-2. ![The fader's DMX](../images/en/tutorials/dmx-artnet-2.webp){ .phone-shot } Double clic dessus. Dans **DMX**, **CANAL** : le
+2. ![The fader's DMX](../images/fr/tutorials/dmx-artnet-2.webp){ .phone-shot } Double clic dessus. Dans **DMX**, **CANAL** : le
    canal de dimmer de la lumière, de 1 à 512. **UNIVERS** vide : celui de [⚙️ DMX](../settings/dmx.md).
 3. Cliquez sur **VALIDER**, puis sur **EDIT** pour jouer.
 

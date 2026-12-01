@@ -9,7 +9,7 @@ checked: c8d15ec5
 
 # Changer une valeur en glissant
 
-![A number dragged in an EDIT window](../images/en/tips/change-a-value.webp){ .phone-shot }
+![A number dragged in an EDIT window](../images/fr/tips/change-a-value.webp){ .phone-shot }
 
 Dans une [fenêtre EDIT](../layouts/edit-window.md), n'importe quel nombre (MIN, MAX, PAR DÉFAUT, un canal, un pas) peut se
 changer sans le pavé numérique :

@@ -7,12 +7,12 @@ sources:
 checked: c8d15ec5
 ---
 
-# ![](../images/en/add/toggle.png){ .add-icon } TOGGLE
+# ![](../images/fr/add/toggle.png){ .add-icon } TOGGLE
 
 <div class="element-top" markdown>
-![The TOGGLE](../images/en/elements/toggle.webp){ .element-shot }
-[![Its EDIT window: OSC](../images/en/elements/toggle-osc.webp){ .window-part }](../images/en/elements/toggle-osc.webp)
-[![Its EDIT window: MISC SETTINGS](../images/en/elements/toggle-misc.webp){ .window-part }](../images/en/elements/toggle-misc.webp)
+![The TOGGLE](../images/fr/elements/toggle.webp){ .element-shot }
+[![Its EDIT window: OSC](../images/fr/elements/toggle-osc.webp){ .window-part }](../images/fr/elements/toggle-osc.webp)
+[![Its EDIT window: MISC SETTINGS](../images/fr/elements/toggle-misc.webp){ .window-part }](../images/fr/elements/toggle-misc.webp)
 </div>
 
 Un interrupteur : un clic l'allume, le suivant l'éteint. Un toggle n'a pas de bordure au repos, et ne ressemble donc jamais à

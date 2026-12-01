@@ -6,12 +6,12 @@ sources:
 checked: c8d15ec5
 ---
 
-# ![](../images/en/add/sphere.png){ .add-icon } SPHERE
+# ![](../images/fr/add/sphere.png){ .add-icon } SPHERE
 
 <div class="element-top" markdown>
-![The SPHERE](../images/en/elements/sphere.webp){ .element-shot }
-[![Its EDIT window: OSC](../images/en/elements/sphere-osc.webp){ .window-part }](../images/en/elements/sphere-osc.webp)
-[![Its EDIT window: MISC SETTINGS](../images/en/elements/sphere-misc.webp){ .window-part }](../images/en/elements/sphere-misc.webp)
+![The SPHERE](../images/fr/elements/sphere.webp){ .element-shot }
+[![Its EDIT window: OSC](../images/fr/elements/sphere-osc.webp){ .window-part }](../images/fr/elements/sphere-osc.webp)
+[![Its EDIT window: MISC SETTINGS](../images/fr/elements/sphere-misc.webp){ .window-part }](../images/fr/elements/sphere-misc.webp)
 </div>
 
 Une boule que vous tournez en 3D : l'orientation d'un objet dans un programme 3D, une lyre, une caméra.

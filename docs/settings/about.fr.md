@@ -7,7 +7,7 @@ checked: c8d15ec5
 
 # À PROPOS
 
-![⚙️ ABOUT](../images/en/settings/about.webp){ .phone-shot }
+![⚙️ ABOUT](../images/fr/settings/about.webp){ .phone-shot }
 
 | Sur la tuile | Ce que c'est |
 | --- | --- |

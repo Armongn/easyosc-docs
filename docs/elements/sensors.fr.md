@@ -5,12 +5,12 @@ sources:
 checked: c8d15ec5
 ---
 
-# ![](../images/en/add/sensors.png){ .add-icon } CAPTEURS
+# ![](../images/fr/add/sensors.png){ .add-icon } CAPTEURS
 
 <div class="element-top" markdown>
-![The SENSORS switch](../images/en/elements/sensors.webp){ .element-shot }
-[![Its EDIT window: OSC](../images/en/elements/sensors-osc.webp){ .window-part }](../images/en/elements/sensors-osc.webp)
-[![Its EDIT window: MISC SETTINGS](../images/en/elements/sensors-misc.webp){ .window-part }](../images/en/elements/sensors-misc.webp)
+![The SENSORS switch](../images/fr/elements/sensors.webp){ .element-shot }
+[![Its EDIT window: OSC](../images/fr/elements/sensors-osc.webp){ .window-part }](../images/fr/elements/sensors-osc.webp)
+[![Its EDIT window: MISC SETTINGS](../images/fr/elements/sensors-misc.webp){ .window-part }](../images/fr/elements/sensors-misc.webp)
 </div>
 
 Un seul interrupteur pour tout l'onglet : il active chaque élément de l'onglet piloté par un capteur, et les désactive. Un

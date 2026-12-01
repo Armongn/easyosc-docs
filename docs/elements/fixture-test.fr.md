@@ -7,12 +7,12 @@ sources:
 checked: c8d15ec5
 ---
 
-# ![](../images/en/add/fixture-test.png){ .add-icon } FIXTURE TEST
+# ![](../images/fr/add/fixture-test.png){ .add-icon } FIXTURE TEST
 
 <div class="element-top" markdown>
-![The FIXTURE TEST](../images/en/elements/fixture-test.webp){ .element-shot }
+![The FIXTURE TEST](../images/fr/elements/fixture-test.webp){ .element-shot }
 [![Its EDIT window: OSC](../images/en/elements/fixture-test-osc.webp){ .window-part }](../images/en/elements/fixture-test-osc.webp)
-[![Its EDIT window: MISC SETTINGS](../images/en/elements/fixture-test-misc.webp){ .window-part }](../images/en/elements/fixture-test-misc.webp)
+[![Its EDIT window: MISC SETTINGS](../images/fr/elements/fixture-test-misc.webp){ .window-part }](../images/fr/elements/fixture-test-misc.webp)
 </div>
 
 Un testeur DMX sur votre téléphone : trouver quel projecteur répond sur quel canal, ou piloter une lumière, canal par canal,

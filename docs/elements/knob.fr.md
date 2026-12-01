@@ -6,12 +6,12 @@ sources:
 checked: c8d15ec5
 ---
 
-# ![](../images/en/add/knob.png){ .add-icon } POTARD
+# ![](../images/fr/add/knob.png){ .add-icon } POTARD
 
 <div class="element-top" markdown>
-![The KNOB](../images/en/elements/knob.webp){ .element-shot }
-[![Its EDIT window: OSC](../images/en/elements/knob-osc.webp){ .window-part }](../images/en/elements/knob-osc.webp)
-[![Its EDIT window: MISC SETTINGS](../images/en/elements/knob-misc.webp){ .window-part }](../images/en/elements/knob-misc.webp)
+![The KNOB](../images/fr/elements/knob.webp){ .element-shot }
+[![Its EDIT window: OSC](../images/fr/elements/knob-osc.webp){ .window-part }](../images/fr/elements/knob-osc.webp)
+[![Its EDIT window: MISC SETTINGS](../images/fr/elements/knob-misc.webp){ .window-part }](../images/fr/elements/knob-misc.webp)
 </div>
 
 Un potentiomètre : une valeur sur un arc avec une butée de chaque côté, comme le bouton rotatif d'une console.

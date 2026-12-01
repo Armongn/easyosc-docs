@@ -7,7 +7,7 @@ checked: c8d15ec5
 
 # CAPTEURS
 
-![⚙️ SENSORS](../images/en/settings/sensors.webp){ .phone-shot }
+![⚙️ SENSORS](../images/fr/settings/sensors.webp){ .phone-shot }
 
 La stabilité des lectures des capteurs de mouvement du téléphone, pour tous les éléments qu'ils pilotent. Chaque capteur
 a sa propre page : voir [Capteurs](../sensors/index.md).

@@ -7,12 +7,12 @@ sources:
 checked: c8d15ec5
 ---
 
-# ![](../images/en/add/trigger.png){ .add-icon } TRIGGER
+# ![](../images/fr/add/trigger.png){ .add-icon } TRIGGER
 
 <div class="element-top" markdown>
-![The TRIGGER](../images/en/elements/trigger.webp){ .element-shot }
-[![Its EDIT window: OSC](../images/en/elements/trigger-osc.webp){ .window-part }](../images/en/elements/trigger-osc.webp)
-[![Its EDIT window: MISC SETTINGS](../images/en/elements/trigger-misc.webp){ .window-part }](../images/en/elements/trigger-misc.webp)
+![The TRIGGER](../images/fr/elements/trigger.webp){ .element-shot }
+[![Its EDIT window: OSC](../images/fr/elements/trigger-osc.webp){ .window-part }](../images/fr/elements/trigger-osc.webp)
+[![Its EDIT window: MISC SETTINGS](../images/fr/elements/trigger-misc.webp){ .window-part }](../images/fr/elements/trigger-misc.webp)
 </div>
 
 Un bouton qui envoie quand vous appuyez dessus et à nouveau quand vous le lâchez : un GO, une cue, un flash. Un trigger a

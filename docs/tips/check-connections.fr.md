@@ -9,7 +9,7 @@ checked: c8d15ec5
 
 # Vérifier avant le spectacle
 
-![BEFORE THE SHOW](../images/en/tips/check-connections.webp){ .phone-shot }
+![BEFORE THE SHOW](../images/fr/tips/check-connections.webp){ .phone-shot }
 
 En haut de ⚙️, **VÉRIFIER LES CONNEXIONS** teste tout à la fois et liste ce qu'il faut regarder, **AVANT LE SHOW** :
 

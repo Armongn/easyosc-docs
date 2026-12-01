@@ -6,12 +6,12 @@ sources:
 checked: c8d15ec5
 ---
 
-# ![](../images/en/add/colour.png){ .add-icon } COLOUR
+# ![](../images/fr/add/colour.png){ .add-icon } COLOUR
 
 <div class="element-top" markdown>
-![The COLOUR](../images/en/elements/colour.webp){ .element-shot }
-[![Its EDIT window: OSC](../images/en/elements/colour-osc.webp){ .window-part }](../images/en/elements/colour-osc.webp)
-[![Its EDIT window: MISC SETTINGS](../images/en/elements/colour-misc.webp){ .window-part }](../images/en/elements/colour-misc.webp)
+![The COLOUR](../images/fr/elements/colour.webp){ .element-shot }
+[![Its EDIT window: OSC](../images/fr/elements/colour-osc.webp){ .window-part }](../images/fr/elements/colour-osc.webp)
+[![Its EDIT window: MISC SETTINGS](../images/fr/elements/colour-misc.webp){ .window-part }](../images/fr/elements/colour-misc.webp)
 </div>
 
 Un [sélecteur de couleur](../layouts/colour-picker.md) pour une lumière ou un programme : un carré pour la nuance et une bande

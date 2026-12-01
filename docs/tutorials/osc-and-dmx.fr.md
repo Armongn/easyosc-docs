@@ -5,7 +5,7 @@ sources:
 checked: 3725c96f
 ---
 
-# ![](../images/en/icons/osc.png){ .add-icon } Le même signal en OSC et en DMX
+# ![](../images/fr/icons/osc.png){ .add-icon } Le même signal en OSC et en DMX
 
 !!! abstract "Tutoriel"
     Pas à pas, du début à la fin. Chaque réglage utilisé est expliqué dans la [documentation](../index.md).
@@ -15,7 +15,7 @@ la [roue boussole](wheel-on-compass.md) fait aussi bouger le pan d'une lumière.
 
 ## Activer le DMX
 
-1. ![](../images/en/tutorials/osc-and-dmx-1.webp){ .phone-shot } Ouvrez ⚙️ et la tuile **DMX**.
+1. ![](../images/fr/tutorials/osc-and-dmx-1.webp){ .phone-shot } Ouvrez ⚙️ et la tuile **DMX**.
 2. Choisissez **Art-Net** ou **sACN**.
 3. Art-Net : tapez l'adresse du node, ou `255.255.255.255` pour atteindre tous les nodes du réseau. sACN : laissez l'adresse
    vide pour envoyer à l'adresse [multicast](../glossary.md#multicast) de l'[univers](../glossary.md#universe).
@@ -26,7 +26,7 @@ L'OSC continue comme avant : voir [Envoyer de l'OSC à un programme](../getting-
 ## Patcher la roue
 
 1. Sur **MON LAYOUT**, cliquez sur **EDIT**, puis double clic sur la roue.
-2. ![](../images/en/tutorials/osc-and-dmx-2.webp){ .phone-shot } Dans **DMX**, tapez le **CANAL** : de 1 à 512, le canal de pan de la lumière.
+2. ![](../images/fr/tutorials/osc-and-dmx-2.webp){ .phone-shot } Dans **DMX**, tapez le **CANAL** : de 1 à 512, le canal de pan de la lumière.
 3. **UNIVERS** : laissez-le vide pour utiliser celui de [⚙️ DMX](../settings/dmx.md).
 4. Cochez **16 BITS** pour un mouvement plus fin : il prend ce canal et le suivant.
 5. Cliquez sur **VALIDER**, puis sur **EDIT**.

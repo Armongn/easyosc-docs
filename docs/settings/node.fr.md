@@ -8,7 +8,7 @@ checked: c8d15ec5
 
 # NODE
 
-![⚙️ NODE](../images/en/settings/node.webp){ .phone-shot }
+![⚙️ NODE](../images/fr/settings/node.webp){ .phone-shot }
 
 **easyOSCNode**, le NODE, est un petit programme Windows gratuit qui relaie easyOSC par un ordinateur. Appairez-lui le
 téléphone en Wi-Fi, par un câble USB ou en Bluetooth : tout ce qu'envoie le téléphone part alors de l'ordinateur, sur les

@@ -8,7 +8,7 @@ checked: c8d15ec5
 
 # VERROUILLAGE
 
-![⚙️ LOCK](../images/en/settings/lock.webp){ .phone-shot }
+![⚙️ LOCK](../images/fr/settings/lock.webp){ .phone-shot }
 
 Pour une **installation permanente** : verrouillé, easyOSC ne montre que les onglets que vous gardez, sans EDIT, jusqu'à
 ce qu'un PIN le déverrouille.
@@ -23,7 +23,7 @@ Pas à pas : [Verrouiller l'app pour une installation](../tutorials/lock-install
 
 ## La fenêtre du verrouillage { #the-locks-window }
 
-![La fenêtre du verrouillage](../images/en/tutorials/lock-installation-1.webp){ .phone-shot }
+![La fenêtre du verrouillage](../images/fr/tutorials/lock-installation-1.webp){ .phone-shot }
 
 | Réglage | Ce qu'il fait |
 | --- | --- |

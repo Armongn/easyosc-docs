@@ -7,7 +7,7 @@ translated: 8c86c61
 
 # L'organiseur de layouts
 
-![The layout organiser](../images/en/editors/layout-organiser.webp){ .phone-shot }
+![The layout organiser](../images/fr/editors/layout-organiser.webp){ .phone-shot }
 
 **Gardez le doigt sur un onglet** de l'en-tête (ou double clic dessus) : l'organiseur de [layouts](edit.md) s'ouvre. Il choisit
 ce que montre chaque onglet, et range les layouts.

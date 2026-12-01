@@ -7,12 +7,12 @@ sources:
 checked: c8d15ec5
 ---
 
-# ![](../images/en/add/lfo.png){ .add-icon } LFO
+# ![](../images/fr/add/lfo.png){ .add-icon } LFO
 
 <div class="element-top" markdown>
-![The LFO](../images/en/elements/lfo.webp){ .element-shot }
-[![Its EDIT window: OSC](../images/en/elements/lfo-osc.webp){ .window-part }](../images/en/elements/lfo-osc.webp)
-[![Its EDIT window: MISC SETTINGS](../images/en/elements/lfo-misc.webp){ .window-part }](../images/en/elements/lfo-misc.webp)
+![The LFO](../images/fr/elements/lfo.webp){ .element-shot }
+[![Its EDIT window: OSC](../images/fr/elements/lfo-osc.webp){ .window-part }](../images/fr/elements/lfo-osc.webp)
+[![Its EDIT window: MISC SETTINGS](../images/fr/elements/lfo-misc.webp){ .window-part }](../images/fr/elements/lfo-misc.webp)
 </div>
 
 Un bouton qui tient un tempo et envoie une courbe à chaque temps : une pulsation, un chenillard, la respiration lente d'une
@@ -42,7 +42,7 @@ courbe les atteint.
 
 ## La courbe
 
-![EDIT · CURVE](../images/en/elements/lfo-curve.webp){ .phone-shot }
+![EDIT · CURVE](../images/fr/elements/lfo-curve.webp){ .phone-shot }
 
 **COURBE › ÉDITER** ouvre la forme d'un temps : une ligne droite, un S tout en douceur, éteint puis allumé, montée puis
 descente, une vague, des hauteurs au hasard... Chaque forme a ses propres **VALEURS** (POINT MILIEU, DENSITÉ, LISSE, PAS...).

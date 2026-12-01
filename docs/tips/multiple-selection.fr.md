@@ -23,11 +23,11 @@ En EDIT, trois façons :
 - **gardez le doigt immobile une demi-seconde**, même sur un élément, puis tracez le cadre ;
 - cliquez sur **+** dans la [barre de sélection](../layouts/edit-bar.md#the-selection-bar), puis sur chaque élément, l'un après l'autre.
 
-![](../images/en/tips/multiple-selection-1.webp){ .phone-shot } L'ordre dans lequel vous les sélectionnez est l'ordre dans lequel ils sont numérotés.
+![](../images/fr/tips/multiple-selection-1.webp){ .phone-shot } L'ordre dans lequel vous les sélectionnez est l'ordre dans lequel ils sont numérotés.
 
 ## Les régler { #set-them }
 
-![](../images/en/tips/multiple-selection-2.webp){ .phone-shot } Cliquez sur **✎** dans la [barre de sélection](../layouts/edit.md#the-selection-bar) : la fenêtre dit **ÉDITION DE TOUS LES CONTRÔLES SÉLECTIONNÉS**. (Un double clic édite le seul élément cliqué.)
+![](../images/fr/tips/multiple-selection-2.webp){ .phone-shot } Cliquez sur **✎** dans la [barre de sélection](../layouts/edit.md#the-selection-bar) : la fenêtre dit **ÉDITION DE TOUS LES CONTRÔLES SÉLECTIONNÉS**. (Un double clic édite le seul élément cliqué.)
 
 | Réglage | Pour plusieurs éléments |
 | --- | --- |
