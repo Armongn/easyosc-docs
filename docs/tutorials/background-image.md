@@ -16,7 +16,7 @@ template, your artwork drawn over it, then put back behind the elements, exactly
 ## 1. The template
 
 1. ![](../images/en/tutorials/background-image-1.webp){ .phone-shot } In [⚙️ **LAYOUTS**](../settings/layouts.md), tap the square at the left of your layout's row: its [**MEDIA**](../layouts/media.md) window opens.
-2. ![](../images/en/tutorials/background-image-2.webp){ .phone-shot } Tap **EXPORT TAB'S LAYOUT SCREENSHOT…**.
+2. ![](../images/en/editors/media.webp){ .phone-shot } Tap **EXPORT TAB'S LAYOUT SCREENSHOT…**.
 3. ![](../images/en/tutorials/background-image-3.webp){ .phone-shot } Choose **WITHOUT BACKGROUND** (the elements alone, on transparency), **WITHOUT TABS** (the screen under the tabs), and
    the **SCREEN SIZE**: **STANDARD**, **FULL SCREEN** or **BOTH**.
 4. Share the picture to your computer.

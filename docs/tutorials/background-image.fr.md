@@ -16,7 +16,7 @@ gabarit, votre visuel dessiné par-dessus, puis remis derrière les éléments, 
 ## 1. Le gabarit
 
 1. ![](../images/en/tutorials/background-image-1.webp){ .phone-shot } Dans [⚙️ **LAYOUTS**](../settings/layouts.md), cliquez sur le carré à gauche de la ligne de votre layout : sa fenêtre [**MÉDIAS**](../layouts/media.md) s'ouvre.
-2. ![](../images/en/tutorials/background-image-2.webp){ .phone-shot } Cliquez sur **EXPORTER LA CAPTURE DU LAYOUT DE L'ONGLET…**.
+2. ![](../images/en/editors/media.webp){ .phone-shot } Cliquez sur **EXPORTER LA CAPTURE DU LAYOUT DE L'ONGLET…**.
 3. ![](../images/en/tutorials/background-image-3.webp){ .phone-shot } Choisissez **SANS FOND** (les éléments seuls, sur de la transparence), **SANS ONGLETS** (l'écran sous les onglets), et
    la **TAILLE D'ÉCRAN** : **STANDARD**, **PLEIN ÉCRAN** ou **LES DEUX**.
 4. Partagez l'image vers votre ordinateur.

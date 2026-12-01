@@ -10,7 +10,7 @@ checked: c8d15ec5
 
 # Connect the NODE
 
-![easyOSCNode on the computer](../images/en/tutorials/connect-node-1.webp){ .phone-shot }
+![easyOSCNode on the computer](../images/en/tutorials/connect-node-1.webp){ .pc-shot }
 
 The [NODE](../settings/node.md) ([easyOSCNode](../glossary.md#easyoscnode)) relays the phone through a Windows computer: everything easyOSC sends leaves
 from the computer, on its own networks - a wired show network with no Wi-Fi, for instance.
@@ -23,7 +23,7 @@ from the computer, on its own networks - a wired show network with no Wi-Fi, for
 ## Pair over Wi-Fi
 
 1. The phone and the computer on the same Wi-Fi.
-2. ![The pairing code](../images/en/tutorials/connect-node-2.webp){ .phone-shot } The computer shows *This phone wants to
+2. ![The pairing code](../images/en/tutorials/connect-node-2.webp){ .pc-shot } The computer shows *This phone wants to
    pair with this computer over Wi-Fi* and a code; the phone shows the same code. **ACCEPT** on both.
 3. Or: on the computer, **ADD A PHONE** shows a QR; on the phone, ⚙️ **NODE › NODE PAIRING › SCAN A QR**.
 

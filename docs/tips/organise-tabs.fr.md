@@ -9,7 +9,7 @@ checked: c8d15ec5
 
 # Choisir et ordonner les onglets
 
-![The layout organiser](../images/en/tips/organise-tabs.webp){ .phone-shot }
+![The layout organiser](../images/en/editors/layout-organiser.webp){ .phone-shot }
 
 **Gardez le doigt sur un onglet** de l'en-tête (ou double clic dessus) : l'[organiseur de layouts](../layouts/layout-organiser.md) s'ouvre.
 

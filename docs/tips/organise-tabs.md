@@ -9,7 +9,7 @@ checked: c8d15ec5
 
 # Choose and order the tabs
 
-![The layout organiser](../images/en/tips/organise-tabs.webp){ .phone-shot }
+![The layout organiser](../images/en/editors/layout-organiser.webp){ .phone-shot }
 
 **Hold a tab** of the header (or double-tap it): the [layout organiser](../layouts/layout-organiser.md) opens.
 
