@@ -27,7 +27,7 @@ In EDIT, three ways:
 
 ## Set them
 
-![](../images/en/tips/multiple-selection-2.webp){ .phone-shot } Double-click one of the selected elements: the window says **EDITING EVERY SELECTED CONTROL**.
+![](../images/en/tips/multiple-selection-2.webp){ .phone-shot } Tap **✎** in the [selection bar](../layouts/edit.md#the-selection-bar): the window says **EDITING EVERY SELECTED CONTROL**. (A double click edits the one element clicked.)
 
 | Setting | For several elements |
 | --- | --- |

@@ -27,7 +27,7 @@ En EDIT, trois façons :
 
 ## Les régler { #set-them }
 
-![](../images/en/tips/multiple-selection-2.webp){ .phone-shot } Double clic sur l'un des éléments sélectionnés : la fenêtre dit **ÉDITION DE TOUS LES CONTRÔLES SÉLECTIONNÉS**.
+![](../images/en/tips/multiple-selection-2.webp){ .phone-shot } Cliquez sur **✎** dans la [barre de sélection](../layouts/edit.md#the-selection-bar) : la fenêtre dit **ÉDITION DE TOUS LES CONTRÔLES SÉLECTIONNÉS**. (Un double clic édite le seul élément cliqué.)
 
 | Réglage | Pour plusieurs éléments |
 | --- | --- |
