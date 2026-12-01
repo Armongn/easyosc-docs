@@ -16,4 +16,4 @@ Désactivez-le et un seul pouce balaie une rangée de faders, en réglant chacun
 d'une console.
 
 En EDIT, sélectionnez les faders, puis cliquez sur **⊙** dans la [barre de sélection](../layouts/edit-bar.md#the-selection-bar)
-pour l'éteindre. C'est le **GARDER LE FOCUS** de leur [fenêtre EDIT](../layouts/edit-window.md).
+pour l'éteindre. C'est le [**GARDER LE FOCUS**](../layouts/edit.md#the-selection-bar) de leur [fenêtre EDIT](../layouts/edit-window.md).

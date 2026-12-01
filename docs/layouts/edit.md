@@ -39,13 +39,15 @@ Always on screen in EDIT, at the bottom. **⌃** moves it to the top, **⌄** ba
 
 ## The selection bar
 
+![The selection bar](../images/en/editors/selection-bar.webp){ .bar-shot }
+
 Above the [edit bar](edit-bar.md) while something is selected.
 
 | Button | Does |
 | --- | --- |
 | the name | the element selected, or how many |
 | **▢** | square or round; hold it for the roundness of the corners |
-| **⊙** | lit (the default): the element keeps a finger that started on it. Unlit: whatever is under the finger answers, so a thumb swept across a row of faders sets each one |
+| **⊙** | lit (the default): the element keeps a finger that started on it. Unlit: whatever is under the finger answers, so a thumb swept across a row of faders sets each one. It is the element's **GRAB FOCUS** ([EDIT window](edit-window.md)) |
 | **V\|H** | turns a fader on its side, or back upright |
 | **⧉** | duplicates the selection |
 | **+** | adds the next elements you tap to the selection |

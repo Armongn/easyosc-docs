@@ -39,13 +39,15 @@ Toujours à l'écran en EDIT, en bas. **⌃** la met en haut, **⌄** la remet e
 
 ## La barre de sélection { #the-selection-bar }
 
+![La barre de sélection](../images/en/editors/selection-bar.webp){ .bar-shot }
+
 Au-dessus de la [barre d'édition](edit-bar.md) tant que quelque chose est sélectionné.
 
 | Bouton | Fait |
 | --- | --- |
 | le nom | l'élément sélectionné, ou combien il y en a |
 | **▢** | carré ou rond ; gardez le doigt dessus pour l'arrondi des coins |
-| **⊙** | allumé (par défaut) : l'élément garde un doigt qui a commencé sur lui. Éteint : ce qui est sous le doigt répond, et un pouce qui balaie une rangée de faders règle chacun d'eux |
+| **⊙** | allumé (par défaut) : l'élément garde un doigt qui a commencé sur lui. Éteint : ce qui est sous le doigt répond, et un pouce qui balaie une rangée de faders règle chacun d'eux. C'est le **GARDER LE FOCUS** de l'élément ([fenêtre EDIT](edit-window.md)) |
 | **V\|H** | couche un fader sur le côté, ou le redresse |
 | **⧉** | duplique la sélection |
 | **+** | ajoute à la sélection les prochains éléments sur lesquels vous cliquez |

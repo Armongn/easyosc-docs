@@ -6,7 +6,7 @@ checked: 3725c96f
 translated: 8c86c61
 ---
 
-# Associer un capteur à un élément (une boussole sur la roue)
+# ![](../images/en/sensors/icon-compass.png){ .add-icon } Associer un capteur à un élément (une boussole sur la roue)
 
 !!! abstract "Tutoriel"
     Pas à pas, du début à la fin. Chaque réglage utilisé est expliqué dans la [documentation](../index.md).

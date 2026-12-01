@@ -8,7 +8,7 @@ checked: c8d15ec5
 !!! abstract "Tutorial"
     Step by step, from start to end. Every setting it uses is explained in the [documentation](../index.md).
 
-# Recall a preset of an MX2 matrix
+# ![](../images/en/add/tcp.png){ .add-icon } Recall a preset of an MX2 matrix
 
 A [TCP](../elements/tcp.md) button that recalls a preset of a Lightware MX2 video matrix: one tap, and its inputs go to
 their outputs as the preset says.

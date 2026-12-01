@@ -7,7 +7,7 @@ checked: c8d15ec5
 !!! abstract "Tutoriel"
     Pas à pas, du début à la fin. Chaque réglage utilisé est expliqué dans la [documentation](../index.md).
 
-# Envoyer du DMX en sACN
+# ![](../images/en/icons/dmx.png){ .add-icon } Envoyer du DMX en sACN
 
 Le [sACN](../glossary.md#sacn) (E1.31) transporte lui aussi du [DMX](../glossary.md#dmx) sur le réseau, en
 [multicast](../glossary.md#multicast) : chaque univers a son propre groupe, et les récepteurs qui le veulent le rejoignent.

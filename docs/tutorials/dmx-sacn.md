@@ -7,7 +7,7 @@ checked: c8d15ec5
 !!! abstract "Tutorial"
     Step by step, from start to end. Every setting it uses is explained in the [documentation](../index.md).
 
-# Send DMX over sACN
+# ![](../images/en/icons/dmx.png){ .add-icon } Send DMX over sACN
 
 [sACN](../glossary.md#sacn) (E1.31) carries [DMX](../glossary.md#dmx) over the network too, by
 [multicast](../glossary.md#multicast): each universe has its own group, and the receivers that want it join it. Consoles,

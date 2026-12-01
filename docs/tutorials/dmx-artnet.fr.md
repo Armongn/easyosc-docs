@@ -8,7 +8,7 @@ checked: c8d15ec5
 !!! abstract "Tutoriel"
     Pas à pas, du début à la fin. Chaque réglage utilisé est expliqué dans la [documentation](../index.md).
 
-# Envoyer du DMX en Art-Net
+# ![](../images/en/icons/dmx.png){ .add-icon } Envoyer du DMX en Art-Net
 
 L'[Art-Net](../glossary.md#art-net) transporte du [DMX](../glossary.md#dmx) sur le réseau, vers un node Art-Net qui le
 transforme en câble DMX des lumières. Ici : le téléphone sur le même réseau que le node, un [FADER](../elements/fader.md) comme dimmer d'une lumière.

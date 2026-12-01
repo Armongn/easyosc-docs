@@ -5,7 +5,7 @@ sources:
 checked: 3725c96f
 ---
 
-# A fader that sends three arguments
+# ![](../images/en/add/fader.png){ .add-icon } A fader that sends three arguments
 
 !!! abstract "Tutorial"
     Step by step, from start to end. Every setting it uses is explained in the [documentation](../index.md).

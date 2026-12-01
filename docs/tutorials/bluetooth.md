@@ -7,7 +7,7 @@ checked: c8d15ec5
 !!! abstract "Tutorial"
     Step by step, from start to end. Every setting it uses is explained in the [documentation](../index.md).
 
-# A Bluetooth keyboard and gamepad
+# ![](../images/en/icons/bluetooth.png){ .add-icon } A Bluetooth keyboard and gamepad
 
 The phone as the computer's game controller, keyboard and mouse: the GAMEPAD tab plays a game or drives a program, the
 [KEYS](../elements/keys.md) buttons send shortcuts, the [KEYBOARD](../elements/keyboard.md) types.

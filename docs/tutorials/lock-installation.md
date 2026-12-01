@@ -8,7 +8,7 @@ checked: c8d15ec5
 !!! abstract "Tutorial"
     Step by step, from start to end. Every setting it uses is explained in the [documentation](../index.md).
 
-# Lock the app for an installation
+# ![](../images/en/icons/lock.png){ .add-icon } Lock the app for an installation
 
 A phone or a tablet left on a wall or a desk: a museum, a meeting room, a shop. Locked, it shows only the tabs you keep,
 no EDIT, until a PIN unlocks it.

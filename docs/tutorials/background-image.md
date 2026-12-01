@@ -5,7 +5,7 @@ sources:
 checked: c8d15ec5
 ---
 
-# Your own background image
+# ![](../images/en/icons/picture.svg){ .add-icon } Your own background image
 
 !!! abstract "Tutorial"
     Step by step, from start to end. Every setting it uses is explained in the [documentation](../index.md).

@@ -8,7 +8,7 @@ checked: c8d15ec5
 !!! abstract "Tutoriel"
     Pas à pas, du début à la fin. Chaque réglage utilisé est expliqué dans la [documentation](../index.md).
 
-# Verrouiller l'app pour une installation
+# ![](../images/en/icons/lock.png){ .add-icon } Verrouiller l'app pour une installation
 
 Un téléphone ou une tablette laissés sur un mur ou un bureau : un musée, une salle de réunion, une boutique. Verrouillé,
 il ne montre que les onglets que vous gardez, sans EDIT, jusqu'à ce qu'un PIN le déverrouille.

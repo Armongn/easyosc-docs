@@ -8,7 +8,7 @@ checked: c8d15ec5
 !!! abstract "Tutoriel"
     Pas à pas, du début à la fin. Chaque réglage utilisé est expliqué dans la [documentation](../index.md).
 
-# Rappeler un preset d'une matrice MX2
+# ![](../images/en/add/tcp.png){ .add-icon } Rappeler un preset d'une matrice MX2
 
 Un bouton [TCP](../elements/tcp.md) qui rappelle un preset d'une matrice vidéo Lightware MX2 : un clic, et ses entrées vont
 vers leurs sorties comme le dit le preset.

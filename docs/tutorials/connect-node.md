@@ -8,7 +8,7 @@ checked: c8d15ec5
 !!! abstract "Tutorial"
     Step by step, from start to end. Every setting it uses is explained in the [documentation](../index.md).
 
-# Connect the NODE
+# ![](../images/en/icons/node.png){ .add-icon } Connect the NODE
 
 ![easyOSCNode on the computer](../images/en/tutorials/connect-node-1.webp){ .pc-shot }
 
