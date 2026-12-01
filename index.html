@@ -318,17 +318,17 @@
     </ul>
       <div class="md-select vlm-languages">
         <button class="md-tabs__link vlm-languages__button" aria-label="Select language">
-          English ▾
+          <img class="vlm-flag" src="assets/flags/en.png" alt="">English ▾
         </button>
         <div class="md-select__inner">
           <ul class="md-select__list">
             
               <li class="md-select__item">
-                <a href="/easyosc-docs/" hreflang="en" class="md-select__link">English</a>
+                <a href="/easyosc-docs/" hreflang="en" class="md-select__link"><img class="vlm-flag" src="assets/flags/en.png" alt="">English</a>
               </li>
             
               <li class="md-select__item">
-                <a href="/easyosc-docs/fr/" hreflang="fr" class="md-select__link">Français</a>
+                <a href="/easyosc-docs/fr/" hreflang="fr" class="md-select__link"><img class="vlm-flag" src="assets/flags/fr.png" alt="">Français</a>
               </li>
             
           </ul>
@@ -1726,8 +1726,6 @@
       
         
       
-        
-      
     
     
     
@@ -2243,34 +2241,6 @@
     
   
     ROTATION
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="sensors/proximity/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    PROXIMITY
   
 
     
@@ -3536,6 +3506,17 @@
 </li>
       
         <li class="md-nav__item">
+  <a href="#sensors" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Sensors
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#find-out-more" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -3591,6 +3572,16 @@ and <strong>DMX</strong> (<a href="glossary/#art-net">Art-Net</a> or <a href="gl
 <li><a href="getting-started/connect/">Send OSC to a program</a>: its address and port in ⚙️.</li>
 <li><a href="getting-started/first-layout/">Build your first layout</a> on the <strong>MY LAYOUT</strong> tab.</li>
 </ol>
+<h2 id="sensors">Sensors<a class="headerlink" href="#sensors" title="Permanent link">&para;</a></h2>
+<p>The phone's own <a href="sensors/">sensors</a> can move an element: tilt the phone and a fader follows, point it and a wheel
+turns. To rig an element on a sensor:</p>
+<ol>
+<li>Tap <strong>EDIT</strong>, then double-click the element.</li>
+<li>In <strong>SENSORS</strong>, tap <strong>ASSIGN TO A SENSOR AXIS</strong> (a fader, a knob, a wheel), <strong>ASSIGN TO PHONE MOTION</strong> (a pad, a
+   SPHERE) or <strong>ASSIGN TO A SENSOR</strong> (a button), and choose the sensor.</li>
+<li>Tap <strong>UPDATE</strong>, then <strong>EDIT</strong> to play: move the phone.</li>
+</ol>
+<p>Step by step: <a href="tutorials/wheel-on-compass/">a compass on a wheel</a>. In the basic edition, the sensors drive the built-in tabs.</p>
 <h2 id="find-out-more">Find out more<a class="headerlink" href="#find-out-more" title="Permanent link">&para;</a></h2>
 <ul>
 <li><a href="osc/messages/">OSC messages</a>: what each element sends, and how to change it. One page for every element.</li>

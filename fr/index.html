@@ -318,17 +318,17 @@
     </ul>
       <div class="md-select vlm-languages">
         <button class="md-tabs__link vlm-languages__button" aria-label="Sélectionner la langue">
-          Français ▾
+          <img class="vlm-flag" src="../assets/flags/fr.png" alt="">Français ▾
         </button>
         <div class="md-select__inner">
           <ul class="md-select__list">
             
               <li class="md-select__item">
-                <a href="/easyosc-docs/" hreflang="en" class="md-select__link">English</a>
+                <a href="/easyosc-docs/" hreflang="en" class="md-select__link"><img class="vlm-flag" src="../assets/flags/en.png" alt="">English</a>
               </li>
             
               <li class="md-select__item">
-                <a href="/easyosc-docs/fr/" hreflang="fr" class="md-select__link">Français</a>
+                <a href="/easyosc-docs/fr/" hreflang="fr" class="md-select__link"><img class="vlm-flag" src="../assets/flags/fr.png" alt="">Français</a>
               </li>
             
           </ul>
@@ -1726,8 +1726,6 @@
       
         
       
-        
-      
     
     
     
@@ -2243,34 +2241,6 @@
     
   
     ROTATION
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="sensors/proximity/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    PROXIMITY
   
 
     
@@ -3536,6 +3506,17 @@
 </li>
       
         <li class="md-nav__item">
+  <a href="#sensors" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Capteurs
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#pour-aller-plus-loin" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -3591,6 +3572,17 @@ programme qui écoute, et du <strong>DMX</strong> (<a href="glossary/#art-net">A
 <li><a href="getting-started/connect/">Envoyer de l'OSC à un programme</a> : son adresse et son port dans ⚙️.</li>
 <li><a href="getting-started/first-layout/">Créer votre premier layout</a> sur l'onglet <strong>MON LAYOUT</strong>.</li>
 </ol>
+<h2 id="sensors">Capteurs<a class="headerlink" href="#sensors" title="Permanent link">&para;</a></h2>
+<p>Les <a href="sensors/">capteurs</a> du téléphone lui-même peuvent faire bouger un élément : penchez le téléphone et un fader
+suit, pointez-le et une roue tourne. Pour associer un élément à un capteur :</p>
+<ol>
+<li>Cliquez sur <strong>EDIT</strong>, puis double clic sur l'élément.</li>
+<li>Dans <strong>CAPTEURS</strong>, cliquez sur <strong>ASSOCIER À UN AXE DE CAPTEUR</strong> (un fader, un potard, une roue), <strong>ASSOCIER AUX
+   MOUVEMENTS DU TÉLÉPHONE</strong> (un pad, une SPHERE) ou <strong>ASSOCIER À UN CAPTEUR</strong> (un bouton), et choisissez le capteur.</li>
+<li>Cliquez sur <strong>VALIDER</strong>, puis sur <strong>EDIT</strong> pour jouer : bougez le téléphone.</li>
+</ol>
+<p>Pas à pas : <a href="tutorials/wheel-on-compass/">une boussole sur une roue</a>. Dans l'édition de base, les capteurs pilotent les
+onglets intégrés.</p>
 <h2 id="pour-aller-plus-loin">Pour aller plus loin<a class="headerlink" href="#pour-aller-plus-loin" title="Permanent link">&para;</a></h2>
 <ul>
 <li><a href="osc/messages/">Les messages OSC</a> : ce que chaque élément envoie, et comment le changer. Une page pour tous les éléments.</li>

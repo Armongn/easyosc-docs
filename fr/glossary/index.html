@@ -320,17 +320,17 @@
     </ul>
       <div class="md-select vlm-languages">
         <button class="md-tabs__link vlm-languages__button" aria-label="Sélectionner la langue">
-          Français ▾
+          <img class="vlm-flag" src="../../assets/flags/fr.png" alt="">Français ▾
         </button>
         <div class="md-select__inner">
           <ul class="md-select__list">
             
               <li class="md-select__item">
-                <a href="../../glossary/" hreflang="en" class="md-select__link">English</a>
+                <a href="../../glossary/" hreflang="en" class="md-select__link"><img class="vlm-flag" src="../../assets/flags/en.png" alt="">English</a>
               </li>
             
               <li class="md-select__item">
-                <a href="./" hreflang="fr" class="md-select__link">Français</a>
+                <a href="./" hreflang="fr" class="md-select__link"><img class="vlm-flag" src="../../assets/flags/fr.png" alt="">Français</a>
               </li>
             
           </ul>
@@ -1728,8 +1728,6 @@
       
         
       
-        
-      
     
     
     
@@ -2245,34 +2243,6 @@
     
   
     ROTATION
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../sensors/proximity/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    PROXIMITY
   
 
     
@@ -4105,12 +4075,12 @@ programme (<code>8000</code>). Le programme et easyOSC doivent utiliser le même
 <p>Vers toutes les machines du réseau à la fois, à une adresse finissant par <code>.255</code> (<code>255.255.255.255</code> partout). En Wi-Fi il
 arrive en retard et par paquets : préférez l'adresse propre de la machine pour l'OSC.</p>
 <h2 id="multicast">Multicast<a class="headerlink" href="#multicast" title="Permanent link">&para;</a></h2>
-<p>Vers les machines qui ont rejoint une adresse de groupe (<code>239.x.x.x</code>). Le sACN envoie chaque univers à son propre groupe.</p>
+<p>Vers les machines qui ont rejoint une adresse de groupe (<code>239.x.x.x</code>). Le <a href="./#sacn">sACN</a> envoie chaque univers à son propre groupe.</p>
 <h2 id="root-path">Chemin racine<a class="headerlink" href="#root-path" title="Permanent link">&para;</a></h2>
 <p>Le début de chaque adresse qu'envoie easyOSC : <code>/easyOSC</code>. L'adresse d'un élément est le chemin racine, puis son nom.</p>
 <h2 id="dmx">DMX<a class="headerlink" href="#dmx" title="Permanent link">&para;</a></h2>
 <p>Le signal propre aux lumières : jusqu'à 512 <strong>canaux</strong> dans un <strong>univers</strong>, chacun un niveau de 0 à 255, envoyé de
-nombreuses fois par seconde dans un câble DMX. easyOSC l'envoie sur le réseau en Art-Net ou en sACN.</p>
+nombreuses fois par seconde dans un câble DMX. easyOSC l'envoie sur le réseau en <a href="./#art-net">Art-Net</a> ou en sACN.</p>
 <h2 id="universe">Univers<a class="headerlink" href="#universe" title="Permanent link">&para;</a></h2>
 <p>Une ligne DMX de 512 canaux. Une installation avec beaucoup de lumières utilise plusieurs univers, numérotés.</p>
 <h2 id="channel">Canal<a class="headerlink" href="#channel" title="Permanent link">&para;</a></h2>
@@ -4120,20 +4090,20 @@ partir de son adresse.</p>
 <p>Une valeur sur deux canaux au lieu d'un : 65 536 pas au lieu de 256. Le pan ou le tilt d'une lyre en a besoin pour un
 mouvement fluide.</p>
 <h2 id="art-net">Art-Net<a class="headerlink" href="#art-net" title="Permanent link">&para;</a></h2>
-<p>Du DMX sur le réseau, vers des nodes Art-Net qui le transforment en câbles DMX (port 6454). En broadcast, ou à l'adresse
+<p>Du DMX sur le réseau, vers des nodes Art-Net qui le transforment en câbles DMX (port 6454). En <a href="./#broadcast">broadcast</a>, ou à l'adresse
 d'un node.</p>
 <h2 id="sacn">sACN<a class="headerlink" href="#sacn" title="Permanent link">&para;</a></h2>
-<p>Streaming ACN (E1.31) : du DMX sur le réseau en multicast, chaque univers vers son propre groupe (port 5568), avec une
+<p>Streaming ACN (E1.31) : du DMX sur le réseau en <a href="./#multicast">multicast</a>, chaque univers vers son propre groupe (port 5568), avec une
 <strong>priorité</strong> quand deux consoles envoient le même univers.</p>
 <h2 id="node-dmx">Node (DMX)<a class="headerlink" href="#node-dmx" title="Permanent link">&para;</a></h2>
 <p>Un boîtier qui transforme l'Art-Net ou le sACN du réseau en câbles DMX des lumières. À ne pas confondre avec le
 <a href="../settings/node/">NODE</a> d'easyOSC.</p>
 <h2 id="easyoscnode">easyOSCNode<a class="headerlink" href="#easyoscnode" title="Permanent link">&para;</a></h2>
-<p>Le NODE d'easyOSC : un programme Windows gratuit qui relaie le téléphone par un ordinateur, ses réseaux et son MIDI. Voir
+<p>Le NODE d'easyOSC : un programme Windows gratuit qui relaie le téléphone par un ordinateur, ses réseaux et son <a href="./#midi">MIDI</a>. Voir
 <a href="../tutorials/connect-node/">Connecter le NODE</a>.</p>
 <h2 id="midi">MIDI<a class="headerlink" href="#midi" title="Permanent link">&para;</a></h2>
 <p>Le signal des instruments de musique : des <strong>notes</strong> (on, off) et des <strong>CC</strong> (contrôleurs, de 0 à 127) sur 16 canaux.
-easyOSC l'envoie par easyOSCNode.</p>
+easyOSC l'envoie par <a href="./#easyoscnode">easyOSCNode</a>.</p>
 <h2 id="cc">CC<a class="headerlink" href="#cc" title="Permanent link">&para;</a></h2>
 <p>Un contrôleur MIDI : un numéro (de 0 à 127) et sa valeur (de 0 à 127). Un fader, un potard, une roue envoient un CC.</p>
 <h2 id="latency">Latence<a class="headerlink" href="#latency" title="Permanent link">&para;</a></h2>

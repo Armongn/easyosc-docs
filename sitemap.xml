@@ -372,13 +372,6 @@
         <xhtml:link rel="alternate" hreflang="fr" href="https://armongn.github.io/easyosc-docs/fr/sensors/phone-clock/"/>
     </url>
     <url>
-        <loc>https://armongn.github.io/easyosc-docs/sensors/proximity/</loc>
-        <lastmod>2026-12-01</lastmod>
-        <changefreq>daily</changefreq>
-        <xhtml:link rel="alternate" hreflang="en" href="https://armongn.github.io/easyosc-docs/sensors/proximity/"/>
-        <xhtml:link rel="alternate" hreflang="fr" href="https://armongn.github.io/easyosc-docs/fr/sensors/proximity/"/>
-    </url>
-    <url>
         <loc>https://armongn.github.io/easyosc-docs/sensors/rotation/</loc>
         <lastmod>2026-12-01</lastmod>
         <changefreq>daily</changefreq>
@@ -1007,13 +1000,6 @@
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="fr" href="https://armongn.github.io/easyosc-docs/fr/sensors/phone-clock/"/>
         <xhtml:link rel="alternate" hreflang="en" href="https://armongn.github.io/easyosc-docs/sensors/phone-clock/"/>
-    </url>
-    <url>
-        <loc>https://armongn.github.io/easyosc-docs/fr/sensors/proximity/</loc>
-        <lastmod>2026-12-01</lastmod>
-        <changefreq>daily</changefreq>
-        <xhtml:link rel="alternate" hreflang="fr" href="https://armongn.github.io/easyosc-docs/fr/sensors/proximity/"/>
-        <xhtml:link rel="alternate" hreflang="en" href="https://armongn.github.io/easyosc-docs/sensors/proximity/"/>
     </url>
     <url>
         <loc>https://armongn.github.io/easyosc-docs/fr/sensors/rotation/</loc>
