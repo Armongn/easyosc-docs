@@ -16,8 +16,10 @@ checked: c8d15ec5
 | le nom de ce téléphone | le nom qu'affiche le NODE |
 | **RECHERCHER DES MISES À JOUR** | ouvre la page d'easyOSC sur Google Play |
 | **DOCUMENTATION** | cette documentation |
+| l'avis | *Un avis positif sur Google Play m'aiderait beaucoup.* : ouvre sa page sur Google Play |
+| **ENVOYER LES LOGS** | les lignes et les plantages de l'app, le téléphone et les versions, à envoyer quand quelque chose ne va pas : aucun layout, aucun réglage |
+| **EXPORTER CONFIG**, **IMPORTER CONFIG** | tous les réglages de ⚙️ et les défauts des éléments dans un fichier (`.json`), et retour. Pas les layouts ; le thème seulement quand c'est l'un des vôtres.<br>IMPORTER CONFIG demande d'abord. |
 | **LICENCES…** | les licences de ce avec quoi easyOSC est construit |
-| l'avis | *Si vous aimez l'application, n'hésitez pas à me laisser un avis sur Google Play* |
 
 !!! note "Dans l'édition de base"
     À PROPOS dit ce qu'a l'édition de base et ce qu'ajoute la Pro, avec **OBTENIR easyOSC PRO**.
