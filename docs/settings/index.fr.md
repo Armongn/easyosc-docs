@@ -1,0 +1,40 @@
+---
+sources:
+  - easyOSC/Views/SettingsPage.Tiles.cs
+  - easyOSC/Lang/windows/settings.txt
+checked: c8d15ec5
+---
+
+# ⚙️ Réglages
+
+![⚙️ and its tiles](../images/en/settings/tiles.webp){ .phone-shot }
+
+L'onglet **⚙️** contient tous les réglages de l'app, en **tuiles**. Cliquez sur une tuile pour ouvrir ses réglages ;
+**RETOUR**, ou le retour du téléphone, ramène aux tuiles.
+
+## Les pastilles envoient tout de suite { #the-round-buttons-send-at-once }
+
+![⚙️'s first opening: the round buttons](../images/en/settings/first-opening.webp){ .phone-shot }
+
+Certaines tuiles portent une **pastille** ronde : cliquez dessus pour activer ou couper cet envoi tout de suite, sans ouvrir
+la tuile : **ENVOYER L'OSC**, **ENVOYER LE DMX**, **BLUETOOTH**, et le lien du **NODE**. Allumée, elle envoie. La tuile dit
+ce qu'elle fait : *ENVOI DE L'OSC*, *CONNECTÉ*... La première fois que ⚙️ s'ouvre, une diapositive le montre : *Cliquez sur
+les pastilles pour envoyer les signaux (OSC, DMX, Bluetooth) ou pour connecter le NODE, et sur une section pour la
+configurer.*
+
+Au-dessus des tuiles, **VÉRIFIER LES CONNEXIONS** teste tout avant un spectacle : voir [Vérifier avant le spectacle](../tips/check-connections.md).
+
+## Les tuiles { #the-tiles }
+
+| Tuile | Contient |
+| --- | --- |
+| [**OSC**](osc.md) | où va l'OSC : l'adresse, les ports, le chemin racine |
+| [**DMX**](dmx.md) | [Art-Net](../glossary.md#art-net) ou [sACN](../glossary.md#sacn), où va le DMX, l'[univers](../glossary.md#universe) |
+| [**NODE**](node.md) | [easyOSCNode](../glossary.md#easyoscnode) : appairer le téléphone avec un ordinateur, les ordinateurs connus |
+| [**BLUETOOTH**](bluetooth.md) | le téléphone comme manette de jeu, clavier et souris d'un ordinateur ; l'OSC en Bluetooth |
+| [**RÉGLAGES DIVERS**](misc.md) | la langue, l'écran, le toucher, le Wi-Fi, les messages, la config |
+| [**LAYOUTS**](layouts.md) | les onglets et leurs [layouts](../layouts/edit.md), l'import d'un layout |
+| [**CAPTEURS**](sensors.md) | le lissage du gyroscope et de l'accéléromètre |
+| [**THÈME**](theme.md) | les couleurs et les skins de l'app |
+| [**VERROUILLER L'APPAREIL**](lock.md) | verrouiller le téléphone pour une installation permanente |
+| [**À PROPOS**](about.md) | la version, les adresses de ce téléphone, les mises à jour, la documentation |

@@ -1,0 +1,42 @@
+---
+sources:
+  - easyOSC/Lang/windows/sensors.txt
+  - easyOSC/Services/SensorService.cs
+checked: 3725c96f
+---
+
+# Associer un capteur à un élément (une boussole sur la roue)
+
+!!! abstract "Tutoriel"
+    Pas à pas, du début à la fin. Chaque réglage utilisé est expliqué dans la [documentation](../index.md).
+
+Une [**ROUE**](../elements/wheel.md) tournée par le téléphone lui-même : elle pointe là où pointe le téléphone, dans le sens horaire depuis le nord magnétique, de 0 à 360°.
+
+## Étapes
+
+1. Ouvrez **MON LAYOUT** et cliquez sur **EDIT**.
+2. Cliquez sur **+ AJOUTER…**, puis sur **ROUE**.
+3. Double clic sur la roue pour ouvrir sa fenêtre.
+4. **NOM** : tapez `HEADING`.
+5. ![](../images/en/tutorials/wheel-on-compass-1.webp){ .phone-shot } Dans **CAPTEURS**, cliquez sur **ASSOCIER À UN AXE DE CAPTEUR** et choisissez [**BOUSSOLE**](../sensors/compass.md).
+6. ![](../images/en/tutorials/wheel-on-compass-2.webp){ .phone-shot } Cliquez sur **VALIDER**, puis sur **EDIT** pour quitter le mode édition.
+
+![](../images/en/tutorials/wheel-on-compass-3.webp){ .phone-shot } Tournez sur vous-même, le téléphone à plat : la roue suit, et envoie sa valeur à `/easyOSC/HEADING` en bougeant.
+
+!!! tip "Une lecture stable"
+    La boussole lit le champ magnétique terrestre : les enceintes et les structures en acier peuvent la fausser, et le
+    nord magnétique est à quelques degrés, jusqu'à plus de 20°, du nord géographique selon l'endroit.
+
+## L'activer et la désactiver
+
+Sans interrupteur, le capteur est toujours actif. Pour le lancer et l'arrêter sur scène, au choix :
+
+- cochez **AJOUTER UN INTERRUPTEUR DE CAPTEUR À CE CONTRÔLE** dans la fenêtre de la roue : un interrupteur apparaît sur la
+  roue ;
+- ou ajoutez un élément **CAPTEURS** à l'onglet : un seul interrupteur pour tous les capteurs de l'onglet.
+
+!!! note "Dans l'édition de base"
+    Les capteurs de l'édition de base pilotent les onglets intégrés (leurs GYROSCOPE et ACCÉLÉROMÈTRE). Un capteur sur
+    n'importe quel élément à vous demande easyOSC Pro.
+
+Ensuite : [l'envoyer en OSC et en DMX](osc-and-dmx.md).

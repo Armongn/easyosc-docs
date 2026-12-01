@@ -1,0 +1,45 @@
+---
+sources:
+  - easyOSC/Controls/LayoutHostView.cs
+  - easyOSC/Controls/OscArgumentsView.cs
+  - easyOSC/Lang/windows/main.txt
+  - easyOSC/Lang/windows/arguments.txt
+checked: c8d15ec5
+---
+
+# Éditer plusieurs éléments à la fois
+
+!!! tip "Astuce"
+    Un geste ou un raccourci bon à savoir. Le tout est dans la [documentation](../index.md).
+
+Huit faders, nommés de `CH_1` à `CH_8`, d'une même couleur, sur les canaux DMX 1 à 8, chacun envoyant son propre numéro de
+cue : une seule fenêtre pour tous.
+
+## Les sélectionner { #select-them }
+
+En EDIT, trois façons :
+
+- tracez un cadre autour d'eux sur une partie vide de la grille ;
+- **gardez le doigt immobile une demi-seconde**, même sur un élément, puis tracez le cadre ;
+- cliquez sur **+** dans la [barre de sélection](../layouts/edit-bar.md#the-selection-bar), puis sur chaque élément, l'un après l'autre.
+
+![](../images/en/tips/multiple-selection-1.webp){ .phone-shot } L'ordre dans lequel vous les sélectionnez est l'ordre dans lequel ils sont numérotés.
+
+## Les régler { #set-them }
+
+![](../images/en/tips/multiple-selection-2.webp){ .phone-shot } Double clic sur l'un des éléments sélectionnés : la fenêtre dit **ÉDITION DE TOUS LES CONTRÔLES SÉLECTIONNÉS**.
+
+| Réglage | Pour plusieurs éléments |
+| --- | --- |
+| **NOM** | un **préfixe** : chaque élément garde un numéro, dans l'ordre de sélection. `CH_` donne `CH_1`, `CH_2`... |
+| **COULEUR** | appliquée à tous |
+| le **CANAL** DMX | répartit toute la sélection à partir de là, chaque élément prenant les canaux dont il a besoin : 1, 2, 3... |
+| un **INTEGER** ou un **FLOAT** fixe | un **DÉPART** et un **PAS** : DÉPART 10, PAS 1 donne 10, 11, 12... |
+| **FORCER L'ADRESSE** | `#` devient le numéro de chaque élément : `/cue/#` donne `/cue/1`, `/cue/2`... |
+
+Les arguments qui diffèrent d'un élément à l'autre ne sont pas affichés, et c'est dit. **MÊME LISTE POUR TOUS** donne à
+chaque élément exactement la liste que vous voyez : cliquez sur **REMPLACER** pour confirmer.
+
+Cliquez sur **VALIDER** : chaque élément sélectionné prend les changements.
+
+Voir [Les messages OSC](../osc/messages.md#several-elements-at-once) pour les arguments.

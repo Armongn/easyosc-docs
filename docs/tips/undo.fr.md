@@ -1,0 +1,18 @@
+---
+sources:
+  - easyOSC/Lang/windows/main.txt
+checked: c8d15ec5
+---
+
+!!! tip "Astuce"
+    Un geste ou un raccourci bon à savoir. Le tout est dans la [documentation](../index.md).
+
+# Annuler
+
+**↶** annule le dernier changement, encore et encore :
+
+- en EDIT, sur la [barre d'édition](../layouts/edit-bar.md) : un élément ajouté, déplacé, redimensionné, supprimé, réglé ;
+- dans une [fenêtre EDIT](../layouts/edit-window.md), à côté de VALIDER : le dernier changement dans la fenêtre ;
+- dans l'[organiseur de layouts](../layouts/layout-organiser.md).
+
+Sous Windows : **Ctrl+Z**, et **Ctrl+Y** pour rétablir (voir [Raccourcis clavier](keyboard-shortcuts.md)).
