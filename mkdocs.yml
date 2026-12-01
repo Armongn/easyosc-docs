@@ -47,6 +47,8 @@ extra_css:
 # sortir »): a click opens a picture big over the page, a click closes it (assets/zoom.js).
 extra_javascript:
   - assets/zoom.js
+  # THE ✎ in his browser alone (?vlm-edit) - loaded by no page until 2026-12-01 (his answer « Oui, le brancher »).
+  - assets/editor.js
 
 plugins:
   - search
