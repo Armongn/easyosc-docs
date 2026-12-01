@@ -15,6 +15,8 @@ checked: c8d15ec5
 
 One switch for the whole tab: it arms every element of the tab that a sensor drives, and disarms them. One per tab.
 
+Every sensor, what it reads and its settings: see [Sensors](../sensors/index.md).
+
 ## Play it
 
 Tap it: on, the phone's sensors move the elements rigged to them; off, they stop and the fingers have them back.
