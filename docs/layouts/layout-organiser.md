@@ -14,7 +14,7 @@ the layouts.
 | Part | Does |
 | --- | --- |
 | the tabs, in a row | the tab being set; tap another to set it |
-| **− TAB**, **+ TAB** | take the tab at the right end off the header, or bring the next one in |
+| **REMOVE TAB**, **+ TAB** | take the tab at the right end off the header, or bring the next one in |
 | the search box | finds a layout by its name |
 | the layouts | each with a small drawing of its elements in their colours: tap one, it goes on the tab |
 | each row's **handle** | drags the layout to another place; ⚙️ [LAYOUTS](../settings/layouts.md) follows the same order |

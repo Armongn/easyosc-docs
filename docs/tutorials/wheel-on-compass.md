@@ -31,7 +31,7 @@ A [**WHEEL**](../elements/wheel.md) turned by the phone itself: it points where 
 
 Without a switch, the sensor is always on. To start and stop it on stage, either:
 
-- tick **ADD A SENSOR ON / OFF SWITCH TO THIS CONTROL** in the wheel's window: a switch appears on the wheel;
+- tick **ADD A SENSOR SWITCH TO THIS CONTROL** in the wheel's window: a switch appears on the wheel;
 - or add a **SENSORS** element to the tab: one switch for every sensor of the tab.
 
 !!! note "In the basic edition"

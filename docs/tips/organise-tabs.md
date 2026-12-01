@@ -15,6 +15,6 @@ checked: c8d15ec5
 
 - tap a [layout](../layouts/edit.md): it goes on the tab;
 - drag a layout by its **handle** to change its place in the list; ⚙️ [LAYOUTS](../settings/layouts.md) follows the same order;
-- **− TAB** and **+ TAB** take a tab off the header or bring the next one in;
+- **REMOVE TAB** and **+ TAB** take a tab off the header or bring the next one in;
 - **+ NEW LAYOUT** starts an empty one;
 - **UPDATE** keeps it all, **CANCEL** (or **✕**) leaves everything as it was, **↶** takes back the last change.
