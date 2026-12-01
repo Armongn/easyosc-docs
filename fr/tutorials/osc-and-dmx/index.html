@@ -84,7 +84,7 @@
     <div data-md-component="skip">
       
         
-        <a href="#the-same-signal-in-osc-and-dmx" class="md-skip">
+        <a href="#le-meme-signal-en-osc-et-en-dmx" class="md-skip">
           Aller au contenu
         </a>
       
@@ -2565,10 +2565,10 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
-  <a href="#switch-on-dmx" class="md-nav__link">
+  <a href="#activer-le-dmx" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Switch on DMX
+        Activer le DMX
       
     </span>
   </a>
@@ -2576,10 +2576,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#patch-the-wheel" class="md-nav__link">
+  <a href="#patcher-la-roue" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Patch the wheel
+        Patcher la roue
       
     </span>
   </a>
@@ -3596,10 +3596,10 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
-  <a href="#switch-on-dmx" class="md-nav__link">
+  <a href="#activer-le-dmx" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Switch on DMX
+        Activer le DMX
       
     </span>
   </a>
@@ -3607,10 +3607,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#patch-the-wheel" class="md-nav__link">
+  <a href="#patcher-la-roue" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Patch the wheel
+        Patcher la roue
       
     </span>
   </a>
@@ -3634,7 +3634,7 @@
 
 
   
-    <a href="https://github.com/Armongn/easyosc-docs/edit/main/docs/tutorials/osc-and-dmx.md" title="Editer cette page" class="md-content__button md-icon" rel="edit">
+    <a href="https://github.com/Armongn/easyosc-docs/edit/main/docs/tutorials/osc-and-dmx.fr.md" title="Editer cette page" class="md-content__button md-icon" rel="edit">
       
       <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M10 20H6V4h7v5h5v3.1l2-2V8l-6-6H6c-1.1 0-2 .9-2 2v16c0 1.1.9 2 2 2h4zm10.2-7c.1 0 .3.1.4.2l1.3 1.3c.2.2.2.6 0 .8l-1 1-2.1-2.1 1-1c.1-.1.2-.2.4-.2m0 3.9L14.1 23H12v-2.1l6.1-6.1z"/></svg>
     </a>
@@ -3642,34 +3642,34 @@
   
 
 
-<h1 id="the-same-signal-in-osc-and-dmx">The same signal in OSC and DMX<a class="headerlink" href="#the-same-signal-in-osc-and-dmx" title="Permanent link">&para;</a></h1>
+<h1 id="le-meme-signal-en-osc-et-en-dmx">Le même signal en OSC et en DMX<a class="headerlink" href="#le-meme-signal-en-osc-et-en-dmx" title="Permanent link">&para;</a></h1>
 <div class="admonition abstract">
-<p class="admonition-title">Tutorial</p>
-<p>Step by step, from start to end. Every setting it uses is explained in the <a href="../../">documentation</a>.</p>
+<p class="admonition-title">Tutoriel</p>
+<p>Pas à pas, du début à la fin. Chaque réglage utilisé est expliqué dans la <a href="../../">documentation</a>.</p>
 </div>
-<p>Every element can send OSC and DMX at once: OSC to your program, DMX (<a href="../../glossary/#art-net">Art-Net</a> or <a href="../../glossary/#sacn">sACN</a>) to the lights. Here, the
-<a href="../wheel-on-compass/">compass wheel</a> moves a light's pan too.</p>
-<h2 id="switch-on-dmx">Switch on DMX<a class="headerlink" href="#switch-on-dmx" title="Permanent link">&para;</a></h2>
+<p>Chaque élément peut envoyer de l'OSC et du DMX à la fois : l'OSC à votre programme, le DMX (<a href="../../glossary/#art-net">Art-Net</a> ou <a href="../../glossary/#sacn">sACN</a>) aux lumières. Ici,
+la <a href="../wheel-on-compass/">roue boussole</a> fait aussi bouger le pan d'une lumière.</p>
+<h2 id="activer-le-dmx">Activer le DMX<a class="headerlink" href="#activer-le-dmx" title="Permanent link">&para;</a></h2>
 <ol>
-<li>Open ⚙️ and the <strong>DMX</strong> tile.</li>
-<li>Choose <strong>Art-Net</strong> or <strong>sACN</strong>.</li>
-<li>Art-Net: type the node's address, or <code>255.255.255.255</code> to reach every node on the network. sACN: leave the address
-   blank to send to the <a href="../../glossary/#universe">universe</a>'s <a href="../../glossary/#multicast">multicast</a> address.</li>
-<li>Switch on <strong>SEND DMX</strong>.</li>
+<li>Ouvrez ⚙️ et la tuile <strong>DMX</strong>.</li>
+<li>Choisissez <strong>Art-Net</strong> ou <strong>sACN</strong>.</li>
+<li>Art-Net : tapez l'adresse du node, ou <code>255.255.255.255</code> pour atteindre tous les nodes du réseau. sACN : laissez l'adresse
+   vide pour envoyer à l'adresse <a href="../../glossary/#multicast">multicast</a> de l'<a href="../../glossary/#universe">univers</a>.</li>
+<li>Activez <strong>ENVOYER LE DMX</strong>.</li>
 </ol>
-<p>OSC keeps going as before: see <a href="../../getting-started/connect/">Send OSC to a program</a>.</p>
-<h2 id="patch-the-wheel">Patch the wheel<a class="headerlink" href="#patch-the-wheel" title="Permanent link">&para;</a></h2>
+<p>L'OSC continue comme avant : voir <a href="../../getting-started/connect/">Envoyer de l'OSC à un programme</a>.</p>
+<h2 id="patcher-la-roue">Patcher la roue<a class="headerlink" href="#patcher-la-roue" title="Permanent link">&para;</a></h2>
 <ol>
-<li>On <strong>MY LAYOUT</strong>, tap <strong>EDIT</strong>, then double-click the wheel.</li>
-<li>In <strong>DMX</strong>, type the <strong>CHANNEL</strong>: 1 to 512, the light's pan channel.</li>
-<li><strong>UNIVERSE</strong>: leave it blank to use the one in <a href="../../settings/dmx/">⚙️ DMX</a>.</li>
-<li>Tick <strong>16 BITS</strong> for a finer move: it takes this channel and the next one.</li>
-<li>Tap <strong>UPDATE</strong>, then <strong>EDIT</strong>.</li>
+<li>Sur <strong>MON LAYOUT</strong>, cliquez sur <strong>EDIT</strong>, puis double clic sur la roue.</li>
+<li>Dans <strong>DMX</strong>, tapez le <strong>CANAL</strong> : de 1 à 512, le canal de pan de la lumière.</li>
+<li><strong>UNIVERS</strong> : laissez-le vide pour utiliser celui de <a href="../../settings/dmx/">⚙️ DMX</a>.</li>
+<li>Cochez <strong>16 BITS</strong> pour un mouvement plus fin : il prend ce canal et le suivant.</li>
+<li>Cliquez sur <strong>VALIDER</strong>, puis sur <strong>EDIT</strong>.</li>
 </ol>
-<p>Turn around with the phone: the wheel sends <code>/easyOSC/HEADING</code> in OSC and its DMX level on its channel, together.</p>
+<p>Tournez sur vous-même avec le téléphone : la roue envoie <code>/easyOSC/HEADING</code> en OSC et son niveau DMX sur son canal, ensemble.</p>
 <div class="admonition tip">
-<p class="admonition-title">One channel, one element</p>
-<p>When two elements share a channel, the window says so: whichever sends last wins.</p>
+<p class="admonition-title">Un canal, un élément</p>
+<p>Quand deux éléments partagent un canal, la fenêtre le dit : celui qui envoie en dernier l'emporte.</p>
 </div>
 
 

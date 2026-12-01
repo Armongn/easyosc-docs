@@ -1292,10 +1292,10 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
-  <a href="#play-it" class="md-nav__link">
+  <a href="#en-jouer" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Play it
+        En jouer
       
     </span>
   </a>
@@ -1303,10 +1303,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#what-it-sends" class="md-nav__link">
+  <a href="#ce-quil-envoie" class="md-nav__link">
     <span class="md-ellipsis">
       
-        What it sends
+        Ce qu'il envoie
       
     </span>
   </a>
@@ -1314,10 +1314,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#its-settings-in-edit" class="md-nav__link">
+  <a href="#ses-reglages-en-edit" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Its settings in EDIT
+        Ses réglages en EDIT
       
     </span>
   </a>
@@ -1325,10 +1325,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#dmx-and-sensors" class="md-nav__link">
+  <a href="#dmx-et-capteurs" class="md-nav__link">
     <span class="md-ellipsis">
       
-        DMX and sensors
+        DMX et capteurs
       
     </span>
   </a>
@@ -3620,10 +3620,10 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
-  <a href="#play-it" class="md-nav__link">
+  <a href="#en-jouer" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Play it
+        En jouer
       
     </span>
   </a>
@@ -3631,10 +3631,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#what-it-sends" class="md-nav__link">
+  <a href="#ce-quil-envoie" class="md-nav__link">
     <span class="md-ellipsis">
       
-        What it sends
+        Ce qu'il envoie
       
     </span>
   </a>
@@ -3642,10 +3642,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#its-settings-in-edit" class="md-nav__link">
+  <a href="#ses-reglages-en-edit" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Its settings in EDIT
+        Ses réglages en EDIT
       
     </span>
   </a>
@@ -3653,10 +3653,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#dmx-and-sensors" class="md-nav__link">
+  <a href="#dmx-et-capteurs" class="md-nav__link">
     <span class="md-ellipsis">
       
-        DMX and sensors
+        DMX et capteurs
       
     </span>
   </a>
@@ -3680,7 +3680,7 @@
 
 
   
-    <a href="https://github.com/Armongn/easyosc-docs/edit/main/docs/elements/colour.md" title="Editer cette page" class="md-content__button md-icon" rel="edit">
+    <a href="https://github.com/Armongn/easyosc-docs/edit/main/docs/elements/colour.fr.md" title="Editer cette page" class="md-content__button md-icon" rel="edit">
       
       <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M10 20H6V4h7v5h5v3.1l2-2V8l-6-6H6c-1.1 0-2 .9-2 2v16c0 1.1.9 2 2 2h4zm10.2-7c.1 0 .3.1.4.2l1.3 1.3c.2.2.2.6 0 .8l-1 1-2.1-2.1 1-1c.1-.1.2-.2.4-.2m0 3.9L14.1 23H12v-2.1l6.1-6.1z"/></svg>
     </a>
@@ -3692,38 +3692,38 @@
 <div class="element-top">
 <p><img alt="The COLOUR" class="element-shot" src="../../../images/en/elements/colour.webp" /></p>
 </div>
-<p>A <a href="../../layouts/colour-picker/">colour picker</a> for a light or a program: a square for the shade and a strip for the hue. You choose a colour; it sends
-red, green and blue.</p>
-<h2 id="play-it">Play it<a class="headerlink" href="#play-it" title="Permanent link">&para;</a></h2>
+<p>Un <a href="../../layouts/colour-picker/">sélecteur de couleur</a> pour une lumière ou un programme : un carré pour la nuance et une bande
+pour la teinte. Vous choisissez une couleur ; il envoie du rouge, du vert et du bleu.</p>
+<h2 id="en-jouer">En jouer<a class="headerlink" href="#en-jouer" title="Permanent link">&para;</a></h2>
 <ul>
-<li>the <strong>strip</strong> on its right: the hue, from red round to red again;</li>
-<li>the <strong>square</strong>: how strong the colour is (across) and how bright (up and down).</li>
+<li>la <strong>bande</strong> à sa droite : la teinte, du rouge jusqu'au rouge à nouveau ;</li>
+<li>le <strong>carré</strong> : la force de la couleur (en largeur) et sa luminosité (en hauteur).</li>
 </ul>
-<p>A finger keeps the part it started on: sliding off the square into the strip does not change the hue.</p>
-<h2 id="what-it-sends">What it sends<a class="headerlink" href="#what-it-sends" title="Permanent link">&para;</a></h2>
-<p>Red, green and blue in <strong>one message</strong>, three floats from 0 to 1 by default: <code>/easyOSC/COLOUR 1.0 0.5 0.0</code>. Each channel
-has its own VALUE: a float from 0 to 1, a DMX level (0 - 255) or a percentage. One message per channel is possible too:
-see <a href="../../osc/messages/#the-values-form">OSC messages</a>.</p>
-<h2 id="its-settings-in-edit">Its settings in EDIT<a class="headerlink" href="#its-settings-in-edit" title="Permanent link">&para;</a></h2>
+<p>Un doigt garde la partie où il a commencé : glisser du carré vers la bande ne change pas la teinte.</p>
+<h2 id="ce-quil-envoie">Ce qu'il envoie<a class="headerlink" href="#ce-quil-envoie" title="Permanent link">&para;</a></h2>
+<p>Le rouge, le vert et le bleu dans <strong>un seul message</strong>, trois floats de 0 à 1 par défaut : <code>/easyOSC/COLOUR 1.0 0.5 0.0</code>.
+Chaque canal a sa propre VALEUR : un float de 0 à 1, un niveau DMX (0 - 255) ou un pourcentage. Un message par canal est
+possible aussi : voir <a href="../../osc/messages/#the-values-form">Les messages OSC</a>.</p>
+<h2 id="ses-reglages-en-edit">Ses réglages en EDIT<a class="headerlink" href="#ses-reglages-en-edit" title="Permanent link">&para;</a></h2>
 <table>
 <thead>
 <tr>
-<th>Setting</th>
-<th>What it does</th>
+<th>Réglage</th>
+<th>Ce qu'il fait</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td><strong>DEFAULT</strong></td>
-<td>the colour it starts on, and <a href="../reset/">RESET</a> returns it to. Blank means white.</td>
+<td><strong>PAR DÉFAUT</strong></td>
+<td>la couleur sur laquelle il démarre, et où <a href="../reset/">RESET</a> le ramène. Vide = blanc.</td>
 </tr>
 <tr>
-<td><strong>GET OSC FEEDBACK</strong></td>
-<td>what comes back at its address sets the colour, never sent back</td>
+<td><strong>RECEVOIR LE RETOUR OSC</strong></td>
+<td>ce qui revient à son adresse règle la couleur, sans jamais être renvoyé</td>
 </tr>
 </tbody>
 </table>
-<h2 id="dmx-and-sensors">DMX and sensors<a class="headerlink" href="#dmx-and-sensors" title="Permanent link">&para;</a></h2>
+<h2 id="dmx-et-capteurs">DMX et capteurs<a class="headerlink" href="#dmx-et-capteurs" title="Permanent link">&para;</a></h2>
 <table>
 <thead>
 <tr>
@@ -3734,11 +3734,11 @@ see <a href="../../osc/messages/#the-values-form">OSC messages</a>.</p>
 <tbody>
 <tr>
 <td><strong>DMX</strong></td>
-<td>three channels from its CHANNEL. <strong>ORDER</strong> must match the fixture (RGB, GRB, BGR), or red and blue swap. See <a href="../../settings/dmx/">⚙️ DMX</a>.</td>
+<td>trois canaux à partir de son CANAL. <strong>ORDRE</strong> doit correspondre à l'appareil (RGB, GRB, BGR), sinon le rouge et le bleu sont inversés. Voir <a href="../../settings/dmx/">⚙️ DMX</a>.</td>
 </tr>
 <tr>
-<td><strong>SENSORS</strong></td>
-<td><strong>ASSIGN TO PHONE MOTION</strong>. <strong>AXIS · ALL</strong>: one source moves R, G and B together; <strong>SEPARATE</strong>: each its own sensor. Its name band is its SENSOR ON / OFF switch.</td>
+<td><strong>CAPTEURS</strong></td>
+<td><strong>ASSOCIER AUX MOUVEMENTS DU TÉLÉPHONE</strong>. <strong>AXE · TOUS</strong> : une seule source fait bouger R, G et B ensemble ; <strong>SÉPARÉS</strong> : chacun son propre capteur. Sa bande de nom est son interrupteur CAPTEUR ON / OFF.</td>
 </tr>
 </tbody>
 </table>

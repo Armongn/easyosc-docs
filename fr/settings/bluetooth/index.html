@@ -3545,7 +3545,7 @@
 
 
   
-    <a href="https://github.com/Armongn/easyosc-docs/edit/main/docs/settings/bluetooth.md" title="Editer cette page" class="md-content__button md-icon" rel="edit">
+    <a href="https://github.com/Armongn/easyosc-docs/edit/main/docs/settings/bluetooth.fr.md" title="Editer cette page" class="md-content__button md-icon" rel="edit">
       
       <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M10 20H6V4h7v5h5v3.1l2-2V8l-6-6H6c-1.1 0-2 .9-2 2v16c0 1.1.9 2 2 2h4zm10.2-7c.1 0 .3.1.4.2l1.3 1.3c.2.2.2.6 0 .8l-1 1-2.1-2.1 1-1c.1-.1.2-.2.4-.2m0 3.9L14.1 23H12v-2.1l6.1-6.1z"/></svg>
     </a>
@@ -3554,65 +3554,67 @@
 
 
 <h1 id="bluetooth">BLUETOOTH<a class="headerlink" href="#bluetooth" title="Permanent link">&para;</a></h1>
-<p>Bluetooth makes the phone a computer's <strong>game controller</strong>, <strong>keyboard</strong> and <strong>mouse</strong>: the <a href="../../layouts/edit/#the-built-in-tabs">GAMEPAD</a>
-tab as a controller, the <a href="../../elements/keys/">KEYS</a> and <a href="../../elements/keyboard/">KEYBOARD</a> elements typing, the
-<a href="../../elements/xy-pad/">X/Y PAD</a> as a trackpad. It can also carry OSC.</p>
-<p>Step by step: <a href="../../tutorials/bluetooth/">A Bluetooth keyboard and gamepad</a>.</p>
+<p>Le Bluetooth fait du téléphone la <strong>manette de jeu</strong>, le <strong>clavier</strong> et la <strong>souris</strong> d'un ordinateur : l'onglet
+<a href="../../layouts/edit/#the-built-in-tabs">GAMEPAD</a> comme manette, les éléments <a href="../../elements/keys/">TOUCHES</a> et
+<a href="../../elements/keyboard/">CLAVIER</a> qui tapent, le <a href="../../elements/xy-pad/">X/Y PAD</a> comme trackpad. Il peut aussi
+transporter de l'OSC.</p>
+<p>Pas à pas : <a href="../../tutorials/bluetooth/">Un clavier et une manette Bluetooth</a>.</p>
 <table>
 <thead>
 <tr>
-<th>Setting</th>
-<th>What it does</th>
+<th>Réglage</th>
+<th>Ce qu'il fait</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td><strong>CONNECT VIA BLUETOOTH</strong> (the round button)</td>
-<td>starts easyController, the phone's Bluetooth side. The tile says <em>Waiting for a computer…</em>, then <em>CONNECTED</em>.</td>
+<td><strong>CONNECTER EN BLUETOOTH</strong> (la pastille ronde)</td>
+<td>lance easyController, le côté Bluetooth du téléphone. La tuile dit <em>En attente d'un ordinateur…</em>, puis <em>CONNECTÉ</em>.</td>
 </tr>
 <tr>
 <td><strong>GAMEPAD</strong></td>
-<td>the computer sees a game controller</td>
+<td>l'ordinateur voit une manette de jeu</td>
 </tr>
 <tr>
-<td><strong>KEYBOARD AND MOUSE</strong></td>
-<td>the computer sees a keyboard and a mouse</td>
+<td><strong>CLAVIER ET SOURIS</strong></td>
+<td>l'ordinateur voit un clavier et une souris</td>
 </tr>
 <tr>
-<td><strong>PAIRING</strong></td>
-<td>makes the phone visible: pair it from the computer's Bluetooth settings, as "easyController"</td>
+<td><strong>APPAIRAGE</strong></td>
+<td>rend le téléphone visible : appairez-le depuis les réglages Bluetooth de l'ordinateur, sous le nom « easyController »</td>
 </tr>
 <tr>
-<td><strong>CONNECT TO…</strong></td>
-<td>once paired: the computer to connect to</td>
+<td><strong>SE CONNECTER À…</strong></td>
+<td>une fois appairé : l'ordinateur auquel se connecter</td>
 </tr>
 <tr>
-<td><strong>COMPUTER KEYBOARD</strong></td>
-<td>the computer's keyboard layout, so KEYS buttons type the right characters</td>
+<td><strong>CLAVIER DE L'ORDINATEUR</strong></td>
+<td>la disposition du clavier de l'ordinateur, pour que les boutons TOUCHES tapent les bons caractères</td>
 </tr>
 <tr>
-<td><strong>SEND RATE</strong></td>
-<td>how often a moving element is sent over Bluetooth. Wi-Fi is never capped. Lower it if CONFLATED or DROPPED keep climbing.</td>
+<td><strong>CADENCE D'ENVOI</strong></td>
+<td>à quelle fréquence un élément qui bouge est envoyé en Bluetooth. Le Wi-Fi n'est jamais limité. Baissez-la si CONFLATED ou DROPPED continuent de monter.</td>
 </tr>
 <tr>
-<td><strong>Start automatically when app starts</strong></td>
-<td>Bluetooth on as easyOSC starts</td>
+<td><strong>Démarrer automatiquement à l'ouverture de l'app</strong></td>
+<td>le Bluetooth activé dès le démarrage d'easyOSC</td>
 </tr>
 <tr>
-<td><strong>Stay connected when app is minimised</strong></td>
-<td>keeps the Bluetooth pairing and the DMX stream alive in the background. Costs battery, and shows a notification while it runs.</td>
+<td><strong>Rester connecté quand l'app est réduite</strong></td>
+<td>garde l'appairage Bluetooth et le flux DMX actifs en arrière-plan. Consomme de la batterie, et affiche une notification tant que c'est actif.</td>
 </tr>
 <tr>
-<td><strong>OSC THROUGH BLUETOOTH</strong></td>
-<td>OSC over Bluetooth <a href="../../glossary/#tethering">tethering</a>, in three steps: <strong>1 - BLUETOOTH TETHERING</strong> on the phone, <strong>2 - ON THE COMPUTER</strong> join the phone's Bluetooth network, <strong>3 - USE BLUETOOTH ADDRESS</strong></td>
+<td><strong>OSC PAR BLUETOOTH</strong></td>
+<td>l'OSC par <a href="../../glossary/#tethering">partage de connexion</a> Bluetooth, en trois étapes : <strong>1 - PARTAGE DE CONNEXION BLUETOOTH</strong> sur le téléphone, <strong>2 - SUR L'ORDINATEUR</strong> rejoindre le réseau Bluetooth du téléphone, <strong>3 - UTILISER L'ADRESSE BLUETOOTH</strong></td>
 </tr>
 <tr>
-<td><strong>ADVANCED: OSC OVER SERIAL</strong></td>
-<td>for software that reads OSC from a COM port: <strong>PAIRED COMPUTER</strong>. Use the method above unless you need this.</td>
+<td><strong>AVANCÉ : OSC SUR PORT SÉRIE</strong></td>
+<td>pour les logiciels qui lisent l'OSC sur un port COM : <strong>ORDINATEUR APPAIRÉ</strong>. Utilisez la méthode ci-dessus sauf si vous en avez besoin.</td>
 </tr>
 </tbody>
 </table>
-<p>If the computer already lists this phone, under any name, remove it there first, then pair with "easyController".</p>
+<p>Si l'ordinateur connaît déjà ce téléphone, sous n'importe quel nom, retirez-le d'abord, puis appairez avec
+« easyController ».</p>
 
 
 

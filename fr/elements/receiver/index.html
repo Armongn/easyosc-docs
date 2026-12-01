@@ -1516,10 +1516,10 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
-  <a href="#how-it-listens" class="md-nav__link">
+  <a href="#comment-il-ecoute" class="md-nav__link">
     <span class="md-ellipsis">
       
-        How it listens
+        Comment il écoute
       
     </span>
   </a>
@@ -3587,10 +3587,10 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
-  <a href="#how-it-listens" class="md-nav__link">
+  <a href="#comment-il-ecoute" class="md-nav__link">
     <span class="md-ellipsis">
       
-        How it listens
+        Comment il écoute
       
     </span>
   </a>
@@ -3614,7 +3614,7 @@
 
 
   
-    <a href="https://github.com/Armongn/easyosc-docs/edit/main/docs/elements/receiver.md" title="Editer cette page" class="md-content__button md-icon" rel="edit">
+    <a href="https://github.com/Armongn/easyosc-docs/edit/main/docs/elements/receiver.fr.md" title="Editer cette page" class="md-content__button md-icon" rel="edit">
       
       <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M10 20H6V4h7v5h5v3.1l2-2V8l-6-6H6c-1.1 0-2 .9-2 2v16c0 1.1.9 2 2 2h4zm10.2-7c.1 0 .3.1.4.2l1.3 1.3c.2.2.2.6 0 .8l-1 1-2.1-2.1 1-1c.1-.1.2-.2.4-.2m0 3.9L14.1 23H12v-2.1l6.1-6.1z"/></svg>
     </a>
@@ -3626,29 +3626,30 @@
 <div class="element-top">
 <p><img alt="The RECEIVER" class="element-shot" src="../../../images/en/elements/receiver.webp" /></p>
 </div>
-<p>A screen for what your programs send back: a cue's name, a level, a clock. It sends nothing.</p>
-<h2 id="how-it-listens">How it listens<a class="headerlink" href="#how-it-listens" title="Permanent link">&para;</a></h2>
-<p>It listens on the <strong>RECEIVE PORT</strong> of <a href="../../settings/osc/#port-and-root-path">⚙️ OSC</a>, while SEND OSC is on.</p>
+<p>Un écran pour ce que vos programmes renvoient : le nom d'une cue, un niveau, une horloge. Il n'envoie rien.</p>
+<h2 id="comment-il-ecoute">Comment il écoute<a class="headerlink" href="#comment-il-ecoute" title="Permanent link">&para;</a></h2>
+<p>Il écoute sur le <strong>PORT DE RÉCEPTION</strong> de <a href="../../settings/osc/#port-and-root-path">⚙️ OSC</a>, tant qu'ENVOYER L'OSC est activé.</p>
 <table>
 <thead>
 <tr>
-<th>Setting</th>
-<th>Shows</th>
+<th>Réglage</th>
+<th>Affiche</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td><strong>SHOW EVERYTHING INCOMING</strong> · off</td>
-<td>the last message that came at its own address: the ROOT PATH and its name, or its <strong>FORCE ADDRESS</strong>, exactly as typed</td>
+<td><strong>AFFICHER TOUT CE QUI ARRIVE</strong> · désactivé</td>
+<td>le dernier message arrivé à sa propre adresse : le CHEMIN RACINE et son nom, ou son <strong>FORCER L'ADRESSE</strong>, exactement tel que saisi</td>
 </tr>
 <tr>
-<td><strong>SHOW EVERYTHING INCOMING</strong> · on</td>
-<td>every message that comes in, whatever its address, one per line, the newest at the bottom</td>
+<td><strong>AFFICHER TOUT CE QUI ARRIVE</strong> · activé</td>
+<td>chaque message qui arrive, quelle que soit son adresse, un par ligne, le plus récent en bas</td>
 </tr>
 </tbody>
 </table>
-<p><strong>WHAT GOES OUT</strong> says what it listens to: <em>listens to /easyOSC/RECEIVER on port 9000, while SEND OSC is on</em>.</p>
-<p>To see messages on another element instead, a fader that moves when the program moves it, use its <strong>GET OSC FEEDBACK</strong>.</p>
+<p><strong>CE QUI SORT</strong> dit ce qu'il écoute : <em>écoute /easyOSC/RECEIVER sur le port 9000, tant qu'ENVOYER L'OSC est activé</em>.</p>
+<p>Pour voir les messages sur un autre élément à la place, un fader qui bouge quand le programme le bouge, utilisez son
+<strong>RECEVOIR LE RETOUR OSC</strong>.</p>
 
 
 

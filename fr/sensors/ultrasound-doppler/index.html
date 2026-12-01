@@ -84,7 +84,7 @@
     <div data-md-component="skip">
       
         
-        <a href="#ultrasound-doppler" class="md-skip">
+        <a href="#doppler-ultrasons" class="md-skip">
           Aller au contenu
         </a>
       
@@ -2131,10 +2131,10 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
-  <a href="#its-settings" class="md-nav__link">
+  <a href="#ses-reglages" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Its settings
+        Ses réglages
       
     </span>
   </a>
@@ -3587,10 +3587,10 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
-  <a href="#its-settings" class="md-nav__link">
+  <a href="#ses-reglages" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Its settings
+        Ses réglages
       
     </span>
   </a>
@@ -3614,7 +3614,7 @@
 
 
   
-    <a href="https://github.com/Armongn/easyosc-docs/edit/main/docs/sensors/ultrasound-doppler.md" title="Editer cette page" class="md-content__button md-icon" rel="edit">
+    <a href="https://github.com/Armongn/easyosc-docs/edit/main/docs/sensors/ultrasound-doppler.fr.md" title="Editer cette page" class="md-content__button md-icon" rel="edit">
       
       <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M10 20H6V4h7v5h5v3.1l2-2V8l-6-6H6c-1.1 0-2 .9-2 2v16c0 1.1.9 2 2 2h4zm10.2-7c.1 0 .3.1.4.2l1.3 1.3c.2.2.2.6 0 .8l-1 1-2.1-2.1 1-1c.1-.1.2-.2.4-.2m0 3.9L14.1 23H12v-2.1l6.1-6.1z"/></svg>
     </a>
@@ -3622,67 +3622,67 @@
   
 
 
-<h1 id="ultrasound-doppler">ULTRASOUND DOPPLER<a class="headerlink" href="#ultrasound-doppler" title="Permanent link">&para;</a></h1>
-<p><em>hand speed</em></p>
-<p>The loudspeaker plays a steady tone the ear does not hear, and the microphone hears it bounce off your hand: higher while the hand comes closer, lower while it goes away. It measures the hand MOVING, not where it is. It may not work on every phone.</p>
-<p><strong>Drives</strong> a <a href="../../elements/fader/">FADER</a>, a <a href="../../elements/knob/">KNOB</a> or a <a href="../../elements/wheel/">WHEEL</a>, and one axis of a pad, a COLOUR or a <a href="../../elements/sphere/">SPHERE</a> set to <strong>AXIS · SEPARATE</strong>.</p>
-<h2 id="its-settings">Its settings<a class="headerlink" href="#its-settings" title="Permanent link">&para;</a></h2>
-<p>In the element's <a href="../../layouts/edit-window/">EDIT window</a>, <strong>SENSORS</strong>, once ULTRASOUND DOPPLER is chosen:</p>
+<h1 id="doppler-ultrasons">DOPPLER ULTRASONS<a class="headerlink" href="#doppler-ultrasons" title="Permanent link">&para;</a></h1>
+<p><em>vitesse de la main</em></p>
+<p>Le haut-parleur joue un son continu que l'oreille n'entend pas, et le micro l'entend rebondir sur votre main : plus aigu quand la main s'approche, plus grave quand elle s'éloigne. Il mesure la main EN MOUVEMENT, pas sa position. Ça peut ne pas marcher sur tous les téléphones.</p>
+<p><strong>Pilote</strong> un <a href="../../elements/fader/">FADER</a>, un <a href="../../elements/knob/">POTARD</a> ou une <a href="../../elements/wheel/">ROUE</a>, et un axe d'un pad, d'un COLOUR ou d'une <a href="../../elements/sphere/">SPHERE</a> réglé sur <strong>AXE · SÉPARÉS</strong>.</p>
+<h2 id="ses-reglages">Ses réglages<a class="headerlink" href="#ses-reglages" title="Permanent link">&para;</a></h2>
+<p>Dans la <a href="../../layouts/edit-window/">fenêtre EDIT</a> de l'élément, <strong>CAPTEURS</strong>, une fois DOPPLER ULTRASONS choisi :</p>
 <table>
 <thead>
 <tr>
-<th>Setting</th>
-<th>What it does</th>
+<th>Réglage</th>
+<th>Ce qu'il fait</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td><strong>METHOD</strong> · SPEED</td>
-<td>the hand's speed: 50 % still, up coming closer, down going away, MAX SPEED at the ends; back to 50 % when the hand stops</td>
+<td><strong>MÉTHODE</strong> · VITESSE</td>
+<td>la vitesse de la main : 50 % immobile, elle monte en s'approchant, descend en s'éloignant, VITESSE MAX aux extrémités ; retour à 50 % quand la main s'arrête</td>
 </tr>
 <tr>
-<td><strong>METHOD</strong> · POSITION</td>
-<td>the speed added up, from 50 % when armed: closer moves it up, away down, RANGE at the ends. It drifts: RETURN brings it back to 50 %.</td>
+<td><strong>MÉTHODE</strong> · POSITION</td>
+<td>la vitesse cumulée, depuis 50 % à l'activation : s'approcher la monte, s'éloigner la descend, PORTÉE aux extrémités. Elle dérive : RETOUR la ramène à 50 %.</td>
 </tr>
 <tr>
-<td><strong>FREQUENCY</strong></td>
-<td>the tone. 19-20 kHz is silent to most people. If the tone's level stays near -90 dB, this phone filters it out: try lower, 18 kHz (some will hear it).</td>
+<td><strong>FRÉQUENCE</strong></td>
+<td>le son émis. 19-20 kHz est inaudible pour la plupart des gens. Si le niveau du son reste vers -90 dB, ce téléphone le filtre : essayez plus bas, 18 kHz (certains l'entendront).</td>
 </tr>
 <tr>
 <td><strong>VOLUME</strong></td>
-<td>louder, a stronger bounce off the hand. Start high, then lower it until the readings get worse.</td>
+<td>plus fort, un écho plus net sur la main. Commencez haut, puis baissez jusqu'à ce que les lectures se dégradent.</td>
 </tr>
 <tr>
-<td><strong>SENSITIVITY</strong></td>
-<td>how faint a bounce still counts. Nothing moves with the hand moving: raise it. It moves with no hand: lower it.</td>
+<td><strong>SENSIBILITÉ</strong></td>
+<td>le niveau d'écho le plus faible encore pris en compte. Rien ne bouge quand la main bouge : montez-la. Ça bouge sans main : baissez-la.</td>
 </tr>
 <tr>
 <td><strong>GATE</strong></td>
-<td>how far a movement must stand out of the room's noise. It moves on its own: raise it. It misses slow gestures: lower it.</td>
+<td>à quel point un mouvement doit ressortir du bruit de la salle. Ça bouge tout seul : montez-le. Ça rate les gestes lents : baissez-le.</td>
 </tr>
 <tr>
-<td><strong>SMOOTHING</strong></td>
-<td>steadier readings, a little later</td>
+<td><strong>LISSAGE</strong></td>
+<td>des lectures plus stables, un peu plus tard</td>
 </tr>
 <tr>
-<td><strong>MAX SPEED</strong></td>
-<td>the hand's speed at the ends of the element: about 30 cm/s for slow gestures, 100 for quick ones</td>
+<td><strong>VITESSE MAX</strong></td>
+<td>la vitesse de la main aux extrémités de l'élément : environ 30 cm/s pour des gestes lents, 100 pour des gestes rapides</td>
 </tr>
 <tr>
-<td><strong>RANGE</strong></td>
-<td>POSITION: how far the hand travels from 50 % to an end</td>
+<td><strong>PORTÉE</strong></td>
+<td>POSITION : la distance que parcourt la main de 50 % à une extrémité</td>
 </tr>
 <tr>
-<td><strong>RETURN</strong></td>
-<td>POSITION: how much of the way back to 50 % it goes each second the hand is still. 0 % shows the drift as it is.</td>
+<td><strong>RETOUR</strong></td>
+<td>POSITION : la part du chemin vers 50 % qu'il refait chaque seconde où la main est immobile. 0 % montre la dérive telle quelle.</td>
 </tr>
 </tbody>
 </table>
-<p>The tone plays at the media volume: at 0, nothing comes out and the element does not move.</p>
-<p>In BETA.</p>
+<p>Le son joue au volume multimédia : à 0, rien ne sort et l'élément ne bouge pas.</p>
+<p>En BETA.</p>
 <div class="admonition note">
-<p class="admonition-title">In the basic edition</p>
-<p>The basic edition's sensors drive the built-in tabs only. A sensor on any element of your own is easyOSC Pro.</p>
+<p class="admonition-title">Dans l'édition de base</p>
+<p>Les capteurs de l'édition de base ne pilotent que les onglets intégrés. Un capteur sur n'importe quel élément à vous demande easyOSC Pro.</p>
 </div>
 
 

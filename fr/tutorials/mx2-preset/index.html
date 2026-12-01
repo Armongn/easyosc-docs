@@ -84,7 +84,7 @@
     <div data-md-component="skip">
       
         
-        <a href="#recall-a-preset-of-an-mx2-matrix" class="md-skip">
+        <a href="#rappeler-un-preset-dune-matrice-mx2" class="md-skip">
           Aller au contenu
         </a>
       
@@ -3545,7 +3545,7 @@
 
 
   
-    <a href="https://github.com/Armongn/easyosc-docs/edit/main/docs/tutorials/mx2-preset.md" title="Editer cette page" class="md-content__button md-icon" rel="edit">
+    <a href="https://github.com/Armongn/easyosc-docs/edit/main/docs/tutorials/mx2-preset.fr.md" title="Editer cette page" class="md-content__button md-icon" rel="edit">
       
       <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M10 20H6V4h7v5h5v3.1l2-2V8l-6-6H6c-1.1 0-2 .9-2 2v16c0 1.1.9 2 2 2h4zm10.2-7c.1 0 .3.1.4.2l1.3 1.3c.2.2.2.6 0 .8l-1 1-2.1-2.1 1-1c.1-.1.2-.2.4-.2m0 3.9L14.1 23H12v-2.1l6.1-6.1z"/></svg>
     </a>
@@ -3554,24 +3554,24 @@
 
 
 <div class="admonition abstract">
-<p class="admonition-title">Tutorial</p>
-<p>Step by step, from start to end. Every setting it uses is explained in the <a href="../../">documentation</a>.</p>
+<p class="admonition-title">Tutoriel</p>
+<p>Pas à pas, du début à la fin. Chaque réglage utilisé est expliqué dans la <a href="../../">documentation</a>.</p>
 </div>
-<h1 id="recall-a-preset-of-an-mx2-matrix">Recall a preset of an MX2 matrix<a class="headerlink" href="#recall-a-preset-of-an-mx2-matrix" title="Permanent link">&para;</a></h1>
-<p>A <a href="../../elements/tcp/">TCP</a> button that recalls a preset of a Lightware MX2 video matrix: one tap, and its inputs go to
-their outputs as the preset says.</p>
+<h1 id="rappeler-un-preset-dune-matrice-mx2">Rappeler un preset d'une matrice MX2<a class="headerlink" href="#rappeler-un-preset-dune-matrice-mx2" title="Permanent link">&para;</a></h1>
+<p>Un bouton <a href="../../elements/tcp/">TCP</a> qui rappelle un preset d'une matrice vidéo Lightware MX2 : un clic, et ses entrées vont
+vers leurs sorties comme le dit le preset.</p>
 <ol>
-<li>On a <a href="../../layouts/edit/">layout</a> of your own, tap <strong>EDIT</strong>, then <strong>+ ADD… › TCP</strong>.</li>
-<li>Double-click it. <strong>DEVICE</strong>: <strong>Lightware MX2</strong>
+<li>Sur un <a href="../../layouts/edit/">layout</a> à vous, cliquez sur <strong>EDIT</strong>, puis sur <strong>+ AJOUTER… › TCP</strong>.</li>
+<li>Double clic dessus. <strong>APPAREIL</strong> : <strong>Lightware MX2</strong>
    (port 6107).</li>
-<li><strong>FIND ON THE NETWORK</strong> looks for it on the phone's networks; or type its address in <strong>TARGET</strong>.</li>
-<li><strong>ACTION</strong>: <strong>Recall a preset</strong>,
-   then the preset's name. <strong>SNIFF</strong> asks the matrix its inputs, outputs and presets by name.</li>
-<li><strong>NAME</strong>: the button's label, <code>SHOW 1</code> for instance. It is only a label: the button talks to the matrix, not OSC.</li>
-<li>Tap <strong>UPDATE</strong>, then <strong>EDIT</strong> to play.</li>
+<li><strong>CHERCHER SUR LE RÉSEAU</strong> la cherche sur les réseaux du téléphone ; ou tapez son adresse dans <strong>CIBLE</strong>.</li>
+<li><strong>ACTION</strong> : <strong>Rappeler un preset</strong>,
+   puis le nom du preset. <strong>SNIFF</strong> demande à la matrice ses entrées, ses sorties et ses presets, par leur nom.</li>
+<li><strong>NOM</strong> : l'étiquette du bouton, <code>SHOW 1</code> par exemple. Ce n'est qu'une étiquette : le bouton parle à la matrice, pas en OSC.</li>
+<li>Cliquez sur <strong>VALIDER</strong>, puis sur <strong>EDIT</strong> pour jouer.</li>
 </ol>
-<p>Tap the button: it sends the preset, and says what the matrix answered: <strong>SENT</strong>, <strong>NO ANSWER</strong>, <strong>UNREACHABLE</strong>...
-<strong>QUERY NOW</strong>, in its window, asks the matrix which input feeds which output.</p>
+<p>Cliquez sur le bouton : il envoie le preset, et dit ce que la matrice a répondu : <strong>ENVOYÉ</strong>, <strong>PAS DE RÉPONSE</strong>,
+<strong>INJOIGNABLE</strong>... <strong>INTERROGER</strong>, dans sa fenêtre, demande à la matrice quelle entrée alimente quelle sortie.</p>
 
 
 

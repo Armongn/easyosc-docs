@@ -84,7 +84,7 @@
     <div data-md-component="skip">
       
         
-        <a href="#a-fader-that-sends-three-arguments" class="md-skip">
+        <a href="#un-fader-qui-envoie-trois-arguments" class="md-skip">
           Aller au contenu
         </a>
       
@@ -2509,10 +2509,10 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
-  <a href="#steps" class="md-nav__link">
+  <a href="#etapes" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Steps
+        Étapes
       
     </span>
   </a>
@@ -3585,10 +3585,10 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
-  <a href="#steps" class="md-nav__link">
+  <a href="#etapes" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Steps
+        Étapes
       
     </span>
   </a>
@@ -3612,7 +3612,7 @@
 
 
   
-    <a href="https://github.com/Armongn/easyosc-docs/edit/main/docs/tutorials/fader-three-arguments.md" title="Editer cette page" class="md-content__button md-icon" rel="edit">
+    <a href="https://github.com/Armongn/easyosc-docs/edit/main/docs/tutorials/fader-three-arguments.fr.md" title="Editer cette page" class="md-content__button md-icon" rel="edit">
       
       <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M10 20H6V4h7v5h5v3.1l2-2V8l-6-6H6c-1.1 0-2 .9-2 2v16c0 1.1.9 2 2 2h4zm10.2-7c.1 0 .3.1.4.2l1.3 1.3c.2.2.2.6 0 .8l-1 1-2.1-2.1 1-1c.1-.1.2-.2.4-.2m0 3.9L14.1 23H12v-2.1l6.1-6.1z"/></svg>
     </a>
@@ -3620,29 +3620,28 @@
   
 
 
-<h1 id="a-fader-that-sends-three-arguments">A fader that sends three arguments<a class="headerlink" href="#a-fader-that-sends-three-arguments" title="Permanent link">&para;</a></h1>
+<h1 id="un-fader-qui-envoie-trois-arguments">Un fader qui envoie trois arguments<a class="headerlink" href="#un-fader-qui-envoie-trois-arguments" title="Permanent link">&para;</a></h1>
 <div class="admonition abstract">
-<p class="admonition-title">Tutorial</p>
-<p>Step by step, from start to end. Every setting it uses is explained in the <a href="../../">documentation</a>.</p>
+<p class="admonition-title">Tutoriel</p>
+<p>Pas à pas, du début à la fin. Chaque réglage utilisé est expliqué dans la <a href="../../">documentation</a>.</p>
 </div>
-<p>One fader, one message: an <strong>integer from 0 to 360</strong>, the same position as a <strong>float from 0 to 1</strong>, and <strong>TRUE</strong> with
-every message.</p>
+<p>Un fader, un message : un <strong>entier de 0 à 360</strong>, la même position en <strong>float de 0 à 1</strong>, et <strong>TRUE</strong> avec chaque message.</p>
 <p><code>/easyOSC/ANGLE 180 0.5 T</code></p>
-<h2 id="steps">Steps<a class="headerlink" href="#steps" title="Permanent link">&para;</a></h2>
+<h2 id="etapes">Étapes<a class="headerlink" href="#etapes" title="Permanent link">&para;</a></h2>
 <ol>
-<li>Open <strong>MY LAYOUT</strong> and tap <strong>EDIT</strong>.</li>
-<li>Tap <strong>+ ADD…</strong>, then <a href="../../elements/fader/"><strong>FADER</strong></a>.</li>
-<li>Double-click the fader to open its window.</li>
-<li><strong>NAME</strong>: type <code>ANGLE</code>. The address becomes <code>/easyOSC/ANGLE</code>.</li>
+<li>Ouvrez <strong>MON LAYOUT</strong> et cliquez sur <strong>EDIT</strong>.</li>
+<li>Cliquez sur <strong>+ AJOUTER…</strong>, puis sur <a href="../../elements/fader/"><strong>FADER</strong></a>.</li>
+<li>Double clic sur le fader pour ouvrir sa fenêtre.</li>
+<li><strong>NOM</strong> : tapez <code>ANGLE</code>. L'adresse devient <code>/easyOSC/ANGLE</code>.</li>
 <li><strong>MIN</strong> <code>0</code>, <strong>MAX</strong> <code>360</code>.</li>
-<li>In <strong>WHAT GOES OUT</strong>, tap the <strong>VALUE</strong> and choose <strong>INTEGER · MIN - MAX</strong>: the fader sends 0 to 360.</li>
-<li>Tap <strong>+ ARGUMENT</strong>, then <strong>VALUE</strong>: a second VALUE comes after the first. Leave it on <strong>0 - 1 · NORMALISED</strong>.</li>
-<li>Tap <strong>+ ARGUMENT</strong>, then <strong>TRUE (T)</strong>.</li>
-<li>Tap <strong>UPDATE</strong>, then <strong>EDIT</strong> to leave edit mode.</li>
+<li>Dans <strong>CE QUI SORT</strong>, cliquez sur la <strong>VALEUR</strong> et choisissez <strong>INTEGER · MIN - MAX</strong> : le fader envoie de 0 à 360.</li>
+<li>Cliquez sur <strong>+ ARGUMENT</strong>, puis sur <strong>VALEUR</strong> : une deuxième VALEUR vient après la première. Laissez-la sur <strong>0 - 1 · NORMALISED</strong>.</li>
+<li>Cliquez sur <strong>+ ARGUMENT</strong>, puis sur <strong>TRUE (T)</strong>.</li>
+<li>Cliquez sur <strong>VALIDER</strong>, puis sur <strong>EDIT</strong> pour quitter le mode édition.</li>
 </ol>
-<p>Move the fader: at the middle it sends <code>/easyOSC/ANGLE 180 0.5 T</code>, at the top <code>/easyOSC/ANGLE 360 1.0 T</code>.</p>
-<p>A fixed argument on a fader goes with every message. On a button it says when it goes: see
-<a href="../../osc/messages/#when-a-message-goes">When a message goes</a>.</p>
+<p>Bougez le fader : au milieu il envoie <code>/easyOSC/ANGLE 180 0.5 T</code>, en haut <code>/easyOSC/ANGLE 360 1.0 T</code>.</p>
+<p>Un argument fixe sur un fader part avec chaque message. Sur un bouton, il dit quand il part : voir
+<a href="../../osc/messages/#when-a-message-goes">Quand un message part</a>.</p>
 
 
 

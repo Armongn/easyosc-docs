@@ -31,7 +31,7 @@
     
     
       
-        <title>Sensors - Documentation easyOSC</title>
+        <title>Capteurs - Documentation easyOSC</title>
       
     
     
@@ -84,7 +84,7 @@
     <div data-md-component="skip">
       
         
-        <a href="#sensors" class="md-skip">
+        <a href="#capteurs" class="md-skip">
           Aller au contenu
         </a>
       
@@ -119,7 +119,7 @@
         <div class="md-header__topic" data-md-component="header-topic">
           <span class="md-ellipsis">
             
-              Sensors
+              Capteurs
             
           </span>
         </div>
@@ -3537,7 +3537,7 @@
 
 
   
-    <a href="https://github.com/Armongn/easyosc-docs/edit/main/docs/sensors/index.md" title="Editer cette page" class="md-content__button md-icon" rel="edit">
+    <a href="https://github.com/Armongn/easyosc-docs/edit/main/docs/sensors/index.fr.md" title="Editer cette page" class="md-content__button md-icon" rel="edit">
       
       <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M10 20H6V4h7v5h5v3.1l2-2V8l-6-6H6c-1.1 0-2 .9-2 2v16c0 1.1.9 2 2 2h4zm10.2-7c.1 0 .3.1.4.2l1.3 1.3c.2.2.2.6 0 .8l-1 1-2.1-2.1 1-1c.1-.1.2-.2.4-.2m0 3.9L14.1 23H12v-2.1l6.1-6.1z"/></svg>
     </a>
@@ -3545,124 +3545,124 @@
   
 
 
-<h1 id="sensors">Sensors<a class="headerlink" href="#sensors" title="Permanent link">&para;</a></h1>
-<p>The phone's own sensors can move an element: tilt the phone and a fader follows, point it and a wheel turns. In an
-element's <a href="../layouts/edit-window/">EDIT window</a>, <strong>SENSORS</strong>, tap <strong>ASSIGN TO A SENSOR AXIS</strong> (a fader, a knob, a wheel), <strong>ASSIGN TO PHONE MOTION</strong>
-(a pad, a <a href="../elements/sphere/">SPHERE</a>) or <strong>ASSIGN TO A SENSOR</strong> (a button, a <a href="../elements/timecode/">TIMECODE</a>), then choose one. A sensor the phone lacks is greyed,
-<em>not on this phone</em>.</p>
+<h1 id="capteurs">Capteurs<a class="headerlink" href="#capteurs" title="Permanent link">&para;</a></h1>
+<p>Les capteurs du téléphone lui-même peuvent faire bouger un élément : penchez le téléphone et un fader suit, pointez-le et
+une roue tourne. Dans la <a href="../layouts/edit-window/">fenêtre EDIT</a> d'un élément, <strong>CAPTEURS</strong>, cliquez sur <strong>ASSOCIER À UN AXE DE CAPTEUR</strong> (un fader, un potard, une roue), <strong>ASSOCIER AUX MOUVEMENTS DU TÉLÉPHONE</strong>
+(un pad, une <a href="../elements/sphere/">SPHERE</a>) ou <strong>ASSOCIER À UN CAPTEUR</strong> (un bouton, un <a href="../elements/timecode/">TIMECODE</a>), puis choisissez-en un. Un capteur que le téléphone n'a pas est grisé,
+<em>absent de ce téléphone</em>.</p>
 <table>
 <thead>
 <tr>
-<th>Sensor</th>
-<th>What it reads</th>
-<th>What it does</th>
+<th>Capteur</th>
+<th>Ce qu'il lit</th>
+<th>Ce qu'il fait</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td><a href="accelerometer-x/"><strong>ACCELEROMETER X</strong></a></td>
-<td>tilt, roll left / right</td>
-<td>Roll the phone onto its side.</td>
+<td><a href="accelerometer-x/"><strong>ACCÉLÉROMÈTRE X</strong></a></td>
+<td>inclinaison, roulis gauche / droite</td>
+<td>Basculez le téléphone sur le côté.</td>
 </tr>
 <tr>
-<td><a href="accelerometer-y/"><strong>ACCELEROMETER Y</strong></a></td>
-<td>tilt, top toward / away</td>
-<td>Tip the top of the phone away from you and back.</td>
+<td><a href="accelerometer-y/"><strong>ACCÉLÉROMÈTRE Y</strong></a></td>
+<td>inclinaison, haut vers soi / vers l'avant</td>
+<td>Penchez le haut du téléphone vers l'avant, puis revenez.</td>
 </tr>
 <tr>
-<td><a href="accelerometer-z/"><strong>ACCELEROMETER Z</strong></a></td>
-<td>tilt, screen up / down</td>
-<td>Lay the phone screen up, then turn it over.</td>
+<td><a href="accelerometer-z/"><strong>ACCÉLÉROMÈTRE Z</strong></a></td>
+<td>inclinaison, écran en haut / en bas</td>
+<td>Posez le téléphone écran vers le haut, puis retournez-le.</td>
 </tr>
 <tr>
 <td><a href="gyroscope-x/"><strong>GYROSCOPE X</strong></a></td>
-<td>nodding speed</td>
-<td>The gyroscope's SPEED, not an angle: it moves while you nod the phone and returns to the middle the moment you stop.</td>
+<td>vitesse de tangage</td>
+<td>La VITESSE du gyroscope, pas un angle : il bouge pendant que vous inclinez le téléphone d'avant en arrière et revient au milieu dès que vous vous arrêtez.</td>
 </tr>
 <tr>
 <td><a href="gyroscope-y/"><strong>GYROSCOPE Y</strong></a></td>
-<td>aiming speed</td>
-<td>The gyroscope's SPEED: it moves while you sweep the phone left and right, then returns to the middle.</td>
+<td>vitesse de balayage</td>
+<td>La VITESSE du gyroscope : il bouge pendant que vous balayez le téléphone de gauche à droite, puis revient au milieu.</td>
 </tr>
 <tr>
 <td><a href="gyroscope-z/"><strong>GYROSCOPE Z</strong></a></td>
-<td>twisting speed</td>
-<td>The gyroscope's SPEED: it moves while you twist the phone like a steering wheel, then returns to the middle.</td>
+<td>vitesse de rotation</td>
+<td>La VITESSE du gyroscope : il bouge pendant que vous tournez le téléphone comme un volant, puis revient au milieu.</td>
 </tr>
 <tr>
-<td><a href="heading/"><strong>HEADING</strong></a></td>
-<td>turn since point 0</td>
-<td>The gyroscope: how far the phone has turned since point 0.</td>
+<td><a href="heading/"><strong>CAP</strong></a></td>
+<td>rotation depuis le point 0</td>
+<td>Le gyroscope : de combien le téléphone a tourné depuis le point 0.</td>
 </tr>
 <tr>
-<td><a href="compass/"><strong>COMPASS</strong></a></td>
-<td>north, 0-360°</td>
-<td>The magnetometer: where the phone points, clockwise from magnetic north.</td>
+<td><a href="compass/"><strong>BOUSSOLE</strong></a></td>
+<td>nord, 0-360°</td>
+<td>Le magnétomètre : la direction du téléphone, dans le sens horaire depuis le nord magnétique.</td>
 </tr>
 <tr>
-<td><a href="magnetic-field/"><strong>MAGNETIC FIELD</strong></a></td>
-<td>a magnet in the hand</td>
-<td>The magnetometer's field strength: a small magnet in the hand, the closer the higher, stable when the hand is still.</td>
+<td><a href="magnetic-field/"><strong>CHAMP MAGNÉTIQUE</strong></a></td>
+<td>un aimant dans la main</td>
+<td>L'intensité du champ mesurée par le magnétomètre : un petit aimant dans la main, plus il est proche plus ça monte, stable quand la main ne bouge pas.</td>
 </tr>
 <tr>
-<td><a href="light/"><strong>LIGHT</strong></a></td>
+<td><a href="light/"><strong>LUMIÈRE</strong></a></td>
 <td>lux</td>
-<td>The front light sensor, in lux, between MIN and MAX.</td>
+<td>Le capteur de lumière en façade, en lux, entre MIN et MAX.</td>
 </tr>
 <tr>
-<td><a href="ultrasound-doppler/"><strong>ULTRASOUND DOPPLER</strong></a></td>
-<td>hand speed</td>
-<td>The loudspeaker plays a steady tone the ear does not hear, and the microphone hears it bounce off your hand: higher while the hand comes closer, lower while it goes away.</td>
+<td><a href="ultrasound-doppler/"><strong>DOPPLER ULTRASONS</strong></a></td>
+<td>vitesse de la main</td>
+<td>Le haut-parleur joue un son continu que l'oreille n'entend pas, et le micro l'entend rebondir sur votre main : plus aigu quand la main s'approche, plus grave quand elle s'éloigne.</td>
 </tr>
 <tr>
-<td><a href="sound/"><strong>SOUND</strong></a></td>
-<td>a band of frequencies, dB</td>
-<td>The microphone listens to the room.</td>
+<td><a href="sound/"><strong>SON</strong></a></td>
+<td>une bande de fréquences, dB</td>
+<td>Le micro écoute la salle.</td>
 </tr>
 <tr>
 <td><a href="feed/"><strong>FEED</strong></a></td>
-<td>link to a feed</td>
-<td>A <a href="../elements/feed/">FEED</a> element of the tab drives it, through its FIRST VALUE: the first number that value reads, on this element's own MIN - MAX.</td>
+<td>lien vers un feed</td>
+<td>Un élément <a href="../elements/feed/">FEED</a> de l'onglet le pilote, par sa PREMIÈRE VALEUR : le premier nombre qu'elle contient, sur le MIN - MAX propre à cet élément.</td>
 </tr>
 <tr>
 <td><a href="lfo/"><strong>LFO</strong></a></td>
-<td>link to an LFO</td>
-<td>An <a href="../elements/lfo/">LFO</a> element of the tab drives it: its beats, on a curve of its own, the LFO's copied when it is linked.</td>
+<td>lien vers un LFO</td>
+<td>Un élément <a href="../elements/lfo/">LFO</a> de l'onglet le pilote : ses temps, sur une courbe à lui, celle du LFO, copiée au moment du lien.</td>
 </tr>
 <tr>
-<td><a href="tilt/"><strong>TILT</strong></a></td>
-<td>a ball rolling on the screen</td>
-<td>The accelerometer, both axes: level is centred, and the tilt sets which way and how far the point rolls.</td>
+<td><a href="tilt/"><strong>INCLINAISON</strong></a></td>
+<td>une bille qui roule sur l'écran</td>
+<td>L'accéléromètre, les deux axes : à plat, c'est centré, et l'inclinaison dit dans quel sens et jusqu'où le point roule.</td>
 </tr>
 <tr>
-<td><a href="aim/"><strong>AIM</strong></a></td>
-<td>point and nod</td>
-<td>The gyroscope, both axes: aim left and right, nod up and down.</td>
+<td><a href="aim/"><strong>VISÉE</strong></a></td>
+<td>pointer et incliner</td>
+<td>Le gyroscope, les deux axes : visez à gauche et à droite, inclinez vers le haut et le bas.</td>
 </tr>
 <tr>
 <td><a href="rotation/"><strong>ROTATION</strong></a></td>
-<td>nod · aim · twist</td>
-<td>The accelerometer and the gyroscope together: the phone's turns, nod about X (red), aim about Y (green), twist about Z (blue); the ball turns with the phone.</td>
+<td>tangage · visée · torsion</td>
+<td>L'accéléromètre et le gyroscope ensemble : les rotations du téléphone, tangage autour de X (rouge), visée autour de Y (vert), torsion autour de Z (bleu) ; la bille tourne avec le téléphone.</td>
 </tr>
 <tr>
-<td><a href="proximity/"><strong>PROXIMITY</strong></a></td>
-<td>close · far</td>
-<td>The proximity sensor, by the earpiece: close is a press, far a release.</td>
+<td><a href="proximity/"><strong>PROXIMITÉ</strong></a></td>
+<td>proche · loin</td>
+<td>Le capteur de proximité, près de l'écouteur : proche vaut un appui, loin un relâchement.</td>
 </tr>
 <tr>
-<td><a href="phone-clock/"><strong>PHONE CLOCK</strong></a></td>
-<td>time of day</td>
-<td>The phone's clock: the time of day, in the phone's time zone, at the clock's RATE, shifted by OFFSET.</td>
+<td><a href="phone-clock/"><strong>HORLOGE DU TÉLÉPHONE</strong></a></td>
+<td>heure du jour</td>
+<td>L'horloge du téléphone : l'heure du jour, dans le fuseau horaire du téléphone, à la CADENCE de l'horloge, décalée de l'OFFSET.</td>
 </tr>
 </tbody>
 </table>
-<p>To start and stop them on stage: a <strong>SENSOR ON / OFF</strong> switch on the element (<strong>ADD A SENSOR SWITCH TO THIS CONTROL</strong>), or
-one switch for the whole tab, the <a href="../elements/sensors/">SENSORS</a> element.</p>
-<p>Step by step: <a href="../tutorials/wheel-on-compass/">Rig a sensor to an element (a compass on the wheel)</a>.</p>
+<p>Pour les lancer et les arrêter sur scène : un interrupteur <strong>CAPTEUR ON / OFF</strong> sur l'élément (<strong>AJOUTER UN INTERRUPTEUR DE
+CAPTEUR À CE CONTRÔLE</strong>), ou un seul interrupteur pour tout l'onglet, l'élément <a href="../elements/sensors/">CAPTEURS</a>.</p>
+<p>Pas à pas : <a href="../tutorials/wheel-on-compass/">Associer un capteur à un élément (une boussole sur la roue)</a>.</p>
 <div class="admonition note">
-<p class="admonition-title">In the basic edition</p>
-<p>The basic edition's sensors drive the built-in tabs (their GYROSCOPE and ACCELEROMETER). A sensor on any element of your own is
-easyOSC Pro.</p>
+<p class="admonition-title">Dans l'édition de base</p>
+<p>Les capteurs de l'édition de base pilotent les onglets intégrés (leurs GYROSCOPE et ACCÉLÉROMÈTRE). Un capteur sur
+n'importe quel élément à vous demande easyOSC Pro.</p>
 </div>
 
 

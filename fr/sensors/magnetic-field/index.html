@@ -84,7 +84,7 @@
     <div data-md-component="skip">
       
         
-        <a href="#magnetic-field" class="md-skip">
+        <a href="#champ-magnetique" class="md-skip">
           Aller au contenu
         </a>
       
@@ -2075,10 +2075,10 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
-  <a href="#its-settings" class="md-nav__link">
+  <a href="#ses-reglages" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Its settings
+        Ses réglages
       
     </span>
   </a>
@@ -3587,10 +3587,10 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
-  <a href="#its-settings" class="md-nav__link">
+  <a href="#ses-reglages" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Its settings
+        Ses réglages
       
     </span>
   </a>
@@ -3614,7 +3614,7 @@
 
 
   
-    <a href="https://github.com/Armongn/easyosc-docs/edit/main/docs/sensors/magnetic-field.md" title="Editer cette page" class="md-content__button md-icon" rel="edit">
+    <a href="https://github.com/Armongn/easyosc-docs/edit/main/docs/sensors/magnetic-field.fr.md" title="Editer cette page" class="md-content__button md-icon" rel="edit">
       
       <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M10 20H6V4h7v5h5v3.1l2-2V8l-6-6H6c-1.1 0-2 .9-2 2v16c0 1.1.9 2 2 2h4zm10.2-7c.1 0 .3.1.4.2l1.3 1.3c.2.2.2.6 0 .8l-1 1-2.1-2.1 1-1c.1-.1.2-.2.4-.2m0 3.9L14.1 23H12v-2.1l6.1-6.1z"/></svg>
     </a>
@@ -3622,35 +3622,35 @@
   
 
 
-<h1 id="magnetic-field">MAGNETIC FIELD<a class="headerlink" href="#magnetic-field" title="Permanent link">&para;</a></h1>
-<p><em>a magnet in the hand</em></p>
-<p>The magnetometer's field strength: a small magnet in the hand, the closer the higher, stable when the hand is still. The Earth's own field (25 to 65 µT) is the floor, and metal nearby moves it.</p>
-<p><strong>Drives</strong> a <a href="../../elements/fader/">FADER</a>, a <a href="../../elements/knob/">KNOB</a> or a <a href="../../elements/wheel/">WHEEL</a>, and one axis of a pad, a COLOUR or a <a href="../../elements/sphere/">SPHERE</a> set to <strong>AXIS · SEPARATE</strong>.</p>
-<h2 id="its-settings">Its settings<a class="headerlink" href="#its-settings" title="Permanent link">&para;</a></h2>
-<p>In the element's <a href="../../layouts/edit-window/">EDIT window</a>, <strong>SENSORS</strong>, once MAGNETIC FIELD is chosen:</p>
+<h1 id="champ-magnetique">CHAMP MAGNÉTIQUE<a class="headerlink" href="#champ-magnetique" title="Permanent link">&para;</a></h1>
+<p><em>un aimant dans la main</em></p>
+<p>L'intensité du champ mesurée par le magnétomètre : un petit aimant dans la main, plus il est proche plus ça monte, stable quand la main ne bouge pas. Le champ terrestre (25 à 65 µT) est le minimum, et le métal proche le fait varier.</p>
+<p><strong>Pilote</strong> un <a href="../../elements/fader/">FADER</a>, un <a href="../../elements/knob/">POTARD</a> ou une <a href="../../elements/wheel/">ROUE</a>, et un axe d'un pad, d'un COLOUR ou d'une <a href="../../elements/sphere/">SPHERE</a> réglé sur <strong>AXE · SÉPARÉS</strong>.</p>
+<h2 id="ses-reglages">Ses réglages<a class="headerlink" href="#ses-reglages" title="Permanent link">&para;</a></h2>
+<p>Dans la <a href="../../layouts/edit-window/">fenêtre EDIT</a> de l'élément, <strong>CAPTEURS</strong>, une fois CHAMP MAGNÉTIQUE choisi :</p>
 <table>
 <thead>
 <tr>
-<th>Setting</th>
-<th>What it does</th>
+<th>Réglage</th>
+<th>Ce qu'il fait</th>
 </tr>
 </thead>
 <tbody>
 <tr>
 <td><strong>MIN</strong></td>
-<td>0 % of the element: just above what the readout shows with the magnet away</td>
+<td>0 % de l'élément : juste au-dessus de ce qu'affiche la lecture aimant éloigné</td>
 </tr>
 <tr>
 <td><strong>MAX</strong></td>
-<td>100 %: what it reads with the magnet at its closest. A small magnet a few cm away gives hundreds of µT; the sensor stops somewhere past 2000.</td>
+<td>100 % : ce qu'il lit avec l'aimant au plus près. Un petit aimant à quelques cm donne des centaines de µT ; le capteur plafonne quelque part après 2000.</td>
 </tr>
 </tbody>
 </table>
-<p><strong>What to try</strong>: a magnet in the hand, the phone still, close and away: the reading rises and falls. MIN just above the reading with the magnet away, MAX at the closest you want. Keep one side of the magnet towards the phone.</p>
-<p>In BETA.</p>
+<p><strong>Quoi essayer</strong> : un aimant dans la main, le téléphone immobile, approchez et éloignez : la lecture monte et descend. MIN juste au-dessus de la lecture aimant éloigné, MAX au plus près voulu. Gardez le même côté de l'aimant vers le téléphone.</p>
+<p>En BETA.</p>
 <div class="admonition note">
-<p class="admonition-title">In the basic edition</p>
-<p>The basic edition's sensors drive the built-in tabs only. A sensor on any element of your own is easyOSC Pro.</p>
+<p class="admonition-title">Dans l'édition de base</p>
+<p>Les capteurs de l'édition de base ne pilotent que les onglets intégrés. Un capteur sur n'importe quel élément à vous demande easyOSC Pro.</p>
 </div>
 
 

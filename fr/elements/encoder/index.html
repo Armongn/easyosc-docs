@@ -84,7 +84,7 @@
     <div data-md-component="skip">
       
         
-        <a href="#encoder" class="md-skip">
+        <a href="#encodeur" class="md-skip">
           Aller au contenu
         </a>
       
@@ -1208,10 +1208,10 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
-  <a href="#play-it" class="md-nav__link">
+  <a href="#en-jouer" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Play it
+        En jouer
       
     </span>
   </a>
@@ -1219,10 +1219,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#what-it-sends" class="md-nav__link">
+  <a href="#ce-quil-envoie" class="md-nav__link">
     <span class="md-ellipsis">
       
-        What it sends
+        Ce qu'il envoie
       
     </span>
   </a>
@@ -1230,10 +1230,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#its-settings-in-edit" class="md-nav__link">
+  <a href="#ses-reglages-en-edit" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Its settings in EDIT
+        Ses réglages en EDIT
       
     </span>
   </a>
@@ -3620,10 +3620,10 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
-  <a href="#play-it" class="md-nav__link">
+  <a href="#en-jouer" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Play it
+        En jouer
       
     </span>
   </a>
@@ -3631,10 +3631,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#what-it-sends" class="md-nav__link">
+  <a href="#ce-quil-envoie" class="md-nav__link">
     <span class="md-ellipsis">
       
-        What it sends
+        Ce qu'il envoie
       
     </span>
   </a>
@@ -3642,10 +3642,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#its-settings-in-edit" class="md-nav__link">
+  <a href="#ses-reglages-en-edit" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Its settings in EDIT
+        Ses réglages en EDIT
       
     </span>
   </a>
@@ -3680,7 +3680,7 @@
 
 
   
-    <a href="https://github.com/Armongn/easyosc-docs/edit/main/docs/elements/encoder.md" title="Editer cette page" class="md-content__button md-icon" rel="edit">
+    <a href="https://github.com/Armongn/easyosc-docs/edit/main/docs/elements/encoder.fr.md" title="Editer cette page" class="md-content__button md-icon" rel="edit">
       
       <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M10 20H6V4h7v5h5v3.1l2-2V8l-6-6H6c-1.1 0-2 .9-2 2v16c0 1.1.9 2 2 2h4zm10.2-7c.1 0 .3.1.4.2l1.3 1.3c.2.2.2.6 0 .8l-1 1-2.1-2.1 1-1c.1-.1.2-.2.4-.2m0 3.9L14.1 23H12v-2.1l6.1-6.1z"/></svg>
     </a>
@@ -3688,59 +3688,61 @@
   
 
 
-<h1 id="encoder"><img alt="" class="add-icon" src="../../../images/en/add/encoder.png" /> ENCODER<a class="headerlink" href="#encoder" title="Permanent link">&para;</a></h1>
+<h1 id="encodeur"><img alt="" class="add-icon" src="../../../images/en/add/encoder.png" /> ENCODEUR<a class="headerlink" href="#encodeur" title="Permanent link">&para;</a></h1>
 <div class="element-top">
 <p><img alt="The ENCODER" class="element-shot" src="../../../images/en/elements/encoder.webp" /></p>
 </div>
-<p>A ring with no end that sends steps, like a lighting desk's encoder: the program adds them up.</p>
-<h2 id="play-it">Play it<a class="headerlink" href="#play-it" title="Permanent link">&para;</a></h2>
-<p>Turn its ring around its centre: each <strong>tick</strong> sends a step, clockwise up, back down. It never springs back: it has no
-home to return to.</p>
-<p>With <strong>INNER RING</strong> on, it has two rings: the inner one coarse, the outer one fine. Both send the same messages.</p>
-<h2 id="what-it-sends">What it sends<a class="headerlink" href="#what-it-sends" title="Permanent link">&para;</a></h2>
-<p>At each tick, by default, what it turned: <code>+1</code> clockwise, <code>-1</code> back. The program adds it up, as with its own encoder.
-Its forms, <strong>RELATIVE</strong> (what the tick turned) or <strong>ABSOLUTE</strong> (the value reached), as a float, an integer or a text, are on
-<a href="../../osc/messages/#the-values-form">OSC messages</a>.</p>
-<p>A fixed argument added with <strong>+ ARGUMENT</strong> says when it goes: <strong>ALWAYS</strong>, <strong>POSITIVE</strong> (a tick clockwise), <strong>NEGATIVE</strong>
-(a tick back) or <strong>STEP</strong> (signed: <code>+5</code>, then <code>-5</code> back). Otherwise it is sent as 0, empty or FALSE.</p>
-<p><strong>WHAT GOES OUT</strong> shows, from its DEFAULT, its first tick clockwise (POSITIVE) and its first tick back (NEGATIVE).</p>
-<h2 id="its-settings-in-edit">Its settings in EDIT<a class="headerlink" href="#its-settings-in-edit" title="Permanent link">&para;</a></h2>
+<p>Un anneau sans fin qui envoie des pas, comme l'encodeur d'une console lumière : le programme en fait le compte.</p>
+<h2 id="en-jouer">En jouer<a class="headerlink" href="#en-jouer" title="Permanent link">&para;</a></h2>
+<p>Tournez son anneau autour de son centre : chaque <strong>cran</strong> envoie un pas, vers le haut dans le sens horaire, vers le bas en
+revenant. Il ne revient jamais en arrière tout seul : il n'a pas de position de repos.</p>
+<p>Avec <strong>ANNEAU INTÉRIEUR</strong> activé, il a deux anneaux : l'intérieur grossier, l'extérieur fin. Les deux envoient les mêmes
+messages.</p>
+<h2 id="ce-quil-envoie">Ce qu'il envoie<a class="headerlink" href="#ce-quil-envoie" title="Permanent link">&para;</a></h2>
+<p>À chaque cran, par défaut, ce qu'il a tourné : <code>+1</code> dans le sens horaire, <code>-1</code> en revenant. Le programme fait le compte,
+comme avec son propre encodeur. Ses formes, <strong>RELATIF</strong> (ce que le cran a tourné) ou <strong>ABSOLU</strong> (la valeur atteinte), en
+float, en entier ou en texte, sont sur <a href="../../osc/messages/#the-values-form">Les messages OSC</a>.</p>
+<p>Un argument fixe ajouté avec <strong>+ ARGUMENT</strong> dit quand il part : <strong>TOUJOURS</strong>, <strong>POSITIF</strong> (un cran dans le sens horaire),
+<strong>NÉGATIF</strong> (un cran en revenant) ou <strong>PAS</strong> (signé : <code>+5</code>, puis <code>-5</code> en revenant). Sinon il est envoyé en 0, vide ou FALSE.</p>
+<p><strong>CE QUI SORT</strong> montre, depuis sa valeur PAR DÉFAUT, son premier cran dans le sens horaire (POSITIF) et son premier cran en
+revenant (NÉGATIF).</p>
+<h2 id="ses-reglages-en-edit">Ses réglages en EDIT<a class="headerlink" href="#ses-reglages-en-edit" title="Permanent link">&para;</a></h2>
 <table>
 <thead>
 <tr>
-<th>Setting</th>
-<th>What it does</th>
+<th>Réglage</th>
+<th>Ce qu'il fait</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td><strong>STEP</strong></td>
-<td>sent at each tick: +STEP clockwise, -STEP back (the inner ring's, when it has two). The DMX level moves by STEP %.</td>
+<td><strong>PAS</strong></td>
+<td>envoyé à chaque cran : +PAS dans le sens horaire, -PAS en revenant (celui de l'anneau intérieur, quand il en a deux). Le niveau DMX bouge de PAS %.</td>
 </tr>
 <tr>
-<td><strong>TICKS PER TURN</strong></td>
-<td>how many ticks one turn sends. 24: one every 15°, like a lighting desk's encoder.</td>
+<td><strong>CRANS PAR TOUR</strong></td>
+<td>combien de crans un tour envoie. 24 : un tous les 15°, comme l'encodeur d'une console lumière.</td>
 </tr>
 <tr>
-<td><strong>INNER RING</strong></td>
-<td>a second ring inside: the inner one coarse (STEP), the outer one fine (FINE STEP)</td>
+<td><strong>ANNEAU INTÉRIEUR</strong></td>
+<td>un second anneau à l'intérieur : l'intérieur grossier (PAS), l'extérieur fin (PAS FIN)</td>
 </tr>
 <tr>
-<td><strong>FINE STEP</strong></td>
-<td>the outer ring's step while the inner ring is on: 0.1, ten times finer</td>
+<td><strong>PAS FIN</strong></td>
+<td>le pas de l'anneau extérieur quand l'anneau intérieur est actif : 0,1, dix fois plus fin</td>
 </tr>
 <tr>
-<td><strong>SMOOTH</strong></td>
-<td>ABSOLUTE values only: between two ticks they glide with the finger, a continuous stream on OSC. RELATIVE values and DMX stay on the ticks.</td>
+<td><strong>LISSE</strong></td>
+<td>valeurs ABSOLUES seulement : entre deux crans elles suivent le doigt en glissant, un flux continu en OSC. Les valeurs RELATIVES et le DMX restent sur les crans.</td>
 </tr>
 <tr>
-<td><strong>DMX LEVEL WRAPS ROUND</strong></td>
-<td>off: its DMX level stops at 0 and 100 %. On: past 100 % it goes on from 0 %, and back.</td>
+<td><strong>LE NIVEAU DMX FAIT LE TOUR</strong></td>
+<td>désactivé : son niveau DMX s'arrête à 0 et à 100 %. Activé : passé 100 %, il repart de 0 %, et inversement.</td>
 </tr>
 </tbody>
 </table>
 <h2 id="dmx">DMX<a class="headerlink" href="#dmx" title="Permanent link">&para;</a></h2>
-<p>One channel (two in <a href="../../glossary/#16-bit"><strong>16-BIT</strong></a>): its level moves by STEP % at each tick. See <a href="../../settings/dmx/">⚙️ DMX</a>.</p>
+<p>Un canal (deux en <a href="../../glossary/#16-bit"><strong>16 BITS</strong></a>) : son niveau bouge de PAS % à chaque cran. Voir <a href="../../settings/dmx/">⚙️ DMX</a>.</p>
 
 
 

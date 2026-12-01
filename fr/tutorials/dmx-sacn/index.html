@@ -84,7 +84,7 @@
     <div data-md-component="skip">
       
         
-        <a href="#send-dmx-over-sacn" class="md-skip">
+        <a href="#envoyer-du-dmx-en-sacn" class="md-skip">
           Aller au contenu
         </a>
       
@@ -2652,7 +2652,7 @@
   <a href="#switch-on-sacn" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Switch on sACN
+        Activer le sACN
       
     </span>
   </a>
@@ -3588,7 +3588,7 @@
   <a href="#switch-on-sacn" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Switch on sACN
+        Activer le sACN
       
     </span>
   </a>
@@ -3612,7 +3612,7 @@
 
 
   
-    <a href="https://github.com/Armongn/easyosc-docs/edit/main/docs/tutorials/dmx-sacn.md" title="Editer cette page" class="md-content__button md-icon" rel="edit">
+    <a href="https://github.com/Armongn/easyosc-docs/edit/main/docs/tutorials/dmx-sacn.fr.md" title="Editer cette page" class="md-content__button md-icon" rel="edit">
       
       <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M10 20H6V4h7v5h5v3.1l2-2V8l-6-6H6c-1.1 0-2 .9-2 2v16c0 1.1.9 2 2 2h4zm10.2-7c.1 0 .3.1.4.2l1.3 1.3c.2.2.2.6 0 .8l-1 1-2.1-2.1 1-1c.1-.1.2-.2.4-.2m0 3.9L14.1 23H12v-2.1l6.1-6.1z"/></svg>
     </a>
@@ -3621,28 +3621,28 @@
 
 
 <div class="admonition abstract">
-<p class="admonition-title">Tutorial</p>
-<p>Step by step, from start to end. Every setting it uses is explained in the <a href="../../">documentation</a>.</p>
+<p class="admonition-title">Tutoriel</p>
+<p>Pas à pas, du début à la fin. Chaque réglage utilisé est expliqué dans la <a href="../../">documentation</a>.</p>
 </div>
-<h1 id="send-dmx-over-sacn">Send DMX over sACN<a class="headerlink" href="#send-dmx-over-sacn" title="Permanent link">&para;</a></h1>
-<p><a href="../../glossary/#sacn">sACN</a> (E1.31) carries <a href="../../glossary/#dmx">DMX</a> over the network too, by
-<a href="../../glossary/#multicast">multicast</a>: each universe has its own group, and the receivers that want it join it. Consoles,
-media servers and many nodes take it.</p>
-<h2 id="switch-on-sacn">Switch on sACN<a class="headerlink" href="#switch-on-sacn" title="Permanent link">&para;</a></h2>
+<h1 id="envoyer-du-dmx-en-sacn">Envoyer du DMX en sACN<a class="headerlink" href="#envoyer-du-dmx-en-sacn" title="Permanent link">&para;</a></h1>
+<p>Le <a href="../../glossary/#sacn">sACN</a> (E1.31) transporte lui aussi du <a href="../../glossary/#dmx">DMX</a> sur le réseau, en
+<a href="../../glossary/#multicast">multicast</a> : chaque univers a son propre groupe, et les récepteurs qui le veulent le rejoignent.
+Les consoles, les serveurs média et beaucoup de nodes le prennent.</p>
+<h2 id="switch-on-sacn">Activer le sACN<a class="headerlink" href="#switch-on-sacn" title="Permanent link">&para;</a></h2>
 <ol>
-<li>Open ⚙️, then the <strong>DMX</strong> tile.</li>
-<li><strong>PROTOCOL</strong>: <strong>sACN</strong>.</li>
-<li><strong>RECEIVER ADDRESS (optional)</strong>: leave it blank to send to the universe's multicast group. Type an address only for a
-   receiver waiting on its own address.</li>
-<li><strong>PRIORITY</strong>: 0 to 200. When two consoles send the same universe, the higher number wins: 100 is the usual.</li>
-<li><strong>DEFAULT UNIVERSE WHEN NONE IS SET ON CONTROLS</strong>: the universe, from 1 in sACN.</li>
-<li>Tap <strong>SEND DMX</strong>.</li>
+<li>Ouvrez ⚙️, puis la tuile <strong>DMX</strong>.</li>
+<li><strong>PROTOCOLE</strong> : <strong>sACN</strong>.</li>
+<li><strong>ADRESSE DU RÉCEPTEUR (facultatif)</strong> : laissez-la vide pour envoyer au groupe multicast de l'univers. Tapez une adresse
+   seulement pour un récepteur qui attend sur sa propre adresse.</li>
+<li><strong>PRIORITÉ</strong> : de 0 à 200. Quand deux consoles envoient le même univers, le plus grand nombre l'emporte : 100 est l'usage.</li>
+<li><strong>UNIVERS PAR DÉFAUT QUAND AUCUN N'EST RÉGLÉ SUR LES CONTRÔLES</strong> : l'univers, à partir de 1 en sACN.</li>
+<li>Cliquez sur <strong>ENVOYER LE DMX</strong>.</li>
 </ol>
-<p>Patch an element as for Art-Net: see <a href="../dmx-artnet/#patch-a-fader">Patch a fader</a>.</p>
+<p>Patchez un élément comme pour l'Art-Net : voir <a href="../dmx-artnet/#patch-a-fader">Patcher un fader</a>.</p>
 <div class="admonition note">
-<p class="admonition-title">The network</p>
-<p>Multicast stays on its network: some Wi-Fi access points drop it or slow it down. If nothing arrives, try the
-receiver's own address, or a cable through the <a href="../connect-node/">NODE</a>.</p>
+<p class="admonition-title">Le réseau</p>
+<p>Le multicast reste sur son réseau : certains points d'accès Wi-Fi le perdent ou le ralentissent. Si rien n'arrive,
+essayez l'adresse propre du récepteur, ou un câble par le <a href="../connect-node/">NODE</a>.</p>
 </div>
 
 

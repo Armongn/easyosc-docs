@@ -84,7 +84,7 @@
     <div data-md-component="skip">
       
         
-        <a href="#keyboard" class="md-skip">
+        <a href="#clavier" class="md-skip">
           Aller au contenu
         </a>
       
@@ -1460,10 +1460,10 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
-  <a href="#play-it" class="md-nav__link">
+  <a href="#en-jouer" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Play it
+        En jouer
       
     </span>
   </a>
@@ -1471,10 +1471,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#what-it-sends" class="md-nav__link">
+  <a href="#ce-quil-envoie" class="md-nav__link">
     <span class="md-ellipsis">
       
-        What it sends
+        Ce qu'il envoie
       
     </span>
   </a>
@@ -3598,10 +3598,10 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
-  <a href="#play-it" class="md-nav__link">
+  <a href="#en-jouer" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Play it
+        En jouer
       
     </span>
   </a>
@@ -3609,10 +3609,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#what-it-sends" class="md-nav__link">
+  <a href="#ce-quil-envoie" class="md-nav__link">
     <span class="md-ellipsis">
       
-        What it sends
+        Ce qu'il envoie
       
     </span>
   </a>
@@ -3636,7 +3636,7 @@
 
 
   
-    <a href="https://github.com/Armongn/easyosc-docs/edit/main/docs/elements/keyboard.md" title="Editer cette page" class="md-content__button md-icon" rel="edit">
+    <a href="https://github.com/Armongn/easyosc-docs/edit/main/docs/elements/keyboard.fr.md" title="Editer cette page" class="md-content__button md-icon" rel="edit">
       
       <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M10 20H6V4h7v5h5v3.1l2-2V8l-6-6H6c-1.1 0-2 .9-2 2v16c0 1.1.9 2 2 2h4zm10.2-7c.1 0 .3.1.4.2l1.3 1.3c.2.2.2.6 0 .8l-1 1-2.1-2.1 1-1c.1-.1.2-.2.4-.2m0 3.9L14.1 23H12v-2.1l6.1-6.1z"/></svg>
     </a>
@@ -3644,44 +3644,44 @@
   
 
 
-<h1 id="keyboard"><img alt="" class="add-icon" src="../../../images/en/add/keyboard.png" /> KEYBOARD<a class="headerlink" href="#keyboard" title="Permanent link">&para;</a></h1>
+<h1 id="clavier"><img alt="" class="add-icon" src="../../../images/en/add/keyboard.png" /> CLAVIER<a class="headerlink" href="#clavier" title="Permanent link">&para;</a></h1>
 <div class="element-top">
 <p><img alt="The KEYBOARD" class="element-shot" src="../../../images/en/elements/keyboard.webp" /></p>
 </div>
-<p>A keyboard on the <a href="../../layouts/edit/">layout</a>: it types into a computer over Bluetooth, or sends each key as OSC.</p>
-<h2 id="play-it">Play it<a class="headerlink" href="#play-it" title="Permanent link">&para;</a></h2>
-<p>Tap its keys as on any keyboard.</p>
-<h2 id="what-it-sends">What it sends<a class="headerlink" href="#what-it-sends" title="Permanent link">&para;</a></h2>
+<p>Un clavier sur le <a href="../../layouts/edit/">layout</a> : il tape sur un ordinateur en Bluetooth, ou envoie chaque touche en OSC.</p>
+<h2 id="en-jouer">En jouer<a class="headerlink" href="#en-jouer" title="Permanent link">&para;</a></h2>
+<p>Cliquez sur ses touches comme sur n'importe quel clavier.</p>
+<h2 id="ce-quil-envoie">Ce qu'il envoie<a class="headerlink" href="#ce-quil-envoie" title="Permanent link">&para;</a></h2>
 <div class="tabbed-set tabbed-alternate" data-tabs="1:2"><input checked="checked" id="__tabbed_1_1" name="__tabbed_1" type="radio" /><input id="__tabbed_1_2" name="__tabbed_1" type="radio" /><div class="tabbed-labels"><label for="__tabbed_1_1">OSC</label><label for="__tabbed_1_2">BLUETOOTH</label></div>
 <div class="tabbed-content">
 <div class="tabbed-block">
-<p>Each key sends <code>1</code> when it goes down and <code>0</code> when it comes up. <strong>MESSAGE</strong> chooses how:</p>
+<p>Chaque touche envoie <code>1</code> quand elle s'enfonce et <code>0</code> quand elle remonte. <strong>MESSAGE</strong> choisit comment :</p>
 <table>
 <thead>
 <tr>
 <th>MESSAGE</th>
-<th>The A key sends</th>
+<th>La touche A envoie</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td><strong>ONE ADDRESS PER KEY</strong></td>
-<td><code>/NAME/a 1</code>: the key in the address; symbols are named, <code>/NAME/SLASH</code></td>
+<td><strong>UNE ADRESSE PAR TOUCHE</strong></td>
+<td><code>/NAME/a 1</code> : la touche dans l'adresse ; les symboles sont nommés, <code>/NAME/SLASH</code></td>
 </tr>
 <tr>
-<td><strong>ONE ADDRESS, KEY AS VALUE</strong></td>
-<td><code>/NAME/Key "a" 1</code>: one address, the key as a value</td>
+<td><strong>UNE ADRESSE, TOUCHE EN VALEUR</strong></td>
+<td><code>/NAME/Key "a" 1</code> : une seule adresse, la touche en valeur</td>
 </tr>
 </tbody>
 </table>
 </div>
 <div class="tabbed-block">
-<p>On: the keys type on the computer through <strong>BLUETOOTH</strong>, in the keyboard layout set in ⚙️. Grey keys and a blue
-outline show it. No OSC while on.</p>
+<p>Activé : les touches tapent sur l'ordinateur via <strong>BLUETOOTH</strong>, dans la disposition de clavier réglée dans ⚙️. Des
+touches grises et un contour bleu le montrent. Pas d'OSC tant que c'est activé.</p>
 </div>
 </div>
 </div>
-<p>For Bluetooth, the phone is paired with the computer as a keyboard first: see <a href="../../settings/bluetooth/">⚙️ <strong>BLUETOOTH</strong></a>.</p>
+<p>Pour le Bluetooth, le téléphone est d'abord appairé à l'ordinateur comme clavier : voir <a href="../../settings/bluetooth/">⚙️ <strong>BLUETOOTH</strong></a>.</p>
 
 
 

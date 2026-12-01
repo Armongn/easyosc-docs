@@ -1544,10 +1544,10 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
-  <a href="#play-it" class="md-nav__link">
+  <a href="#en-jouer" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Play it
+        En jouer
       
     </span>
   </a>
@@ -1555,10 +1555,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#what-it-reads" class="md-nav__link">
+  <a href="#ce-quil-lit" class="md-nav__link">
     <span class="md-ellipsis">
       
-        What it reads
+        Ce qu'il lit
       
     </span>
   </a>
@@ -1566,10 +1566,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#what-it-sends" class="md-nav__link">
+  <a href="#ce-quil-envoie" class="md-nav__link">
     <span class="md-ellipsis">
       
-        What it sends
+        Ce qu'il envoie
       
     </span>
   </a>
@@ -3620,10 +3620,10 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
-  <a href="#play-it" class="md-nav__link">
+  <a href="#en-jouer" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Play it
+        En jouer
       
     </span>
   </a>
@@ -3631,10 +3631,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#what-it-reads" class="md-nav__link">
+  <a href="#ce-quil-lit" class="md-nav__link">
     <span class="md-ellipsis">
       
-        What it reads
+        Ce qu'il lit
       
     </span>
   </a>
@@ -3642,10 +3642,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#what-it-sends" class="md-nav__link">
+  <a href="#ce-quil-envoie" class="md-nav__link">
     <span class="md-ellipsis">
       
-        What it sends
+        Ce qu'il envoie
       
     </span>
   </a>
@@ -3680,7 +3680,7 @@
 
 
   
-    <a href="https://github.com/Armongn/easyosc-docs/edit/main/docs/elements/feed.md" title="Editer cette page" class="md-content__button md-icon" rel="edit">
+    <a href="https://github.com/Armongn/easyosc-docs/edit/main/docs/elements/feed.fr.md" title="Editer cette page" class="md-content__button md-icon" rel="edit">
       
       <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M10 20H6V4h7v5h5v3.1l2-2V8l-6-6H6c-1.1 0-2 .9-2 2v16c0 1.1.9 2 2 2h4zm10.2-7c.1 0 .3.1.4.2l1.3 1.3c.2.2.2.6 0 .8l-1 1-2.1-2.1 1-1c.1-.1.2-.2.4-.2m0 3.9L14.1 23H12v-2.1l6.1-6.1z"/></svg>
     </a>
@@ -3692,52 +3692,52 @@
 <div class="element-top">
 <p><img alt="The FEED" class="element-shot" src="../../../images/en/elements/feed.webp" /></p>
 </div>
-<p>Reads a page on the internet and shows it, or sends what it reads: the news, the weather, a score, a calendar, a value
-from a JSON. In BETA.</p>
-<h2 id="play-it">Play it<a class="headerlink" href="#play-it" title="Permanent link">&para;</a></h2>
-<p>It reads by itself, at its <strong>READ EVERY</strong>. A tap reads at once.</p>
-<h2 id="what-it-reads">What it reads<a class="headerlink" href="#what-it-reads" title="Permanent link">&para;</a></h2>
-<p><strong>FEED ADDRESS</strong>: a feed (RSS, Atom, JSON Feed), JSON or XML data, a text or a CSV table, a calendar (<code>.ics</code>) or a web
-page, on <code>https</code>. It is read over the internet, so the phone needs internet at that moment.</p>
-<p><strong>FORMAT</strong>: <strong>AUTO</strong> detects the format at each read; any other choice (TEXT, CALENDAR, PAGE...) forces it.</p>
-<p>When a read fails, the element says why: <em>no answer in 10 s</em>, <em>http refused - an https address is needed</em>, <em>too big - over
-2 MB</em>...</p>
-<h2 id="what-it-sends">What it sends<a class="headerlink" href="#what-it-sends" title="Permanent link">&para;</a></h2>
-<p>Each VALUE is filled with one value read at the link: a JSON's value, an item's title or its text. Its form: <strong>STRING</strong>
-(as it is, the default), <strong>FLOAT</strong> (the first number written in it, 0 when it holds none) or <strong>INTEGER</strong> (that number
-rounded). See <a href="../../osc/messages/#the-values-form">OSC messages</a>.</p>
+<p>Lit une page sur internet et l'affiche, ou envoie ce qu'il lit : les infos, la météo, un score, un agenda, une valeur
+d'un JSON. En BETA.</p>
+<h2 id="en-jouer">En jouer<a class="headerlink" href="#en-jouer" title="Permanent link">&para;</a></h2>
+<p>Il lit tout seul, selon son <strong>LIRE TOUTES LES</strong>. Un clic lit tout de suite.</p>
+<h2 id="ce-quil-lit">Ce qu'il lit<a class="headerlink" href="#ce-quil-lit" title="Permanent link">&para;</a></h2>
+<p><strong>ADRESSE DU FEED</strong> : un flux (RSS, Atom, JSON Feed), des données JSON ou XML, un texte ou un tableau CSV, un agenda
+(<code>.ics</code>) ou une page web, en <code>https</code>. Il est lu sur internet : le téléphone a donc besoin d'internet à ce moment-là.</p>
+<p><strong>FORMAT</strong> : <strong>AUTO</strong> détecte le format à chaque lecture ; tout autre choix (TEXTE, CALENDRIER, PAGE...) l'impose.</p>
+<p>Quand une lecture échoue, l'élément dit pourquoi : <em>pas de réponse en 10 s</em>, <em>http refusé - il faut une adresse https</em>,
+<em>trop lourd - plus de 2 Mo</em>...</p>
+<h2 id="ce-quil-envoie">Ce qu'il envoie<a class="headerlink" href="#ce-quil-envoie" title="Permanent link">&para;</a></h2>
+<p>Chaque VALEUR est remplie avec une valeur lue au lien : la valeur d'un JSON, le titre d'un article ou son texte. Sa forme :
+<strong>STRING</strong> (telle quelle, par défaut), <strong>FLOAT</strong> (le premier nombre écrit dedans, 0 s'il n'y en a pas) ou <strong>INTEGER</strong> (ce
+nombre arrondi). Voir <a href="../../osc/messages/#the-values-form">Les messages OSC</a>.</p>
 <table>
 <thead>
 <tr>
-<th>Setting</th>
-<th>What it does</th>
+<th>Réglage</th>
+<th>Ce qu'il fait</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td><strong>READ EVERY</strong></td>
-<td>how often it reads</td>
+<td><strong>LIRE TOUTES LES</strong></td>
+<td>à quelle fréquence il lit</td>
 </tr>
 <tr>
-<td><strong>SEND ON TAP</strong></td>
-<td>on: sends only at a tap, its reads still shown. Off: sends each time what it reads changes, and at a tap.</td>
+<td><strong>ENVOYER À L'APPUI</strong></td>
+<td>activé : n'envoie qu'à un clic, ses lectures restant affichées. Désactivé : envoie chaque fois que ce qu'il lit change, et à un clic.</td>
 </tr>
 <tr>
-<td><strong>ADD TITLES TO THE ADDRESS</strong></td>
-<td>each VALUE goes alone, at the address with its name after it: <code>/FEED/temperature 16.3</code></td>
+<td><strong>AJOUTER LES TITRES À L'ADRESSE</strong></td>
+<td>chaque VALEUR part seule, à l'adresse suivie de son nom : <code>/FEED/temperature 16.3</code></td>
 </tr>
 <tr>
-<td><strong>SHOW TITLES</strong></td>
-<td>each value under its title: a value's name, a feed's text under its item's title</td>
+<td><strong>AFFICHER LES TITRES</strong></td>
+<td>chaque valeur sous son titre : le nom d'une valeur, le texte d'un flux sous le titre de son article</td>
 </tr>
 </tbody>
 </table>
 <h2 id="dmx">DMX<a class="headerlink" href="#dmx" title="Permanent link">&para;</a></h2>
-<p>The first number read, between its MIN (0) and its MAX (255), at each read or, with SEND ON TAP, at a tap. Two channels in
-<a href="../../glossary/#16-bit"><strong>16-BIT</strong></a>. See <a href="../../settings/dmx/">⚙️ DMX</a>.</p>
+<p>Le premier nombre lu, entre son MIN (0) et son MAX (255), à chaque lecture ou, avec ENVOYER À L'APPUI, à un clic. Deux
+canaux en <a href="../../glossary/#16-bit"><strong>16 BITS</strong></a>. Voir <a href="../../settings/dmx/">⚙️ DMX</a>.</p>
 <div class="admonition note">
-<p class="admonition-title">In the basic edition</p>
-<p>One FEED. A second needs easyOSC Pro.</p>
+<p class="admonition-title">Dans l'édition de base</p>
+<p>Un seul FEED. Un deuxième demande easyOSC Pro.</p>
 </div>
 
 

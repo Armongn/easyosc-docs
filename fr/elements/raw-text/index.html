@@ -84,7 +84,7 @@
     <div data-md-component="skip">
       
         
-        <a href="#raw-text" class="md-skip">
+        <a href="#texte-brut" class="md-skip">
           Aller au contenu
         </a>
       
@@ -1404,10 +1404,10 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
-  <a href="#play-it" class="md-nav__link">
+  <a href="#en-jouer" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Play it
+        En jouer
       
     </span>
   </a>
@@ -1415,10 +1415,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#what-it-sends" class="md-nav__link">
+  <a href="#ce-quil-envoie" class="md-nav__link">
     <span class="md-ellipsis">
       
-        What it sends
+        Ce qu'il envoie
       
     </span>
   </a>
@@ -3598,10 +3598,10 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
-  <a href="#play-it" class="md-nav__link">
+  <a href="#en-jouer" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Play it
+        En jouer
       
     </span>
   </a>
@@ -3609,10 +3609,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#what-it-sends" class="md-nav__link">
+  <a href="#ce-quil-envoie" class="md-nav__link">
     <span class="md-ellipsis">
       
-        What it sends
+        Ce qu'il envoie
       
     </span>
   </a>
@@ -3636,7 +3636,7 @@
 
 
   
-    <a href="https://github.com/Armongn/easyosc-docs/edit/main/docs/elements/raw-text.md" title="Editer cette page" class="md-content__button md-icon" rel="edit">
+    <a href="https://github.com/Armongn/easyosc-docs/edit/main/docs/elements/raw-text.fr.md" title="Editer cette page" class="md-content__button md-icon" rel="edit">
       
       <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M10 20H6V4h7v5h5v3.1l2-2V8l-6-6H6c-1.1 0-2 .9-2 2v16c0 1.1.9 2 2 2h4zm10.2-7c.1 0 .3.1.4.2l1.3 1.3c.2.2.2.6 0 .8l-1 1-2.1-2.1 1-1c.1-.1.2-.2.4-.2m0 3.9L14.1 23H12v-2.1l6.1-6.1z"/></svg>
     </a>
@@ -3644,34 +3644,34 @@
   
 
 
-<h1 id="raw-text"><img alt="" class="add-icon" src="../../../images/en/add/raw-text.png" /> RAW TEXT<a class="headerlink" href="#raw-text" title="Permanent link">&para;</a></h1>
+<h1 id="texte-brut"><img alt="" class="add-icon" src="../../../images/en/add/raw-text.png" /> TEXTE BRUT<a class="headerlink" href="#texte-brut" title="Permanent link">&para;</a></h1>
 <div class="element-top">
 <p><img alt="The RAW TEXT" class="element-shot" src="../../../images/en/elements/raw-text.webp" /></p>
 </div>
-<p>A button that sends a text you typed once: a command line, a cue name. As an OSC string, or as plain text for a console
-that listens to text on its own port. Its default name is <strong>STRING</strong>.</p>
-<h2 id="play-it">Play it<a class="headerlink" href="#play-it" title="Permanent link">&para;</a></h2>
-<p>Tap it: the text goes.</p>
-<h2 id="what-it-sends">What it sends<a class="headerlink" href="#what-it-sends" title="Permanent link">&para;</a></h2>
-<p>The button's NAME is only its label: it never goes on the wire.</p>
-<div class="tabbed-set tabbed-alternate" data-tabs="1:2"><input checked="checked" id="__tabbed_1_1" name="__tabbed_1" type="radio" /><input id="__tabbed_1_2" name="__tabbed_1" type="radio" /><div class="tabbed-labels"><label for="__tabbed_1_1">OSC (RAW TEXT off)</label><label for="__tabbed_1_2">RAW TEXT, NOT OSC</label></div>
+<p>Un bouton qui envoie un texte tapé une fois pour toutes : une ligne de commande, un nom de cue. En string OSC, ou en texte
+brut pour une console qui écoute du texte sur son propre port. Son nom par défaut est <strong>STRING</strong>.</p>
+<h2 id="en-jouer">En jouer<a class="headerlink" href="#en-jouer" title="Permanent link">&para;</a></h2>
+<p>Cliquez dessus : le texte part.</p>
+<h2 id="ce-quil-envoie">Ce qu'il envoie<a class="headerlink" href="#ce-quil-envoie" title="Permanent link">&para;</a></h2>
+<p>Le NOM du bouton n'est que son étiquette : il ne part jamais sur le réseau.</p>
+<div class="tabbed-set tabbed-alternate" data-tabs="1:2"><input checked="checked" id="__tabbed_1_1" name="__tabbed_1" type="radio" /><input id="__tabbed_1_2" name="__tabbed_1" type="radio" /><div class="tabbed-labels"><label for="__tabbed_1_1">OSC (TEXTE BRUT désactivé)</label><label for="__tabbed_1_2">TEXTE BRUT, PAS OSC</label></div>
 <div class="tabbed-content">
 <div class="tabbed-block">
 <table>
 <thead>
 <tr>
-<th>Setting</th>
-<th>What it does</th>
+<th>Réglage</th>
+<th>Ce qu'il fait</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td><strong>PATH</strong></td>
-<td>required: its own address, ignoring the ROOT PATH of ⚙️. Without it the button sends nothing.</td>
+<td><strong>CHEMIN</strong></td>
+<td>obligatoire : son adresse propre, sans le CHEMIN RACINE de ⚙️. Sans elle, le bouton n'envoie rien.</td>
 </tr>
 <tr>
-<td><strong>STRING TO SEND</strong></td>
-<td>sent exactly as typed, as the message's string argument</td>
+<td><strong>STRING À ENVOYER</strong></td>
+<td>envoyé exactement tel que tapé, comme argument string du message</td>
 </tr>
 </tbody>
 </table>
@@ -3680,34 +3680,34 @@ that listens to text on its own port. Its default name is <strong>STRING</strong
 <table>
 <thead>
 <tr>
-<th>Setting</th>
-<th>What it does</th>
+<th>Réglage</th>
+<th>Ce qu'il fait</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td><strong>RAW TEXT</strong></td>
-<td>on: plain bytes on their own port, for a console</td>
+<td><strong>TEXTE BRUT</strong></td>
+<td>activé : des octets bruts sur leur propre port, pour une console</td>
 </tr>
 <tr>
-<td><strong>COMMAND TO SEND</strong></td>
-<td>sent as plain text on the port below</td>
+<td><strong>COMMANDE À ENVOYER</strong></td>
+<td>envoyée en texte brut sur le port ci-dessous</td>
 </tr>
 <tr>
-<td>the port</td>
-<td>blank: the app's OSC port</td>
+<td>le port</td>
+<td>vide : le port OSC de l'app</td>
 </tr>
 <tr>
-<td><strong>LINE ENDING</strong></td>
-<td>CR+LF suits most command listeners: without a line ending some wait instead of acting. <strong>None</strong> sends the text alone.</td>
+<td><strong>FIN DE LIGNE</strong></td>
+<td>CR+LF convient à la plupart des récepteurs de commandes : sans fin de ligne, certains attendent au lieu d'agir. <strong>Aucune</strong> envoie le texte seul.</td>
 </tr>
 </tbody>
 </table>
 </div>
 </div>
 </div>
-<p><strong>WHAT GOES OUT</strong> says what will go: <em>raw text to port 7000: GO 12</em>, or that nothing will be sent while the text or the
-path is missing.</p>
+<p><strong>CE QUI SORT</strong> dit ce qui partira : <em>texte brut vers le port 7000 : GO 12</em>, ou que rien ne sera envoyé tant que le texte ou
+le chemin manque.</p>
 
 
 
