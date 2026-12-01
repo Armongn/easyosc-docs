@@ -3050,6 +3050,24 @@
         
       
       
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Keyboard shortcuts
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
       <a href="./" class="md-nav__link md-nav__link--active">
         
   
@@ -3066,6 +3084,47 @@
   
 
       </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#the-edits-keys" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        The edit's keys
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#add-each-elements-letter" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        + ADD: each element's letter
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
       
     </li>
   
@@ -3498,6 +3557,36 @@
     
   
   
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#the-edits-keys" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        The edit's keys
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#add-each-elements-letter" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        + ADD: each element's letter
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
 </nav>
                   </div>
                 </div>
@@ -3519,42 +3608,142 @@
 </div>
 <h1 id="keyboard-shortcuts">Keyboard shortcuts<a class="headerlink" href="#keyboard-shortcuts" title="Permanent link">&para;</a></h1>
 <p>On <strong>Windows</strong>, easyOSC answers to the keyboard. ⚙️ <a href="../../settings/misc/">MISC</a> <strong>KEYBOARD SHORTCUTS</strong> lists them and lets
-you change them: click a shortcut, then press the new keys (Escape keeps it).</p>
+you change them: click a shortcut, then press the new keys (Escape keeps it). A combination already used by another line
+is refused. <strong>DEFAULT KEYS</strong> puts them all back.</p>
+<h2 id="the-edits-keys">The edit's keys<a class="headerlink" href="#the-edits-keys" title="Permanent link">&para;</a></h2>
 <table>
 <thead>
 <tr>
+<th>Keys</th>
 <th>Does</th>
-<th></th>
 </tr>
 </thead>
 <tbody>
 <tr>
+<td><strong>Ctrl+E</strong></td>
 <td>EDIT on / off</td>
-<td></td>
 </tr>
 <tr>
-<td>Open + ADD</td>
-<td></td>
+<td><strong>Ctrl+Shift+A</strong></td>
+<td>opens <strong>+ ADD</strong></td>
 </tr>
 <tr>
-<td>Undo, Redo</td>
-<td></td>
+<td><strong>Ctrl+Z</strong></td>
+<td><a href="../undo/">undo</a></td>
 </tr>
 <tr>
-<td>Duplicate, Copy, Paste, Delete</td>
-<td>the selection</td>
+<td><strong>Ctrl+Y</strong></td>
+<td>redo</td>
 </tr>
 <tr>
-<td>Select all</td>
-<td></td>
+<td><strong>Ctrl+D</strong></td>
+<td>duplicates the selection</td>
 </tr>
 <tr>
-<td><strong>+ ADD: EACH ELEMENT'S LETTER</strong></td>
-<td>a letter or a digit per element: + ADD, then its letter</td>
+<td><strong>Ctrl+C</strong></td>
+<td>copies the selection</td>
+</tr>
+<tr>
+<td><strong>Ctrl+V</strong></td>
+<td>pastes it</td>
+</tr>
+<tr>
+<td><strong>Delete</strong></td>
+<td>deletes the selection</td>
+</tr>
+<tr>
+<td><strong>Ctrl+A</strong></td>
+<td>selects every element of the layout</td>
 </tr>
 </tbody>
 </table>
-<p><strong>DEFAULT KEYS</strong> puts them all back.</p>
+<h2 id="add-each-elements-letter">+ ADD: each element's letter<a class="headerlink" href="#add-each-elements-letter" title="Permanent link">&para;</a></h2>
+<p>With + ADD open (<strong>Ctrl+Shift+A</strong>), one letter adds an element. The letter shows in its row, underlined in its name.</p>
+<table>
+<thead>
+<tr>
+<th>Letter</th>
+<th>Element</th>
+<th>Letter</th>
+<th>Element</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>T</strong></td>
+<td><a href="../../elements/trigger/">TRIGGER</a></td>
+<td><strong>D</strong></td>
+<td><a href="../../elements/feed/">FEED</a></td>
+</tr>
+<tr>
+<td><strong>G</strong></td>
+<td><a href="../../elements/toggle/">TOGGLE</a></td>
+<td><strong>P</strong></td>
+<td><a href="../../elements/tcp/">TCP</a></td>
+</tr>
+<tr>
+<td><strong>F</strong></td>
+<td><a href="../../elements/fader/">FADER</a></td>
+<td><strong>I</strong></td>
+<td><a href="../../elements/fixture-test/">FIXTURE TEST</a></td>
+</tr>
+<tr>
+<td><strong>K</strong></td>
+<td><a href="../../elements/knob/">KNOB</a></td>
+<td><strong>N</strong></td>
+<td><a href="../../elements/infrared/">INFRARED</a></td>
+</tr>
+<tr>
+<td><strong>W</strong></td>
+<td><a href="../../elements/wheel/">WHEEL</a></td>
+<td><strong>S</strong></td>
+<td><a href="../../elements/sensors/">SENSORS</a></td>
+</tr>
+<tr>
+<td><strong>E</strong></td>
+<td><a href="../../elements/encoder/">ENCODER</a></td>
+<td><strong>Z</strong></td>
+<td><a href="../../elements/reset/">RESET</a></td>
+</tr>
+<tr>
+<td><strong>X</strong></td>
+<td><a href="../../elements/xy-pad/">X/Y PAD</a></td>
+<td><strong>Q</strong></td>
+<td><a href="../../elements/stack/">STACK</a></td>
+</tr>
+<tr>
+<td><strong>O</strong></td>
+<td><a href="../../elements/polar-pad/">POLAR PAD</a></td>
+<td><strong>A</strong></td>
+<td><a href="../../elements/enlarge/">ENLARGE</a></td>
+</tr>
+<tr>
+<td><strong>C</strong></td>
+<td><a href="../../elements/colour/">COLOUR</a></td>
+<td><strong>M</strong></td>
+<td><a href="../../elements/timecode/">TIMECODE</a></td>
+</tr>
+<tr>
+<td><strong>H</strong></td>
+<td><a href="../../elements/sphere/">SPHERE</a></td>
+<td><strong>R</strong></td>
+<td><a href="../../elements/raw-text/">RAW TEXT</a></td>
+</tr>
+<tr>
+<td><strong>L</strong></td>
+<td><a href="../../elements/lfo/">LFO</a></td>
+<td><strong>B</strong></td>
+<td><a href="../../elements/keyboard/">KEYBOARD</a></td>
+</tr>
+<tr>
+<td><strong>Y</strong></td>
+<td><a href="../../elements/keys/">KEYS</a></td>
+<td><strong>V</strong></td>
+<td><a href="../../elements/receiver/">RECEIVER</a></td>
+</tr>
+</tbody>
+</table>
+<p>Each letter can be changed in <strong>+ ADD: EACH ELEMENT'S LETTER</strong>: a single letter or digit, nothing held with it.</p>
 
 
 
