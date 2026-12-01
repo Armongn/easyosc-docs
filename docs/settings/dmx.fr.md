@@ -8,6 +8,8 @@ checked: 43046d5c
 
 # ⚙️ DMX
 
+![⚙️ DMX](../images/en/settings/dmx.webp){ .phone-shot }
+
 easyOSC envoie du DMX sur le réseau, en [**Art-Net**](../glossary.md#art-net) ou en [**sACN**](../glossary.md#sacn), pour éclairer l'installation en plus d'envoyer de l'OSC. Les éléments
 n'envoient rien en DMX tant que vous ne les patchez pas : chacun dans sa [fenêtre EDIT](../layouts/edit-window.md), voir
 [Le même signal en OSC et en DMX](../tutorials/osc-and-dmx.md).

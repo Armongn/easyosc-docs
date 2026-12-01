@@ -8,6 +8,8 @@ checked: 43046d5c
 
 # ⚙️ OSC
 
+![⚙️ OSC](../images/en/settings/osc.webp){ .phone-shot }
+
 Where easyOSC sends its OSC, and where it listens for what comes back. What each element sends is on
 [OSC messages](../osc/messages.md).
 

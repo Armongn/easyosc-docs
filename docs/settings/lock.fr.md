@@ -23,6 +23,8 @@ Pas à pas : [Verrouiller l'app pour une installation](../tutorials/lock-install
 
 ## La fenêtre du verrouillage { #the-locks-window }
 
+![La fenêtre du verrouillage](../images/en/tutorials/lock-installation-1.webp){ .phone-shot }
+
 | Réglage | Ce qu'il fait |
 | --- | --- |
 | **LES ONGLETS QU'IL GARDE** | un au moins ; ils restent dans leur ordre, avec leurs couleurs. Les autres quittent l'en-tête tant que c'est verrouillé. |

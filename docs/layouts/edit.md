@@ -28,6 +28,8 @@ looking at into edit mode; tap it again to play.
 
 ## The edit bar
 
+![The edit bar](../images/en/editors/edit-bar-strip.webp){ .bar-shot }
+
 Always on screen in EDIT, at the bottom. **⌃** moves it to the top, **⌄** back down.
 
 | Button | Does |

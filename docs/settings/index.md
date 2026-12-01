@@ -34,6 +34,6 @@ Above the tiles, **CHECK THE CONNECTIONS** tests everything before a show: see [
 | [**MISC**](misc.md) | the language, the screen, the touch, the Wi-Fi, the messages, the config |
 | [**LAYOUTS**](layouts.md) | the tabs and their [layouts](../layouts/edit.md), importing a layout |
 | [**SENSORS**](sensors.md) | the smoothing of the gyroscope and the accelerometer |
-| [**THEME**](theme.md) | the app's colours and skins |
+| [**THEME**](theme.md) | the app's colours, the font, your own theme |
 | [**LOCK**](lock.md) | locking the phone for a permanent installation |
 | [**ABOUT**](about.md) | the version, this phone's addresses, updates, the documentation |

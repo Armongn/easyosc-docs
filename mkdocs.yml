@@ -77,6 +77,7 @@ plugins:
             "The colour picker": "Le sélecteur de couleur"
             "MEDIA": "MÉDIAS"
             "The layout organiser": "L'organisateur de layouts"
+            "The THEME EDITOR": "L'ÉDITEUR DE THÈME"
             "Elements": "Éléments"
             "Sensors": "Capteurs"
             "Glossary": "Glossaire"
@@ -132,6 +133,7 @@ nav:
   - Documentation:
       - Home: index.md
       - Getting started:
+          - getting-started/index.md
           - Install easyOSC: getting-started/install.md
           - Send OSC to a program: getting-started/connect.md
           - Your first layout: getting-started/first-layout.md
@@ -140,11 +142,13 @@ nav:
       # EDITORS (his words 2026-12-01: « Fais une section "tools" or "editors" pour par exemple le color picker, la edit window,
       # la bar d'editions sur la fenêtre, les medias. Ainsi que le layout organiser »; his answers « Editors », « Dans DOCUMENTATION »).
       - Editors:
+          - editors/index.md
           - The EDIT window: layouts/edit-window.md
           - The edit bar: layouts/edit-bar.md
           - The colour picker: layouts/colour-picker.md
           - MEDIA: layouts/media.md
           - The layout organiser: layouts/layout-organiser.md
+          - The THEME EDITOR: editors/theme-editor.md
       - Elements:
           - elements/index.md
           - "TRIGGER": elements/trigger.md

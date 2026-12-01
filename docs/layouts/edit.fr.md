@@ -28,6 +28,8 @@ l'onglet que vous regardez en mode édition ; cliquez à nouveau dessus pour jou
 
 ## La barre d'édition
 
+![La barre d'édition](../images/en/editors/edit-bar-strip.webp){ .bar-shot }
+
 Toujours à l'écran en EDIT, en bas. **⌃** la met en haut, **⌄** la remet en bas.
 
 | Bouton | Fait |

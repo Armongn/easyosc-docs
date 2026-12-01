@@ -35,6 +35,6 @@ Au-dessus des tuiles, **VÉRIFIER LES CONNEXIONS** teste tout avant un spectacle
 | [**RÉGLAGES DIVERS**](misc.md) | la langue, l'écran, le toucher, le Wi-Fi, les messages, la config |
 | [**LAYOUTS**](layouts.md) | les onglets et leurs [layouts](../layouts/edit.md), l'import d'un layout |
 | [**CAPTEURS**](sensors.md) | le lissage du gyroscope et de l'accéléromètre |
-| [**THÈME**](theme.md) | les couleurs et les skins de l'app |
+| [**THÈME**](theme.md) | les couleurs de l'app, la police, votre propre thème |
 | [**VERROUILLER L'APPAREIL**](lock.md) | verrouiller le téléphone pour une installation permanente |
 | [**À PROPOS**](about.md) | la version, les adresses de ce téléphone, les mises à jour, la documentation |

@@ -13,6 +13,8 @@ In [EDIT](edit.md), two bars at the bottom of the screen. **⌃** moves them to 
 
 ## The edit bar
 
+![The edit bar](../images/en/editors/edit-bar-strip.webp){ .bar-shot }
+
 Always on screen in EDIT.
 
 | Button | Does |
@@ -23,6 +25,8 @@ Always on screen in EDIT.
 | **↶** | [undoes](../tips/undo.md) the last change |
 
 ## The selection bar
+
+![The selection bar](../images/en/editors/selection-bar.webp){ .bar-shot }
 
 Above the edit bar while something is selected.
 

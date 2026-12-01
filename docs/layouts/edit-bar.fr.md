@@ -13,6 +13,8 @@ En [EDIT](edit.md), deux barres en bas de l'écran. **⌃** les met en haut, **�
 
 ## La barre d'édition
 
+![La barre d'édition](../images/en/editors/edit-bar-strip.webp){ .bar-shot }
+
 Toujours à l'écran en EDIT.
 
 | Bouton | Fait |
@@ -23,6 +25,8 @@ Toujours à l'écran en EDIT.
 | **↶** | [annule](../tips/undo.md) le dernier changement |
 
 ## La barre de sélection { #the-selection-bar }
+
+![La barre de sélection](../images/en/editors/selection-bar.webp){ .bar-shot }
 
 Au-dessus de la barre d'édition tant que quelque chose est sélectionné.
 

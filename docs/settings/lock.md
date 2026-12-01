@@ -22,6 +22,8 @@ Step by step: [Lock the app for an installation](../tutorials/lock-installation.
 
 ## The lock's window
 
+![The lock's window](../images/en/tutorials/lock-installation-1.webp){ .phone-shot }
+
 | Setting | What it does |
 | --- | --- |
 | **THE TABS IT KEEPS** | one at least; they stay in their order, with their colours. The others leave the header while it is locked. |
