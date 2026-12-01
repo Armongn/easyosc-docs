@@ -9,6 +9,19 @@ programme qui écoute, et du **DMX** ([Art-Net](glossary.md#art-net) ou [sACN](g
 2. [Envoyer de l'OSC à un programme](getting-started/connect.md) : son adresse et son port dans ⚙️.
 3. [Créer votre premier layout](getting-started/first-layout.md) sur l'onglet **MON LAYOUT**.
 
+## Capteurs { #sensors }
+
+Les [capteurs](sensors/index.md) du téléphone lui-même peuvent faire bouger un élément : penchez le téléphone et un fader
+suit, pointez-le et une roue tourne. Pour associer un élément à un capteur :
+
+1. Cliquez sur **EDIT**, puis double clic sur l'élément.
+2. Dans **CAPTEURS**, cliquez sur **ASSOCIER À UN AXE DE CAPTEUR** (un fader, un potard, une roue), **ASSOCIER AUX
+   MOUVEMENTS DU TÉLÉPHONE** (un pad, une SPHERE) ou **ASSOCIER À UN CAPTEUR** (un bouton), et choisissez le capteur.
+3. Cliquez sur **VALIDER**, puis sur **EDIT** pour jouer : bougez le téléphone.
+
+Pas à pas : [une boussole sur une roue](tutorials/wheel-on-compass.md). Dans l'édition de base, les capteurs pilotent les
+onglets intégrés.
+
 ## Pour aller plus loin
 
 - [Les messages OSC](osc/messages.md) : ce que chaque élément envoie, et comment le changer. Une page pour tous les éléments.

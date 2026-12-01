@@ -9,6 +9,18 @@ and **DMX** ([Art-Net](glossary.md#art-net) or [sACN](glossary.md#sacn)) to ligh
 2. [Send OSC to a program](getting-started/connect.md): its address and port in ⚙️.
 3. [Build your first layout](getting-started/first-layout.md) on the **MY LAYOUT** tab.
 
+## Sensors
+
+The phone's own [sensors](sensors/index.md) can move an element: tilt the phone and a fader follows, point it and a wheel
+turns. To rig an element on a sensor:
+
+1. Tap **EDIT**, then double-click the element.
+2. In **SENSORS**, tap **ASSIGN TO A SENSOR AXIS** (a fader, a knob, a wheel), **ASSIGN TO PHONE MOTION** (a pad, a
+   SPHERE) or **ASSIGN TO A SENSOR** (a button), and choose the sensor.
+3. Tap **UPDATE**, then **EDIT** to play: move the phone.
+
+Step by step: [a compass on a wheel](tutorials/wheel-on-compass.md). In the basic edition, the sensors drive the built-in tabs.
+
 ## Find out more
 
 - [OSC messages](osc/messages.md): what each element sends, and how to change it. One page for every element.
