@@ -75,3 +75,14 @@
 .md-typeset .element-top p { display: contents; }
 .md-typeset .element-top img.element-shot { margin: 0; }
 .md-typeset img.window-part { width: 240px; height: auto; border-radius: 6px; border: 1px solid var(--md-default-fg-color--lightest); }
+
+/* THE LANGUAGES' DROP-DOWN at the tabs' bar's right end (his picture of 2026-12-01). */
+.md-tabs .md-grid { display: flex; align-items: center; }
+.md-tabs__list { flex: 1; }
+.md-tabs .vlm-languages { margin-left: auto; }
+.md-tabs .vlm-languages__button { opacity: 1; cursor: pointer; font-weight: 700; background: none; border: 0; color: inherit; }
+.md-tabs .vlm-languages .md-select__inner { top: 1.6rem; }
+
+/* THE ✎ (content.action.edit) HIDDEN FROM VISITORS - shown in his browser alone (assets/editor.js). */
+.md-content__button { display: none; }
+.vlm-editor .md-content__button { display: inline-block; }

@@ -2,6 +2,10 @@ site_name: easyOSC documentation
 site_url: https://armongn.github.io/easyosc-docs/
 site_description: How to use easyOSC, the phone remote that sends OSC, DMX and more.
 copyright: easyOSC by Vincent Le Moigne
+# THE ✎ ON EACH PAGE opens its file (in the language shown) in GitHub's editor - hidden from visitors, shown in a browser
+# that opened the site once with ?vlm-edit in its address (assets/editor.js; ?vlm-edit=off hides it again).
+repo_url: https://github.com/Armongn/easyosc-docs
+edit_uri: edit/main/docs/
 
 theme:
   name: material
@@ -34,12 +38,72 @@ theme:
     - search.suggest
     - search.highlight
     - content.code.copy
+    - content.action.edit
 
 extra_css:
   - stylesheets/extra.css
 
 plugins:
   - search
+  # THE LANGUAGES (mkdocs-static-i18n): each page and its translation side by side - fader.md, fader.fr.md (his answer
+  # « Côte à côte »); a page not yet translated shows in English.
+  - i18n:
+      docs_structure: suffix
+      fallback_to_default: true
+      reconfigure_material: true
+      reconfigure_search: true
+      languages:
+        - locale: en
+          default: true
+          name: English
+          build: true
+        - locale: fr
+          name: Français
+          build: true
+          site_name: Documentation easyOSC
+          site_description: Comment utiliser easyOSC, la télécommande sur téléphone qui envoie de l'OSC, du DMX et plus.
+          nav_translations:
+            "Documentation": "Documentation"
+            "Home": "Accueil"
+            "Getting started": "Premiers pas"
+            "Install easyOSC": "Installer easyOSC"
+            "Send OSC to a program": "Envoyer de l'OSC à un programme"
+            "Your first layout": "Votre premier layout"
+            "OSC messages": "Les messages OSC"
+            "Layouts and EDIT": "Les layouts et EDIT"
+            "Editors": "Éditeurs"
+            "The EDIT window": "La fenêtre EDIT"
+            "The edit bar": "La barre d'édition"
+            "The colour picker": "Le sélecteur de couleur"
+            "MEDIA": "MÉDIAS"
+            "The layout organiser": "L'organisateur de layouts"
+            "Elements": "Éléments"
+            "Sensors": "Capteurs"
+            "Glossary": "Glossaire"
+            "Tutorials": "Tutoriels"
+            "A fader with three arguments": "Un fader avec trois arguments"
+            "Rig a sensor to an element (a compass on the wheel)": "Lier un capteur à un élément (une boussole sur la roue)"
+            "The same signal in OSC and DMX": "Le même signal en OSC et en DMX"
+            "Your own background image": "Votre propre image de fond"
+            "Send DMX over Art-Net": "Envoyer du DMX en Art-Net"
+            "Send DMX over sACN": "Envoyer du DMX en sACN"
+            "Connect the NODE": "Connecter le NODE"
+            "A Bluetooth keyboard and gamepad": "Un clavier et une manette Bluetooth"
+            "Recall a preset of an MX2 matrix": "Rappeler un preset d'une grille MX2"
+            "Lock the app for an installation": "Verrouiller l'app pour une installation"
+            "Tips": "Astuces"
+            "Change a value by sliding": "Changer une valeur en glissant"
+            "Choose and order the tabs": "Choisir et ranger les onglets"
+            "Copy a colour": "Copier une couleur"
+            "Edit several elements at once": "Modifier plusieurs éléments à la fois"
+            "An element's defaults": "Les défauts d'un élément"
+            "Rounded corners": "Les coins arrondis"
+            "Sweep across a row": "Balayer une rangée"
+            "Undo": "Annuler"
+            "Check before the show": "Vérifier avant le spectacle"
+            "Keyboard shortcuts": "Raccourcis clavier"
+            "⚙️ Settings": "⚙️ Réglages"
+            "About": "À propos"
 
 # A picture not taken yet left out of its page (hooks/missing_pictures.py): never a broken image on the site.
 hooks:

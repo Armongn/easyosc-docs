@@ -1,0 +1,31 @@
+{#-
+  This file was automatically generated - do not edit
+-#}
+{% import "partials/tabs-item.html" as item with context %}
+<nav class="md-tabs" aria-label="{{ lang.t('tabs') }}" data-md-component="tabs">
+  <div class="md-grid">
+    <ul class="md-tabs__list">
+      {% for nav_item in nav.items %}
+        {{ item.render(nav_item) }}
+      {% endfor %}
+    </ul>
+    {#- THE LANGUAGES' DROP-DOWN AT THE TABS' BAR'S RIGHT END (his words 2026-12-01: « ajoute un menu dépliant de langues ici »,
+        his picture: under the VLM logo). The rest of this file is Material 9.8.2's own partials/tabs.html. -#}
+    {% if config.extra.alternate %}
+      <div class="md-select vlm-languages">
+        <button class="md-tabs__link vlm-languages__button" aria-label="{{ lang.t('select.language') }}">
+          {% for alt in config.extra.alternate %}{% if alt.lang == config.theme.language %}{{ alt.name }}{% endif %}{% endfor %} ▾
+        </button>
+        <div class="md-select__inner">
+          <ul class="md-select__list">
+            {% for alt in config.extra.alternate %}
+              <li class="md-select__item">
+                <a href="{{ alt.link | url }}" hreflang="{{ alt.lang }}" class="md-select__link">{{ alt.name }}</a>
+              </li>
+            {% endfor %}
+          </ul>
+        </div>
+      </div>
+    {% endif %}
+  </div>
+</nav>
