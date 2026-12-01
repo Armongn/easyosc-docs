@@ -6,14 +6,15 @@ import posixpath
 import re
 
 log = logging.getLogger("mkdocs.hooks.missing_pictures")
-IMAGE = re.compile(r"!\[[^\]]*\]\(([^)\s]+)\)(\{[^}]*\})?")
+# A picture, or a picture inside a link to itself ([![...](a.webp)](a.webp) - a click opens it full size): left out whole.
+IMAGE = re.compile(r"\[!\[[^\]]*\]\(([^)\s]+)\)(\{[^}]*\})?\]\([^)\s]+\)|!\[[^\]]*\]\(([^)\s]+)\)(\{[^}]*\})?")
 
 
 def on_page_markdown(markdown, page, config, files):
     base = posixpath.dirname(page.file.src_uri)
 
     def keep(m):
-        link = m.group(1)
+        link = m.group(1) or m.group(3)
         if link.startswith(("http:", "https:", "data:")):
             return m.group(0)
         target = posixpath.normpath(posixpath.join(base, link))
