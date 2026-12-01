@@ -79,6 +79,9 @@
 /* THE LANGUAGES' DROP-DOWN at the tabs' bar's right end (his picture of 2026-12-01): a plain <details>, opened by a click,
    its choices listed under it (his « fais juste un simple drop down menu qui affiche les choix »). */
 .md-tabs .md-grid { display: flex; align-items: center; }
+/* Its list was cut by the bar (his « le menu déroulant des langues est croppé par la barre », 2026-12-01): Material's tabs' bar
+   clips what leaves it (overflow: auto); the tabs' own list keeps its sideways scroll. */
+.md-tabs { overflow: visible; }
 .md-tabs__list { flex: 1; }
 .vlm-lang { position: relative; margin-left: auto; font-size: 0.7rem; font-weight: 700; }
 .vlm-lang summary { list-style: none; cursor: pointer; padding: 0.4rem 0.6rem; display: flex; align-items: center; gap: 0.4em; }

@@ -22,6 +22,20 @@
         <xhtml:link rel="alternate" hreflang="fr" href="https://armongn.github.io/easyosc-docs/fr/glossary/"/>
     </url>
     <url>
+        <loc>https://armongn.github.io/easyosc-docs/editors/</loc>
+        <lastmod>2026-12-01</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://armongn.github.io/easyosc-docs/editors/"/>
+        <xhtml:link rel="alternate" hreflang="fr" href="https://armongn.github.io/easyosc-docs/fr/editors/"/>
+    </url>
+    <url>
+        <loc>https://armongn.github.io/easyosc-docs/editors/theme-editor/</loc>
+        <lastmod>2026-12-01</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://armongn.github.io/easyosc-docs/editors/theme-editor/"/>
+        <xhtml:link rel="alternate" hreflang="fr" href="https://armongn.github.io/easyosc-docs/fr/editors/theme-editor/"/>
+    </url>
+    <url>
         <loc>https://armongn.github.io/easyosc-docs/elements/</loc>
         <lastmod>2026-12-01</lastmod>
         <changefreq>daily</changefreq>
@@ -195,6 +209,13 @@
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="en" href="https://armongn.github.io/easyosc-docs/elements/xy-pad/"/>
         <xhtml:link rel="alternate" hreflang="fr" href="https://armongn.github.io/easyosc-docs/fr/elements/xy-pad/"/>
+    </url>
+    <url>
+        <loc>https://armongn.github.io/easyosc-docs/getting-started/</loc>
+        <lastmod>2026-12-01</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://armongn.github.io/easyosc-docs/getting-started/"/>
+        <xhtml:link rel="alternate" hreflang="fr" href="https://armongn.github.io/easyosc-docs/fr/getting-started/"/>
     </url>
     <url>
         <loc>https://armongn.github.io/easyosc-docs/getting-started/connect/</loc>
@@ -652,6 +673,20 @@
         <xhtml:link rel="alternate" hreflang="en" href="https://armongn.github.io/easyosc-docs/glossary/"/>
     </url>
     <url>
+        <loc>https://armongn.github.io/easyosc-docs/fr/editors/</loc>
+        <lastmod>2026-12-01</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="fr" href="https://armongn.github.io/easyosc-docs/fr/editors/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://armongn.github.io/easyosc-docs/editors/"/>
+    </url>
+    <url>
+        <loc>https://armongn.github.io/easyosc-docs/fr/editors/theme-editor/</loc>
+        <lastmod>2026-12-01</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="fr" href="https://armongn.github.io/easyosc-docs/fr/editors/theme-editor/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://armongn.github.io/easyosc-docs/editors/theme-editor/"/>
+    </url>
+    <url>
         <loc>https://armongn.github.io/easyosc-docs/fr/elements/</loc>
         <lastmod>2026-12-01</lastmod>
         <changefreq>daily</changefreq>
@@ -825,6 +860,13 @@
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="fr" href="https://armongn.github.io/easyosc-docs/fr/elements/xy-pad/"/>
         <xhtml:link rel="alternate" hreflang="en" href="https://armongn.github.io/easyosc-docs/elements/xy-pad/"/>
+    </url>
+    <url>
+        <loc>https://armongn.github.io/easyosc-docs/fr/getting-started/</loc>
+        <lastmod>2026-12-01</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="fr" href="https://armongn.github.io/easyosc-docs/fr/getting-started/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://armongn.github.io/easyosc-docs/getting-started/"/>
     </url>
     <url>
         <loc>https://armongn.github.io/easyosc-docs/fr/getting-started/connect/</loc>
