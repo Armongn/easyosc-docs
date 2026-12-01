@@ -18,6 +18,8 @@ Les images et les vidéos d'un [layout](edit.md) : son fond, son logo, les image
 
 ## VOS MÉDIAS { #your-media }
 
+![VOS MÉDIAS](../images/en/editors/media-your-media.webp){ .phone-shot }
+
 Toutes les images et vidéos que vous avez importées, partagées par tous les layouts. **+ IMPORTER** en fait venir une du
 téléphone : une vidéo est d'abord convertie par le téléphone.
 
@@ -34,6 +36,8 @@ Gardez le doigt sur l'une d'elles (ou sur son ⋯) pour son menu : **METTRE SUR 
 
 ## METTRE SUR L'ONGLET { #put-on-the-tab }
 
+![METTRE SUR L'ONGLET](../images/en/editors/media-on-the-tab.webp){ .phone-shot }
+
 Cochez-la : l'image va sur l'onglet du layout, dans l'en-tête. Son carré **CHARGER MÉDIA**, à droite de la section, prend
 l'image.
 
@@ -43,6 +47,8 @@ l'image.
 | **ENTIER** | l'image remplit l'onglet.<br>Son ajustement : PAR DÉFAUT, AJUSTER DEDANS, AJUSTER DEHORS ou ÉTIRER POUR REMPLIR.<br>**TITRE** : le nom de l'onglet par-dessus l'image, à cette opacité (0 % au départ) |
 
 ## METTRE SUR L'ÉCRAN { #put-on-the-screen }
+
+![METTRE SUR L'ÉCRAN](../images/en/editors/media-on-the-screen.webp){ .phone-shot }
 
 Cochez-la : l'image, ou une vidéo, sur l'écran du layout. Deux carrés : **STANDARD** et **PLEIN ÉCRAN** (le layout sur tout
 l'écran), chacun son image. L'aperçu, au bas de la section, montre le résultat.
@@ -61,8 +67,10 @@ l'écran), chacun son image. L'aperçu, au bas de la section, montre le résulta
 
 ## IMAGES PERSONNALISÉES DES CONTRÔLES { #custom-images-for-controls }
 
+![IMAGES PERSONNALISÉES DES CONTRÔLES](../images/en/editors/media-controls.webp){ .phone-shot }
+
 Cochez-la : vos propres images sur les parties mobiles des éléments, sur chaque élément du layout. Une ligne par partie,
-chacune avec son carré **CHARGER IMAGE** ; une partie sans image est dessinée par le thème.
+chacune avec son carré **CHARGER MÉDIA** ; une partie sans image est dessinée par le thème.
 
 | Élément | Ses parties |
 | --- | --- |

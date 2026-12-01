@@ -40,6 +40,8 @@ with **+ ARGUMENT** says when it goes: **MIN**, **MAX** or **ALWAYS**. MIN and M
 
 ## The curve
 
+![EDIT · CURVE](../images/en/elements/lfo-curve.webp){ .phone-shot }
+
 **CURVE › EDIT** opens the shape of one beat: a straight line, a smooth S, off then on, up then down, a wave, random
 heights... Each shape has its own **VALUES** (MIDPOINT, DENSITY, SMOOTH, STEPS...). **REPEAT** starts each cycle again from
 its beginning; **MIRROR REPEAT** plays every other cycle backwards; **CLAMP** plays one cycle, then holds.

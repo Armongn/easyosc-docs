@@ -42,6 +42,8 @@ courbe les atteint.
 
 ## La courbe
 
+![EDIT · CURVE](../images/en/elements/lfo-curve.webp){ .phone-shot }
+
 **COURBE › ÉDITER** ouvre la forme d'un temps : une ligne droite, un S tout en douceur, éteint puis allumé, montée puis
 descente, une vague, des hauteurs au hasard... Chaque forme a ses propres **VALEURS** (POINT MILIEU, DENSITÉ, LISSE, PAS...).
 **RÉPÉTITION** reprend chaque cycle depuis son début ; **MIRROR REPEAT** joue un cycle sur deux à l'envers ; **CLAMP** joue

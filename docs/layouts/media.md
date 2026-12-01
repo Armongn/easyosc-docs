@@ -18,6 +18,8 @@ A [layout](edit.md)'s pictures and videos: its background, its logo, the images 
 
 ## YOUR MEDIA
 
+![YOUR MEDIA](../images/en/editors/media-your-media.webp){ .phone-shot }
+
 Every image and video you imported, shared by all the layouts. **+ IMPORT** brings one from the phone: a video is
 converted by the phone first.
 
@@ -34,6 +36,8 @@ Hold one (or its ⋯) for its menu: **PUT ON THE TAB**, **PUT ON THE SCREEN**, *
 
 ## PUT ON THE TAB
 
+![PUT ON THE TAB](../images/en/editors/media-on-the-tab.webp){ .phone-shot }
+
 Tick it: the image goes on the layout's tab, in the header. Its **LOAD MEDIA** square, at the section's right, takes the
 image.
 
@@ -43,6 +47,8 @@ image.
 | **FULL** | the image fills the tab.<br>Its fit: DEFAULT, FIT INSIDE, FIT OUTSIDE or STRETCH TO FIT.<br>**TITLE**: the tab's name over the image, at this opacity (0 % at first) |
 
 ## PUT ON THE SCREEN
+
+![PUT ON THE SCREEN](../images/en/editors/media-on-the-screen.webp){ .phone-shot }
 
 Tick it: the image, or a video, on the layout's screen. Two squares: **STANDARD** and **FULL SCREEN** (the layout on the
 whole screen), each its own image. The preview at the section's foot shows the result.
@@ -61,8 +67,10 @@ whole screen), each its own image. The preview at the section's foot shows the r
 
 ## CUSTOM IMAGES FOR CONTROLS
 
+![CUSTOM IMAGES FOR CONTROLS](../images/en/editors/media-controls.webp){ .phone-shot }
+
 Tick it: your own pictures on the elements' moving parts, on every element of the layout. A line for each part, each with
-its **LOAD IMAGE** square; a part with no image is drawn by the theme.
+its **LOAD MEDIA** square; a part with no image is drawn by the theme.
 
 | Element | Its parts |
 | --- | --- |
