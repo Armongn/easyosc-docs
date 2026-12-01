@@ -1,0 +1,15 @@
+{#- THE LANGUAGES' DROP-DOWN, ONE PIECE FOR ITS TWO PLACES: the tabs' bar's right end (partials/tabs.html) and, on a narrow
+    screen where Material hides that bar, the header (partials/header.html; his answer 2026-12-01 « Dans l'en-tête aussi »).
+    <where>: the place's class, vlm-lang--tabs or vlm-lang--header (extra.css shows each on its screens). -#}
+    {% if config.extra.alternate %}
+      <details class="vlm-lang {{ where }}">
+        <summary aria-label="{{ lang.t('select.language') }}">
+          {%- for alt in config.extra.alternate %}{% if alt.lang == config.theme.language %}<img class="vlm-flag" width="24" height="16" src="{{ ('assets/flags/' ~ alt.lang ~ '.png') | url }}" alt=""><span>{{ alt.name }}</span>{% endif %}{% endfor %} ▾
+        </summary>
+        <ul>
+          {% for alt in config.extra.alternate %}
+            <li><a href="{{ alt.link | url }}" hreflang="{{ alt.lang }}"><img class="vlm-flag" width="24" height="16" src="{{ ('assets/flags/' ~ alt.lang ~ '.png') | url }}" alt="">{{ alt.name }}</a></li>
+          {% endfor %}
+        </ul>
+      </details>
+    {% endif %}

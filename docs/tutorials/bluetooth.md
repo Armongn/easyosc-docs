@@ -14,7 +14,7 @@ The phone as the computer's game controller, keyboard and mouse: the GAMEPAD tab
 
 ## Pair once
 
-1. ![⚙️ BLUETOOTH](../images/en/tutorials/bluetooth-1.webp){ .phone-shot } Open ⚙️, then the **BLUETOOTH** tile.
+1. ![⚙️ BLUETOOTH](../images/en/settings/bluetooth.webp){ .phone-shot } Open ⚙️, then the **BLUETOOTH** tile.
 2. Tick **GAMEPAD**, **KEYBOARD AND MOUSE**, or both.
 3. Tap **PAIRING**: the phone becomes visible.
 4. On the computer, its Bluetooth settings: add a device, choose **easyController**. If the computer already lists this

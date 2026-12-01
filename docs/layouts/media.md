@@ -2,7 +2,7 @@
 sources:
   - easyOSC/Views/LogoPage.cs
   - easyOSC/Lang/windows/pictures.txt
-checked: c8d15ec5
+checked: 8ab79c34
 ---
 
 # MEDIA
@@ -12,14 +12,71 @@ checked: c8d15ec5
 A [layout](edit.md)'s pictures and videos: its background, its logo, the images on its elements. Open it from ⚙️
 [LAYOUTS](../settings/layouts.md): the square at the left of the layout's row.
 
-| Part | What it holds |
+!!! tip "Your own background image"
+    A picture drawn for your layout, behind its controls, step by step:
+    [Your own background image](../tutorials/background-image.md).
+
+## YOUR MEDIA
+
+Every image and video you imported, shared by all the layouts. **+ IMPORT** brings one from the phone: a video is
+converted by the phone first.
+
+Hold one (or its ⋯) for its menu: **PUT ON THE TAB**, **PUT ON THE SCREEN**, **CROP IMAGE…**, **PREVIEW**, **RENAME**,
+**DELETE**. Or drag it onto a **LOAD MEDIA** square.
+
+**EXPORT TAB'S LAYOUT SCREENSHOT…**: a picture of the layout, to draw your own background on.
+
+| Choice | Does |
 | --- | --- |
-| **YOUR MEDIA** | every image and video you imported, shared by all the layouts |
-| **+ IMPORT** | an image or a video from the phone: a video is converted by the phone and joins YOUR MEDIA |
-| **PUT ON THE TAB**, **PUT ON THE SCREEN** | the picture behind the layout |
-| **STRETCH TO FIT** | the image covers the screen under the tabs exactly |
-| **EXPORT TAB'S LAYOUT SCREENSHOT…** | a picture of the layout to draw your own background on: **WITHOUT BACKGROUND**, **WITHOUT TABS**, **SCREEN SIZE** (STANDARD, FULL SCREEN, BOTH) |
+| **BACKGROUND** | **WITHOUT BACKGROUND**: the controls alone.<br>**WITH BACKGROUND**: over the layout's image |
+| **SCREEN SIZE** | **STANDARD**, **FULL SCREEN** (another resolution) or **BOTH** |
+| **TABS BAR** | **WITHOUT TABS** or **WITH TABS** |
 
-A picture or a video of YOUR MEDIA: **RENAME**, **DELETE**; a video: **PUT ON THE SCREEN**.
+## PUT ON THE TAB
 
-Step by step: [Your own background image](../tutorials/background-image.md).
+Tick it: the image goes on the layout's tab, in the header. Its **LOAD MEDIA** square, at the section's right, takes the
+image.
+
+| Choice | Does |
+| --- | --- |
+| **BEFORE TITLE** | the image before the tab's name |
+| **FULL** | the image fills the tab.<br>Its fit: DEFAULT, FIT INSIDE, FIT OUTSIDE or STRETCH TO FIT.<br>**TITLE**: the tab's name over the image, at this opacity (0 % at first) |
+
+## PUT ON THE SCREEN
+
+Tick it: the image, or a video, on the layout's screen. Two squares: **STANDARD** and **FULL SCREEN** (the layout on the
+whole screen), each its own image. The preview at the section's foot shows the result.
+
+| Setting | Does |
+| --- | --- |
+| **BACKGROUND COLOUR** | the layout's ground: its tab's colour until you choose one |
+| **IMAGE POSITION** | **BACKGROUND**: behind the controls.<br>**FOREGROUND**: in front of them |
+| **BACKGROUND OPACITY**, **FOREGROUND OPACITY** | how much of the image shows |
+| **BLEND** | **NORMAL**, **ADDITIVE (LINEAR DODGE)**, **MULTIPLY** or **OVERLAY**.<br>Image behind: the controls over the image.<br>Image in front: the image over the controls |
+| **CONTROLS OPACITY** | the image behind: how much of the controls shows |
+| **FIT PIXEL PERFECT** | the image at its own size |
+| **FIT INSIDE** | the whole image, inside the screen |
+| **FIT OUTSIDE** | the screen covered, the image cut at its edges |
+| **STRETCH TO FIT** | the image covers the screen under the tabs exactly: for a picture drawn on the layout's screenshot |
+
+## CUSTOM IMAGES FOR CONTROLS
+
+Tick it: your own pictures on the elements' moving parts, on every element of the layout. A line for each part, each with
+its **LOAD IMAGE** square; a part with no image is drawn by the theme.
+
+| Element | Its parts |
+| --- | --- |
+| [FADER](../elements/fader.md) | **BAR** |
+| [X/Y PAD](../elements/xy-pad.md) | **BARS**, **POINT** |
+| [POLAR PAD](../elements/polar-pad.md) | **LINE**, **POINT** |
+| [KNOB](../elements/knob.md), [WHEEL](../elements/wheel.md) | **HANDLE** |
+| [ENCODER](../elements/encoder.md) | **OUTER RING**, **INNER RING** (**SAME IMAGE FOR BOTH**) |
+| [TRIGGER](../elements/trigger.md) | **PRESS**, **RELEASE** |
+| [TOGGLE](../elements/toggle.md) | **ON**, **OFF** |
+
+Under the lines, for all the pictures:
+
+| Setting | Does |
+| --- | --- |
+| **OVER THE EDGES** | pictures may go past their element's edges.<br>Unticked: kept inside |
+| **DROP SHADOW** | a shadow under each picture: its colour, opacity, angle (0 up, 90 right), distance and size |

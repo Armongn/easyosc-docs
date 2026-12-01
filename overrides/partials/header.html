@@ -42,7 +42,8 @@
     {% if not config.theme.palette is mapping %}
       {% include "partials/javascripts/palette.html" %}
     {% endif %}
-    {#- the languages: in the tabs' bar (partials/tabs.html) -#}
+    {#- the languages: in the tabs' bar (partials/tabs.html) - and here on a narrow screen, where that bar is hidden -#}
+    {% set where = "vlm-lang--header" %}{% include "partials/languages.html" %}
     {% if "material/search" in config.plugins %}
       {% set search = config.plugins["material/search"] | attr("config") %}
       {% if search.enabled %}

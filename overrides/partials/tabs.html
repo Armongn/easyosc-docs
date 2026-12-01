@@ -14,17 +14,6 @@
         after its flag (his answer « Devant le nom », 2026-12-01; the app's own flags, tools/node-render « flag »). A plain drop-down,
         opened by a click (<details>: no script), his « Le menu actuel ne marche pas, fais juste un simple drop down menu qui
         affiche les choix » (2026-12-01) - Material's hover menu dropped. The rest of this file is Material 9.8.2's own partials/tabs.html. -#}
-    {% if config.extra.alternate %}
-      <details class="vlm-lang">
-        <summary aria-label="{{ lang.t('select.language') }}">
-          {%- for alt in config.extra.alternate %}{% if alt.lang == config.theme.language %}<img class="vlm-flag" width="24" height="16" src="{{ ('assets/flags/' ~ alt.lang ~ '.png') | url }}" alt=""><span>{{ alt.name }}</span>{% endif %}{% endfor %} ▾
-        </summary>
-        <ul>
-          {% for alt in config.extra.alternate %}
-            <li><a href="{{ alt.link | url }}" hreflang="{{ alt.lang }}"><img class="vlm-flag" width="24" height="16" src="{{ ('assets/flags/' ~ alt.lang ~ '.png') | url }}" alt="">{{ alt.name }}</a></li>
-          {% endfor %}
-        </ul>
-      </details>
-    {% endif %}
+    {% set where = "vlm-lang--tabs" %}{% include "partials/languages.html" %}
   </div>
 </nav>
