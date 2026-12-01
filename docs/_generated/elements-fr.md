@@ -1,8 +1,8 @@
 | Élément | Ce que c'est | Ce qu'il fait |
 | --- | --- | --- |
-| ![](../images/en/add/trigger.png){ .add-icon } [**TRIGGER**](trigger.md) | appui / relâchement | A button that sends when you press it and again when you let go: a GO, a cue, a flash. |
-| ![](../images/en/add/toggle.png){ .add-icon } [**TOGGLE**](toggle.md) | on/off | A switch: one tap lights it, the next puts it out. |
-| ![](../images/en/add/fader.png){ .add-icon } [**FADER**](fader.md) | curseur | A slider: one value, from its MIN to its MAX. |
+| ![](../images/en/add/trigger.png){ .add-icon } [**TRIGGER**](trigger.md) | appui / relâchement | Un bouton qui envoie quand vous appuyez dessus et à nouveau quand vous le lâchez : un GO, une cue, un flash. |
+| ![](../images/en/add/toggle.png){ .add-icon } [**TOGGLE**](toggle.md) | on/off | Un interrupteur : un clic l'allume, le suivant l'éteint. |
+| ![](../images/en/add/fader.png){ .add-icon } [**FADER**](fader.md) | curseur | PLACEHOLDER |
 | ![](../images/en/add/knob.png){ .add-icon } [**POTARD**](knob.md) | potentiomètre | A potentiometer: one value on an arc with an end stop at each side, like a desk's rotary control. |
 | ![](../images/en/add/wheel.png){ .add-icon } [**ROUE**](wheel.md) | tour complet | A ring that turns all the way round: a pan, a colour wheel, a position on a circle. |
 | ![](../images/en/add/encoder.png){ .add-icon } [**ENCODEUR**](encoder.md) | roue codeuse | A ring with no end that sends steps, like a lighting desk's encoder: the program adds them up. |
