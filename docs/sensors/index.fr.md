@@ -31,7 +31,6 @@ une roue tourne. Dans la [fenêtre EDIT](../layouts/edit-window.md) d'un éléme
 | ![](../images/en/sensors/icon-tilt.png){ .add-icon } [**INCLINAISON**](tilt.md) | une bille qui roule sur l'écran | L'accéléromètre, les deux axes : à plat, c'est centré, et l'inclinaison dit dans quel sens et jusqu'où le point roule. |
 | ![](../images/en/sensors/icon-aim.png){ .add-icon } [**VISÉE**](aim.md) | pointer et incliner | Le gyroscope, les deux axes : visez à gauche et à droite, inclinez vers le haut et le bas. |
 | ![](../images/en/sensors/icon-rotation.png){ .add-icon } [**ROTATION**](rotation.md) | tangage · visée · torsion | L'accéléromètre et le gyroscope ensemble : les rotations du téléphone, tangage autour de X (rouge), visée autour de Y (vert), torsion autour de Z (bleu) ; la bille tourne avec le téléphone. |
-| ![](../images/en/sensors/icon-proximity.png){ .add-icon } [**PROXIMITÉ**](proximity.md) | proche · loin | Le capteur de proximité, près de l'écouteur : proche vaut un appui, loin un relâchement. |
 | ![](../images/en/sensors/icon-phone-clock.png){ .add-icon } [**HORLOGE DU TÉLÉPHONE**](phone-clock.md) | heure du jour | L'horloge du téléphone : l'heure du jour, dans le fuseau horaire du téléphone, à la CADENCE de l'horloge, décalée de l'OFFSET. |
 
 Pour les lancer et les arrêter sur scène : un interrupteur **CAPTEUR ON / OFF** sur l'élément (**AJOUTER UN INTERRUPTEUR DE

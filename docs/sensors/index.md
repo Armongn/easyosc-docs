@@ -31,7 +31,6 @@ element's [EDIT window](../layouts/edit-window.md), **SENSORS**, tap **ASSIGN TO
 | ![](../images/en/sensors/icon-tilt.png){ .add-icon } [**TILT**](tilt.md) | a ball rolling on the screen | The accelerometer, both axes: level is centred, and the tilt sets which way and how far the point rolls. |
 | ![](../images/en/sensors/icon-aim.png){ .add-icon } [**AIM**](aim.md) | point and nod | The gyroscope, both axes: aim left and right, nod up and down. |
 | ![](../images/en/sensors/icon-rotation.png){ .add-icon } [**ROTATION**](rotation.md) | nod · aim · twist | The accelerometer and the gyroscope together: the phone's turns, nod about X (red), aim about Y (green), twist about Z (blue); the ball turns with the phone. |
-| ![](../images/en/sensors/icon-proximity.png){ .add-icon } [**PROXIMITY**](proximity.md) | close · far | The proximity sensor, by the earpiece: close is a press, far a release. |
 | ![](../images/en/sensors/icon-phone-clock.png){ .add-icon } [**PHONE CLOCK**](phone-clock.md) | time of day | The phone's clock: the time of day, in the phone's time zone, at the clock's RATE, shifted by OFFSET. |
 
 To start and stop them on stage: a **SENSOR ON / OFF** switch on the element (**ADD A SENSOR SWITCH TO THIS CONTROL**), or

@@ -192,7 +192,6 @@ nav:
           - "TILT": sensors/tilt.md
           - "AIM": sensors/aim.md
           - "ROTATION": sensors/rotation.md
-          - "PROXIMITY": sensors/proximity.md
           - "PHONE CLOCK": sensors/phone-clock.md
       - Glossary: glossary.md
   - Tutorials:
