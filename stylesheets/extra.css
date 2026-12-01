@@ -76,12 +76,17 @@
 .md-typeset .element-top img.element-shot { margin: 0; }
 .md-typeset img.window-part { width: 240px; height: auto; border-radius: 6px; border: 1px solid var(--md-default-fg-color--lightest); }
 
-/* THE LANGUAGES' DROP-DOWN at the tabs' bar's right end (his picture of 2026-12-01). */
+/* THE LANGUAGES' DROP-DOWN at the tabs' bar's right end (his picture of 2026-12-01): a plain <details>, opened by a click,
+   its choices listed under it (his « fais juste un simple drop down menu qui affiche les choix »). */
 .md-tabs .md-grid { display: flex; align-items: center; }
 .md-tabs__list { flex: 1; }
-.md-tabs .vlm-languages { margin-left: auto; }
-.md-tabs .vlm-languages__button { opacity: 1; cursor: pointer; font-weight: 700; background: none; border: 0; color: inherit; }
-.md-tabs .vlm-languages .md-select__inner { top: 1.6rem; }
+.vlm-lang { position: relative; margin-left: auto; font-size: 0.7rem; font-weight: 700; }
+.vlm-lang summary { list-style: none; cursor: pointer; padding: 0.4rem 0.6rem; display: flex; align-items: center; gap: 0.4em; }
+.vlm-lang summary::-webkit-details-marker { display: none; }
+.vlm-lang ul { position: absolute; right: 0; top: 100%; z-index: 10; margin: 0; padding: 0.3rem 0; list-style: none; min-width: 8rem;
+  background: var(--md-default-bg-color); border-radius: 4px; box-shadow: var(--md-shadow-z2); }
+.vlm-lang li a { display: flex; align-items: center; gap: 0.5em; padding: 0.35rem 0.8rem; color: var(--md-default-fg-color); }
+.vlm-lang li a:hover { color: var(--md-accent-fg-color); }
 
 /* THE ✎ (content.action.edit) HIDDEN FROM VISITORS - shown in his browser alone (assets/editor.js). */
 .md-content__button { display: none; }
@@ -91,8 +96,8 @@
    mais le masquer pour le moment », 2026-12-01). Take this line out to show it again. */
 .md-typeset .headerlink { display: none; }
 
-/* THE FLAGS before each language's name (his answer « Devant le nom », 2026-12-01). */
-.vlm-flag { height: 0.8em; width: auto; margin-right: 0.4em; vertical-align: -0.05em; border-radius: 2px; }
+/* THE FLAGS before each language's name (his answer « Devant le nom », 2026-12-01): small, whatever the page's own rules. */
+.vlm-lang img.vlm-flag { width: 24px; height: 16px; max-width: none; border-radius: 2px; flex: none; }
 
 /* A COMPUTER'S WINDOW (the node's, drawn off screen by tools/node-render « docs »): wider than a phone's, beside the text. */
 .md-typeset img.pc-shot { float: right; width: 460px; margin: 0 0 1em 1.2em; border-radius: 6px; }
