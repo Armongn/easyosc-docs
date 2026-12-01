@@ -9,6 +9,10 @@
          <lastmod>2026-12-01</lastmod>
     </url>
     <url>
+         <loc>https://armongn.github.io/easyosc-docs/glossary/</loc>
+         <lastmod>2026-12-01</lastmod>
+    </url>
+    <url>
          <loc>https://armongn.github.io/easyosc-docs/elements/</loc>
          <lastmod>2026-12-01</lastmod>
     </url>
@@ -125,11 +129,23 @@
          <lastmod>2026-12-01</lastmod>
     </url>
     <url>
+         <loc>https://armongn.github.io/easyosc-docs/layouts/edit-bar/</loc>
+         <lastmod>2026-12-01</lastmod>
+    </url>
+    <url>
          <loc>https://armongn.github.io/easyosc-docs/layouts/edit-window/</loc>
          <lastmod>2026-12-01</lastmod>
     </url>
     <url>
          <loc>https://armongn.github.io/easyosc-docs/layouts/edit/</loc>
+         <lastmod>2026-12-01</lastmod>
+    </url>
+    <url>
+         <loc>https://armongn.github.io/easyosc-docs/layouts/layout-organiser/</loc>
+         <lastmod>2026-12-01</lastmod>
+    </url>
+    <url>
+         <loc>https://armongn.github.io/easyosc-docs/layouts/media/</loc>
          <lastmod>2026-12-01</lastmod>
     </url>
     <url>
@@ -221,11 +237,87 @@
          <lastmod>2026-12-01</lastmod>
     </url>
     <url>
+         <loc>https://armongn.github.io/easyosc-docs/settings/about/</loc>
+         <lastmod>2026-12-01</lastmod>
+    </url>
+    <url>
+         <loc>https://armongn.github.io/easyosc-docs/settings/bluetooth/</loc>
+         <lastmod>2026-12-01</lastmod>
+    </url>
+    <url>
          <loc>https://armongn.github.io/easyosc-docs/settings/dmx/</loc>
          <lastmod>2026-12-01</lastmod>
     </url>
     <url>
+         <loc>https://armongn.github.io/easyosc-docs/settings/layouts/</loc>
+         <lastmod>2026-12-01</lastmod>
+    </url>
+    <url>
+         <loc>https://armongn.github.io/easyosc-docs/settings/lock/</loc>
+         <lastmod>2026-12-01</lastmod>
+    </url>
+    <url>
+         <loc>https://armongn.github.io/easyosc-docs/settings/misc/</loc>
+         <lastmod>2026-12-01</lastmod>
+    </url>
+    <url>
+         <loc>https://armongn.github.io/easyosc-docs/settings/node/</loc>
+         <lastmod>2026-12-01</lastmod>
+    </url>
+    <url>
          <loc>https://armongn.github.io/easyosc-docs/settings/osc/</loc>
+         <lastmod>2026-12-01</lastmod>
+    </url>
+    <url>
+         <loc>https://armongn.github.io/easyosc-docs/settings/sensors/</loc>
+         <lastmod>2026-12-01</lastmod>
+    </url>
+    <url>
+         <loc>https://armongn.github.io/easyosc-docs/settings/theme/</loc>
+         <lastmod>2026-12-01</lastmod>
+    </url>
+    <url>
+         <loc>https://armongn.github.io/easyosc-docs/tips/</loc>
+         <lastmod>2026-12-01</lastmod>
+    </url>
+    <url>
+         <loc>https://armongn.github.io/easyosc-docs/tips/change-a-value/</loc>
+         <lastmod>2026-12-01</lastmod>
+    </url>
+    <url>
+         <loc>https://armongn.github.io/easyosc-docs/tips/check-connections/</loc>
+         <lastmod>2026-12-01</lastmod>
+    </url>
+    <url>
+         <loc>https://armongn.github.io/easyosc-docs/tips/copy-colour/</loc>
+         <lastmod>2026-12-01</lastmod>
+    </url>
+    <url>
+         <loc>https://armongn.github.io/easyosc-docs/tips/element-defaults/</loc>
+         <lastmod>2026-12-01</lastmod>
+    </url>
+    <url>
+         <loc>https://armongn.github.io/easyosc-docs/tips/keyboard-shortcuts/</loc>
+         <lastmod>2026-12-01</lastmod>
+    </url>
+    <url>
+         <loc>https://armongn.github.io/easyosc-docs/tips/multiple-selection/</loc>
+         <lastmod>2026-12-01</lastmod>
+    </url>
+    <url>
+         <loc>https://armongn.github.io/easyosc-docs/tips/organise-tabs/</loc>
+         <lastmod>2026-12-01</lastmod>
+    </url>
+    <url>
+         <loc>https://armongn.github.io/easyosc-docs/tips/rounded-corners/</loc>
+         <lastmod>2026-12-01</lastmod>
+    </url>
+    <url>
+         <loc>https://armongn.github.io/easyosc-docs/tips/sweep-a-row/</loc>
+         <lastmod>2026-12-01</lastmod>
+    </url>
+    <url>
+         <loc>https://armongn.github.io/easyosc-docs/tips/undo/</loc>
          <lastmod>2026-12-01</lastmod>
     </url>
     <url>
@@ -237,7 +329,19 @@
          <lastmod>2026-12-01</lastmod>
     </url>
     <url>
-         <loc>https://armongn.github.io/easyosc-docs/tutorials/element-defaults/</loc>
+         <loc>https://armongn.github.io/easyosc-docs/tutorials/bluetooth/</loc>
+         <lastmod>2026-12-01</lastmod>
+    </url>
+    <url>
+         <loc>https://armongn.github.io/easyosc-docs/tutorials/connect-node/</loc>
+         <lastmod>2026-12-01</lastmod>
+    </url>
+    <url>
+         <loc>https://armongn.github.io/easyosc-docs/tutorials/dmx-artnet/</loc>
+         <lastmod>2026-12-01</lastmod>
+    </url>
+    <url>
+         <loc>https://armongn.github.io/easyosc-docs/tutorials/dmx-sacn/</loc>
          <lastmod>2026-12-01</lastmod>
     </url>
     <url>
@@ -245,7 +349,11 @@
          <lastmod>2026-12-01</lastmod>
     </url>
     <url>
-         <loc>https://armongn.github.io/easyosc-docs/tutorials/multiple-selection/</loc>
+         <loc>https://armongn.github.io/easyosc-docs/tutorials/lock-installation/</loc>
+         <lastmod>2026-12-01</lastmod>
+    </url>
+    <url>
+         <loc>https://armongn.github.io/easyosc-docs/tutorials/mx2-preset/</loc>
          <lastmod>2026-12-01</lastmod>
     </url>
     <url>
