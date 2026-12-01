@@ -48,7 +48,6 @@ Voir [Les messages OSC](../osc/messages.md#the-values-form).
 | **PAR DÉFAUT** | là où l'horloge démarre et où RESET la ramène. `1.2.3.4` vaut 1 h 2 min 3 s 4 images ; `1...` une heure, `1..` une minute, `1.` une seconde, `1` une image. |
 | **GLISSER POUR AVANCER / RECULER** | les secondes d'avance ou de recul pour une case de grille glissée de côté. 0 désactive le geste. |
 | **MAINTENIR POUR RESET** | un clic long sur l'horloge la ramène à sa valeur PAR DÉFAUT |
-| **METTRE LES AUTRES TIMECODES EN PAUSE** | lancée, elle met en pause tous les autres timecodes en lecture, sur tous les onglets : ils gardent leur temps et ne repartent pas seuls |
 | **Diffuser en timecode [Art-Net](../glossary.md#art-net)** | le temps part aussi en timecode Art-Net, à sa cadence |
 | **Garder le signal Art-Net actif quand le timecode est en pause** | en pause, elle continue de dire son temps, pour qu'un récepteur ne le perde pas |
 | **Envoyer en timecode [MIDI](../glossary.md#midi)** | le temps part aussi en timecode MIDI, par [easyOSCNode](../glossary.md#easyoscnode) |

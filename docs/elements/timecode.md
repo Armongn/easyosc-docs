@@ -47,7 +47,6 @@ See [OSC messages](../osc/messages.md#the-values-form).
 | **DEFAULT** | where the clock starts and what RESET brings it back to. `1.2.3.4` is 1 h 2 min 3 s 4 frames; `1...` an hour, `1..` a minute, `1.` a second, `1` a frame. |
 | **SWIPE TO FAST FORWARD / REWIND** | seconds of transport for one grid cell dragged sideways. 0 turns the gesture off. |
 | **HOLD TO RESET** | holding the clock sends it back to its DEFAULT |
-| **PAUSE THE OTHER TIMECODES** | played, it pauses every other timecode playing, on every tab: they keep their time and do not start again on their own |
 | **Broadcast as [Art-Net](../glossary.md#art-net) timecode** | the time also goes out as Art-Net timecode, at its rate |
 | **Keep the Art-Net signal active while the timecode is paused** | paused, it keeps saying its time, so a receiver does not lose it |
 | **Send as [MIDI](../glossary.md#midi) timecode** | the time also goes out as MIDI timecode, through [easyOSCNode](../glossary.md#easyoscnode) |

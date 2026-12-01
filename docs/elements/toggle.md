@@ -34,7 +34,7 @@ or **BOTH**: tap it to say when it goes.
 | Setting | What it does |
 | --- | --- |
 | **DEFAULT** · ON / OFF | how it sits at rest, and where [RESET](reset.md) brings it back. A toggle always snaps: it never eases. |
-| **GET OSC FEEDBACK** | what comes back at its address lights it or puts it out, never sent back. With **VALUE THAT LIGHTS IT**, that value lights it and any other puts it out; **SHOW THE TEXT RECEIVED** writes the last text under its name |
+| **GET OSC FEEDBACK** | what comes back at its address lights it or puts it out, never sent back |
 
 ## DMX, MIDI and sensors
 

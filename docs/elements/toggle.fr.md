@@ -34,7 +34,7 @@ Cliquez dessus pour l'allumer, cliquez à nouveau pour l'éteindre.
 | Réglage | Ce qu'il fait |
 | --- | --- |
 | **PAR DÉFAUT** · ON / OFF | son état au repos, et celui où [RESET](reset.md) le ramène. Un toggle change toujours d'un coup : jamais en douceur. |
-| **RECEVOIR LE RETOUR OSC** | ce qui revient à son adresse l'allume ou l'éteint, sans jamais être renvoyé. Avec **VALEUR QUI L'ALLUME**, cette valeur l'allume et toute autre l'éteint ; **AFFICHER LE TEXTE REÇU** écrit le dernier texte reçu sous son nom |
+| **RECEVOIR LE RETOUR OSC** | ce qui revient à son adresse l'allume ou l'éteint, sans jamais être renvoyé |
 
 ## DMX, MIDI et capteurs
 
