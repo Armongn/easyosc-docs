@@ -110,10 +110,37 @@ plugins:
             "Keyboard shortcuts": "Raccourcis clavier"
             "⚙️ Settings": "⚙️ Réglages"
             "About": "À propos"
+        # THE OTHER LANGUAGES, ONE AFTER THE OTHER (his words 2026-12-01: « régler le tool pour les 10 langues que l'on fera les
+        # unes après les autres (sauf le breton qui renverra sur le français pour le moment). Dans l'ordre on fera l'espagnol
+        # ensuite (je te dirai quand), après la release de la 2.0 en tout cas »): each listed, NOT BUILT until its pages are
+        # translated (build: true then, with its site_name, site_description and nav_translations - `python -I tools/docs.py
+        # langs` says where each stands). Breton is no language of the site: /br/ leads to /fr/ (extra.language_redirects).
+        - locale: es
+          name: Español
+          build: false
+        - locale: it
+          name: Italiano
+          build: false
+        - locale: pt
+          name: Português
+          build: false
+        - locale: ru
+          name: Русский
+          build: false
+        - locale: ar
+          name: العربية
+          build: false
+        - locale: hi
+          name: हिन्दी
+          build: false
+        - locale: ja
+          name: 日本語
+          build: false
 
 # A picture not taken yet left out of its page (hooks/missing_pictures.py): never a broken image on the site.
 hooks:
   - hooks/missing_pictures.py
+  - hooks/language_redirects.py
 
 # The pieces tools/docs.py writes from the app's own words: included in the pages (--8<--), never pages of their own.
 exclude_docs: |
@@ -241,3 +268,10 @@ nav:
       - LOCK: settings/lock.md
       - ABOUT: settings/about.md
   - About: about.md
+
+# A LANGUAGE OF THE APP THE SITE DOES NOT HAVE YET, LED TO ANOTHER (his « sauf le breton qui renverra sur le français pour le
+# moment », 2026-12-01): every French page also at /br/..., a page that sends to it (hooks/language_redirects.py) - the app opens
+# /br/ for Breton (Services/Docs) and finds it. Take the line out when Breton has its own pages.
+extra:
+  language_redirects:
+    br: fr
