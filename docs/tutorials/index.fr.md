@@ -5,6 +5,8 @@ Chaque tutoriel fait une chose du début à la fin, pas à pas. Ce que fait chaq
 
 | Tutoriel | Vous faites |
 | --- | --- |
+| ![](../images/fr/icons/osc.png){ .add-icon } [Envoyer de l'OSC à une machine distante](send-osc.md) | l'OSC qui atteint votre programme sur un ordinateur, tout vérifié en chemin |
+| ![](../images/fr/add/receiver.png){ .add-icon } [Le retour sur un toggle et un fader](feedback.md) | un fader et un toggle qui suivent ce que votre programme renvoie |
 | ![](../images/fr/add/fader.png){ .add-icon } [Un fader à trois arguments](fader-three-arguments.md) | un fader qui envoie un entier, un float et TRUE dans un seul message |
 | ![](../images/en/sensors/icon-compass.png){ .add-icon } [Associer un capteur à un élément (une boussole sur la roue)](wheel-on-compass.md) | une roue tournée par le téléphone, qui pointe vers le nord |
 | ![](../images/fr/icons/osc.png){ .add-icon } [Le même signal en OSC et en DMX](osc-and-dmx.md) | cette roue envoyée à un programme et à une lumière à la fois |
