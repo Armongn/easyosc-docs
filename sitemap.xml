@@ -22,6 +22,13 @@
         <xhtml:link rel="alternate" hreflang="fr" href="https://armongn.github.io/easyosc-docs/fr/glossary/"/>
     </url>
     <url>
+        <loc>https://armongn.github.io/easyosc-docs/licence/</loc>
+        <lastmod>2026-12-02</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://armongn.github.io/easyosc-docs/licence/"/>
+        <xhtml:link rel="alternate" hreflang="fr" href="https://armongn.github.io/easyosc-docs/fr/licence/"/>
+    </url>
+    <url>
         <loc>https://armongn.github.io/easyosc-docs/editors/</loc>
         <lastmod>2026-12-02</lastmod>
         <changefreq>daily</changefreq>
@@ -685,6 +692,13 @@
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="fr" href="https://armongn.github.io/easyosc-docs/fr/glossary/"/>
         <xhtml:link rel="alternate" hreflang="en" href="https://armongn.github.io/easyosc-docs/glossary/"/>
+    </url>
+    <url>
+        <loc>https://armongn.github.io/easyosc-docs/fr/licence/</loc>
+        <lastmod>2026-12-02</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="fr" href="https://armongn.github.io/easyosc-docs/fr/licence/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://armongn.github.io/easyosc-docs/licence/"/>
     </url>
     <url>
         <loc>https://armongn.github.io/easyosc-docs/fr/editors/</loc>
