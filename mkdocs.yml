@@ -1,7 +1,9 @@
 site_name: easyOSC documentation
 site_url: https://armongn.github.io/easyosc-docs/
 site_description: How to use easyOSC, the phone remote that sends OSC, DMX and more.
-copyright: easyOSC by Vincent Le Moigne
+# THE MENTION (his « pense bien à rajouter les mentions de copyright dans la doc partout ou c'est nécessaire », 2026-12-02;
+# docs/copyright/4-mentions-et-licence.md): at the foot of every page, its LICENCE linked - French in the fr block below.
+copyright: '© 2026 Vincent Le Moigne. All rights reserved. · <a href="/easyosc-docs/licence/">Licence</a>'
 # THE ✎ ON EACH PAGE opens its file (in the language shown) in GitHub's editor - hidden from visitors, shown in a browser
 # that opened the site once with ?vlm-edit in its address (assets/editor.js; ?vlm-edit=off hides it again).
 repo_url: https://github.com/Armongn/easyosc-docs
@@ -69,6 +71,7 @@ plugins:
           build: true
           site_name: Documentation easyOSC
           site_description: Comment utiliser easyOSC, la télécommande sur téléphone qui envoie de l'OSC, du DMX et plus.
+          copyright: '© 2026 Vincent Le Moigne. Tous droits réservés. · <a href="/easyosc-docs/fr/licence/">Licence</a>'
           nav_translations:
             "Documentation": "Documentation"
             "Home": "Accueil"
@@ -234,6 +237,7 @@ nav:
           - "ROTATION": sensors/rotation.md
           - "PHONE CLOCK": sensors/phone-clock.md
       - Glossary: glossary.md
+      - Licence: licence.md
   - Tutorials:
       - Tutorials: tutorials/index.md
       - Send OSC to another machine: tutorials/send-osc.md
