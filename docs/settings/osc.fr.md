@@ -8,7 +8,7 @@ checked: 43046d5c
 
 # ⚙️ OSC
 
-![⚙️ OSC](../images/en/settings/osc.webp){ .phone-shot }
+![⚙️ OSC](../images/fr/settings/osc.webp){ .phone-shot }
 
 Où easyOSC envoie son OSC, et où il écoute ce qui revient. Ce que chaque élément envoie est sur
 [Les messages OSC](../osc/messages.md).

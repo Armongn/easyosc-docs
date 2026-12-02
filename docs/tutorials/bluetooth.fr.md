@@ -14,7 +14,7 @@ programme, les boutons [TOUCHES](../elements/keys.md) envoient des raccourcis, l
 
 ## Appairer une fois { #pair-once }
 
-1. ![⚙️ BLUETOOTH](../images/en/settings/bluetooth.webp){ .phone-shot } Ouvrez ⚙️, puis la tuile **BLUETOOTH**.
+1. ![⚙️ BLUETOOTH](../images/fr/settings/bluetooth.webp){ .phone-shot } Ouvrez ⚙️, puis la tuile **BLUETOOTH**.
 2. Cochez **GAMEPAD**, **CLAVIER ET SOURIS**, ou les deux.
 3. Cliquez sur **APPAIRAGE** : le téléphone devient visible.
 4. Sur l'ordinateur, dans ses réglages Bluetooth : ajoutez un appareil, choisissez **easyController**. Si l'ordinateur

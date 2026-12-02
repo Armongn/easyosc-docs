@@ -9,7 +9,6 @@ checked: c8d15ec5
 
 <div class="element-top" markdown>
 ![The ENLARGE](../images/fr/elements/enlarge.webp){ .element-shot }
-[![Its EDIT window: OSC](../images/en/elements/enlarge-osc.webp){ .window-part }](../images/en/elements/enlarge-osc.webp)
 [![Its EDIT window: MISC SETTINGS](../images/fr/elements/enlarge-misc.webp){ .window-part }](../images/fr/elements/enlarge-misc.webp)
 </div>
 

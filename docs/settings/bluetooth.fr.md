@@ -7,7 +7,7 @@ checked: c8d15ec5
 
 # BLUETOOTH
 
-![⚙️ BLUETOOTH](../images/en/settings/bluetooth.webp){ .phone-shot }
+![⚙️ BLUETOOTH](../images/fr/settings/bluetooth.webp){ .phone-shot }
 
 Le Bluetooth fait du téléphone la **manette de jeu**, le **clavier** et la **souris** d'un ordinateur : l'onglet
 [GAMEPAD](../layouts/edit.md#the-built-in-tabs) comme manette, les éléments [TOUCHES](../elements/keys.md) et

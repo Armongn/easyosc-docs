@@ -9,7 +9,6 @@ checked: c8d15ec5
 
 <div class="element-top" markdown>
 ![The STACK](../images/fr/elements/stack.webp){ .element-shot }
-[![Its EDIT window: OSC](../images/en/elements/stack-osc.webp){ .window-part }](../images/en/elements/stack-osc.webp)
 [![Its EDIT window: MISC SETTINGS](../images/fr/elements/stack-misc.webp){ .window-part }](../images/fr/elements/stack-misc.webp)
 </div>
 

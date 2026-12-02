@@ -11,7 +11,6 @@ checked: c8d15ec5
 
 <div class="element-top" markdown>
 ![The FIXTURE TEST](../images/fr/elements/fixture-test.webp){ .element-shot }
-[![Its EDIT window: OSC](../images/en/elements/fixture-test-osc.webp){ .window-part }](../images/en/elements/fixture-test-osc.webp)
 [![Its EDIT window: MISC SETTINGS](../images/fr/elements/fixture-test-misc.webp){ .window-part }](../images/fr/elements/fixture-test-misc.webp)
 </div>
 

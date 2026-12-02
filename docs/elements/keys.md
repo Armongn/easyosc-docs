@@ -9,7 +9,6 @@ checked: c8d15ec5
 
 <div class="element-top" markdown>
 ![The KEYS](../images/en/elements/keys.webp){ .element-shot }
-[![Its EDIT window: OSC](../images/en/elements/keys-osc.webp){ .window-part }](../images/en/elements/keys-osc.webp)
 [![Its EDIT window: MISC SETTINGS](../images/en/elements/keys-misc.webp){ .window-part }](../images/en/elements/keys-misc.webp)
 </div>
 

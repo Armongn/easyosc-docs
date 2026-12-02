@@ -10,8 +10,7 @@ checked: c8d15ec5
 
 <div class="element-top" markdown>
 ![The INFRARED](../images/fr/elements/infrared.webp){ .element-shot }
-[![Its EDIT window: OSC](../images/en/elements/infrared-osc.webp){ .window-part }](../images/en/elements/infrared-osc.webp)
-[![Its EDIT window: MISC SETTINGS](../images/en/elements/infrared-misc.webp){ .window-part }](../images/en/elements/infrared-misc.webp)
+[![Its EDIT window: MISC SETTINGS](../images/fr/elements/infrared-misc.webp){ .window-part }](../images/fr/elements/infrared-misc.webp)
 </div>
 
 Une télécommande de télévision, par l'émetteur infrarouge du téléphone lui-même : les écrans d'un lieu, sans leurs

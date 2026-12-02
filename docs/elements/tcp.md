@@ -10,7 +10,6 @@ checked: c8d15ec5
 
 <div class="element-top" markdown>
 ![The TCP](../images/en/elements/tcp.webp){ .element-shot }
-[![Its EDIT window: OSC](../images/en/elements/tcp-osc.webp){ .window-part }](../images/en/elements/tcp-osc.webp)
 [![Its EDIT window: MISC SETTINGS](../images/en/elements/tcp-misc.webp){ .window-part }](../images/en/elements/tcp-misc.webp)
 </div>
 
