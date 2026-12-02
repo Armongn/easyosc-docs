@@ -45,7 +45,7 @@ dit : *Envoyé à l'appui seulement - rien au relâchement*.
 | **DMX** | un canal (deux en [**16 BITS**](../glossary.md#16-bit)) : voir [⚙️ DMX](../settings/dmx.md) |
 | [**MIDI**](../glossary.md#midi) | une NOTE par [easyOSCNode](../glossary.md#easyoscnode) : on à l'appui, off au relâchement |
 | **CAPTEURS** | **ASSOCIER À UN CAPTEUR** : un capteur peut le piloter |
-| **RECEVOIR LE RETOUR OSC** | non proposé : un trigger ne garde rien entre deux appuis |
+| **RECEVOIR LE RETOUR OSC** | un message qui revient à son adresse le fait clignoter, sans jamais être renvoyé. Avec **VALEUR QUI L'ALLUME**, cette valeur l'allume et toute autre l'éteint ; **AFFICHER LE TEXTE REÇU** écrit le dernier texte reçu sous son nom |
 
 ## Plusieurs à la fois
 
