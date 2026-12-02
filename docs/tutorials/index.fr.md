@@ -8,7 +8,7 @@ Chaque tutoriel fait une chose du début à la fin, pas à pas. Ce que fait chaq
 | ![](../images/fr/icons/osc.png){ .add-icon } [Envoyer de l'OSC à une machine distante](send-osc.md) | l'OSC qui atteint votre programme sur un ordinateur, tout vérifié en chemin |
 | ![](../images/fr/add/receiver.png){ .add-icon } [Le retour sur un toggle et un fader](feedback.md) | un fader et un toggle qui suivent ce que votre programme renvoie |
 | ![](../images/fr/add/fader.png){ .add-icon } [Un fader à trois arguments](fader-three-arguments.md) | un fader qui envoie un entier, un float et TRUE dans un seul message |
-| ![](../images/en/sensors/icon-compass.png){ .add-icon } [Associer un capteur à un élément (une boussole sur la roue)](wheel-on-compass.md) | une roue tournée par le téléphone, qui pointe vers le nord |
+| ![](../images/fr/sensors/icon-compass.png){ .add-icon } [Associer un capteur à un élément (une boussole sur la roue)](wheel-on-compass.md) | une roue tournée par le téléphone, qui pointe vers le nord |
 | ![](../images/fr/icons/osc.png){ .add-icon } [Le même signal en OSC et en DMX](osc-and-dmx.md) | cette roue envoyée à un programme et à une lumière à la fois |
 | ![](../images/fr/icons/picture.svg){ .add-icon } [Votre propre image de fond](background-image.md) | votre visuel derrière vos éléments, comme celui du GAMEPAD |
 | ![](../images/fr/icons/dmx.png){ .add-icon } [Envoyer du DMX en Art-Net](dmx-artnet.md) | un fader comme dimmer d'une lumière, par un node [Art-Net](../glossary.md#art-net) |

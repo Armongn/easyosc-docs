@@ -6,9 +6,9 @@ sources:
 checked: c8d15ec5
 ---
 
-# ![](../images/en/sensors/icon-feed.png){ .add-icon } FEED
+# ![](../images/fr/sensors/icon-feed.png){ .add-icon } FEED
 
-![Its settings in the EDIT window](../images/en/sensors/feed.webp){ .phone-shot }
+![Its settings in the EDIT window](../images/fr/sensors/feed.webp){ .phone-shot }
 
 *lien vers un feed*
 

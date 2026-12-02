@@ -6,9 +6,9 @@ sources:
 checked: c8d15ec5
 ---
 
-# ![](../images/en/sensors/icon-aim.png){ .add-icon } VISÉE
+# ![](../images/fr/sensors/icon-aim.png){ .add-icon } VISÉE
 
-![Its settings in the EDIT window](../images/en/sensors/aim.webp){ .phone-shot }
+![Its settings in the EDIT window](../images/fr/sensors/aim.webp){ .phone-shot }
 
 *pointer et incliner*
 

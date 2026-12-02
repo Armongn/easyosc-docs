@@ -6,9 +6,9 @@ sources:
 checked: c8d15ec5
 ---
 
-# ![](../images/en/sensors/icon-heading.png){ .add-icon } CAP
+# ![](../images/fr/sensors/icon-heading.png){ .add-icon } CAP
 
-![Its settings in the EDIT window](../images/en/sensors/heading.webp){ .phone-shot }
+![Its settings in the EDIT window](../images/fr/sensors/heading.webp){ .phone-shot }
 
 *rotation depuis le point 0*
 

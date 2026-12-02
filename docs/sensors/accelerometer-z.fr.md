@@ -6,9 +6,9 @@ sources:
 checked: c8d15ec5
 ---
 
-# ![](../images/en/sensors/icon-accelerometer-z.png){ .add-icon } ACCÉLÉROMÈTRE Z
+# ![](../images/fr/sensors/icon-accelerometer-z.png){ .add-icon } ACCÉLÉROMÈTRE Z
 
-![Its settings in the EDIT window](../images/en/sensors/accelerometer-z.webp){ .phone-shot }
+![Its settings in the EDIT window](../images/fr/sensors/accelerometer-z.webp){ .phone-shot }
 
 *inclinaison, écran en haut / en bas*
 

@@ -6,9 +6,9 @@ sources:
 checked: c8d15ec5
 ---
 
-# ![](../images/en/sensors/icon-gyroscope-y.png){ .add-icon } GYROSCOPE Y
+# ![](../images/fr/sensors/icon-gyroscope-y.png){ .add-icon } GYROSCOPE Y
 
-![Its settings in the EDIT window](../images/en/sensors/gyroscope-y.webp){ .phone-shot }
+![Its settings in the EDIT window](../images/fr/sensors/gyroscope-y.webp){ .phone-shot }
 
 *vitesse de balayage*
 

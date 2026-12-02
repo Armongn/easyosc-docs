@@ -6,9 +6,9 @@ sources:
 checked: c8d15ec5
 ---
 
-# ![](../images/en/sensors/icon-compass.png){ .add-icon } BOUSSOLE
+# ![](../images/fr/sensors/icon-compass.png){ .add-icon } BOUSSOLE
 
-![Its settings in the EDIT window](../images/en/sensors/compass.webp){ .phone-shot }
+![Its settings in the EDIT window](../images/fr/sensors/compass.webp){ .phone-shot }
 
 *nord, 0-360°*
 

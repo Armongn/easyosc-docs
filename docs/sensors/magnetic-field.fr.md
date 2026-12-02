@@ -6,9 +6,9 @@ sources:
 checked: c8d15ec5
 ---
 
-# ![](../images/en/sensors/icon-magnetic-field.png){ .add-icon } CHAMP MAGNÉTIQUE
+# ![](../images/fr/sensors/icon-magnetic-field.png){ .add-icon } CHAMP MAGNÉTIQUE
 
-![Its settings in the EDIT window](../images/en/sensors/magnetic-field.webp){ .phone-shot }
+![Its settings in the EDIT window](../images/fr/sensors/magnetic-field.webp){ .phone-shot }
 
 *un aimant dans la main*
 

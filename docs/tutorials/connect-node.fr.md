@@ -10,7 +10,7 @@ checked: c8d15ec5
 
 # ![](../images/fr/icons/node.png){ .add-icon } Connecter le NODE
 
-![easyOSCNode on the computer](../images/en/tutorials/connect-node-1.webp){ .pc-shot }
+![easyOSCNode on the computer](../images/fr/tutorials/connect-node-1.webp){ .pc-shot }
 
 Le [NODE](../settings/node.md) ([easyOSCNode](../glossary.md#easyoscnode)) relaie le téléphone par un ordinateur Windows : tout ce qu'envoie easyOSC part
 de l'ordinateur, sur ses propres réseaux, un réseau de spectacle câblé sans Wi-Fi par exemple.
@@ -23,7 +23,7 @@ de l'ordinateur, sur ses propres réseaux, un réseau de spectacle câblé sans 
 ## Appairer en Wi-Fi { #pair-over-wi-fi }
 
 1. Le téléphone et l'ordinateur sur le même Wi-Fi.
-2. ![The pairing code](../images/en/tutorials/connect-node-2.webp){ .pc-shot } L'ordinateur affiche *Ce téléphone veut
+2. ![The pairing code](../images/fr/tutorials/connect-node-2.webp){ .pc-shot } L'ordinateur affiche *Ce téléphone veut
    s'appairer avec cet ordinateur par Wi-Fi* et un code ; le téléphone affiche le même code. **ACCEPTER** des deux côtés.
 3. Ou : sur l'ordinateur, **AJOUTER UN TÉLÉPHONE** affiche un QR ; sur le téléphone, ⚙️ **NODE › APPAIRAGE NODE › SCANNER UN QR**.
 

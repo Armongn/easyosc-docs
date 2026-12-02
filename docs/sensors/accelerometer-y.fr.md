@@ -6,9 +6,9 @@ sources:
 checked: c8d15ec5
 ---
 
-# ![](../images/en/sensors/icon-accelerometer-y.png){ .add-icon } ACCÉLÉROMÈTRE Y
+# ![](../images/fr/sensors/icon-accelerometer-y.png){ .add-icon } ACCÉLÉROMÈTRE Y
 
-![Its settings in the EDIT window](../images/en/sensors/accelerometer-y.webp){ .phone-shot }
+![Its settings in the EDIT window](../images/fr/sensors/accelerometer-y.webp){ .phone-shot }
 
 *inclinaison, haut vers soi / vers l'avant*
 

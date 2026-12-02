@@ -6,9 +6,9 @@ sources:
 checked: c8d15ec5
 ---
 
-# ![](../images/en/sensors/icon-ultrasound-doppler.png){ .add-icon } DOPPLER ULTRASONS
+# ![](../images/fr/sensors/icon-ultrasound-doppler.png){ .add-icon } DOPPLER ULTRASONS
 
-![Its settings in the EDIT window](../images/en/sensors/ultrasound-doppler.webp){ .phone-shot }
+![Its settings in the EDIT window](../images/fr/sensors/ultrasound-doppler.webp){ .phone-shot }
 
 *vitesse de la main*
 

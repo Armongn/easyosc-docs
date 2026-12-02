@@ -6,9 +6,9 @@ sources:
 checked: c8d15ec5
 ---
 
-# ![](../images/en/sensors/icon-accelerometer-x.png){ .add-icon } ACCÉLÉROMÈTRE X
+# ![](../images/fr/sensors/icon-accelerometer-x.png){ .add-icon } ACCÉLÉROMÈTRE X
 
-![Its settings in the EDIT window](../images/en/sensors/accelerometer-x.webp){ .phone-shot }
+![Its settings in the EDIT window](../images/fr/sensors/accelerometer-x.webp){ .phone-shot }
 
 *inclinaison, roulis gauche / droite*
 

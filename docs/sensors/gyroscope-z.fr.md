@@ -6,9 +6,9 @@ sources:
 checked: c8d15ec5
 ---
 
-# ![](../images/en/sensors/icon-gyroscope-z.png){ .add-icon } GYROSCOPE Z
+# ![](../images/fr/sensors/icon-gyroscope-z.png){ .add-icon } GYROSCOPE Z
 
-![Its settings in the EDIT window](../images/en/sensors/gyroscope-z.webp){ .phone-shot }
+![Its settings in the EDIT window](../images/fr/sensors/gyroscope-z.webp){ .phone-shot }
 
 *vitesse de rotation*
 

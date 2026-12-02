@@ -6,9 +6,9 @@ sources:
 checked: c8d15ec5
 ---
 
-# ![](../images/en/sensors/icon-tilt.png){ .add-icon } INCLINAISON
+# ![](../images/fr/sensors/icon-tilt.png){ .add-icon } INCLINAISON
 
-![Its settings in the EDIT window](../images/en/sensors/tilt.webp){ .phone-shot }
+![Its settings in the EDIT window](../images/fr/sensors/tilt.webp){ .phone-shot }
 
 *une bille qui roule sur l'écran*
 

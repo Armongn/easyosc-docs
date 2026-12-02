@@ -6,9 +6,9 @@ sources:
 checked: c8d15ec5
 ---
 
-# ![](../images/en/sensors/icon-light.png){ .add-icon } LUMIÈRE
+# ![](../images/fr/sensors/icon-light.png){ .add-icon } LUMIÈRE
 
-![Its settings in the EDIT window](../images/en/sensors/light.webp){ .phone-shot }
+![Its settings in the EDIT window](../images/fr/sensors/light.webp){ .phone-shot }
 
 *lux*
 

@@ -6,9 +6,9 @@ sources:
 checked: c8d15ec5
 ---
 
-# ![](../images/en/sensors/icon-lfo.png){ .add-icon } LFO
+# ![](../images/fr/sensors/icon-lfo.png){ .add-icon } LFO
 
-![Its settings in the EDIT window](../images/en/sensors/lfo.webp){ .phone-shot }
+![Its settings in the EDIT window](../images/fr/sensors/lfo.webp){ .phone-shot }
 
 *lien vers un LFO*
 
