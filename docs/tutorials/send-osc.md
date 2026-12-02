@@ -29,6 +29,8 @@ arrives.
     - **Windows**: Settings › Network & internet › Wi-Fi (or Ethernet) › the network's properties: **IPv4 address**. Or
       type `ipconfig` in a command prompt.
     - **macOS**: System Settings › Wi-Fi › Details › TCP/IP: **IP address**. Or type `ipconfig getifaddr en0` in Terminal.
+    - **With easyOSCNode** on the computer: its window shows each network adapter's **IPv4 address** under its buttons,
+      and [NETWORK SCAN](../node/scan.md) lists the other machines of the network with theirs.
 3. Check that no other program holds the port: only one program at a time can listen on it. Your program closed, type:
     - **Windows**, in a command prompt: `netstat -ano -p udp | findstr :8000`
     - **macOS**, in Terminal: `lsof -nP -iUDP:8000`

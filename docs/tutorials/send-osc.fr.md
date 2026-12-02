@@ -30,6 +30,8 @@ l'OSC arrive.
       Ou tapez `ipconfig` dans une invite de commandes.
     - **macOS** : Réglages Système › Wi-Fi › Détails › TCP/IP : **Adresse IP**. Ou tapez `ipconfig getifaddr en0` dans
       le Terminal.
+    - **Avec easyOSCNode** sur l'ordinateur : sa fenêtre montre l'**adresse IPv4** de chaque carte réseau sous ses
+      boutons, et le [SCAN RÉSEAU](../node/scan.md) liste les autres machines du réseau avec les leurs.
 3. Vérifiez qu'aucun autre programme ne tient le port : un seul programme à la fois peut l'écouter. Votre programme
    fermé, tapez :
     - **Windows**, dans une invite de commandes : `netstat -ano -p udp | findstr :8000`

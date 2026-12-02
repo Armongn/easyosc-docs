@@ -1,0 +1,35 @@
+---
+sources:
+  - easyOSCNode/RoutingWindow.cs
+  - easyOSCNode/CrosspointMatrix.cs
+  - easyOSC/Lang/windows/node.txt
+checked: ed70568e
+---
+
+# ROUTAGE MIDI
+
+![ROUTAGE MIDI](../images/fr/node/routing.webp){ .pc-shot }
+
+Envoie les appareils [MIDI](../glossary.md#midi) de cet ordinateur à d'autres ordinateurs où tourne easyOSCNode, et
+retour : un contrôleur branché sur un ordinateur joue sur un autre. Pensez à lancer un node sur les ordinateurs cibles.
+
+## ENVOI { #sending }
+
+Une ligne par appareil MIDI de cet ordinateur, une colonne par ordinateur : cochez une case pour y envoyer cet appareil.
+Orange : l'ordinateur n'est pas joint.
+
+| Colonne | Ce qu'elle fait |
+| --- | --- |
+| **RÉPONSE DE** | l'ordinateur dont la réponse (lumières, faders motorisés) revient à l'appareil |
+| **OSC** | le MIDI de l'appareil envoyé en OSC à la **CIBLE OSC** (IP:port) : `/midi/1/note/60`, `/midi/1/cc/7`, `/midi/1/pitch`... Cliquez sur son en-tête pour la régler. Aucun node n'est nécessaire pour l'OSC. |
+
+## RÉCEPTION { #receiving }
+
+Chaque appareil qui arrive d'un autre ordinateur (**DE**), et où il arrive : **son propre port**, créé par le node, ou une
+sortie MIDI que vous choisissez. Choisissez ce port dans vos programmes.
+
+| Réglage | Ce qu'il fait |
+| --- | --- |
+| **+ ADRESSE** | l'adresse IP d'un ordinateur où tourne easyOSCNode et qui n'est pas trouvé tout seul |
+| **MASQUER LES APPAREILS NON BRANCHÉS** | ils quittent les listes ; leurs routes sont gardées pour leur retour |
+| **OUBLIER** | abandonne les routes d'un appareil : comme un appareil jamais rencontré |

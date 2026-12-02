@@ -1,0 +1,35 @@
+---
+sources:
+  - easyOSCNode/RoutingWindow.cs
+  - easyOSCNode/CrosspointMatrix.cs
+  - easyOSC/Lang/windows/node.txt
+checked: ed70568e
+---
+
+# MIDI ROUTING
+
+![MIDI ROUTING](../images/en/node/routing.webp){ .pc-shot }
+
+Sends this computer's [MIDI](../glossary.md#midi) devices to other computers running easyOSCNode, and back: a controller
+plugged into one computer plays on another. Remember to run a node on the target computers.
+
+## SENDING
+
+A row for each MIDI device of this computer, a column for each computer: tick a box to send that device there. Orange: the
+computer is not reached.
+
+| Column | What it does |
+| --- | --- |
+| **ANSWER FROM** | the computer whose answer (lights, motor faders) goes back to the device |
+| **OSC** | the device's MIDI sent as OSC to the **OSC TARGET** (IP:port): `/midi/1/note/60`, `/midi/1/cc/7`, `/midi/1/pitch`... Click its head to set it. No node is needed for OSC. |
+
+## RECEIVING
+
+Each device that arrives from another computer (**FROM**), and where it arrives: **its own port**, made by the node, or a
+MIDI output you choose. Pick that port in your programs.
+
+| Setting | What it does |
+| --- | --- |
+| **+ ADDRESS** | the IP address of a computer running easyOSCNode that is not found by itself |
+| **HIDE THE DEVICES NOT PLUGGED IN** | they leave the lists; their routes are kept for their return |
+| **FORGET** | drops a device's routes: as a device never met |
