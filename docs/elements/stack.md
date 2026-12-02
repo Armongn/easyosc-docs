@@ -37,7 +37,7 @@ on the tab)**, **MOVE INTO THE STACK (it leaves the tab)**. Drag a line by its h
 
 | Setting | What it does |
 | --- | --- |
-| **GO** | when it plays: **AT PRESS**, **AFTER ↑** (once the line above has ended) or **WITH ↑** (together with it) |
+| **GO** | when it plays: **AT PRESS**, **AFTER ↑** (once the line above has ended), **WITH ↑** (together with it) or **GO**: it waits for the next press, as a cue list. Each press plays the next GO; a press while lines still play starts the next GO, what plays goes on. The button says the next one, *GO 2 / 5*, and RESET goes back to the top. |
 | its ACTION | what it does to its element: a trigger's **PRESS**, **RELEASE** or **PRESS + RELEASE**, a toggle's state, a level |
 | **TIME**, **MIN**, **MAX**, **CURVE** | a fade: how long, from where, to where, and its shape |
 | **WAIT** | a pause before it plays |
@@ -53,3 +53,4 @@ ended, the sensor drives it again.
 | **PRESSED WHILE IT RUNS** | **STOP**, **IGNORE** or **RESTART**: what a press does while lines are still playing |
 | **UNFOLD** / **FOLD ALL** | each line opened in full, or on one row |
 | **EXPOSE RESET BUTTON** | the RESET on the button's left third |
+| **STOP AFTER THE LAST GO** | off: the press after the last GO plays the list again from the top. On: nothing until RESET. |

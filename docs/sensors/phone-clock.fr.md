@@ -8,7 +8,7 @@ checked: c8d15ec5
 
 # ![](../images/fr/sensors/icon-phone-clock.png){ .add-icon } HORLOGE DU TÉLÉPHONE
 
-![Its settings in the EDIT window](../images/en/sensors/phone-clock.webp){ .phone-shot }
+![Its settings in the EDIT window](../images/fr/sensors/phone-clock.webp){ .phone-shot }
 
 *heure du jour*
 

@@ -68,7 +68,7 @@ arrive en retard et par paquets en Wi-Fi.
 | *... est sur le réseau* | la machine est là : si votre programme ne voit rien, vérifiez son port et son entrée OSC |
 | *personne à ... sur ce réseau* | une mauvaise adresse, ou l'ordinateur est éteint ou en veille |
 | *... est derrière un routeur* | le téléphone et l'ordinateur ne sont pas sur le même réseau : retour à l'étape 1 |
-| *n'envoie pas (ENVOYER OSC)* | activez ENVOYER L'OSC |
+| *n'envoie pas (ENVOYER L'OSC)* | activez ENVOYER L'OSC |
 
 ## 5. Vérifier que ça arrive { #5-check-that-it-arrives }
 

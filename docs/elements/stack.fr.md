@@ -39,7 +39,7 @@ changer sa place.
 
 | Réglage | Ce qu'il fait |
 | --- | --- |
-| **GO** | quand elle se joue : **À L'APPUI**, **APRÈS ↑** (une fois la ligne du dessus finie) ou **AVEC ↑** (en même temps qu'elle) |
+| **GO** | quand elle se joue : **À L'APPUI**, **APRÈS ↑** (une fois la ligne du dessus finie), **AVEC ↑** (en même temps qu'elle) ou **GO** : elle attend l'appui suivant, comme une liste de cues. Chaque appui joue le GO suivant ; un appui pendant que des lignes se jouent lance le GO suivant, ce qui joue continue. Le bouton dit le suivant, *GO 2 / 5*, et RESET revient au début. |
 | son ACTION | ce qu'elle fait à son élément : l'**APPUI**, le **RELÂCHEMENT** ou l'**APPUI + RELÂCHEMENT** d'un trigger, l'état d'un toggle, un niveau |
 | **TEMPS**, **MIN**, **MAX**, **COURBE** | une transition : combien de temps, d'où, jusqu'où, et sa forme |
 | **WAIT** | une pause avant qu'elle se joue |
@@ -55,3 +55,4 @@ une fois la ligne finie, le capteur le pilote à nouveau.
 | **APPUYÉ PENDANT QU'IL TOURNE** | **STOP**, **IGNORER** ou **REDÉMARRER** : ce que fait un appui pendant que des lignes se jouent encore |
 | **DÉPLIER** / **TOUT REPLIER** | chaque ligne ouverte en entier, ou sur une seule rangée |
 | **AFFICHER LE BOUTON RESET** | le RESET sur le tiers gauche du bouton |
+| **ARRÊT APRÈS LE DERNIER GO** | désactivé : l'appui après le dernier GO rejoue la liste depuis le début. Activé : rien jusqu'au RESET. |

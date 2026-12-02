@@ -13,8 +13,8 @@ checked: c8d15ec5
 [![Its EDIT window: MISC SETTINGS](../images/fr/elements/infrared-misc.webp){ .window-part }](../images/fr/elements/infrared-misc.webp)
 </div>
 
-Une télécommande de télévision, par l'émetteur infrarouge du téléphone lui-même : les écrans d'un lieu, sans leurs
-télécommandes. Son nom par défaut est **INFRAROUGE** ; le nom n'est que son étiquette. En BETA.
+Une télécommande de télévision ou de projecteur, par l'émetteur infrarouge du téléphone lui-même : les écrans et les
+projecteurs d'un lieu, sans leurs télécommandes. Son nom par défaut est **INFRAROUGE** ; le nom n'est que son étiquette. En BETA.
 
 Seulement sur un téléphone qui a un **émetteur infrarouge** : + AJOUTER ne le propose que là.
 
@@ -31,11 +31,13 @@ réagit.
 
 | Réglage | Ce qu'il fait |
 | --- | --- |
-| **MARQUE DE TV** | la marque de la télévision. Chacune dit si ses codes ont été testés : ceux de Hisense l'ont été, sur une 65A7HQTUK. |
+| **CATÉGORIE** | ce qu'elle pilote : TV, **PROJECTEUR**, VCR, DVD, SAT, AMP, HIFI, DVD-T, AUX (toutes les marques) |
+| **MARQUE** | la marque de l'appareil, dans sa catégorie. Chacune dit si ses codes ont été testés : ceux de Hisense l'ont été, sur une 65A7HQTUK. Les projecteurs (Barco, Panasonic, Epson, Sony, NEC, Optoma, BenQ...) viennent de bases de données publiques et n'ont jamais été testés. |
 | **TOUCHE MAINTENUE RÉPÉTÉE TOUTES LES** | les millisecondes entre deux répétitions tant que VOL, CH ou une flèche est tenu. 110 : la cadence NEC, comme la télécommande de la TV. 80 est le minimum. |
-| **BLOCS** | les parties de la télécommande affichées : Entrée / Alimentation, Pavé numérique, Navigation, Volume / Chaînes, Sources, Lecture |
+| **BLOCS** | les parties de la télécommande affichées : Entrée / Alimentation, Pavé numérique, Navigation, Volume / Chaînes, Sources, Lecture, Projecteur (BLANK, FREEZE, PATTERN, AUTO, ASPECT, ZOOM, FOCUS). Un projecteur affiche ses blocs Sources et Projecteur, pas le pavé numérique. |
 
-Une touche pour laquelle la marque n'a pas de code est dessinée en grisé plutôt qu'omise : la télécommande garde sa forme.
+La marque est écrite en haut de la télécommande. Une touche pour laquelle la marque n'a pas de code est dessinée en grisé
+plutôt qu'omise : la télécommande garde sa forme. ZOOM et FOCUS se répètent tant qu'on les tient.
 
 Si rien ne se passe : *Ce téléphone n'a pas d'émetteur infrarouge*, ou *Ce téléphone refuse l'infrarouge aux autres
 apps*, dit l'élément.

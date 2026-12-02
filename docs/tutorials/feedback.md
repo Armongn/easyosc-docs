@@ -49,6 +49,23 @@ sends back.
 
 Move the fader in your program: the phone's follows. What comes back is never sent back.
 
+## 5. More from what comes back
+
+Under **GET OSC FEEDBACK**, its own rows, each with its arrow:
+
+| Element | Row | What it does |
+| --- | --- | --- |
+| FADER | **SMOOTH WHAT COMES BACK** | it glides to each value received: smoother from a slow sender, a little later on screen |
+| TOGGLE | **VALUE THAT LIGHTS IT** | this value lights it, any other puts it out. Ticking GET OSC FEEDBACK fills it with what the toggle sends at ON (its number in a grid); change it as you like. Empty: ON and OFF as it sends them |
+| TOGGLE | its square | the colour it takes on that value. None: its ON colour |
+| TOGGLE | **SHOW THE TEXT RECEIVED** | the last text received, small under its name. A number alone is not shown |
+
+A [TRIGGER](../elements/trigger.md) has the same three toggle rows: without a VALUE THAT LIGHTS IT, it flashes at each
+message.
+
+What comes back while you hold a button, and just after you let go, is applied once you have let go: your program has
+the last word.
+
 !!! tip "Feedback switched on in the program"
     Some programs send their feedback only when it is switched on in their settings, and to a port of their own: set
     that port to the phone's RECEIVE PORT. The address must match exactly, capitals included.

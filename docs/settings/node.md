@@ -19,7 +19,7 @@ Step by step: [Connect the NODE](../tutorials/connect-node.md).
 
 | Setting | What it does |
 | --- | --- |
-| the round button | links to the computers known, or pauses them. The tile says *CONNECTED*, or *PAUSED*. |
+| the round button | lit, it links to the computers known (searching) or plays; tapped again, it pauses them, or stops searching. The tile says *CONNECTED*, or *PAUSED*. |
 | **DOWNLOAD THE NODE FOR WINDOWS** | downloads easyOSCNode; **SHARE** sends its link, **OPEN ITS PAGE** opens it |
 | **NODE PAIRING** · **SCAN A QR** | scans the QR the NODE shows (**ADD A PHONE** on the computer) |
 | **NODE PAIRING** · **TYPE A COMPUTER'S CODE** | types the code the NODE shows, for a pairing over Wi-Fi |

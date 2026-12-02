@@ -37,3 +37,12 @@ from the computer, on its own networks - a wired show network with no Wi-Fi, for
 
 ⚙️'s NODE tile says *CONNECTED*. The NODE's window lists what goes out, to where, and **PAUSE** stops it.
 **COMPUTERS KNOWN**, on the phone, reconnects or forgets a computer.
+
+![The NODE's MONITOR](../images/en/tutorials/node-monitor.webp){ .pc-shot }
+
+**MONITOR**, at the top of the NODE's window, shows what comes in and goes out, in three tabs: **OSC**, **DMX** and
+**MIDI**. **IN** is what arrives on the IP and port typed (`0.0.0.0` and `13000` at first) once you click **LISTEN**; **OUT** is
+what the NODE sends. DMX shows Art-Net or sACN in a grid of 512 universes, lit by the rule chosen (a channel above 0, a
+packet received, a value that changes): click one to see its channels, as a grid or a table, in 0-255 or %. A port the show
+program already listens on, on the same PC, cannot be heard too; Art-Net broadcast and sACN can. Closed, it listens to
+nothing.

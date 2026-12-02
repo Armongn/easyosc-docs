@@ -15,7 +15,7 @@ En haut de ⚙️, **VÉRIFIER LES CONNEXIONS** teste tout à la fois et liste c
 
 | Ligne | Dit |
 | --- | --- |
-| OSC | envoie ou non, et si chaque adresse répond sur le réseau |
+| OSC | envoie ou non, et si chaque adresse répond sur le réseau (testée une dizaine de secondes : un ordinateur qui vient d'être éteint est vu comme absent) |
 | DMX | sort, ou coupé |
 | Node | lié, en pause, ou aucun |
 | Bluetooth | un ordinateur relié, en attente, ou pas utilisé |

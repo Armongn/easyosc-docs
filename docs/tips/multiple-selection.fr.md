@@ -31,11 +31,12 @@ En EDIT, trois façons :
 
 | Réglage | Pour plusieurs éléments |
 | --- | --- |
-| **NOM** | un **préfixe** : chaque élément garde un numéro, dans l'ordre de sélection. `CH_` donne `CH_1`, `CH_2`... |
+| **NOM** | un **préfixe** : chaque élément garde un numéro, dans l'ordre de sélection. `CH_` donne `CH_1`, `CH_2`... Son **PAS** vaut 1 à chaque ouverture : 10 donne `CH_1`, `CH_11`, `CH_21`... |
 | **COULEUR** | appliquée à tous |
 | le **CANAL** DMX | répartit toute la sélection à partir de là, chaque élément prenant les canaux dont il a besoin : 1, 2, 3... |
 | un **INTEGER** ou un **FLOAT** fixe | un **DÉPART** et un **PAS** : DÉPART 10, PAS 1 donne 10, 11, 12... |
 | **FORCER L'ADRESSE** | `#` devient le numéro de chaque élément : `/cue/#` donne `/cue/1`, `/cue/2`... |
+| **VALEUR QUI L'ALLUME** | avec un **PAS**, le premier élément prend la valeur tapée, chaque suivant + PAS |
 
 Les arguments qui diffèrent d'un élément à l'autre ne sont pas affichés, et c'est dit. **MÊME LISTE POUR TOUS** donne à
 chaque élément exactement la liste que vous voyez : cliquez sur **REMPLACER** pour confirmer.

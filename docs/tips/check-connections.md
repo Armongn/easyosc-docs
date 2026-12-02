@@ -15,7 +15,7 @@ At the top of ⚙️, **CHECK THE CONNECTIONS** tests everything at once and lis
 
 | Line | Says |
 | --- | --- |
-| OSC | sending or not, and whether each address answers on the network |
+| OSC | sending or not, and whether each address answers on the network (tested about ten seconds: a computer just shut down is seen as gone) |
 | DMX | going out, or off |
 | Node | linked, paused, or none |
 | Bluetooth | a computer joined, waiting, or not in use |

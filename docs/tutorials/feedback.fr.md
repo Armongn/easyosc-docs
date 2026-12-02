@@ -50,6 +50,23 @@ programme renvoie.
 
 Bougez le fader dans votre programme : celui du téléphone suit. Ce qui revient n'est jamais renvoyé.
 
+## 5. Plus de ce qui revient { #5-more-from-what-comes-back }
+
+Sous **RECEVOIR LE RETOUR OSC**, ses propres lignes, chacune avec sa flèche :
+
+| Élément | Ligne | Ce qu'elle fait |
+| --- | --- | --- |
+| FADER | **LISSER LE RETOUR** | il glisse vers chaque valeur reçue : plus fluide avec un émetteur lent, un peu plus tard à l'écran |
+| TOGGLE | **VALEUR QUI L'ALLUME** | cette valeur l'allume, toute autre l'éteint. Cocher RECEVOIR LE RETOUR OSC la remplit avec ce que le toggle envoie à ON (son numéro dans une grille) ; changez-la à votre guise. Vide : ON et OFF tels qu'il les envoie |
+| TOGGLE | son carré | la couleur qu'il prend sur cette valeur. Aucune : sa couleur ON |
+| TOGGLE | **AFFICHER LE TEXTE REÇU** | le dernier texte reçu, en petit sous son nom. Un nombre seul ne s'affiche pas |
+
+Un [TRIGGER](../elements/trigger.md) a les trois mêmes lignes que le toggle : sans VALEUR QUI L'ALLUME, il clignote à chaque
+message.
+
+Ce qui revient pendant que vous tenez un bouton, et juste après l'avoir lâché, s'applique une fois lâché : votre
+programme a le dernier mot.
+
 !!! tip "Le retour activé dans le programme"
     Certains programmes n'envoient leur retour que s'il est activé dans leurs réglages, et vers un port à eux : réglez
     ce port sur le PORT DE RÉCEPTION du téléphone. L'adresse doit être exactement la même, majuscules comprises.

@@ -38,3 +38,12 @@ de l'ordinateur, sur ses propres réseaux, un réseau de spectacle câblé sans 
 
 La tuile NODE de ⚙️ dit *CONNECTÉ*. La fenêtre du NODE liste ce qui sort, et vers où, et **PAUSE** l'arrête.
 **ORDINATEURS CONNUS**, sur le téléphone, reconnecte ou oublie un ordinateur.
+
+![Le MONITEUR du NODE](../images/fr/tutorials/node-monitor.webp){ .pc-shot }
+
+**MONITEUR**, en haut de la fenêtre du NODE, montre ce qui entre et ce qui sort, en trois onglets : **OSC**, **DMX** et
+**MIDI**. **ENTRÉE** est ce qui arrive sur l'IP et le port tapés (`0.0.0.0` et `13000` au départ) une fois **ÉCOUTER** cliqué ;
+**SORTIE** est ce que le NODE envoie. Le DMX montre l'Art-Net ou le sACN dans une grille de 512 univers, allumés selon la
+règle choisie (un canal au-dessus de 0, un paquet reçu, une valeur qui change) : cliquez sur l'un d'eux pour voir ses
+canaux, en grille ou en tableau, en 0-255 ou en %. Un port que le logiciel du spectacle écoute déjà, sur le même PC, ne
+peut pas être écouté aussi ; le broadcast Art-Net et le sACN le peuvent. Fermé, il n'écoute rien.

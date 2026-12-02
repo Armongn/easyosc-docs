@@ -13,7 +13,8 @@ checked: c8d15ec5
 [![Its EDIT window: MISC SETTINGS](../images/en/elements/infrared-misc.webp){ .window-part }](../images/en/elements/infrared-misc.webp)
 </div>
 
-A television remote, through the phone's own infrared emitter: the screens of a venue, without their remotes. Its
+A television or projector remote, through the phone's own infrared emitter: the screens and projectors of a venue, without
+their remotes. Its
 default name is **REMOTE**; the name is only its label. In BETA.
 
 Only on a phone with an **infrared emitter**: + ADD offers it there only.
@@ -30,10 +31,12 @@ another. Held, it tries one brand a second and shows its name: let go when the T
 
 | Setting | What it does |
 | --- | --- |
-| **TV BRAND** | the television's brand. Each says whether its codes were tested: Hisense's were, on a 65A7HQTUK. |
+| **CATEGORY** | what it drives: TV, **PROJECTOR**, VCR, DVD, SAT, AMP, HIFI, DVD-T, AUX (every brand) |
+| **BRAND** | the device's brand, in its category. Each says whether its codes were tested: Hisense's were, on a 65A7HQTUK. The projectors (Barco, Panasonic, Epson, Sony, NEC, Optoma, BenQ...) come from public databases and were never tested. |
 | **HELD KEY REPEATS EVERY** | milliseconds between repeats while VOL, CH or an arrow is held. 110: the NEC rate, like the TV's own remote. 80 is the floor. |
-| **BLOCKS** | the remote's parts shown: Input / Power, Keypad, Navigation, Volume / Channels, Sources, Playback |
+| **BLOCKS** | the remote's parts shown: Input / Power, Keypad, Navigation, Volume / Channels, Sources, Playback, Projector (BLANK, FREEZE, PATTERN, AUTO, ASPECT, ZOOM, FOCUS). A projector shows its Sources and Projector blocks, not the keypad. |
 
-A key the brand has no code for is drawn greyed rather than left out, so the remote keeps its shape.
+The brand is written along the remote's top. A key the brand has no code for is drawn greyed rather than left out, so the
+remote keeps its shape. ZOOM and FOCUS repeat while held.
 
 If nothing happens: *This phone has no infrared emitter*, or *This phone refuses infrared to other apps*, says the element.

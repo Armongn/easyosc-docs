@@ -45,7 +45,7 @@ on release*.
 | **DMX** | one channel (two in [**16-BIT**](../glossary.md#16-bit)): see [⚙️ DMX](../settings/dmx.md) |
 | [**MIDI**](../glossary.md#midi) | a NOTE through [easyOSCNode](../glossary.md#easyoscnode): on at press, off at release |
 | **SENSORS** | **ASSIGN TO A SENSOR**: a sensor can drive it |
-| **GET OSC FEEDBACK** | a message that comes back at its address flashes it, never sent back. With **VALUE THAT LIGHTS IT**, that value lights it and any other puts it out; **SHOW THE TEXT RECEIVED** writes the last text under its name |
+| **GET OSC FEEDBACK** | a message that comes back at its address flashes it, never sent back. With **VALUE THAT LIGHTS IT** (filled, at the tick, with what it sends at its press), that value lights it and any other puts it out; **SHOW THE TEXT RECEIVED** writes the last text under its name |
 
 ## Several at once
 
