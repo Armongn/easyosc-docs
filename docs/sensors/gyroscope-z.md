@@ -10,9 +10,9 @@ checked: c8d15ec5
 
 ![Its settings in the EDIT window](../images/en/sensors/gyroscope-z.webp){ .phone-shot }
 
-*twisting speed*
+*roll speed*
 
-The gyroscope's SPEED: it moves while you twist the phone like a steering wheel, then returns to the middle.
+The gyroscope's SPEED: it moves while you roll the phone (twist it like a steering wheel), then returns to the middle.
 
 **Drives** a [FADER](../elements/fader.md), a [KNOB](../elements/knob.md) or a [WHEEL](../elements/wheel.md), and one axis of a pad, a COLOUR or a [SPHERE](../elements/sphere.md) set to **AXIS · SEPARATE**.
 

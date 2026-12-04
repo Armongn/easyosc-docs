@@ -10,9 +10,9 @@ checked: c8d15ec5
 
 ![Its settings in the EDIT window](../images/fr/sensors/accelerometer-y.webp){ .phone-shot }
 
-*inclinaison, haut vers soi / vers l'avant*
+*tilt, haut vers soi / vers l'avant*
 
-Penchez le haut du téléphone vers l'avant, puis revenez. Il garde sa position.
+Penchez le haut du téléphone vers l'avant, puis revenez (tilt). Il garde sa position.
 
 **Pilote** un [FADER](../elements/fader.md), un [POTARD](../elements/knob.md) ou une [ROUE](../elements/wheel.md), et un axe d'un pad, d'un COLOUR ou d'une [SPHERE](../elements/sphere.md) réglé sur **AXE · SÉPARÉS**.
 

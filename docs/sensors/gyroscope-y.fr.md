@@ -10,9 +10,9 @@ checked: c8d15ec5
 
 ![Its settings in the EDIT window](../images/fr/sensors/gyroscope-y.webp){ .phone-shot }
 
-*vitesse de balayage*
+*vitesse de pan*
 
-La VITESSE du gyroscope : il bouge pendant que vous balayez le téléphone de gauche à droite, puis revient au milieu. Plus le geste est rapide, plus il va loin.
+La VITESSE du gyroscope : il bouge pendant que vous balayez le téléphone de gauche à droite (pan), puis revient au milieu. Plus le geste est rapide, plus il va loin.
 
 **Pilote** un [FADER](../elements/fader.md), un [POTARD](../elements/knob.md) ou une [ROUE](../elements/wheel.md), et un axe d'un pad, d'un COLOUR ou d'une [SPHERE](../elements/sphere.md) réglé sur **AXE · SÉPARÉS**.
 

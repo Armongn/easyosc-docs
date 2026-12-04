@@ -10,9 +10,9 @@ checked: c8d15ec5
 
 ![Its settings in the EDIT window](../images/en/sensors/aim.webp){ .phone-shot }
 
-*point and nod*
+*pan and tilt*
 
-The gyroscope, both axes: aim left and right, nod up and down. It HOLDS where you stop instead of springing back. It drifts slowly; point 0 re-centres it.
+The gyroscope, both axes: pan left and right, tilt up and down. It HOLDS where you stop instead of springing back. It drifts slowly; point 0 re-centres it.
 
 A **2D** sensor, for the elements in two dimensions: it **drives** an [X/Y PAD](../elements/xy-pad.md) or a [POLAR PAD](../elements/polar-pad.md) (**ASSIGN TO PHONE MOTION**).
 

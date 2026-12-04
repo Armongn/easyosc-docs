@@ -10,9 +10,9 @@ checked: c8d15ec5
 
 ![Its settings in the EDIT window](../images/en/sensors/rotation.webp){ .phone-shot }
 
-*nod · aim · twist*
+*tilt · pan · roll*
 
-The accelerometer and the gyroscope together: the phone's turns, nod about X (red), aim about Y (green), twist about Z (blue); the ball turns with the phone. It HOLDS where you stop. No north: a slow drift about the vertical, which point 0 re-centres.
+The accelerometer and the gyroscope together: the phone's turns, tilt about X (red), pan about Y (green), roll about Z (blue); the ball turns with the phone. It HOLDS where you stop. No north: a slow drift about the vertical, which point 0 re-centres.
 
 A **3D** sensor, for the elements in three dimensions: it **drives** a [SPHERE](../elements/sphere.md) or a [COLOUR](../elements/colour.md), its R, G and B (**ASSIGN TO PHONE MOTION**).
 

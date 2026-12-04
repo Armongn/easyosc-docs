@@ -10,9 +10,9 @@ checked: c8d15ec5
 
 ![Its settings in the EDIT window](../images/en/sensors/gyroscope-x.webp){ .phone-shot }
 
-*nodding speed*
+*tilt speed*
 
-The gyroscope's SPEED, not an angle: it moves while you nod the phone and returns to the middle the moment you stop.
+The gyroscope's SPEED, not an angle: it moves while you tilt the phone (nod it) and returns to the middle the moment you stop.
 
 **Drives** a [FADER](../elements/fader.md), a [KNOB](../elements/knob.md) or a [WHEEL](../elements/wheel.md), and one axis of a pad, a COLOUR or a [SPHERE](../elements/sphere.md) set to **AXIS · SEPARATE**.
 

@@ -10,9 +10,9 @@ checked: c8d15ec5
 
 ![Its settings in the EDIT window](../images/en/sensors/gyroscope-y.webp){ .phone-shot }
 
-*aiming speed*
+*pan speed*
 
-The gyroscope's SPEED: it moves while you sweep the phone left and right, then returns to the middle. A faster sweep throws it further.
+The gyroscope's SPEED: it moves while you pan the phone (sweep it left and right), then returns to the middle. A faster sweep throws it further.
 
 **Drives** a [FADER](../elements/fader.md), a [KNOB](../elements/knob.md) or a [WHEEL](../elements/wheel.md), and one axis of a pad, a COLOUR or a [SPHERE](../elements/sphere.md) set to **AXIS · SEPARATE**.
 

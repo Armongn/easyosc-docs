@@ -10,7 +10,7 @@ checked: c8d15ec5
 
 ![Its settings in the EDIT window](../images/en/sensors/accelerometer-x.webp){ .phone-shot }
 
-*tilt, roll left / right*
+*roll, left / right*
 
 Roll the phone onto its side. It holds its position: it reads gravity, so it always knows which way is down.
 

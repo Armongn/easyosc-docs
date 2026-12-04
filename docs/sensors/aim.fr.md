@@ -10,9 +10,9 @@ checked: c8d15ec5
 
 ![Its settings in the EDIT window](../images/fr/sensors/aim.webp){ .phone-shot }
 
-*pointer et incliner*
+*pan et tilt*
 
-Le gyroscope, les deux axes : visez à gauche et à droite, inclinez vers le haut et le bas. Il RESTE là où vous vous arrêtez au lieu de revenir. Il dérive lentement ; le point 0 le recentre.
+Le gyroscope, les deux axes : visez à gauche et à droite (pan), inclinez vers le haut et le bas (tilt). Il RESTE là où vous vous arrêtez au lieu de revenir. Il dérive lentement ; le point 0 le recentre.
 
 Un capteur **2D**, pour les éléments en deux dimensions : il **pilote** un [X/Y PAD](../elements/xy-pad.md) ou un [POLAR PAD](../elements/polar-pad.md) (**ASSOCIER AUX MOUVEMENTS DU TÉLÉPHONE**).
 

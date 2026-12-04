@@ -10,7 +10,7 @@ checked: c8d15ec5
 
 ![Its settings in the EDIT window](../images/en/sensors/accelerometer-z.webp){ .phone-shot }
 
-*tilt, screen up / down*
+*screen up / down*
 
 Lay the phone screen up, then turn it over. It holds its position.
 

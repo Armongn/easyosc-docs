@@ -12,7 +12,7 @@ checked: c8d15ec5
 
 *tilt, top toward / away*
 
-Tip the top of the phone away from you and back. It holds its position.
+Tilt the top of the phone away from you and back. It holds its position.
 
 **Drives** a [FADER](../elements/fader.md), a [KNOB](../elements/knob.md) or a [WHEEL](../elements/wheel.md), and one axis of a pad, a COLOUR or a [SPHERE](../elements/sphere.md) set to **AXIS · SEPARATE**.
 

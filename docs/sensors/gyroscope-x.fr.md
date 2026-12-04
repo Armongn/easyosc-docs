@@ -10,9 +10,9 @@ checked: c8d15ec5
 
 ![Its settings in the EDIT window](../images/fr/sensors/gyroscope-x.webp){ .phone-shot }
 
-*vitesse de tangage*
+*vitesse de tilt*
 
-La VITESSE du gyroscope, pas un angle : il bouge pendant que vous inclinez le téléphone d'avant en arrière et revient au milieu dès que vous vous arrêtez.
+La VITESSE du gyroscope, pas un angle : il bouge pendant que vous inclinez le téléphone d'avant en arrière (tilt) et revient au milieu dès que vous vous arrêtez.
 
 **Pilote** un [FADER](../elements/fader.md), un [POTARD](../elements/knob.md) ou une [ROUE](../elements/wheel.md), et un axe d'un pad, d'un COLOUR ou d'une [SPHERE](../elements/sphere.md) réglé sur **AXE · SÉPARÉS**.
 

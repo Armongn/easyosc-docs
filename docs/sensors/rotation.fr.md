@@ -10,9 +10,9 @@ checked: c8d15ec5
 
 ![Its settings in the EDIT window](../images/fr/sensors/rotation.webp){ .phone-shot }
 
-*tangage · visée · torsion*
+*tilt · pan · roll*
 
-L'accéléromètre et le gyroscope ensemble : les rotations du téléphone, tangage autour de X (rouge), visée autour de Y (vert), torsion autour de Z (bleu) ; la bille tourne avec le téléphone. Il RESTE là où vous vous arrêtez. Pas de nord : une lente dérive autour de la verticale, que le point 0 recentre.
+L'accéléromètre et le gyroscope ensemble : les rotations du téléphone, tilt autour de X (rouge), pan autour de Y (vert), roll autour de Z (bleu) ; la bille tourne avec le téléphone. Il RESTE là où vous vous arrêtez. Pas de nord : une lente dérive autour de la verticale, que le point 0 recentre.
 
 Un capteur **3D**, pour les éléments en trois dimensions : il **pilote** une [SPHERE](../elements/sphere.md) ou un [COLOUR](../elements/colour.md), son R, son G et son B (**ASSOCIER AUX MOUVEMENTS DU TÉLÉPHONE**).
 

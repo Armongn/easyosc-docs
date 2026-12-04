@@ -10,9 +10,9 @@ checked: c8d15ec5
 
 ![Its settings in the EDIT window](../images/fr/sensors/gyroscope-z.webp){ .phone-shot }
 
-*vitesse de rotation*
+*vitesse de roll*
 
-La VITESSE du gyroscope : il bouge pendant que vous tournez le téléphone comme un volant, puis revient au milieu.
+La VITESSE du gyroscope : il bouge pendant que vous tournez le téléphone comme un volant (roll), puis revient au milieu.
 
 **Pilote** un [FADER](../elements/fader.md), un [POTARD](../elements/knob.md) ou une [ROUE](../elements/wheel.md), et un axe d'un pad, d'un COLOUR ou d'une [SPHERE](../elements/sphere.md) réglé sur **AXE · SÉPARÉS**.
 

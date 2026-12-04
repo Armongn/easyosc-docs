@@ -10,7 +10,7 @@ checked: c8d15ec5
 
 ![Its settings in the EDIT window](../images/fr/sensors/accelerometer-z.webp){ .phone-shot }
 
-*inclinaison, écran en haut / en bas*
+*écran en haut / en bas*
 
 Posez le téléphone écran vers le haut, puis retournez-le. Il garde sa position.
 
