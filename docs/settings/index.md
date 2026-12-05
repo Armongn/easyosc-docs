@@ -15,7 +15,7 @@ back, returns to the tiles.
 ## The lamps on the ⚙️ tab
 
 Four small lamps, one in each corner of the ⚙️ tab, stand as its tiles do: **OSC** green top left, **DMX** yellow top
-right, **NODE** in its tile's colour bottom left, **BLUETOOTH** blue bottom right. Lit, it sends; NODE and BLUETOOTH dim
+right, **NODE** blue-violet as its icon, its halo amber, bottom left, **BLUETOOTH** blue bottom right. Lit, it sends; NODE and BLUETOOTH dim
 while they wait for a computer, with a halo once connected.
 
 ## The round buttons send at once

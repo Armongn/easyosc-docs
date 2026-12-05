@@ -15,7 +15,7 @@ L'onglet **⚙️** contient tous les réglages de l'app, en **tuiles**. Cliquez
 ## Les diodes de l'onglet ⚙️ { #the-lamps-on-the-tab }
 
 Quatre petites diodes, une dans chaque coin de l'onglet ⚙️, placées comme ses tuiles : **OSC** verte en haut à gauche,
-**DMX** jaune en haut à droite, **NODE** de la couleur de sa tuile en bas à gauche, **BLUETOOTH** bleue en bas à droite.
+**DMX** jaune en haut à droite, **NODE** bleu-violet comme son icône, son halo ambre, en bas à gauche, **BLUETOOTH** bleue en bas à droite.
 Allumée, elle envoie ; NODE et BLUETOOTH sombres tant qu'elles attendent un ordinateur, avec un halo une fois connectées.
 
 ## Les pastilles envoient tout de suite { #the-round-buttons-send-at-once }
