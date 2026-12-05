@@ -20,14 +20,18 @@ Its [layout](../layouts/edit.md), with its own background and its own elements: 
 
 ## Lock it
 
-1. ![LOCK THIS DEVICE…](../images/en/tutorials/lock-installation-1.webp){ .phone-shot } Open ⚙️, then the **LOCK** tile, then
+1. Open ⚙️, then the **LOCK** tile, then
+
+    ![LOCK THIS DEVICE…](../images/en/tutorials/lock-installation-1.webp){ .phone-shot .below }
    **LOCK THIS DEVICE…**.
 2. **THE TABS IT KEEPS**: tick the tabs the visitors see.
 3. **SHOW ⚙️**: unticked, no settings at all.
 4. **WHAT IT SENDS**: tick OSC, DMX, Bluetooth: switched on when it locks, and every time the app starts.
 5. **ON THE SCREEN**: **Full screen**; **EASYOSC AS THE HOME APP** and **PIN THE APP** for a full lock (home and recent
    apps do nothing).
-6. ![The PIN](../images/en/tutorials/lock-installation-2.webp){ .phone-shot } **PIN** and **CONFIRM PIN**: 4 to 8 digits.
+6. **PIN** and **CONFIRM PIN**: 4 to 8 digits.
+
+    ![The PIN](../images/en/tutorials/lock-installation-2.webp){ .phone-shot .below }
 7. Tap **LOCK**.
 
 ## Unlock it

@@ -20,14 +20,18 @@ Son [layout](../layouts/edit.md), avec son propre fond et ses propres éléments
 
 ## Le verrouiller { #lock-it }
 
-1. ![LOCK THIS DEVICE…](../images/fr/tutorials/lock-installation-1.webp){ .phone-shot } Ouvrez ⚙️, puis la tuile **VERROUILLAGE**, puis
+1. Ouvrez ⚙️, puis la tuile **VERROUILLAGE**, puis
+
+    ![LOCK THIS DEVICE…](../images/fr/tutorials/lock-installation-1.webp){ .phone-shot .below }
    **VERROUILLER CET APPAREIL…**.
 2. **LES ONGLETS QU'IL GARDE** : cochez les onglets que voient les visiteurs.
 3. **AFFICHER ⚙️** : décoché, plus aucun réglage.
 4. **CE QU'IL ENVOIE** : cochez OSC, DMX, Bluetooth : activés au verrouillage, et à chaque démarrage de l'app.
 5. **SUR L'ÉCRAN** : **Plein écran** ; **EASYOSC COMME APP D'ACCUEIL** et **ÉPINGLER L'APP** pour un verrouillage complet
    (les boutons accueil et apps récentes ne font rien).
-6. ![The PIN](../images/fr/tutorials/lock-installation-2.webp){ .phone-shot } **PIN** et **CONFIRMATION** : de 4 à 8 chiffres.
+6. **PIN** et **CONFIRMATION** : de 4 à 8 chiffres.
+
+    ![The PIN](../images/fr/tutorials/lock-installation-2.webp){ .phone-shot .below }
 7. Cliquez sur **VERROUILLER**.
 
 ## Le déverrouiller { #unlock-it }

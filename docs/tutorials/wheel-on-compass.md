@@ -18,10 +18,16 @@ A [**WHEEL**](../elements/wheel.md) turned by the phone itself: it points where 
 2. Tap **+ ADD…**, then **WHEEL**.
 3. Double-click the wheel to open its window.
 4. **NAME**: type `HEADING`.
-5. ![](../images/en/tutorials/wheel-on-compass-1.webp){ .phone-shot } In **SENSORS**, tap **ASSIGN TO A SENSOR AXIS** and choose [**COMPASS**](../sensors/compass.md).
-6. ![](../images/en/tutorials/wheel-on-compass-2.webp){ .phone-shot } Tap **UPDATE**, then **EDIT** to leave edit mode.
+5. In **SENSORS**, tap **ASSIGN TO A SENSOR AXIS** and choose [**COMPASS**](../sensors/compass.md).
 
-![](../images/en/tutorials/wheel-on-compass-3.webp){ .phone-shot } Turn around with the phone flat: the wheel follows, and sends its value to `/easyOSC/HEADING` as it moves.
+    ![](../images/en/tutorials/wheel-on-compass-1.webp){ .phone-shot .below }
+6. Tap **UPDATE**, then **EDIT** to leave edit mode.
+
+    ![](../images/en/tutorials/wheel-on-compass-2.webp){ .phone-shot .below }
+
+Turn around with the phone flat: the wheel follows, and sends its value to `/easyOSC/HEADING` as it moves.
+
+![](../images/en/tutorials/wheel-on-compass-3.webp){ .phone-shot .below }
 
 !!! tip "A steady reading"
     The compass reads the Earth's magnetic field: speakers and steel truss can throw it off, and magnetic north is a few

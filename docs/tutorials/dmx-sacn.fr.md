@@ -15,7 +15,9 @@ Les consoles, les serveurs média et beaucoup de nodes le prennent.
 
 ## Activer le sACN { #switch-on-sacn }
 
-1. ![⚙️ DMX, sACN](../images/fr/tutorials/dmx-sacn-1.webp){ .phone-shot } Ouvrez ⚙️, puis la tuile **DMX**.
+1. Ouvrez ⚙️, puis la tuile **DMX**.
+
+    ![⚙️ DMX, sACN](../images/fr/tutorials/dmx-sacn-1.webp){ .phone-shot .below }
 2. **PROTOCOLE** : **sACN**.
 3. **ADRESSE DU RÉCEPTEUR (facultatif)** : laissez-la vide pour envoyer au groupe multicast de l'univers. Tapez une adresse
    seulement pour un récepteur qui attend sur sa propre adresse.

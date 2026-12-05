@@ -14,10 +14,14 @@ A [TCP](../elements/tcp.md) button that recalls a preset of a Lightware MX2 vide
 their outputs as the preset says.
 
 1. On a [layout](../layouts/edit.md) of your own, tap **EDIT**, then **+ ADD… › TCP**.
-2. ![DEVICE: Lightware MX2](../images/en/tutorials/mx2-preset-1.webp){ .phone-shot } Double-click it. **DEVICE**: **Lightware MX2**
+2. Double-click it. **DEVICE**: **Lightware MX2**
+
+    ![DEVICE: Lightware MX2](../images/en/tutorials/mx2-preset-1.webp){ .phone-shot .below }
    (port 6107).
 3. **FIND ON THE NETWORK** looks for it on the phone's networks; or type its address in **TARGET**.
-4. ![ACTION: Recall a preset](../images/en/tutorials/mx2-preset-2.webp){ .phone-shot } **ACTION**: **Recall a preset**,
+4. **ACTION**: **Recall a preset**,
+
+    ![ACTION: Recall a preset](../images/en/tutorials/mx2-preset-2.webp){ .phone-shot .below }
    then the preset's name. **SNIFF** asks the matrix its inputs, outputs and presets by name.
 5. **NAME**: the button's label, `SHOW 1` for instance. It is only a label: the button talks to the matrix, not OSC.
 6. Tap **UPDATE**, then **EDIT** to play.

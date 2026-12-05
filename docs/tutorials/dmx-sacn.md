@@ -15,7 +15,9 @@ media servers and many nodes take it.
 
 ## Switch on sACN
 
-1. ![⚙️ DMX, sACN](../images/en/tutorials/dmx-sacn-1.webp){ .phone-shot } Open ⚙️, then the **DMX** tile.
+1. Open ⚙️, then the **DMX** tile.
+
+    ![⚙️ DMX, sACN](../images/en/tutorials/dmx-sacn-1.webp){ .phone-shot .below }
 2. **PROTOCOL**: **sACN**.
 3. **RECEIVER ADDRESS (optional)**: leave it blank to send to the universe's multicast group. Type an address only for a
    receiver waiting on its own address.

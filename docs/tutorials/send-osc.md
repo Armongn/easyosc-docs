@@ -45,7 +45,9 @@ arrives.
 
 ## 3. In easyOSC
 
-1. ![](../images/en/tutorials/send-osc-1.webp){ .phone-shot } Open ⚙️ and the **OSC** tile.
+1. Open ⚙️ and the **OSC** tile.
+
+    ![](../images/en/tutorials/send-osc-1.webp){ .phone-shot .below }
 2. **IP ADDRESS**: type the computer's address, or let the magnifier
    [find it](../settings/osc.md#find-the-computer-the-scan).
 3. **SENDING PORT**: type your program's port.
@@ -56,9 +58,13 @@ bursts over Wi-Fi.
 
 ## 4. Check that it goes out
 
-1. ![](../images/en/tutorials/send-osc-2.webp){ .phone-shot } Move an element on **MY LAYOUT**, then open the **OSC** tile
+1. Move an element on **MY LAYOUT**, then open the **OSC** tile
+
+    ![](../images/en/tutorials/send-osc-2.webp){ .phone-shot .below }
    again: its box shows the last messages put on the network, the newest at the top. Nothing there: SEND OSC is off.
-2. ![](../images/en/tutorials/send-osc-3.webp){ .phone-shot } Tap **CHECK THE CONNECTIONS**, at the top of ⚙️. Its OSC
+2. Tap **CHECK THE CONNECTIONS**, at the top of ⚙️. Its OSC
+
+    ![](../images/en/tutorials/send-osc-3.webp){ .phone-shot .below }
    line says whether a machine answers at that address:
 
 | The OSC line says | What to do |

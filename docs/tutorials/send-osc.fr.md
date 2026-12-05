@@ -48,7 +48,9 @@ l'OSC arrive.
 
 ## 3. Dans easyOSC { #3-in-easyosc }
 
-1. ![](../images/fr/tutorials/send-osc-1.webp){ .phone-shot } Ouvrez ⚙️ et la tuile **OSC**.
+1. Ouvrez ⚙️ et la tuile **OSC**.
+
+    ![](../images/fr/tutorials/send-osc-1.webp){ .phone-shot .below }
 2. **ADRESSE IP** : tapez l'adresse de l'ordinateur, ou laissez la loupe
    [la trouver](../settings/osc.md#find-the-computer-the-scan).
 3. **PORT D'ENVOI** : tapez le port de votre programme.
@@ -59,10 +61,14 @@ arrive en retard et par paquets en Wi-Fi.
 
 ## 4. Vérifier que ça sort { #4-check-that-it-goes-out }
 
-1. ![](../images/fr/tutorials/send-osc-2.webp){ .phone-shot } Bougez un élément sur **MON LAYOUT**, puis rouvrez la tuile
+1. Bougez un élément sur **MON LAYOUT**, puis rouvrez la tuile
+
+    ![](../images/fr/tutorials/send-osc-2.webp){ .phone-shot .below }
    **OSC** : son cadre montre les derniers messages partis sur le réseau, le plus récent en haut. Rien : ENVOYER L'OSC
    est coupé.
-2. ![](../images/fr/tutorials/send-osc-3.webp){ .phone-shot } Cliquez sur **VÉRIFIER LES CONNEXIONS**, en haut de ⚙️. Sa
+2. Cliquez sur **VÉRIFIER LES CONNEXIONS**, en haut de ⚙️. Sa
+
+    ![](../images/fr/tutorials/send-osc-3.webp){ .phone-shot .below }
    ligne OSC dit si une machine répond à cette adresse :
 
 | La ligne OSC dit | Que faire |

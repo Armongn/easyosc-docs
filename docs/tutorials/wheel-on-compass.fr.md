@@ -19,10 +19,16 @@ Une [**ROUE**](../elements/wheel.md) tournée par le téléphone lui-même : ell
 2. Cliquez sur **+ AJOUTER…**, puis sur **ROUE**.
 3. Double clic sur la roue pour ouvrir sa fenêtre.
 4. **NOM** : tapez `HEADING`.
-5. ![](../images/fr/tutorials/wheel-on-compass-1.webp){ .phone-shot } Dans **CAPTEURS**, cliquez sur **ASSOCIER À UN AXE DE CAPTEUR** et choisissez [**BOUSSOLE**](../sensors/compass.md).
-6. ![](../images/fr/tutorials/wheel-on-compass-2.webp){ .phone-shot } Cliquez sur **VALIDER**, puis sur **EDIT** pour quitter le mode édition.
+5. Dans **CAPTEURS**, cliquez sur **ASSOCIER À UN AXE DE CAPTEUR** et choisissez [**BOUSSOLE**](../sensors/compass.md).
 
-![](../images/fr/tutorials/wheel-on-compass-3.webp){ .phone-shot } Tournez sur vous-même, le téléphone à plat : la roue suit, et envoie sa valeur à `/easyOSC/HEADING` en bougeant.
+    ![](../images/fr/tutorials/wheel-on-compass-1.webp){ .phone-shot .below }
+6. Cliquez sur **VALIDER**, puis sur **EDIT** pour quitter le mode édition.
+
+    ![](../images/fr/tutorials/wheel-on-compass-2.webp){ .phone-shot .below }
+
+Tournez sur vous-même, le téléphone à plat : la roue suit, et envoie sa valeur à `/easyOSC/HEADING` en bougeant.
+
+![](../images/fr/tutorials/wheel-on-compass-3.webp){ .phone-shot .below }
 
 !!! tip "Une lecture stable"
     La boussole lit le champ magnétique terrestre : les enceintes et les structures en acier peuvent la fausser, et le

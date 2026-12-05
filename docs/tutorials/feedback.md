@@ -17,7 +17,9 @@ sends back.
 
 ## 1. The phone listens
 
-1. ![](../images/en/tutorials/feedback-1.webp){ .phone-shot } Open ⚙️ and the **OSC** tile, set as in
+1. Open ⚙️ and the **OSC** tile, set as in
+
+    ![](../images/en/tutorials/feedback-1.webp){ .phone-shot .below }
    [Send OSC to another machine](send-osc.md).
 2. Tick **RECEIVE PORT**: the phone listens on that port, `9000` by default.
 3. Switch on **SEND OSC**: the phone listens while it sends.
@@ -25,14 +27,18 @@ sends back.
 ## 2. The fader follows
 
 1. On **MY LAYOUT**, tap **EDIT**, then **+ ADD…** and **FADER**.
-2. ![](../images/en/tutorials/feedback-2.webp){ .phone-shot } Double-click it. In **MISC SETTINGS**, tick
+2. Double-click it. In **MISC SETTINGS**, tick
+
+    ![](../images/en/tutorials/feedback-2.webp){ .phone-shot .below }
    **GET OSC FEEDBACK**.
 3. Tap **UPDATE**.
 
 ## 3. The toggle follows
 
 1. Add a **TOGGLE** the same way.
-2. ![](../images/en/tutorials/feedback-3.webp){ .phone-shot } In its **MISC SETTINGS**, tick **GET OSC FEEDBACK**.
+2. In its **MISC SETTINGS**, tick **GET OSC FEEDBACK**.
+
+    ![](../images/en/tutorials/feedback-3.webp){ .phone-shot .below }
 3. Tap **UPDATE**, then **EDIT**.
 
 ## 4. In your program

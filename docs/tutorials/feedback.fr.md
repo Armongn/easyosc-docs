@@ -17,7 +17,9 @@ programme renvoie.
 
 ## 1. Le téléphone écoute { #1-the-phone-listens }
 
-1. ![](../images/fr/tutorials/feedback-1.webp){ .phone-shot } Ouvrez ⚙️ et la tuile **OSC**, réglée comme dans
+1. Ouvrez ⚙️ et la tuile **OSC**, réglée comme dans
+
+    ![](../images/fr/tutorials/feedback-1.webp){ .phone-shot .below }
    [Envoyer de l'OSC à une machine distante](send-osc.md).
 2. Cochez **PORT DE RÉCEPTION** : le téléphone écoute sur ce port, `9000` par défaut.
 3. Activez **ENVOYER L'OSC** : le téléphone écoute tant qu'il envoie.
@@ -25,14 +27,18 @@ programme renvoie.
 ## 2. Le fader suit { #2-the-fader-follows }
 
 1. Sur **MON LAYOUT**, cliquez sur **EDIT**, puis **+ AJOUTER…** et **FADER**.
-2. ![](../images/fr/tutorials/feedback-2.webp){ .phone-shot } Double clic dessus. Dans **RÉGLAGES DIVERS**, cochez
+2. Double clic dessus. Dans **RÉGLAGES DIVERS**, cochez
+
+    ![](../images/fr/tutorials/feedback-2.webp){ .phone-shot .below }
    **RECEVOIR LE RETOUR OSC**.
 3. Cliquez sur **VALIDER**.
 
 ## 3. Le toggle suit { #3-the-toggle-follows }
 
 1. Ajoutez un **TOGGLE** de la même façon.
-2. ![](../images/fr/tutorials/feedback-3.webp){ .phone-shot } Dans ses **RÉGLAGES DIVERS**, cochez **RECEVOIR LE RETOUR
+2. Dans ses **RÉGLAGES DIVERS**, cochez **RECEVOIR LE RETOUR
+
+    ![](../images/fr/tutorials/feedback-3.webp){ .phone-shot .below }
    OSC**.
 3. Cliquez sur **VALIDER**, puis sur **EDIT**.
 

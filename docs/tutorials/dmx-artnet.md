@@ -15,7 +15,9 @@ into the DMX cable of the lights. Here: the phone on the same network as the nod
 
 ## Switch on Art-Net
 
-1. ![⚙️ DMX, Art-Net](../images/en/tutorials/dmx-artnet-1.webp){ .phone-shot } Open ⚙️, then the **DMX** tile.
+1. Open ⚙️, then the **DMX** tile.
+
+    ![⚙️ DMX, Art-Net](../images/en/tutorials/dmx-artnet-1.webp){ .phone-shot .below }
 2. **PROTOCOL**: **Art-Net**.
 3. The address: the node's own, or `255.255.255.255` to reach every node of the network
    ([broadcast](../glossary.md#broadcast)).
@@ -25,7 +27,9 @@ into the DMX cable of the lights. Here: the phone on the same network as the nod
 ## Patch a fader
 
 1. On a [layout](../layouts/edit.md) of your own, tap **EDIT**, then **+ ADD… › FADER**.
-2. ![The fader's DMX](../images/en/tutorials/dmx-artnet-2.webp){ .phone-shot } Double-click it. In **DMX**, **CHANNEL**: the
+2. Double-click it. In **DMX**, **CHANNEL**: the
+
+    ![The fader's DMX](../images/en/tutorials/dmx-artnet-2.webp){ .phone-shot .below }
    light's dimmer channel, 1 to 512. **UNIVERSE** blank: the one of [⚙️ DMX](../settings/dmx.md).
 3. Tap **UPDATE**, then **EDIT** to play.
 
