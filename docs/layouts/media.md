@@ -53,6 +53,10 @@ image.
 Tick it: the image, or a video, on the layout's screen. Two squares: **STANDARD** and **FULL SCREEN** (the layout on the
 whole screen), each its own image. The preview at the section's foot shows the result.
 
+Hold a square for its menu: **CHANGE IMAGE**, **CROP**, **REMOVE THE IMAGE**. REMOVE THE IMAGE takes it off (the library
+keeps it) and switches the screen off; ticked again, the screen shows its BACKGROUND COLOUR alone, never the tab's image,
+until you put one on it.
+
 | Setting | Does |
 | --- | --- |
 | **BACKGROUND COLOUR** | the layout's ground: its tab's colour until you choose one |

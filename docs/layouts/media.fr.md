@@ -53,6 +53,10 @@ l'image.
 Cochez-la : l'image, ou une vidéo, sur l'écran du layout. Deux carrés : **STANDARD** et **PLEIN ÉCRAN** (le layout sur tout
 l'écran), chacun son image. L'aperçu, au bas de la section, montre le résultat.
 
+Maintenez un carré appuyé pour son menu : **CHANGER L'IMAGE**, **RECADRER**, **RETIRER L'IMAGE**. RETIRER L'IMAGE l'enlève
+(la bibliothèque la garde) et éteint l'écran ; recoché, l'écran montre sa COULEUR DE FOND seule, jamais l'image de
+l'onglet, jusqu'à ce que vous y en mettiez une.
+
 | Réglage | Fait |
 | --- | --- |
 | **COULEUR DE FOND** | le fond du layout : la couleur de son onglet tant que vous n'en choisissez pas |
