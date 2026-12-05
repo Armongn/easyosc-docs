@@ -3,7 +3,7 @@ sources:
   - easyOSC/Views/ColorEditorPage.xaml.cs
   - easyOSC/Views/EditControlPopup.Colour.cs
   - easyOSC/Lang/windows/colourpicker.txt
-checked: c8d15ec5
+checked: df63afdd
 ---
 
 # Le sélecteur de couleur
@@ -17,7 +17,9 @@ Dans la [fenêtre EDIT](edit-window.md) d'un élément, **COULEUR** règle sa co
 ## Choisir une couleur
 
 1. Cliquez sur un carré de couleur : le **SÉLECTEUR DE COULEUR** s'ouvre.
-2. Choisissez la couleur sur la roue, puis sa **lumin.**osité et sa **sat.**uration sur leurs curseurs, ou tapez son `#RRGGBB`.
+2. Choisissez la couleur : sa saturation et sa luminosité sur le carré, sa teinte sur la bande à côté - ou sur les curseurs
+   **lumin.**osité et **sat.**uration, ou tapez son `#RRGGBB`. Un doigt posé sur le carré reste sur le carré jusqu'à ce qu'il se
+   lève, un doigt posé sur la bande reste sur la bande : glisser hors de l'un ne touche jamais l'autre.
 3. **RÉCENTES** garde les dernières couleurs utilisées : cliquez sur l'une d'elles pour la reprendre.
 4. Cliquez sur **UTILISER CETTE COULEUR**.
 

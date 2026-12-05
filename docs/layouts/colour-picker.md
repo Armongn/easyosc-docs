@@ -3,7 +3,7 @@ sources:
   - easyOSC/Views/ColorEditorPage.xaml.cs
   - easyOSC/Views/EditControlPopup.Colour.cs
   - easyOSC/Lang/windows/colourpicker.txt
-checked: c8d15ec5
+checked: df63afdd
 ---
 
 # The colour picker
@@ -17,7 +17,9 @@ COLOUR again resets all four.
 ## Pick a colour
 
 1. Tap a colour square: the **COLOUR PICKER** opens.
-2. Choose the colour on the wheel, then its **bright**ness and **sat**uration on their sliders, or type its `#RRGGBB`.
+2. Choose the colour: its saturation and brightness on the square, its hue on the strip beside it - or on the **bright**ness
+   and **sat**uration sliders, or type its `#RRGGBB`. A finger that lands on the square stays on the square until it lifts,
+   one that lands on the strip stays on the strip: sliding off one never moves the other.
 3. **RECENT** keeps the colours you used last: tap one to take it again.
 4. Tap **USE THIS COLOUR**.
 
