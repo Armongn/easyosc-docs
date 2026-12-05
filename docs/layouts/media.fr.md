@@ -41,6 +41,9 @@ Gardez le doigt sur l'une d'elles (ou sur son ⋯) pour son menu : **METTRE SUR 
 Cochez-la : l'image va sur l'onglet du layout, dans l'en-tête. Son carré **CHARGER MÉDIA**, à droite de la section, prend
 l'image.
 
+Maintenez le carré appuyé pour son menu : **CHANGER L'IMAGE**, **RECADRER**, **RETIRER L'IMAGE**. Retirée, l'onglet n'en
+montre plus - jamais celle de l'écran - jusqu'à ce que vous lui en mettiez une.
+
 | Choix | Fait |
 | --- | --- |
 | **AVANT LE TITRE** | l'image avant le nom de l'onglet |

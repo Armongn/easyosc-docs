@@ -41,6 +41,9 @@ Hold one (or its ⋯) for its menu: **PUT ON THE TAB**, **PUT ON THE SCREEN**, *
 Tick it: the image goes on the layout's tab, in the header. Its **LOAD MEDIA** square, at the section's right, takes the
 image.
 
+Hold the square for its menu: **CHANGE IMAGE**, **CROP**, **REMOVE THE IMAGE**. Removed, the tab shows none - never the
+screen's - until you put one on it.
+
 | Choice | Does |
 | --- | --- |
 | **BEFORE TITLE** | the image before the tab's name |
