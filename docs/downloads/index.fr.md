@@ -43,7 +43,7 @@ RESET. Ses faders ont GRAB FOCUS coupé : un seul pouce dessine toute la courbe 
 </div>
 <div class="patch-words" markdown>
 Joue un deck de MADRIX : deux decks de 16 effets avec leur pitch, le crossfader, le master, STROBE, FREEZE et RESET.
-Fait par Antoine Planchais, un grand merci à lui !
+Fait par [Antoine Planchais](https://www.instagram.com/planchais.antoine/){ target=_blank }, un grand merci à lui !
 
 [Télécharger Madrix_Deck.zip](files/Madrix_Deck.zip){ .md-button }
 </div>

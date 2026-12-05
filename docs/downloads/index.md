@@ -42,7 +42,7 @@ look shows what your own images do to a layout.
 </div>
 <div class="patch-words" markdown>
 Plays a MADRIX deck: two decks of 16 effects with their pitch, the crossfader, the master, STROBE, FREEZE and RESET.
-Made by Antoine Planchais, many thanks to him!
+Made by [Antoine Planchais](https://www.instagram.com/planchais.antoine/){ target=_blank }, many thanks to him!
 
 [Download Madrix_Deck.zip](files/Madrix_Deck.zip){ .md-button }
 </div>
