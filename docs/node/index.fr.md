@@ -15,9 +15,10 @@ renvoie depuis l'ordinateur : l'[OSC](../glossary.md#osc), le [DMX](../glossary.
 Servez-vous-en pour joindre un réseau de spectacle câblé sans Wi-Fi, ou pour une liaison plus stable. Pas à pas :
 [Connecter le NODE](../tutorials/connect-node.md).
 
-**Télécharger :** [la dernière version d'easyOSCNode](https://github.com/Armongn/easyOSCNode/releases/latest), gratuite, pour
-Windows. **Sur le téléphone :** [easyOSC Pro](https://play.google.com/store/apps/details?id=com.vincentlemoigne.easyosc.pro)
-ou [easyOSC, l'édition de base](https://play.google.com/store/apps/details?id=com.vincentlemoigne.easyosc), sur Google Play.
+--8<-- "_includes/node-downloads.fr.md"
+
+**Sur le téléphone :** [easyOSC Pro](https://play.google.com/store/apps/details?id=com.vincentlemoigne.easyosc.pro) ou
+[easyOSC, l'édition de base](https://play.google.com/store/apps/details?id=com.vincentlemoigne.easyosc), sur Google Play.
 
 <div class="clear"></div>
 

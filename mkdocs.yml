@@ -51,6 +51,8 @@ extra_javascript:
   - assets/zoom.js
   # THE ✎ in his browser alone (?vlm-edit) - loaded by no page until 2026-12-01 (his answer « Oui, le brancher »).
   - assets/editor.js
+  # THE NODE'S DOWNLOAD BUTTONS: the latest release's version and files, asked of GitHub as the page opens.
+  - assets/node-download.js
 
 plugins:
   - search
@@ -158,6 +160,7 @@ hooks:
 # The pieces tools/docs.py writes from the app's own words: included in the pages (--8<--), never pages of their own.
 exclude_docs: |
   _generated/
+  _includes/
 
 markdown_extensions:
   - admonition
@@ -173,6 +176,10 @@ markdown_extensions:
   - pymdownx.snippets:
       base_path: docs
       check_paths: true
+  # THE ICONS IN THE WORDS (the node's download buttons, 2026-12-05): :fontawesome-brands-windows: and the others, Material's own.
+  - pymdownx.emoji:
+      emoji_index: !!python/name:material.extensions.emoji.twemoji
+      emoji_generator: !!python/name:material.extensions.emoji.to_svg
 
 nav:
   - Documentation:

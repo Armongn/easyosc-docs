@@ -14,9 +14,10 @@ easyOSCNode is a small free program for Windows. The phone sends to it, by a USB
 the computer: [OSC](../glossary.md#osc), [DMX](../glossary.md#dmx) and [MIDI](../glossary.md#midi). Use it to reach a
 wired show network that has no Wi-Fi, or for a steadier link. Step by step: [Connect the NODE](../tutorials/connect-node.md).
 
-**Download:** [the latest easyOSCNode](https://github.com/Armongn/easyOSCNode/releases/latest), free, for Windows. **On the
-phone:** [easyOSC Pro](https://play.google.com/store/apps/details?id=com.vincentlemoigne.easyosc.pro) or [easyOSC, the basic
-edition](https://play.google.com/store/apps/details?id=com.vincentlemoigne.easyosc), on Google Play.
+--8<-- "_includes/node-downloads.md"
+
+**On the phone:** [easyOSC Pro](https://play.google.com/store/apps/details?id=com.vincentlemoigne.easyosc.pro) or
+[easyOSC, the basic edition](https://play.google.com/store/apps/details?id=com.vincentlemoigne.easyosc), on Google Play.
 
 <div class="clear"></div>
 

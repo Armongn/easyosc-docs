@@ -9,9 +9,15 @@ hide:
 
 # Téléchargements
 
-Des layouts prêts à jouer : téléchargez-en un, importez-le, mettez-le sur un onglet.
+## easyOSCNode
+
+Le programme gratuit par lequel le téléphone envoie, depuis un ordinateur : [easyOSCNode](../node/index.md).
+
+--8<-- "_includes/node-downloads.fr.md"
 
 ## Importer un layout
+
+Des layouts prêts à jouer : téléchargez-en un, importez-le, mettez-le sur un onglet.
 
 1. Téléchargez son `.zip` ci-dessous, sur le téléphone ou sur l'ordinateur où tourne easyOSC.
 2. Dans easyOSC : **⚙️** > **LAYOUTS** > **IMPORTER UN FICHIER DE LAYOUT…**, puis choisissez le `.zip`. Ses images

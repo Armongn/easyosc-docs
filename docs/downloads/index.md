@@ -9,9 +9,15 @@ hide:
 
 # Downloads
 
-Layouts ready to play: download one, import it, put it on a tab.
+## easyOSCNode
+
+The free program the phone sends through, from a computer: [easyOSCNode](../node/index.md).
+
+--8<-- "_includes/node-downloads.md"
 
 ## Import a layout
+
+Layouts ready to play: download one, import it, put it on a tab.
 
 1. Download its `.zip` below, on the phone or on the computer that runs easyOSC.
 2. In easyOSC: **⚙️** > **LAYOUTS** > **IMPORT LAYOUT FILE…**, then pick the `.zip`. Its images come with it.

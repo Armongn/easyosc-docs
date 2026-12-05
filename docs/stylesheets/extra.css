@@ -142,3 +142,16 @@
   .md-typeset .patch { flex-direction: column; }
   .md-typeset .patch-shot { flex: none; width: 260px; align-self: center; }
 }
+
+/* THE NODE'S DOWNLOAD BUTTONS (his words 2026-12-05: « put a big download button with the windows icon for windows and the version
+   number on the doc as well as the 2 linux buttons (with the beta mention) »): Windows big, on a line of its own; the two Linux
+   ones under it, smaller, each with its BETA mark. */
+.md-typeset .node-dl { margin: 1.2em 0 1.6em; }
+.md-typeset .node-dl .md-button { margin: 0 0.6em 0.6em 0; }
+.md-typeset .node-dl .node-dl-win { font-size: 1.15em; padding: 0.8em 1.8em; }
+.md-typeset .node-dl .md-button .twemoji { height: 1.4em; vertical-align: -0.35em; margin-right: 0.35em; }
+.md-typeset .node-dl .node-dl-win .twemoji { height: 1.6em; }
+.md-typeset .node-dl .node-dl-version { margin-left: 0.4em; opacity: 0.85; }
+.md-typeset .node-dl .node-dl-beta { margin-left: 0.5em; padding: 0.1em 0.45em; border: 1px solid currentColor; border-radius: 4px;
+  font-size: 0.75em; letter-spacing: 0.05em; }
+.md-typeset .node-dl p:last-child { font-size: 0.85em; opacity: 0.85; margin-top: 0.4em; }
