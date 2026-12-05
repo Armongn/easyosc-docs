@@ -19,7 +19,7 @@
 | ![](../images/en/add/receiver.png){ .add-icon } [**RECEIVER**](receiver.md) | shows incoming OSC | A screen for what your programs send back: a cue's name, a level, a clock. |
 | ![](../images/en/add/feed.png){ .add-icon } [**FEED**](feed.md) | rss/xml/json/html | Reads a page on the internet and shows it, or sends what it reads: the news, the weather, a score, a calendar, a value from a JSON. |
 | ![](../images/en/add/tcp.png){ .add-icon } [**TCP**](tcp.md) | matrix, projector, screens | A button that talks to a device in its own language: a projector's shutter, a video matrix's input, a recording in a streaming program. |
-| ![](../images/en/add/infrared.png){ .add-icon } [**INFRARED**](infrared.md) | tv remote | A television remote, through the phone's own infrared emitter: the screens of a venue, without their remotes. |
+| ![](../images/en/add/infrared.png){ .add-icon } [**INFRARED**](infrared.md) | tv remote | A television or projector remote, through the phone's own infrared emitter: the screens and projectors of a venue, without their remotes. |
 | ![](../images/en/add/sensors.png){ .add-icon } [**SENSORS**](sensors.md) | on / off for the tab | One switch for the whole tab: it arms every element of the tab that a sensor drives, and disarms them. |
 | ![](../images/en/add/reset.png){ .add-icon } [**RESET**](reset.md) | all back to defaults | One button that puts every element of the tab back to its default: the faders home, the toggles at rest, the clocks at their start. |
 | ![](../images/en/add/enlarge.png){ .add-icon } [**ENLARGE**](enlarge.md) | this tab full screen | The tab on the whole screen: the header, the tabs and the phone's own bars go away, the [layout](../layouts/edit.md) takes all the room. |
