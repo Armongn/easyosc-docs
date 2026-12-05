@@ -2,6 +2,9 @@
 sources:
   - easyOSC/Lang/windows/settings.txt
 checked: df63afdd
+toc_left: true
+hide:
+  - toc
 ---
 
 # Téléchargements
@@ -17,23 +20,6 @@ Des layouts prêts à jouer : téléchargez-en un, importez-le, mettez-le sur un
 
 !!! note "Dans l'édition de base"
     IMPORTER UN FICHIER DE LAYOUT… demande easyOSC Pro.
-
-## BAND FILTER
-
-<div class="patch" markdown>
-<div class="patch-shot" markdown>
-![BAND FILTER](files/band-filter.jpeg)
-</div>
-<div class="patch-words" markdown>
-Un égaliseur à huit bandes sur un habillage en bois : sept bandes de 63 Hz à 5 kHz et un niveau, deux encodeurs et un
-RESET. Ses faders ont GRAB FOCUS coupé : un seul pouce dessine toute la courbe (voir
-[Balayer une rangée](../tips/sweep-a-row.md)). Son allure montre ce que vos propres images font d'un layout.
-
-[Télécharger BAND_FILTER.zip](files/BAND_FILTER.zip){ .md-button }
-</div>
-</div>
-
----
 
 ## MADRIX DECK
 
@@ -63,5 +49,22 @@ bas, plein écran, et un trackpad pour la souris. Connectez d'abord le télépho
 [⚙️ BLUETOOTH](../settings/bluetooth.md)).
 
 [Télécharger MEDIA_PLAYER.zip](files/MEDIA_PLAYER.zip){ .md-button }
+</div>
+</div>
+
+---
+
+## BAND FILTER
+
+<div class="patch" markdown>
+<div class="patch-shot" markdown>
+![BAND FILTER](files/band-filter.jpeg)
+</div>
+<div class="patch-words" markdown>
+Un égaliseur à huit bandes sur un habillage en bois : sept bandes de 63 Hz à 5 kHz et un niveau, deux encodeurs et un
+RESET. Ses faders ont GRAB FOCUS coupé : un seul pouce dessine toute la courbe (voir
+[Balayer une rangée](../tips/sweep-a-row.md)). Son allure montre ce que vos propres images font d'un layout.
+
+[Télécharger BAND_FILTER.zip](files/BAND_FILTER.zip){ .md-button }
 </div>
 </div>

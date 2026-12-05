@@ -2,6 +2,9 @@
 sources:
   - easyOSC/Lang/windows/settings.txt
 checked: df63afdd
+toc_left: true
+hide:
+  - toc
 ---
 
 # Downloads
@@ -16,23 +19,6 @@ Layouts ready to play: download one, import it, put it on a tab.
 
 !!! note "In the basic edition"
     IMPORT LAYOUT FILE… needs easyOSC Pro.
-
-## BAND FILTER
-
-<div class="patch" markdown>
-<div class="patch-shot" markdown>
-![BAND FILTER](files/band-filter.jpeg)
-</div>
-<div class="patch-words" markdown>
-An eight-band equaliser on a wooden skin: seven bands from 63 Hz to 5 kHz and a level, two encoders and a RESET. Its
-faders have GRAB FOCUS off: one thumb draws the whole curve (see [Sweep across a row](../tips/sweep-a-row.md)). Its
-look shows what your own images do to a layout.
-
-[Download BAND_FILTER.zip](files/BAND_FILTER.zip){ .md-button }
-</div>
-</div>
-
----
 
 ## MADRIX DECK
 
@@ -61,5 +47,22 @@ A remote for whatever plays on a computer, over Bluetooth: play / pause, back, f
 screen, and a trackpad for the mouse. Connect the phone to the computer first (see [⚙️ BLUETOOTH](../settings/bluetooth.md)).
 
 [Download MEDIA_PLAYER.zip](files/MEDIA_PLAYER.zip){ .md-button }
+</div>
+</div>
+
+---
+
+## BAND FILTER
+
+<div class="patch" markdown>
+<div class="patch-shot" markdown>
+![BAND FILTER](files/band-filter.jpeg)
+</div>
+<div class="patch-words" markdown>
+An eight-band equaliser on a wooden skin: seven bands from 63 Hz to 5 kHz and a level, two encoders and a RESET. Its
+faders have GRAB FOCUS off: one thumb draws the whole curve (see [Sweep across a row](../tips/sweep-a-row.md)). Its
+look shows what your own images do to a layout.
+
+[Download BAND_FILTER.zip](files/BAND_FILTER.zip){ .md-button }
 </div>
 </div>
