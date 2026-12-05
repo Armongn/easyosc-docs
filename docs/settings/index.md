@@ -12,6 +12,12 @@ checked: c8d15ec5
 The **⚙️** tab holds every setting of the app, in **tiles**. Tap a tile to open its settings; **BACK**, or the phone's
 back, returns to the tiles.
 
+## The lamps on the ⚙️ tab
+
+Four small lamps, one in each corner of the ⚙️ tab, stand as its tiles do: **OSC** green top left, **DMX** yellow top
+right, **NODE** violet with a yellow edge bottom left, **BLUETOOTH** blue bottom right. Lit, it sends; BLUETOOTH dim
+while it waits for a computer, with a halo once connected.
+
 ## The round buttons send at once
 
 ![⚙️'s first opening: the round buttons](../images/en/settings/first-opening.webp){ .phone-shot }

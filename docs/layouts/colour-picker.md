@@ -3,7 +3,7 @@ sources:
   - easyOSC/Views/ColorEditorPage.xaml.cs
   - easyOSC/Views/EditControlPopup.Colour.cs
   - easyOSC/Lang/windows/colourpicker.txt
-checked: df63afdd
+checked: c8d15ec5
 ---
 
 # The colour picker

@@ -12,6 +12,12 @@ checked: c8d15ec5
 L'onglet **⚙️** contient tous les réglages de l'app, en **tuiles**. Cliquez sur une tuile pour ouvrir ses réglages ;
 **RETOUR**, ou le retour du téléphone, ramène aux tuiles.
 
+## Les diodes de l'onglet ⚙️ { #the-lamps-on-the-tab }
+
+Quatre petites diodes, une dans chaque coin de l'onglet ⚙️, placées comme ses tuiles : **OSC** verte en haut à gauche,
+**DMX** jaune en haut à droite, **NODE** violette bordée de jaune en bas à gauche, **BLUETOOTH** bleue en bas à droite.
+Allumée, elle envoie ; BLUETOOTH sombre tant qu'elle attend un ordinateur, avec un halo une fois connectée.
+
 ## Les pastilles envoient tout de suite { #the-round-buttons-send-at-once }
 
 ![⚙️'s first opening: the round buttons](../images/fr/settings/first-opening.webp){ .phone-shot }
