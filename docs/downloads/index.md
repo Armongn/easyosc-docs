@@ -19,28 +19,47 @@ Layouts ready to play: download one, import it, put it on a tab.
 
 ## BAND FILTER
 
-[Download BAND_FILTER.zip](files/BAND_FILTER.zip){ .md-button }
-
+<div class="patch" markdown>
+<div class="patch-shot" markdown>
+![BAND FILTER](files/band-filter.jpeg)
+</div>
+<div class="patch-words" markdown>
 An eight-band equaliser on a wooden skin: seven bands from 63 Hz to 5 kHz and a level, two encoders and a RESET. Its
 faders have GRAB FOCUS off: one thumb draws the whole curve (see [Sweep across a row](../tips/sweep-a-row.md)). Its
 look shows what your own images do to a layout.
 
-![BAND FILTER](files/band-filter.jpeg){ .phone-shot }
+[Download BAND_FILTER.zip](files/BAND_FILTER.zip){ .md-button }
+</div>
+</div>
+
+---
 
 ## MADRIX DECK
 
-[Download Madrix_Deck.zip](files/Madrix_Deck.zip){ .md-button }
-
+<div class="patch" markdown>
+<div class="patch-shot" markdown>
+![MADRIX DECK](files/madrix-deck.jpeg)
+</div>
+<div class="patch-words" markdown>
 Plays a MADRIX deck: two decks of 16 effects with their pitch, the crossfader, the master, STROBE, FREEZE and RESET.
 Made by Antoine Planchais, many thanks to him!
 
-![MADRIX DECK](files/madrix-deck.jpeg){ .phone-shot }
+[Download Madrix_Deck.zip](files/Madrix_Deck.zip){ .md-button }
+</div>
+</div>
+
+---
 
 ## MEDIA PLAYER
 
-[Download MEDIA_PLAYER.zip](files/MEDIA_PLAYER.zip){ .md-button }
-
+<div class="patch" markdown>
+<div class="patch-shot" markdown>
+![MEDIA PLAYER](files/media-player.jpeg)
+</div>
+<div class="patch-words" markdown>
 A remote for whatever plays on a computer, over Bluetooth: play / pause, back, forward, volume, up and down, full
 screen, and a trackpad for the mouse. Connect the phone to the computer first (see [⚙️ BLUETOOTH](../settings/bluetooth.md)).
 
-![MEDIA PLAYER](files/media-player.jpeg){ .phone-shot }
+[Download MEDIA_PLAYER.zip](files/MEDIA_PLAYER.zip){ .md-button }
+</div>
+</div>

@@ -20,29 +20,48 @@ Des layouts prêts à jouer : téléchargez-en un, importez-le, mettez-le sur un
 
 ## BAND FILTER
 
-[Télécharger BAND_FILTER.zip](files/BAND_FILTER.zip){ .md-button }
-
+<div class="patch" markdown>
+<div class="patch-shot" markdown>
+![BAND FILTER](files/band-filter.jpeg)
+</div>
+<div class="patch-words" markdown>
 Un égaliseur à huit bandes sur un habillage en bois : sept bandes de 63 Hz à 5 kHz et un niveau, deux encodeurs et un
 RESET. Ses faders ont GRAB FOCUS coupé : un seul pouce dessine toute la courbe (voir
 [Balayer une rangée](../tips/sweep-a-row.md)). Son allure montre ce que vos propres images font d'un layout.
 
-![BAND FILTER](files/band-filter.jpeg){ .phone-shot }
+[Télécharger BAND_FILTER.zip](files/BAND_FILTER.zip){ .md-button }
+</div>
+</div>
+
+---
 
 ## MADRIX DECK
 
-[Télécharger Madrix_Deck.zip](files/Madrix_Deck.zip){ .md-button }
-
+<div class="patch" markdown>
+<div class="patch-shot" markdown>
+![MADRIX DECK](files/madrix-deck.jpeg)
+</div>
+<div class="patch-words" markdown>
 Joue un deck de MADRIX : deux decks de 16 effets avec leur pitch, le crossfader, le master, STROBE, FREEZE et RESET.
 Fait par Antoine Planchais, un grand merci à lui !
 
-![MADRIX DECK](files/madrix-deck.jpeg){ .phone-shot }
+[Télécharger Madrix_Deck.zip](files/Madrix_Deck.zip){ .md-button }
+</div>
+</div>
+
+---
 
 ## MEDIA PLAYER
 
-[Télécharger MEDIA_PLAYER.zip](files/MEDIA_PLAYER.zip){ .md-button }
-
+<div class="patch" markdown>
+<div class="patch-shot" markdown>
+![MEDIA PLAYER](files/media-player.jpeg)
+</div>
+<div class="patch-words" markdown>
 Une télécommande pour ce qui joue sur un ordinateur, en Bluetooth : lecture / pause, retour, avance, volume, haut et
 bas, plein écran, et un trackpad pour la souris. Connectez d'abord le téléphone à l'ordinateur (voir
 [⚙️ BLUETOOTH](../settings/bluetooth.md)).
 
-![MEDIA PLAYER](files/media-player.jpeg){ .phone-shot }
+[Télécharger MEDIA_PLAYER.zip](files/MEDIA_PLAYER.zip){ .md-button }
+</div>
+</div>

@@ -124,3 +124,17 @@
 .vlm-zoom { position: fixed; inset: 0; z-index: 1000; display: flex; align-items: center; justify-content: center;
   background: rgba(0, 0, 0, 0.85); cursor: zoom-out; }
 .vlm-zoom img { max-width: 95vw; max-height: 95vh; object-fit: contain; border-radius: 8px; box-shadow: 0 0 2rem #000; }
+
+/* DOWNLOADS: EVERY PATCH THE SAME (his words 2026-12-05: « chaque patch doit être présenté de la même manière dans le même
+   canvas. Titre au dessus, image à gauche, texte a droite et bouton download en dessous du texte (colonne de droite). Puis
+   séparateur et patch suivant. ») - one under the other on a phone. */
+.md-typeset .patch { display: flex; gap: 1.6rem; align-items: flex-start; }
+.md-typeset .patch-shot { flex: 0 0 260px; }
+.md-typeset .patch-shot img { display: block; width: 100%; border-radius: 8px; }
+.md-typeset .patch-shot p { margin: 0; }
+.md-typeset .patch-words { flex: 1 1 auto; min-width: 0; }
+.md-typeset .patch-words > p:first-child { margin-top: 0; }
+@media screen and (max-width: 44.9375em) {
+  .md-typeset .patch { flex-direction: column; }
+  .md-typeset .patch-shot { flex: none; width: 260px; align-self: center; }
+}
