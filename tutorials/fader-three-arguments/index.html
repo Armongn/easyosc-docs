@@ -3989,16 +3989,22 @@ every message.</p>
 <h2 id="steps">Steps<a class="headerlink" href="#steps" title="Permanent link">&para;</a></h2>
 <ol>
 <li>Open <strong>MY LAYOUT</strong> and tap <strong>EDIT</strong>.</li>
-<li><img alt="" class="phone-shot" src="../../images/en/tutorials/fader-three-arguments-1.webp" /> Tap <strong>+ ADD…</strong>, then <a href="../../elements/fader/"><strong>FADER</strong></a>.</li>
-<li>Double-click the fader to open its window.</li>
-<li><strong>NAME</strong>: type <code>ANGLE</code>. The address becomes <code>/easyOSC/ANGLE</code>.</li>
-<li><img alt="" class="phone-shot" src="../../images/en/tutorials/fader-three-arguments-2.webp" /> <strong>MIN</strong> <code>0</code>, <strong>MAX</strong> <code>360</code>.</li>
-<li>In <strong>WHAT GOES OUT</strong>, tap the <strong>VALUE</strong> and choose <strong>INTEGER · MIN - MAX</strong>: the fader sends 0 to 360.</li>
-<li>Tap <strong>+ ARGUMENT</strong>, then <strong>VALUE</strong>: a second VALUE comes after the first. Leave it on <strong>0 - 1 · NORMALISED</strong>.</li>
-<li><img alt="" class="phone-shot" src="../../images/en/tutorials/fader-three-arguments-3.webp" /> Tap <strong>+ ARGUMENT</strong>, then <strong>TRUE (T)</strong>.</li>
-<li>Tap <strong>UPDATE</strong>, then <strong>EDIT</strong> to leave edit mode.</li>
+<li>
+<p>Tap <strong>+ ADD…</strong>, then <a href="../../elements/fader/"><strong>FADER</strong></a>.</p>
+<p><img alt="" class="phone-shot below" src="../../images/en/tutorials/fader-three-arguments-1.webp" />
+3. Double-click the fader to open its window.
+4. <strong>NAME</strong>: type <code>ANGLE</code>. The address becomes <code>/easyOSC/ANGLE</code>.
+5. <strong>MIN</strong> <code>0</code>, <strong>MAX</strong> <code>360</code>.</p>
+<p><img alt="" class="phone-shot below" src="../../images/en/tutorials/fader-three-arguments-2.webp" />
+6. In <strong>WHAT GOES OUT</strong>, tap the <strong>VALUE</strong> and choose <strong>INTEGER · MIN - MAX</strong>: the fader sends 0 to 360.
+7. Tap <strong>+ ARGUMENT</strong>, then <strong>VALUE</strong>: a second VALUE comes after the first. Leave it on <strong>0 - 1 · NORMALISED</strong>.
+8. Tap <strong>+ ARGUMENT</strong>, then <strong>TRUE (T)</strong>.</p>
+<p><img alt="" class="phone-shot below" src="../../images/en/tutorials/fader-three-arguments-3.webp" />
+9. Tap <strong>UPDATE</strong>, then <strong>EDIT</strong> to leave edit mode.</p>
+</li>
 </ol>
-<p><img alt="" class="phone-shot" src="../../images/en/tutorials/fader-three-arguments-4.webp" /> Move the fader: at the middle it sends <code>/easyOSC/ANGLE 180 0.5 T</code>, at the top <code>/easyOSC/ANGLE 360 1.0 T</code>.</p>
+<p>Move the fader: at the middle it sends <code>/easyOSC/ANGLE 180 0.5 T</code>, at the top <code>/easyOSC/ANGLE 360 1.0 T</code>.</p>
+<p><img alt="" class="phone-shot below" src="../../images/en/tutorials/fader-three-arguments-4.webp" /></p>
 <p>A fixed argument on a fader goes with every message. On a button it says when it goes: see
 <a href="../../osc/messages/#when-a-message-goes">When a message goes</a>.</p>
 
@@ -4111,6 +4117,8 @@ every message.</p>
         <script src="../../assets/zoom.js"></script>
       
         <script src="../../assets/editor.js"></script>
+      
+        <script src="../../assets/node-download.js"></script>
       
     
   </body>

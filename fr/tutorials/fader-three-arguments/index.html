@@ -3988,16 +3988,22 @@
 <h2 id="etapes">Étapes<a class="headerlink" href="#etapes" title="Permanent link">&para;</a></h2>
 <ol>
 <li>Ouvrez <strong>MON LAYOUT</strong> et cliquez sur <strong>EDIT</strong>.</li>
-<li><img alt="" class="phone-shot" src="../../../images/fr/tutorials/fader-three-arguments-1.webp" /> Cliquez sur <strong>+ AJOUTER…</strong>, puis sur <a href="../../elements/fader/"><strong>FADER</strong></a>.</li>
-<li>Double clic sur le fader pour ouvrir sa fenêtre.</li>
-<li><strong>NOM</strong> : tapez <code>ANGLE</code>. L'adresse devient <code>/easyOSC/ANGLE</code>.</li>
-<li><img alt="" class="phone-shot" src="../../../images/fr/tutorials/fader-three-arguments-2.webp" /> <strong>MIN</strong> <code>0</code>, <strong>MAX</strong> <code>360</code>.</li>
-<li>Dans <strong>CE QUI SORT</strong>, cliquez sur la <strong>VALEUR</strong> et choisissez <strong>INTEGER · MIN - MAX</strong> : le fader envoie de 0 à 360.</li>
-<li>Cliquez sur <strong>+ ARGUMENT</strong>, puis sur <strong>VALEUR</strong> : une deuxième VALEUR vient après la première. Laissez-la sur <strong>0 - 1 · NORMALISED</strong>.</li>
-<li><img alt="" class="phone-shot" src="../../../images/fr/tutorials/fader-three-arguments-3.webp" /> Cliquez sur <strong>+ ARGUMENT</strong>, puis sur <strong>TRUE (T)</strong>.</li>
-<li>Cliquez sur <strong>VALIDER</strong>, puis sur <strong>EDIT</strong> pour quitter le mode édition.</li>
+<li>
+<p>Cliquez sur <strong>+ AJOUTER…</strong>, puis sur <a href="../../elements/fader/"><strong>FADER</strong></a>.</p>
+<p><img alt="" class="phone-shot below" src="../../../images/fr/tutorials/fader-three-arguments-1.webp" />
+3. Double clic sur le fader pour ouvrir sa fenêtre.
+4. <strong>NOM</strong> : tapez <code>ANGLE</code>. L'adresse devient <code>/easyOSC/ANGLE</code>.
+5. <strong>MIN</strong> <code>0</code>, <strong>MAX</strong> <code>360</code>.</p>
+<p><img alt="" class="phone-shot below" src="../../../images/fr/tutorials/fader-three-arguments-2.webp" />
+6. Dans <strong>CE QUI SORT</strong>, cliquez sur la <strong>VALEUR</strong> et choisissez <strong>INTEGER · MIN - MAX</strong> : le fader envoie de 0 à 360.
+7. Cliquez sur <strong>+ ARGUMENT</strong>, puis sur <strong>VALEUR</strong> : une deuxième VALEUR vient après la première. Laissez-la sur <strong>0 - 1 · NORMALISED</strong>.
+8. Cliquez sur <strong>+ ARGUMENT</strong>, puis sur <strong>TRUE (T)</strong>.</p>
+<p><img alt="" class="phone-shot below" src="../../../images/fr/tutorials/fader-three-arguments-3.webp" />
+9. Cliquez sur <strong>VALIDER</strong>, puis sur <strong>EDIT</strong> pour quitter le mode édition.</p>
+</li>
 </ol>
-<p><img alt="" class="phone-shot" src="../../../images/fr/tutorials/fader-three-arguments-4.webp" /> Bougez le fader : au milieu il envoie <code>/easyOSC/ANGLE 180 0.5 T</code>, en haut <code>/easyOSC/ANGLE 360 1.0 T</code>.</p>
+<p>Bougez le fader : au milieu il envoie <code>/easyOSC/ANGLE 180 0.5 T</code>, en haut <code>/easyOSC/ANGLE 360 1.0 T</code>.</p>
+<p><img alt="" class="phone-shot below" src="../../../images/fr/tutorials/fader-three-arguments-4.webp" /></p>
 <p>Un argument fixe sur un fader part avec chaque message. Sur un bouton, il dit quand il part : voir
 <a href="../../osc/messages/#when-a-message-goes">Quand un message part</a>.</p>
 
@@ -4110,6 +4116,8 @@
         <script src="../../../assets/zoom.js"></script>
       
         <script src="../../../assets/editor.js"></script>
+      
+        <script src="../../../assets/node-download.js"></script>
       
     
   </body>

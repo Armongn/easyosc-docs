@@ -4009,20 +4009,26 @@
 <a href="../wheel-on-compass/">compass wheel</a> moves a light's pan too.</p>
 <h2 id="switch-on-dmx">Switch on DMX<a class="headerlink" href="#switch-on-dmx" title="Permanent link">&para;</a></h2>
 <ol>
-<li><img alt="" class="phone-shot" src="../../images/en/tutorials/osc-and-dmx-1.webp" /> Open ⚙️ and the <strong>DMX</strong> tile.</li>
-<li>Choose <strong>Art-Net</strong> or <strong>sACN</strong>.</li>
-<li>Art-Net: type the node's address, or <code>255.255.255.255</code> to reach every node on the network. sACN: leave the address
-   blank to send to the <a href="../../glossary/#universe">universe</a>'s <a href="../../glossary/#multicast">multicast</a> address.</li>
-<li>Switch on <strong>SEND DMX</strong>.</li>
+<li>
+<p>Open ⚙️ and the <strong>DMX</strong> tile.</p>
+<p><img alt="" class="phone-shot below" src="../../images/en/tutorials/osc-and-dmx-1.webp" />
+2. Choose <strong>Art-Net</strong> or <strong>sACN</strong>.
+3. Art-Net: type the node's address, or <code>255.255.255.255</code> to reach every node on the network. sACN: leave the address
+   blank to send to the <a href="../../glossary/#universe">universe</a>'s <a href="../../glossary/#multicast">multicast</a> address.
+4. Switch on <strong>SEND DMX</strong>.</p>
+</li>
 </ol>
 <p>OSC keeps going as before: see <a href="../../getting-started/connect/">Send OSC to a program</a>.</p>
 <h2 id="patch-the-wheel">Patch the wheel<a class="headerlink" href="#patch-the-wheel" title="Permanent link">&para;</a></h2>
 <ol>
 <li>On <strong>MY LAYOUT</strong>, tap <strong>EDIT</strong>, then double-click the wheel.</li>
-<li><img alt="" class="phone-shot" src="../../images/en/tutorials/osc-and-dmx-2.webp" /> In <strong>DMX</strong>, type the <strong>CHANNEL</strong>: 1 to 512, the light's pan channel.</li>
-<li><strong>UNIVERSE</strong>: leave it blank to use the one in <a href="../../settings/dmx/">⚙️ DMX</a>.</li>
-<li>Tick <strong>16 BITS</strong> for a finer move: it takes this channel and the next one.</li>
-<li>Tap <strong>UPDATE</strong>, then <strong>EDIT</strong>.</li>
+<li>
+<p>In <strong>DMX</strong>, type the <strong>CHANNEL</strong>: 1 to 512, the light's pan channel.</p>
+<p><img alt="" class="phone-shot below" src="../../images/en/tutorials/osc-and-dmx-2.webp" />
+3. <strong>UNIVERSE</strong>: leave it blank to use the one in <a href="../../settings/dmx/">⚙️ DMX</a>.
+4. Tick <strong>16 BITS</strong> for a finer move: it takes this channel and the next one.
+5. Tap <strong>UPDATE</strong>, then <strong>EDIT</strong>.</p>
+</li>
 </ol>
 <p>Turn around with the phone: the wheel sends <code>/easyOSC/HEADING</code> in OSC and its DMX level on its channel, together.</p>
 <div class="admonition tip">
@@ -4139,6 +4145,8 @@
         <script src="../../assets/zoom.js"></script>
       
         <script src="../../assets/editor.js"></script>
+      
+        <script src="../../assets/node-download.js"></script>
       
     
   </body>
