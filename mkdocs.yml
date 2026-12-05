@@ -115,6 +115,7 @@ plugins:
             "Undo": "Annuler"
             "Check before the show": "Vérifier avant le spectacle"
             "Keyboard shortcuts": "Raccourcis clavier"
+            "Downloads": "Téléchargements"
             "⚙️ Settings": "⚙️ Réglages"
             "About": "À propos"
             "MIDI ROUTING": "ROUTAGE MIDI"
@@ -270,6 +271,11 @@ nav:
       - Undo: tips/undo.md
       - Check before the show: tips/check-connections.md
       - Keyboard shortcuts: tips/keyboard-shortcuts.md
+  # DOWNLOADS (1.9.1 (99), his words 2026-12-04: « Ajouter des layouts au téléchargement dans une page Downloads de la doc, avec
+  # un Screenshot de chaque patch, une présentation et le .zip dans l'entete de la page, mettre un petit tuto qui explique comment
+  # importer un patch »; his answers « Onglet en haut, 1 page (Recommandé) », « La page DOWNLOADS »): online just after 1.9.1.
+  - Downloads:
+      - downloads/index.md
   - "⚙️ Settings":
       - settings/index.md
       - OSC: settings/osc.md
