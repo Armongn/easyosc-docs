@@ -15,6 +15,8 @@ What comes in and goes out, in three tabs: **OSC**, **DMX** and **MIDI**. **IN**
 **OUT** is what the node sends. A port the show program already listens on, on the same computer, cannot be heard here too;
 Art-Net broadcast and sACN can. Closed, it listens to nothing.
 
+<div class="clear"></div>
+
 | Tab | What it shows |
 | --- | --- |
 | **OSC** | a line for each address, as in the node's window: IN in green, OUT in blue |

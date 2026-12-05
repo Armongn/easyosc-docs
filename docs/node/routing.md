@@ -18,6 +18,8 @@ plugged into one computer plays on another. Remember to run a node on the target
 A row for each MIDI device of this computer, a column for each computer: tick a box to send that device there. Orange: the
 computer is not reached.
 
+<div class="clear"></div>
+
 | Column | What it does |
 | --- | --- |
 | **ANSWER FROM** | the computer whose answer (lights, motor faders) goes back to the device |

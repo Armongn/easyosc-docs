@@ -15,6 +15,8 @@ en [Art-Net](../glossary.md#art-net). **SCANNER** relance la recherche ; le curs
 réseau de cet ordinateur, quelques secondes), **/22**, **/16**, **/8**. Au-delà de /24, une barre montre l'avancée, avec
 **ANNULER**.
 
+<div class="clear"></div>
+
 | Réglage | Ce qu'il fait |
 | --- | --- |
 | **+ NODES DISTANTS** | demande aussi à chaque node relié à celui-ci ce qu'il trouve sur ses propres réseaux ; **VU PAR** dit qui a trouvé chaque machine |

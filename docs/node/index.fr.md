@@ -8,14 +8,20 @@ checked: ed70568e
 
 # ![](../images/fr/icons/node.png){ .add-icon } easyOSCNode
 
+![La fenêtre du NODE](../images/fr/tutorials/connect-node-1.webp){ .pc-shot }
+
 easyOSCNode est un petit programme gratuit pour Windows. Le téléphone lui envoie, par un câble USB ou en Wi-Fi, et il
 renvoie depuis l'ordinateur : l'[OSC](../glossary.md#osc), le [DMX](../glossary.md#dmx) et le [MIDI](../glossary.md#midi).
 Servez-vous-en pour joindre un réseau de spectacle câblé sans Wi-Fi, ou pour une liaison plus stable. Pas à pas :
 [Connecter le NODE](../tutorials/connect-node.md).
 
-## Sa fenêtre { #its-window }
+**Télécharger :** [la dernière version d'easyOSCNode](https://github.com/Armongn/easyOSCNode/releases/latest), gratuite, pour
+Windows. **Sur le téléphone :** [easyOSC Pro](https://play.google.com/store/apps/details?id=com.vincentlemoigne.easyosc.pro)
+ou [easyOSC, l'édition de base](https://play.google.com/store/apps/details?id=com.vincentlemoigne.easyosc), sur Google Play.
 
-![La fenêtre du NODE](../images/fr/tutorials/connect-node-1.webp){ .pc-shot }
+<div class="clear"></div>
+
+## Sa fenêtre { #its-window }
 
 | Partie | Ce qu'elle fait |
 | --- | --- |

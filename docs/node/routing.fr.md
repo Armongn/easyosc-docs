@@ -18,6 +18,8 @@ retour : un contrôleur branché sur un ordinateur joue sur un autre. Pensez à 
 Une ligne par appareil MIDI de cet ordinateur, une colonne par ordinateur : cochez une case pour y envoyer cet appareil.
 Orange : l'ordinateur n'est pas joint.
 
+<div class="clear"></div>
+
 | Colonne | Ce qu'elle fait |
 | --- | --- |
 | **RÉPONSE DE** | l'ordinateur dont la réponse (lumières, faders motorisés) revient à l'appareil |

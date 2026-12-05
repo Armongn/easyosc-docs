@@ -14,6 +14,8 @@ Lists the machines on this computer's networks: their name, IP address, MAC and 
 [Art-Net](../glossary.md#art-net). **SCAN** asks again; the slider at the right sets how wide: **/24** (this computer's own
 network, a few seconds), **/22**, **/16**, **/8**. Wider than /24, a bar shows the progress, with **CANCEL**.
 
+<div class="clear"></div>
+
 | Setting | What it does |
 | --- | --- |
 | **+ REMOTE NODES** | also asks each node linked to this one what it finds on its own networks; **SEEN BY** says who found each machine |

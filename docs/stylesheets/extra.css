@@ -115,6 +115,10 @@
   .md-typeset img.pc-shot { float: none; display: block; width: 100%; margin: 0.6em auto; }
 }
 
+/* A TABLE NEVER BESIDE A PICTURE (his words 2026-12-05, the node's pages: « jamais a coté d'un tableau pour éviter d'avoir ce
+   tableau completement étiré et illisible »): what follows starts under the picture. */
+.md-typeset .clear { clear: both; }
+
 /* A BAR OF THE APP alone (the selection bar, his words 2026-12-01: « ajouter un screenshot de la selection bar »): its own width,
    on a line of its own. */
 .md-typeset img.bar-shot { display: block; width: 100%; max-width: 540px; border-radius: 6px; margin: 0.4em 0 0.8em; }

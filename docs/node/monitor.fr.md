@@ -15,6 +15,8 @@ port tapés (`0.0.0.0`, toutes les adresses de cet ordinateur, et `13000`, le po
 **ÉCOUTER** cliqué ; **SORTIE** est ce que le node envoie. Un port que le logiciel du spectacle écoute déjà, sur le même
 ordinateur, ne peut pas être écouté ici aussi ; le broadcast Art-Net et le sACN le peuvent. Fermé, il n'écoute rien.
 
+<div class="clear"></div>
+
 | Onglet | Ce qu'il montre |
 | --- | --- |
 | **OSC** | une ligne par adresse, comme dans la fenêtre du node : l'ENTRÉE en vert, la SORTIE en bleu |
