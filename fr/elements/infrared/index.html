@@ -316,6 +316,28 @@
   
   
   
+    
+    
+      <li class="md-tabs__item">
+        <a href="../../node/" class="md-tabs__link">
+          
+  
+  
+    
+  
+  easyOSCNode
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
     <li class="md-tabs__item">
       <a href="../../about/" class="md-tabs__link">
         
@@ -3672,6 +3694,228 @@
   
   
   
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5" >
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../../node/" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    easyOSCNode
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_5" id="__nav_5_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_5_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_5">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    easyOSCNode
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../node/routing/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    ROUTAGE MIDI
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../node/scan/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    SCAN RÉSEAU
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../node/monitor/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    MONITEUR
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../node/settings/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    RÉGLAGES (☰)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../node/about/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    À PROPOS (?)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
     <li class="md-nav__item">
       <a href="../../about/" class="md-nav__link">
         
@@ -3771,8 +4015,8 @@
 <p><img alt="The INFRARED" class="element-shot" src="../../../images/fr/elements/infrared.webp" />
 <a href="../../../images/fr/elements/infrared-misc.webp"><img alt="Its EDIT window: MISC SETTINGS" class="window-part" src="../../../images/fr/elements/infrared-misc.webp" /></a></p>
 </div>
-<p>Une télécommande de télévision, par l'émetteur infrarouge du téléphone lui-même : les écrans d'un lieu, sans leurs
-télécommandes. Son nom par défaut est <strong>INFRAROUGE</strong> ; le nom n'est que son étiquette. En BETA.</p>
+<p>Une télécommande de télévision ou de projecteur, par l'émetteur infrarouge du téléphone lui-même : les écrans et les
+projecteurs d'un lieu, sans leurs télécommandes. Son nom par défaut est <strong>INFRAROUGE</strong> ; le nom n'est que son étiquette. En BETA.</p>
 <p>Seulement sur un téléphone qui a un <strong>émetteur infrarouge</strong> : + AJOUTER ne le propose que là.</p>
 <h2 id="en-jouer">En jouer<a class="headerlink" href="#en-jouer" title="Permanent link">&para;</a></h2>
 <p>Ses touches sont celles d'une télécommande : alimentation, entrée, pavé numérique, flèches et OK, volume, chaînes,
@@ -3790,8 +4034,12 @@ réagit.</p>
 </thead>
 <tbody>
 <tr>
-<td><strong>MARQUE DE TV</strong></td>
-<td>la marque de la télévision. Chacune dit si ses codes ont été testés : ceux de Hisense l'ont été, sur une 65A7HQTUK.</td>
+<td><strong>CATÉGORIE</strong></td>
+<td>ce qu'elle pilote : TV, <strong>PROJECTEUR</strong>, VCR, DVD, SAT, AMP, HIFI, DVD-T, AUX (toutes les marques)</td>
+</tr>
+<tr>
+<td><strong>MARQUE</strong></td>
+<td>la marque de l'appareil, dans sa catégorie. Chacune dit si ses codes ont été testés : ceux de Hisense l'ont été, sur une 65A7HQTUK. Les projecteurs (Barco, Panasonic, Epson, Sony, NEC, Optoma, BenQ...) viennent de bases de données publiques et n'ont jamais été testés.</td>
 </tr>
 <tr>
 <td><strong>TOUCHE MAINTENUE RÉPÉTÉE TOUTES LES</strong></td>
@@ -3799,11 +4047,12 @@ réagit.</p>
 </tr>
 <tr>
 <td><strong>BLOCS</strong></td>
-<td>les parties de la télécommande affichées : Entrée / Alimentation, Pavé numérique, Navigation, Volume / Chaînes, Sources, Lecture</td>
+<td>les parties de la télécommande affichées : Entrée / Alimentation, Pavé numérique, Navigation, Volume / Chaînes, Sources, Lecture, Projecteur (BLANK, FREEZE, PATTERN, AUTO, ASPECT, ZOOM, FOCUS). Un projecteur affiche ses blocs Sources et Projecteur, pas le pavé numérique.</td>
 </tr>
 </tbody>
 </table>
-<p>Une touche pour laquelle la marque n'a pas de code est dessinée en grisé plutôt qu'omise : la télécommande garde sa forme.</p>
+<p>La marque est écrite en haut de la télécommande. Une touche pour laquelle la marque n'a pas de code est dessinée en grisé
+plutôt qu'omise : la télécommande garde sa forme. ZOOM et FOCUS se répètent tant qu'on les tient.</p>
 <p>Si rien ne se passe : <em>Ce téléphone n'a pas d'émetteur infrarouge</em>, ou <em>Ce téléphone refuse l'infrarouge aux autres
 apps</em>, dit l'élément.</p>
 

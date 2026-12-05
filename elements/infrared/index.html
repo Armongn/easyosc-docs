@@ -316,6 +316,28 @@
   
   
   
+    
+    
+      <li class="md-tabs__item">
+        <a href="../../node/" class="md-tabs__link">
+          
+  
+  
+    
+  
+  easyOSCNode
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
     <li class="md-tabs__item">
       <a href="../../about/" class="md-tabs__link">
         
@@ -3672,6 +3694,228 @@
   
   
   
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5" >
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../../node/" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    easyOSCNode
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_5" id="__nav_5_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_5_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_5">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    easyOSCNode
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../node/routing/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    MIDI ROUTING
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../node/scan/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    NETWORK SCAN
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../node/monitor/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    MONITOR
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../node/settings/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    SETTINGS (☰)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../node/about/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    ABOUT (?)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
     <li class="md-nav__item">
       <a href="../../about/" class="md-nav__link">
         
@@ -3771,7 +4015,8 @@
 <p><img alt="The INFRARED" class="element-shot" src="../../images/en/elements/infrared.webp" />
 <a href="../../images/en/elements/infrared-misc.webp"><img alt="Its EDIT window: MISC SETTINGS" class="window-part" src="../../images/en/elements/infrared-misc.webp" /></a></p>
 </div>
-<p>A television remote, through the phone's own infrared emitter: the screens of a venue, without their remotes. Its
+<p>A television or projector remote, through the phone's own infrared emitter: the screens and projectors of a venue, without
+their remotes. Its
 default name is <strong>REMOTE</strong>; the name is only its label. In BETA.</p>
 <p>Only on a phone with an <strong>infrared emitter</strong>: + ADD offers it there only.</p>
 <h2 id="play-it">Play it<a class="headerlink" href="#play-it" title="Permanent link">&para;</a></h2>
@@ -3789,8 +4034,12 @@ another. Held, it tries one brand a second and shows its name: let go when the T
 </thead>
 <tbody>
 <tr>
-<td><strong>TV BRAND</strong></td>
-<td>the television's brand. Each says whether its codes were tested: Hisense's were, on a 65A7HQTUK.</td>
+<td><strong>CATEGORY</strong></td>
+<td>what it drives: TV, <strong>PROJECTOR</strong>, VCR, DVD, SAT, AMP, HIFI, DVD-T, AUX (every brand)</td>
+</tr>
+<tr>
+<td><strong>BRAND</strong></td>
+<td>the device's brand, in its category. Each says whether its codes were tested: Hisense's were, on a 65A7HQTUK. The projectors (Barco, Panasonic, Epson, Sony, NEC, Optoma, BenQ...) come from public databases and were never tested.</td>
 </tr>
 <tr>
 <td><strong>HELD KEY REPEATS EVERY</strong></td>
@@ -3798,11 +4047,12 @@ another. Held, it tries one brand a second and shows its name: let go when the T
 </tr>
 <tr>
 <td><strong>BLOCKS</strong></td>
-<td>the remote's parts shown: Input / Power, Keypad, Navigation, Volume / Channels, Sources, Playback</td>
+<td>the remote's parts shown: Input / Power, Keypad, Navigation, Volume / Channels, Sources, Playback, Projector (BLANK, FREEZE, PATTERN, AUTO, ASPECT, ZOOM, FOCUS). A projector shows its Sources and Projector blocks, not the keypad.</td>
 </tr>
 </tbody>
 </table>
-<p>A key the brand has no code for is drawn greyed rather than left out, so the remote keeps its shape.</p>
+<p>The brand is written along the remote's top. A key the brand has no code for is drawn greyed rather than left out, so the
+remote keeps its shape. ZOOM and FOCUS repeat while held.</p>
 <p>If nothing happens: <em>This phone has no infrared emitter</em>, or <em>This phone refuses infrared to other apps</em>, says the element.</p>
 
 

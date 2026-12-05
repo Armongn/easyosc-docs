@@ -316,6 +316,28 @@
   
   
   
+    
+    
+      <li class="md-tabs__item">
+        <a href="../../node/" class="md-tabs__link">
+          
+  
+  
+    
+  
+  easyOSCNode
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
     <li class="md-tabs__item">
       <a href="../../about/" class="md-tabs__link">
         
@@ -2646,6 +2668,17 @@
   
 </li>
       
+        <li class="md-nav__item">
+  <a href="#5-more-from-what-comes-back" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        5. Plus de ce qui revient
+      
+    </span>
+  </a>
+  
+</li>
+      
     </ul>
   
 </nav>
@@ -3692,6 +3725,228 @@
   
   
   
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5" >
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../../node/" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    easyOSCNode
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_5" id="__nav_5_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_5_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_5">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    easyOSCNode
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../node/routing/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    ROUTAGE MIDI
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../node/scan/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    SCAN RÉSEAU
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../node/monitor/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    MONITEUR
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../node/settings/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    RÉGLAGES (☰)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../node/about/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    À PROPOS (?)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
     <li class="md-nav__item">
       <a href="../../about/" class="md-nav__link">
         
@@ -3783,6 +4038,17 @@
   
 </li>
       
+        <li class="md-nav__item">
+  <a href="#5-more-from-what-comes-back" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        5. Plus de ce qui revient
+      
+    </span>
+  </a>
+  
+</li>
+      
     </ul>
   
 </nav>
@@ -3862,6 +4128,43 @@ programme renvoie.</p>
 </tbody>
 </table>
 <p>Bougez le fader dans votre programme : celui du téléphone suit. Ce qui revient n'est jamais renvoyé.</p>
+<h2 id="5-more-from-what-comes-back">5. Plus de ce qui revient<a class="headerlink" href="#5-more-from-what-comes-back" title="Permanent link">&para;</a></h2>
+<p>Sous <strong>RECEVOIR LE RETOUR OSC</strong>, ses propres lignes, chacune avec sa flèche :</p>
+<table>
+<thead>
+<tr>
+<th>Élément</th>
+<th>Ligne</th>
+<th>Ce qu'elle fait</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>FADER</td>
+<td><strong>LISSER LE RETOUR</strong></td>
+<td>il glisse vers chaque valeur reçue : plus fluide avec un émetteur lent, un peu plus tard à l'écran</td>
+</tr>
+<tr>
+<td>TOGGLE</td>
+<td><strong>VALEUR QUI L'ALLUME</strong></td>
+<td>cette valeur l'allume, toute autre l'éteint. Cocher RECEVOIR LE RETOUR OSC la remplit avec ce que le toggle envoie à ON (son numéro dans une grille) ; changez-la à votre guise. Vide : ON et OFF tels qu'il les envoie</td>
+</tr>
+<tr>
+<td>TOGGLE</td>
+<td>son carré</td>
+<td>la couleur qu'il prend sur cette valeur. Aucune : sa couleur ON</td>
+</tr>
+<tr>
+<td>TOGGLE</td>
+<td><strong>AFFICHER LE TEXTE REÇU</strong></td>
+<td>le dernier texte reçu, en petit sous son nom. Un nombre seul ne s'affiche pas</td>
+</tr>
+</tbody>
+</table>
+<p>Un <a href="../../elements/trigger/">TRIGGER</a> a les trois mêmes lignes que le toggle : sans VALEUR QUI L'ALLUME, il clignote à chaque
+message.</p>
+<p>Ce qui revient pendant que vous tenez un bouton, et juste après l'avoir lâché, s'applique une fois lâché : votre
+programme a le dernier mot.</p>
 <div class="admonition tip">
 <p class="admonition-title">Le retour activé dans le programme</p>
 <p>Certains programmes n'envoient leur retour que s'il est activé dans leurs réglages, et vers un port à eux : réglez

@@ -316,6 +316,28 @@
   
   
   
+    
+    
+      <li class="md-tabs__item">
+        <a href="../../node/" class="md-tabs__link">
+          
+  
+  
+    
+  
+  easyOSCNode
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
     <li class="md-tabs__item">
       <a href="../../about/" class="md-tabs__link">
         
@@ -3670,6 +3692,228 @@
   
   
   
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5" >
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../../node/" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    easyOSCNode
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_5" id="__nav_5_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_5_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_5">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    easyOSCNode
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../node/routing/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    ROUTAGE MIDI
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../node/scan/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    SCAN RÉSEAU
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../node/monitor/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    MONITEUR
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../node/settings/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    RÉGLAGES (☰)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../node/about/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    À PROPOS (?)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
     <li class="md-nav__item">
       <a href="../../about/" class="md-nav__link">
         
@@ -3791,7 +4035,7 @@ cue : une seule fenêtre pour tous.</p>
 <tbody>
 <tr>
 <td><strong>NOM</strong></td>
-<td>un <strong>préfixe</strong> : chaque élément garde un numéro, dans l'ordre de sélection. <code>CH_</code> donne <code>CH_1</code>, <code>CH_2</code>...</td>
+<td>un <strong>préfixe</strong> : chaque élément garde un numéro, dans l'ordre de sélection. <code>CH_</code> donne <code>CH_1</code>, <code>CH_2</code>... Son <strong>PAS</strong> vaut 1 à chaque ouverture : 10 donne <code>CH_1</code>, <code>CH_11</code>, <code>CH_21</code>...</td>
 </tr>
 <tr>
 <td><strong>COULEUR</strong></td>
@@ -3808,6 +4052,10 @@ cue : une seule fenêtre pour tous.</p>
 <tr>
 <td><strong>FORCER L'ADRESSE</strong></td>
 <td><code>#</code> devient le numéro de chaque élément : <code>/cue/#</code> donne <code>/cue/1</code>, <code>/cue/2</code>...</td>
+</tr>
+<tr>
+<td><strong>VALEUR QUI L'ALLUME</strong></td>
+<td>avec un <strong>PAS</strong>, le premier élément prend la valeur tapée, chaque suivant + PAS</td>
 </tr>
 </tbody>
 </table>

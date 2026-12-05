@@ -316,6 +316,28 @@
   
   
   
+    
+    
+      <li class="md-tabs__item">
+        <a href="../../node/" class="md-tabs__link">
+          
+  
+  
+    
+  
+  easyOSCNode
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
     <li class="md-tabs__item">
       <a href="../../about/" class="md-tabs__link">
         
@@ -3694,6 +3716,228 @@
   
   
   
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5" >
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../../node/" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    easyOSCNode
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_5" id="__nav_5_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_5_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_5">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    easyOSCNode
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../node/routing/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    ROUTAGE MIDI
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../node/scan/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    SCAN RÉSEAU
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../node/monitor/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    MONITEUR
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../node/settings/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    RÉGLAGES (☰)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../node/about/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    À PROPOS (?)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
     <li class="md-nav__item">
       <a href="../../about/" class="md-nav__link">
         
@@ -3856,7 +4100,7 @@ changer sa place.</p>
 <tbody>
 <tr>
 <td><strong>GO</strong></td>
-<td>quand elle se joue : <strong>À L'APPUI</strong>, <strong>APRÈS ↑</strong> (une fois la ligne du dessus finie) ou <strong>AVEC ↑</strong> (en même temps qu'elle)</td>
+<td>quand elle se joue : <strong>À L'APPUI</strong>, <strong>APRÈS ↑</strong> (une fois la ligne du dessus finie), <strong>AVEC ↑</strong> (en même temps qu'elle) ou <strong>GO</strong> : elle attend l'appui suivant, comme une liste de cues. Chaque appui joue le GO suivant ; un appui pendant que des lignes se jouent lance le GO suivant, ce qui joue continue. Le bouton dit le suivant, <em>GO 2 / 5</em>, et RESET revient au début.</td>
 </tr>
 <tr>
 <td>son ACTION</td>
@@ -3898,6 +4142,10 @@ une fois la ligne finie, le capteur le pilote à nouveau.</p>
 <tr>
 <td><strong>AFFICHER LE BOUTON RESET</strong></td>
 <td>le RESET sur le tiers gauche du bouton</td>
+</tr>
+<tr>
+<td><strong>ARRÊT APRÈS LE DERNIER GO</strong></td>
+<td>désactivé : l'appui après le dernier GO rejoue la liste depuis le début. Activé : rien jusqu'au RESET.</td>
 </tr>
 </tbody>
 </table>

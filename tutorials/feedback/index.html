@@ -316,6 +316,28 @@
   
   
   
+    
+    
+      <li class="md-tabs__item">
+        <a href="../../node/" class="md-tabs__link">
+          
+  
+  
+    
+  
+  easyOSCNode
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
     <li class="md-tabs__item">
       <a href="../../about/" class="md-tabs__link">
         
@@ -2646,6 +2668,17 @@
   
 </li>
       
+        <li class="md-nav__item">
+  <a href="#5-more-from-what-comes-back" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        5. More from what comes back
+      
+    </span>
+  </a>
+  
+</li>
+      
     </ul>
   
 </nav>
@@ -3692,6 +3725,228 @@
   
   
   
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5" >
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../../node/" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    easyOSCNode
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_5" id="__nav_5_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_5_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_5">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    easyOSCNode
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../node/routing/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    MIDI ROUTING
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../node/scan/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    NETWORK SCAN
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../node/monitor/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    MONITOR
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../node/settings/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    SETTINGS (☰)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../node/about/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    ABOUT (?)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
     <li class="md-nav__item">
       <a href="../../about/" class="md-nav__link">
         
@@ -3783,6 +4038,17 @@
   
 </li>
       
+        <li class="md-nav__item">
+  <a href="#5-more-from-what-comes-back" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        5. More from what comes back
+      
+    </span>
+  </a>
+  
+</li>
+      
     </ul>
   
 </nav>
@@ -3861,6 +4127,43 @@ sends back.</p>
 </tbody>
 </table>
 <p>Move the fader in your program: the phone's follows. What comes back is never sent back.</p>
+<h2 id="5-more-from-what-comes-back">5. More from what comes back<a class="headerlink" href="#5-more-from-what-comes-back" title="Permanent link">&para;</a></h2>
+<p>Under <strong>GET OSC FEEDBACK</strong>, its own rows, each with its arrow:</p>
+<table>
+<thead>
+<tr>
+<th>Element</th>
+<th>Row</th>
+<th>What it does</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>FADER</td>
+<td><strong>SMOOTH WHAT COMES BACK</strong></td>
+<td>it glides to each value received: smoother from a slow sender, a little later on screen</td>
+</tr>
+<tr>
+<td>TOGGLE</td>
+<td><strong>VALUE THAT LIGHTS IT</strong></td>
+<td>this value lights it, any other puts it out. Ticking GET OSC FEEDBACK fills it with what the toggle sends at ON (its number in a grid); change it as you like. Empty: ON and OFF as it sends them</td>
+</tr>
+<tr>
+<td>TOGGLE</td>
+<td>its square</td>
+<td>the colour it takes on that value. None: its ON colour</td>
+</tr>
+<tr>
+<td>TOGGLE</td>
+<td><strong>SHOW THE TEXT RECEIVED</strong></td>
+<td>the last text received, small under its name. A number alone is not shown</td>
+</tr>
+</tbody>
+</table>
+<p>A <a href="../../elements/trigger/">TRIGGER</a> has the same three toggle rows: without a VALUE THAT LIGHTS IT, it flashes at each
+message.</p>
+<p>What comes back while you hold a button, and just after you let go, is applied once you have let go: your program has
+the last word.</p>
 <div class="admonition tip">
 <p class="admonition-title">Feedback switched on in the program</p>
 <p>Some programs send their feedback only when it is switched on in their settings, and to a port of their own: set
