@@ -23,5 +23,5 @@
 | ![](../images/en/add/sensors.png){ .add-icon } [**SENSORS**](sensors.md) | on / off for the tab | One switch for the whole tab: it arms every element of the tab that a sensor drives, and disarms them. |
 | ![](../images/en/add/reset.png){ .add-icon } [**RESET**](reset.md) | all back to defaults | One button that puts every element of the tab back to its default: the faders home, the toggles at rest, the clocks at their start. |
 | ![](../images/en/add/enlarge.png){ .add-icon } [**ENLARGE**](enlarge.md) | this tab full screen | The tab on the whole screen: the header, the tabs and the phone's own bars go away, the [layout](../layouts/edit.md) takes all the room. |
-| **GROUPS** | buttons that show one group of elements at a time |  |
+| ![](../images/en/add/groups.png){ .add-icon } [**GROUPS**](groups.md) | buttons that show one group of elements at a time | A zone of your [layout](../layouts/edit.md) that holds several groups of elements, and a bank of buttons that shows one group at a time: page 1, page 2, page 3... |
 | ![](../images/en/add/stack.png){ .add-icon } [**STACK**](stack.md) | a cue list on one button | A cue list on one button: each press plays the next line. |

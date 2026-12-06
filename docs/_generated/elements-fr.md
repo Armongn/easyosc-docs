@@ -23,5 +23,5 @@
 | ![](../images/fr/add/sensors.png){ .add-icon } [**CAPTEURS**](sensors.md) | on / off de l'onglet | Un seul interrupteur pour tout l'onglet : il active chaque élément de l'onglet piloté par un capteur, et les désactive. |
 | ![](../images/fr/add/reset.png){ .add-icon } [**RESET**](reset.md) | tout par défaut | Un bouton qui remet chaque élément de l'onglet à sa valeur par défaut : les faders à leur place, les toggles au repos, les horloges à leur départ. |
 | ![](../images/fr/add/enlarge.png){ .add-icon } [**ENLARGE**](enlarge.md) | cet onglet en plein écran | L'onglet sur tout l'écran : l'en-tête, les onglets et les barres du téléphone s'en vont, le [layout](../layouts/edit.md) prend toute la place. |
-| **GROUPS** | des boutons qui affichent un groupe d'éléments à la fois |  |
+| ![](../images/en/add/groups.png){ .add-icon } [**GROUPS**](groups.md) | des boutons qui affichent un groupe d'éléments à la fois | Une zone de votre [layout](../layouts/edit.md) qui contient plusieurs groupes d'éléments, et une banque de boutons qui en montre un à la fois : page 1, page 2, page 3... |
 | ![](../images/fr/add/stack.png){ .add-icon } [**STACK**](stack.md) | une cue list sur un bouton | Une cue list sur un seul bouton : chaque appui joue la ligne suivante. |

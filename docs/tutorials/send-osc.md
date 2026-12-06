@@ -14,12 +14,6 @@ checked: a55ed9b2
 The phone sends, your program listens on another machine: here is everything to set and to check so that the OSC
 arrives.
 
-<video class="tutorial-video" autoplay loop muted playsinline src="../../videos/en/send-osc.mp4"></video>
-
-*The whole tutorial in two minutes, on the phone: each step written at the bottom, a dot where the finger touches.*
-
-<div class="clear"></div>
-
 ## 1. The same network
 
 1. Put the phone and the computer on the same network: the same Wi-Fi, or the computer on a cable to the same router.
@@ -94,3 +88,9 @@ bursts over Wi-Fi.
 
 - Try the phone's hotspot: the computer joins the phone's own Wi-Fi, with nothing in between.
 - Or a USB cable, through [easyOSCNode](connect-node.md).
+
+## Video tutorial
+
+The whole tutorial in two minutes, on the phone: each step written at the bottom, a dot where the finger touches.
+
+<video class="tutorial-video" controls loop muted playsinline preload="metadata" src="../../videos/en/send-osc.mp4"></video>
