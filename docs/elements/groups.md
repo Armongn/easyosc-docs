@@ -8,6 +8,10 @@ checked: cfbaaec6
 
 # ![](../images/en/add/groups.png){ .add-icon } GROUPS
 
+<div class="element-top" markdown>
+![The GROUPS](../images/en/elements/groups.webp){ .element-shot }
+</div>
+
 !!! note "BETA"
     GROUPS is new: tell us how it behaves on your show.
 

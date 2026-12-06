@@ -8,6 +8,10 @@ checked: cfbaaec6
 
 # ![](../images/en/add/groups.png){ .add-icon } GROUPS
 
+<div class="element-top" markdown>
+![Le GROUPS](../images/fr/elements/groups.webp){ .element-shot }
+</div>
+
 !!! note "BETA"
     GROUPS est nouveau : dites-nous comment il se comporte sur votre spectacle.
 
