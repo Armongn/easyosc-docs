@@ -129,6 +129,12 @@
 .md-typeset .md-typeset__scrollwrap, .md-typeset table, .md-typeset h2 { clear: both; }
 .md-typeset img.phone-shot, .md-typeset img.pc-shot { clear: right; }
 
+/* A PAGE'S HEAD: ITS PICTURE AT THE LEFT, THE TEXT AT ITS RIGHT (his words 2026-12-06: « dans la doc, mets toujours l'image dans la
+   colone de gauche et le texte à droite dans les entetes (comme sur les screenshots) »): the picture right after a page's title. */
+@media screen and (min-width: 45em) {
+  .md-typeset h1 + p > img.phone-shot:first-child, .md-typeset h1 + p > img.pc-shot:first-child { float: left; clear: left; margin: 0 1.4em 1em 0; }
+}
+
 /* A BAR OF THE APP alone (the selection bar, his words 2026-12-01: « ajouter un screenshot de la selection bar »): its own width,
    on a line of its own. */
 .md-typeset img.bar-shot { display: block; width: 100%; max-width: 540px; border-radius: 6px; margin: 0.4em 0 0.8em; }
@@ -165,3 +171,6 @@
 .md-typeset .node-dl .node-dl-beta { margin-left: 0.5em; padding: 0.1em 0.45em; border: 1px solid currentColor; border-radius: 4px;
   font-size: 0.75em; letter-spacing: 0.05em; }
 .md-typeset .node-dl p:last-child { font-size: 0.85em; opacity: 0.85; margin-top: 0.4em; }
+
+/* (90) A TUTORIAL'S VIDEO (his answer 19 / 19, 2026-12-06: « Sur le site de la doc »): the phone's screen, small, looping, muted. */
+.md-typeset video.tutorial-video { display: block; width: 300px; max-width: 100%; margin: 0.6em 0; border-radius: 10px; }

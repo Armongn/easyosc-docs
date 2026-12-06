@@ -99,6 +99,13 @@
         <xhtml:link rel="alternate" hreflang="fr" href="https://armongn.github.io/easyosc-docs/fr/elements/fixture-test/"/>
     </url>
     <url>
+        <loc>https://armongn.github.io/easyosc-docs/elements/groups/</loc>
+        <lastmod>2026-12-06</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://armongn.github.io/easyosc-docs/elements/groups/"/>
+        <xhtml:link rel="alternate" hreflang="fr" href="https://armongn.github.io/easyosc-docs/fr/elements/groups/"/>
+    </url>
+    <url>
         <loc>https://armongn.github.io/easyosc-docs/elements/infrared/</loc>
         <lastmod>2026-12-06</lastmod>
         <changefreq>daily</changefreq>
@@ -818,6 +825,13 @@
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="fr" href="https://armongn.github.io/easyosc-docs/fr/elements/fixture-test/"/>
         <xhtml:link rel="alternate" hreflang="en" href="https://armongn.github.io/easyosc-docs/elements/fixture-test/"/>
+    </url>
+    <url>
+        <loc>https://armongn.github.io/easyosc-docs/fr/elements/groups/</loc>
+        <lastmod>2026-12-06</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="fr" href="https://armongn.github.io/easyosc-docs/fr/elements/groups/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://armongn.github.io/easyosc-docs/elements/groups/"/>
     </url>
     <url>
         <loc>https://armongn.github.io/easyosc-docs/fr/elements/infrared/</loc>
