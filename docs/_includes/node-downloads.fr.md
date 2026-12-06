@@ -7,3 +7,7 @@
 Gratuit. Windows 10 / 11 : lancez le `.exe`. Linux (bêta, un Raspberry Pi 3 / 4 / 5 sous un système 64 bits pour le second) :
 `chmod +x` sur le fichier, puis `sudo ./<fichier> install`.
 </div>
+
+Windows affiche « Windows a protégé votre ordinateur » ? Le node n'est pas signé : cliquez sur **Informations complémentaires**, puis sur **Exécuter quand même**.
+
+![Windows a protégé votre ordinateur : Exécuter quand même](../images/fr/node/smartscreen.png){ .pc-shot }

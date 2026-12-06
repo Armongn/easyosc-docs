@@ -7,3 +7,5 @@
 Free. Windows 10 / 11: run the `.exe`. Linux (beta, a Raspberry Pi 3 / 4 / 5 on a 64-bit system for the second):
 `chmod +x` the file, then `sudo ./<file> install`.
 </div>
+
+Windows says “Windows protected your PC”? The node is not signed: click **More info**, then **Run anyway**.
