@@ -61,7 +61,7 @@ Double-click it: [its window](edit-window.md) holds its name, its [colours](colo
 [what it sends](../osc/messages.md), its DMX patch and its sensors. **UPDATE** keeps the changes, **CANCEL** leaves it as it was.
 
 With several elements selected, their window sets all of them at once: the NAME becomes a prefix, each element keeps a
-number, in the order you selected them.
+number, in the order you selected them (a `#` in the NAME is where the number goes: `CH_#_L` gives `CH_1_L`, `CH_2_L`...).
 
 ## The built-in tabs
 

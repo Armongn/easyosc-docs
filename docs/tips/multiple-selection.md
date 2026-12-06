@@ -31,7 +31,7 @@ In EDIT, three ways:
 
 | Setting | For several elements |
 | --- | --- |
-| **NAME** | a **prefix**: each element keeps a number, in the order selected. `CH_` gives `CH_1`, `CH_2`... Its **STEP** is 1 at each opening: 10 gives `CH_1`, `CH_11`, `CH_21`... |
+| **NAME** | a **prefix**: each element keeps a number, in the order selected. `CH_` gives `CH_1`, `CH_2`... A `#` puts the number where it stands: `CH_#_L` gives `CH_1_L`, `CH_2_L`... Its **STEP** is 1 at each opening: 10 gives `CH_1`, `CH_11`, `CH_21`... |
 | **COLOUR** | applied to all of them |
 | **DMX CHANNEL** | lays the whole selection out from there, each element taking the channels it needs: 1, 2, 3... |
 | a fixed **INTEGER** or **FLOAT** | a **START** and a **STEP**: START 10, STEP 1 gives 10, 11, 12... |

@@ -62,7 +62,7 @@ Double clic dessus : [sa fenêtre](edit-window.md) contient son nom, ses [couleu
 comme il était.
 
 Avec plusieurs éléments sélectionnés, leur fenêtre les règle tous à la fois : le NOM devient un préfixe, chaque élément garde
-un numéro, dans l'ordre où vous les avez sélectionnés.
+un numéro, dans l'ordre où vous les avez sélectionnés (un `#` dans le NOM est la place du numéro : `CH_#_G` donne `CH_1_G`, `CH_2_G`...).
 
 ## Les onglets intégrés { #the-built-in-tabs }
 

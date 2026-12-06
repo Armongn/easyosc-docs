@@ -123,6 +123,12 @@
    tableau completement étiré et illisible »): what follows starts under the picture. */
 .md-typeset .clear { clear: both; }
 
+/* ...ON EVERY PAGE, NEVER TWO SIDE BY SIDE (his words 2026-12-06, tips/multiple-selection online: « on the tips section a lot of images
+   are still side by side which makes the tables unreadable »): every table and every section start under the pictures before them,
+   and a picture that follows another goes under it, not beside it - his « Réduites, à côté du texte » kept for the text. */
+.md-typeset .md-typeset__scrollwrap, .md-typeset table, .md-typeset h2 { clear: both; }
+.md-typeset img.phone-shot, .md-typeset img.pc-shot { clear: right; }
+
 /* A BAR OF THE APP alone (the selection bar, his words 2026-12-01: « ajouter un screenshot de la selection bar »): its own width,
    on a line of its own. */
 .md-typeset img.bar-shot { display: block; width: 100%; max-width: 540px; border-radius: 6px; margin: 0.4em 0 0.8em; }
