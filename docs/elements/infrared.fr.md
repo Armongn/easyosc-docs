@@ -32,7 +32,7 @@ réagit.
 | Réglage | Ce qu'il fait |
 | --- | --- |
 | **CATÉGORIE** | ce qu'elle pilote : TV, **PROJECTEUR**, VCR, DVD, SAT, AMP, HIFI, DVD-T, AUX (toutes les marques) |
-| **MARQUE** | la marque de l'appareil, dans sa catégorie. Chacune dit si ses codes ont été testés : ceux de Hisense l'ont été, sur une 65A7HQTUK. Les projecteurs (Barco, Panasonic, Epson, Sony, NEC, Optoma, BenQ...) viennent de bases de données publiques et n'ont jamais été testés. |
+| **MARQUE** | la marque de l'appareil, dans sa catégorie. Chacune dit si ses codes ont été testés : ceux de Hisense l'ont été, sur une 65A7HQTUK. Les projecteurs (Barco, Panasonic, Epson, Sony, NEC, Optoma, BenQ...) viennent de bases de données publiques et n'ont jamais été testés ; une télécommande par marque et par protocole (« Epson PROJECTOR »), pour chaque touche le code que donnent le plus de tables. |
 | **TOUCHE MAINTENUE RÉPÉTÉE TOUTES LES** | les millisecondes entre deux répétitions tant que VOL, CH ou une flèche est tenu. 110 : la cadence NEC, comme la télécommande de la TV. 80 est le minimum. |
 | **BLOCS** | les parties de la télécommande affichées : Entrée / Alimentation, Pavé numérique, Navigation, Volume / Chaînes, Sources, Lecture, Projecteur (BLANK, FREEZE, PATTERN, AUTO, ASPECT, ZOOM, FOCUS). Un projecteur affiche ses blocs Sources et Projecteur, pas le pavé numérique. |
 

@@ -32,7 +32,7 @@ another. Held, it tries one brand a second and shows its name: let go when the T
 | Setting | What it does |
 | --- | --- |
 | **CATEGORY** | what it drives: TV, **PROJECTOR**, VCR, DVD, SAT, AMP, HIFI, DVD-T, AUX (every brand) |
-| **BRAND** | the device's brand, in its category. Each says whether its codes were tested: Hisense's were, on a 65A7HQTUK. The projectors (Barco, Panasonic, Epson, Sony, NEC, Optoma, BenQ...) come from public databases and were never tested. |
+| **BRAND** | the device's brand, in its category. Each says whether its codes were tested: Hisense's were, on a 65A7HQTUK. The projectors (Barco, Panasonic, Epson, Sony, NEC, Optoma, BenQ...) come from public databases and were never tested; one remote per brand and protocol (« Epson PROJECTOR »), the code most tables give for each key. |
 | **HELD KEY REPEATS EVERY** | milliseconds between repeats while VOL, CH or an arrow is held. 110: the NEC rate, like the TV's own remote. 80 is the floor. |
 | **BLOCKS** | the remote's parts shown: Input / Power, Keypad, Navigation, Volume / Channels, Sources, Playback, Projector (BLANK, FREEZE, PATTERN, AUTO, ASPECT, ZOOM, FOCUS). A projector shows its Sources and Projector blocks, not the keypad. |
 

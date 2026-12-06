@@ -35,8 +35,9 @@ RÉCEPTION** et **CHEMIN RACINE** ont aussi leur propre **▾**.
 Vous ne connaissez pas l'adresse de l'ordinateur ? La **loupe** à côté de l'[adresse IP](../glossary.md#ip-address) scanne
 le réseau :
 
-1. Cliquez sur la loupe : **SCAN RÉSEAU** liste les machines trouvées, avec leur nom, leur adresse et leur fabricant.
-2. Double clic sur une machine, ou clic long.
+1. Cliquez sur la loupe : **SCAN RÉSEAU** liste les machines trouvées, avec leur nom, leur adresse et leur fabricant - même un
+   ordinateur dont le pare-feu ne répond à rien (quelques secondes).
+2. Cliquez sur une machine.
 3. **CHOISIR CETTE ADRESSE ?** : cliquez sur **OK**. Son adresse remplit ADRESSE IP.
 
 ### Plusieurs ordinateurs à la fois : MULTICAST { #several-computers-at-once-multicast }
