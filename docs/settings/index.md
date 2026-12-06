@@ -9,8 +9,9 @@ checked: c8d15ec5
 
 ![⚙️ and its tiles](../images/en/settings/tiles.webp){ .phone-shot }
 
-The **⚙️** tab holds every setting of the app, in **tiles**. Tap a tile to open its settings; **BACK**, or the phone's
-back, returns to the tiles.
+The **⚙️** tab holds every setting of the app, in **tiles**. Tap a tile to open its settings; **‹ BACK**, at the band's
+left, or the phone's back, returns to the tiles. A tile with a round button shows **ON** (green) or **OFF** (red) at the
+band's right: a tap on it does what the round button does.
 
 ## The lamps on the ⚙️ tab
 
@@ -24,8 +25,8 @@ while they wait for a computer, with a halo once connected.
 
 Some tiles carry a **round button**: tap it to switch that sending on or off at once, without opening the tile: **SEND
 OSC**, **SEND DMX**, **BLUETOOTH**, and the **NODE**'s link. Lit, it sends. The tile says what it is doing: *SENDING OSC*,
-*CONNECTED*... The first time ⚙️ opens, a slide shows it: *Tap a round button to send (OSC, DMX, Bluetooth) or to connect
-the NODE. Tap a section to set it up.*
+*CONNECTED*... The first time ⚙️ opens, a slide shows it, the round button ringed in blue and the ⚙️ tab outlined: *Tap a round
+button to send (OSC, DMX, Bluetooth) or to connect the NODE. Tap a section to set it up.*
 
 Above the tiles, **CHECK THE CONNECTIONS** tests everything before a show: see [Check before the show](../tips/check-connections.md).
 
