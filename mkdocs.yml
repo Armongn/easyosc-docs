@@ -249,6 +249,20 @@ nav:
           - "AIM": sensors/aim.md
           - "ROTATION": sensors/rotation.md
           - "PHONE CLOCK": sensors/phone-clock.md
+      # ⚙️ ALSO HERE (his words 2026-12-06: « Mets les settings dans la documentation (en plus de la partie à part). C'est exactement la
+      # même chose juste donne aux settigns deux points d'entrée tu vois ? »): the same pages, reached from both.
+      - "⚙️ Settings":
+          - settings/index.md
+          - OSC: settings/osc.md
+          - DMX: settings/dmx.md
+          - NODE: settings/node.md
+          - BLUETOOTH: settings/bluetooth.md
+          - MISC: settings/misc.md
+          - LAYOUTS: settings/layouts.md
+          - SENSORS: settings/sensors.md
+          - THEME: settings/theme.md
+          - LOCK: settings/lock.md
+          - ABOUT: settings/about.md
       - Glossary: glossary.md
       - Licence: licence.md
   - Tutorials:
