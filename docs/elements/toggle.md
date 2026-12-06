@@ -27,14 +27,18 @@ Tap it to light it, tap it again to put it out.
 **ON** when it lights, **OFF** when it goes out: `1.0` and `0.0` by default. Its other forms, `1 / 0`, `"true" / "false"`,
 `"on" / "off"`, the OSC types `T / F`, two values of your own or nothing, are on
 [OSC messages](../osc/messages.md#the-values-form). A fixed argument added with **+ ARGUMENT** carries its own **ON**, **OFF**
-or **BOTH**: tap it to say when it goes.
+or **BOTH**: tap it to say when it goes. A VALUE whose form is **CUSTOM** shows its two values, ON and OFF, in its own box.
+
+**+ MESSAGE** adds a second message, sent at the same moments. From the second one, each message has its **SUFFIX**,
+added at the end of the address (`/easyOSC/TOGGLE/led`); empty, it goes to the same address. A new message starts with the
+arguments of a new TOGGLE; ✕ removes it.
 
 ## Its settings in EDIT
 
 | Setting | What it does |
 | --- | --- |
 | **DEFAULT** · ON / OFF | how it sits at rest, and where [RESET](reset.md) brings it back. A toggle always snaps: it never eases. |
-| **GET OSC FEEDBACK** | what comes back at its address lights it or puts it out, never sent back. With **VALUE THAT LIGHTS IT** (filled, at the tick, with what it sends at ON), that value lights it and any other puts it out; **SHOW THE TEXT RECEIVED** writes the last text under its name |
+| **GET OSC FEEDBACK** | what comes back at its address lights it or puts it out, never sent back. With **VALUE THAT LIGHTS IT** (filled, at the tick, with what it sends at ON (or **LEARN** beside it: tap a message that came in, its first argument fills it)), that value lights it and any other puts it out; **SHOW THE TEXT RECEIVED** writes the last text under its name |
 
 ## DMX, MIDI and sensors
 

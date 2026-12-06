@@ -22,7 +22,7 @@ It listens on the **RECEIVE PORT** of [⚙️ OSC](../settings/osc.md#port-and-r
 | Setting | Shows |
 | --- | --- |
 | **SHOW EVERYTHING INCOMING** · off | the last message that came at its own address: the ROOT PATH and its name, or its **FORCE ADDRESS**, exactly as typed |
-| **SHOW EVERYTHING INCOMING** · on | every message that comes in, whatever its address, one per line, the newest at the bottom |
+| **SHOW EVERYTHING INCOMING** · on | every message that comes in, whatever its address, one per line, the newest at the bottom. **On for a new RECEIVER.** |
 
 **WHAT GOES OUT** says what it listens to: *listens to /easyOSC/RECEIVER on port 9000, while SEND OSC is on*.
 

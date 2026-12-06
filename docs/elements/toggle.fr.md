@@ -27,14 +27,19 @@ Cliquez dessus pour l'allumer, cliquez à nouveau pour l'éteindre.
 **ON** quand il s'allume, **OFF** quand il s'éteint : `1.0` et `0.0` par défaut. Ses autres formes, `1 / 0`,
 `"true" / "false"`, `"on" / "off"`, les types OSC `T / F`, deux valeurs à vous ou rien, sont sur
 [Les messages OSC](../osc/messages.md#the-values-form). Un argument fixe ajouté avec **+ ARGUMENT** porte son propre **ON**,
-**OFF** ou **LES DEUX** : cliquez dessus pour dire quand il part.
+**OFF** ou **LES DEUX** : cliquez dessus pour dire quand il part. Une VALEUR de forme **CUSTOM** montre ses deux valeurs,
+ON et OFF, dans sa propre case.
+
+**+ MESSAGE** ajoute un second message, envoyé aux mêmes moments. Dès le second, chaque message a son **SUFFIXE**, ajouté à
+la fin de l'adresse (`/easyOSC/TOGGLE/led`) ; vide, il part à la même adresse. Un nouveau message commence avec les arguments
+d'un TOGGLE neuf ; ✕ le retire.
 
 ## Ses réglages en EDIT
 
 | Réglage | Ce qu'il fait |
 | --- | --- |
 | **PAR DÉFAUT** · ON / OFF | son état au repos, et celui où [RESET](reset.md) le ramène. Un toggle change toujours d'un coup : jamais en douceur. |
-| **RECEVOIR LE RETOUR OSC** | ce qui revient à son adresse l'allume ou l'éteint, sans jamais être renvoyé. Avec **VALEUR QUI L'ALLUME** (remplie, à la coche, avec ce qu'il envoie à ON), cette valeur l'allume et toute autre l'éteint ; **AFFICHER LE TEXTE REÇU** écrit le dernier texte reçu sous son nom |
+| **RECEVOIR LE RETOUR OSC** | ce qui revient à son adresse l'allume ou l'éteint, sans jamais être renvoyé. Avec **VALEUR QUI L'ALLUME** (remplie, à la coche, avec ce qu'il envoie à ON (ou **LEARN** à côté : cliquez un message reçu, son premier argument la remplit)), cette valeur l'allume et toute autre l'éteint ; **AFFICHER LE TEXTE REÇU** écrit le dernier texte reçu sous son nom |
 
 ## DMX, MIDI et capteurs
 

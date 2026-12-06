@@ -34,7 +34,9 @@ wired show network that has no Wi-Fi, or for a steadier link. Step by step: [Con
 | the status | *Waiting for a phone*, or the phones it sends for, and the messages a second |
 
 Each phone linked has its column: a line for each address it sends to, its rate and its count at the left, OSC in green,
-DMX in yellow, MIDI in fuchsia.
+DMX in yellow, MIDI in fuchsia. The **OSC**, **DMX** and **MIDI** boxes above choose what the lists show: DMX unticked at
+first (its lines would flood the window), each box kept as you leave it. Unticked, a kind is neither shown nor counted;
+the node still sends it.
 
 | Button | What it does |
 | --- | --- |

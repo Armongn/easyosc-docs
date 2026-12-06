@@ -23,7 +23,8 @@ In EDIT, three ways:
 - **hold your finger still for half a second**, even on an element, then draw the box;
 - tap **+** in the [selection bar](../layouts/edit-bar.md#the-selection-bar), then each element, one after another.
 
-![](../images/en/tips/multiple-selection-1.webp){ .phone-shot } The order you select them in is the order they are numbered in.
+![](../images/en/tips/multiple-selection-1.webp){ .phone-shot } The order you select them in is the order they are numbered in. What a box takes is numbered in reading
+order: the top row first, each row left to right. EDIT switched off and on again goes back to selecting one element.
 
 ## Set them
 

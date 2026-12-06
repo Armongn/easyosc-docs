@@ -23,7 +23,9 @@ En EDIT, trois façons :
 - **gardez le doigt immobile une demi-seconde**, même sur un élément, puis tracez le cadre ;
 - cliquez sur **+** dans la [barre de sélection](../layouts/edit-bar.md#the-selection-bar), puis sur chaque élément, l'un après l'autre.
 
-![](../images/fr/tips/multiple-selection-1.webp){ .phone-shot } L'ordre dans lequel vous les sélectionnez est l'ordre dans lequel ils sont numérotés.
+![](../images/fr/tips/multiple-selection-1.webp){ .phone-shot } L'ordre dans lequel vous les sélectionnez est l'ordre dans lequel ils sont numérotés. Ce qu'un cadre prend
+est numéroté dans l'ordre de lecture : la rangée du haut d'abord, chaque rangée de gauche à droite. EDIT désactivé puis
+réactivé revient à la sélection d'un seul élément.
 
 ## Les régler { #set-them }
 

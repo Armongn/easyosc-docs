@@ -18,3 +18,7 @@ Windows, the window goes full screen. The GAMEPAD's own **⛶**, on any tab. One
 ## Play it
 
 Tap **⛶**: the tab fills the screen. Tap it again, or leave the tab: everything comes back.
+
+## In EDIT
+
+It has one size: selected, it shows no handles to resize it. Move it as any element.

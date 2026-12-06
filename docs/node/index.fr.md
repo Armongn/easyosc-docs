@@ -35,7 +35,9 @@ Servez-vous-en pour joindre un réseau de spectacle câblé sans Wi-Fi, ou pour 
 | l'état | *En attente d'un téléphone*, ou les téléphones pour lesquels il envoie, et les messages par seconde |
 
 Chaque téléphone relié a sa colonne : une ligne par adresse à laquelle il envoie, son débit et son compte à gauche, l'OSC en
-vert, le DMX en jaune, le MIDI en fuchsia.
+vert, le DMX en jaune, le MIDI en fuchsia. Les cases **OSC**, **DMX** et **MIDI** au-dessus choisissent ce que les listes
+montrent : DMX décochée au départ (ses lignes noieraient la fenêtre), chaque case gardée comme vous la laissez. Décochée, une
+sorte n'est ni montrée ni comptée ; le node l'envoie toujours.
 
 | Bouton | Ce qu'il fait |
 | --- | --- |

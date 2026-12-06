@@ -9,7 +9,8 @@ checked: c8d15ec5
 
 ![⚙️ MISC](../images/en/settings/misc.webp){ .phone-shot }
 
-The language, the screen, the touch and the rest.
+The language, the screen, the touch and the rest. Its tile says the language and, on Android, the low-latency Wi-Fi on or
+off.
 
 | Setting | What it does |
 | --- | --- |
@@ -21,7 +22,7 @@ The language, the screen, the touch and the rest.
 | **SCREEN** | the screen a new layout is made for: this phone's, or a size typed (1080 x 2400). Each layout has its own, in its PARAMETERS. |
 | **Haptic feedback (vibrate on press)** | a click under the finger; **CLICK STRENGTH**: 100 % is the phone's own tuned click, lower builds a softer pulse |
 | **Low-latency Wi-Fi** | steadier OSC timing over Wi-Fi; a little more battery while easyOSC is on screen. On by default. |
-| **Low battery outline** | under this level, the screen's edges glow orange, then red, never a window. Not while charging. **Show the low battery text** writes it too. |
+| **Low battery outline** | under this level, the screen's edges glow orange, then red, never a window. Not while charging. **Show the low battery text** writes it too. Both on by default, at 10 %. |
 | **APP PERMISSIONS…** | easyOSC's own page in the phone's settings: its permissions, notifications and storage |
 | **SHOW ALL MESSAGES AGAIN** | brings back every warning and tip you ticked *don't show this again* on |
 | **EXPORT CONFIG**, **IMPORT CONFIG** | your settings and elements' defaults in a file, for another phone; importing replaces them, then easyOSC restarts |

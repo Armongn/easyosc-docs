@@ -34,4 +34,4 @@ réseau de cet ordinateur, quelques secondes), **/22**, **/16**, **/8**. Au-del�
 
 Cliquez sur l'en-tête d'une colonne pour trier par elle, encore une fois pour l'autre sens. Clic droit sur une machine :
 **Ajouter au ROUTAGE MIDI**, **Renommer…** (un nom à vous, gardé par sa MAC), **APPAIRER CE NODE** (un node trouvé mais pas
-appairé avec celui-ci).
+appairé avec celui-ci). Un ordinateur où tourne easyOSCNode est reconnu dès le premier scan.

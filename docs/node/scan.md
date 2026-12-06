@@ -32,4 +32,5 @@ network, a few seconds), **/22**, **/16**, **/8**. Wider than /24, a bar shows t
 | **ART-NET** | what answers Art-Net there: a DMX node, a lighting console, a media server... |
 
 Click a column's head to sort by it, again the other way. Right-click a machine: **Add to MIDI ROUTING**, **Rename…** (a
-name of your own, kept by its MAC), **PAIR THIS NODE** (a node found but not paired with this one).
+name of your own, kept by its MAC), **PAIR THIS NODE** (a node found but not paired with this one). A computer running
+easyOSCNode is recognised from the first scan.

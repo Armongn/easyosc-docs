@@ -22,7 +22,7 @@ Il écoute sur le **PORT DE RÉCEPTION** de [⚙️ OSC](../settings/osc.md#port
 | Réglage | Affiche |
 | --- | --- |
 | **AFFICHER TOUT CE QUI ARRIVE** · désactivé | le dernier message arrivé à sa propre adresse : le CHEMIN RACINE et son nom, ou son **FORCER L'ADRESSE**, exactement tel que saisi |
-| **AFFICHER TOUT CE QUI ARRIVE** · activé | chaque message qui arrive, quelle que soit son adresse, un par ligne, le plus récent en bas |
+| **AFFICHER TOUT CE QUI ARRIVE** · activé | chaque message qui arrive, quelle que soit son adresse, un par ligne, le plus récent en bas. **Activé sur un RECEIVER neuf.** |
 
 **CE QUI SORT** dit ce qu'il écoute : *écoute /easyOSC/RECEIVER sur le port 9000, tant qu'ENVOYER L'OSC est activé*.
 

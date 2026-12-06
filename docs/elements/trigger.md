@@ -38,6 +38,10 @@ A fixed argument added with **+ ARGUMENT** carries its own **PRESS**, **RELEASE*
 goes. The VALUE goes at both. With only press or only release chosen, WHAT GOES OUT says it: *Sent on press only - nothing
 on release*.
 
+**+ MESSAGE** adds a second message, sent at the same moments. From the second one, each message has its **SUFFIX**,
+added at the end of the address (`/easyOSC/TRIGGER/led`); empty, it goes to the same address. A new message starts with the
+arguments of a new TRIGGER; ✕ removes it.
+
 ## DMX, MIDI and sensors
 
 | | |
@@ -45,7 +49,7 @@ on release*.
 | **DMX** | one channel (two in [**16-BIT**](../glossary.md#16-bit)): see [⚙️ DMX](../settings/dmx.md) |
 | [**MIDI**](../glossary.md#midi) | a NOTE through [easyOSCNode](../glossary.md#easyoscnode): on at press, off at release |
 | **SENSORS** | **ASSIGN TO A SENSOR**: a sensor can drive it |
-| **GET OSC FEEDBACK** | a message that comes back at its address flashes it, never sent back. With **VALUE THAT LIGHTS IT** (filled, at the tick, with what it sends at its press), that value lights it and any other puts it out; **SHOW THE TEXT RECEIVED** writes the last text under its name |
+| **GET OSC FEEDBACK** | a message that comes back at its address flashes it, never sent back. With **VALUE THAT LIGHTS IT** (filled, at the tick, with what it sends at its press (or **LEARN** beside it: tap a message that came in, its first argument fills it)), that value lights it and any other puts it out; **SHOW THE TEXT RECEIVED** writes the last text under its name |
 
 ## Several at once
 

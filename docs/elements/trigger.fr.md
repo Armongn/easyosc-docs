@@ -38,6 +38,10 @@ Un argument fixe ajouté avec **+ ARGUMENT** porte son propre **APPUI**, **RELÂ
 pour dire quand il part. La VALEUR part aux deux. Avec seulement l'appui ou seulement le relâchement choisi, CE QUI SORT le
 dit : *Envoyé à l'appui seulement - rien au relâchement*.
 
+**+ MESSAGE** ajoute un second message, envoyé aux mêmes moments. Dès le second, chaque message a son **SUFFIXE**, ajouté à
+la fin de l'adresse (`/easyOSC/TRIGGER/led`) ; vide, il part à la même adresse. Un nouveau message commence avec les arguments
+d'un TRIGGER neuf ; ✕ le retire.
+
 ## DMX, MIDI et capteurs
 
 | | |
@@ -45,7 +49,7 @@ dit : *Envoyé à l'appui seulement - rien au relâchement*.
 | **DMX** | un canal (deux en [**16 BITS**](../glossary.md#16-bit)) : voir [⚙️ DMX](../settings/dmx.md) |
 | [**MIDI**](../glossary.md#midi) | une NOTE par [easyOSCNode](../glossary.md#easyoscnode) : on à l'appui, off au relâchement |
 | **CAPTEURS** | **ASSOCIER À UN CAPTEUR** : un capteur peut le piloter |
-| **RECEVOIR LE RETOUR OSC** | un message qui revient à son adresse le fait clignoter, sans jamais être renvoyé. Avec **VALEUR QUI L'ALLUME** (remplie, à la coche, avec ce qu'il envoie à l'appui), cette valeur l'allume et toute autre l'éteint ; **AFFICHER LE TEXTE REÇU** écrit le dernier texte reçu sous son nom |
+| **RECEVOIR LE RETOUR OSC** | un message qui revient à son adresse le fait clignoter, sans jamais être renvoyé. Avec **VALEUR QUI L'ALLUME** (remplie, à la coche, avec ce qu'il envoie à l'appui (ou **LEARN** à côté : cliquez un message reçu, son premier argument la remplit)), cette valeur l'allume et toute autre l'éteint ; **AFFICHER LE TEXTE REÇU** écrit le dernier texte reçu sous son nom |
 
 ## Plusieurs à la fois
 

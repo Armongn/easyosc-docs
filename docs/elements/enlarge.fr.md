@@ -19,3 +19,7 @@ onglet. Il n'envoie rien.
 ## En jouer
 
 Cliquez sur **⛶** : l'onglet remplit l'écran. Cliquez à nouveau, ou quittez l'onglet : tout revient.
+
+## En EDIT
+
+Il n'a qu'une taille : sélectionné, il n'a pas de poignées pour le redimensionner. Déplacez-le comme tout élément.

@@ -9,7 +9,8 @@ checked: c8d15ec5
 
 ![⚙️ MISC](../images/fr/settings/misc.webp){ .phone-shot }
 
-La langue, l'écran, le toucher et le reste.
+La langue, l'écran, le toucher et le reste. Sa tuile dit la langue et, sur Android, le Wi-Fi à faible latence activé ou
+non.
 
 | Réglage | Ce qu'il fait |
 | --- | --- |
@@ -21,7 +22,7 @@ La langue, l'écran, le toucher et le reste.
 | **ÉCRAN** | l'écran pour lequel un nouveau layout est fait : celui de ce téléphone, ou une taille tapée (1080 x 2400). Chaque layout a le sien, dans ses PARAMÈTRES. |
 | **Retour haptique (vibration à l'appui)** | un clic sous le doigt ; **FORCE DU CLIC** : à 100 %, c'est le clic natif du téléphone, en dessous la vibration est plus douce |
 | **Wi-Fi à faible latence** | un timing OSC plus régulier en Wi-Fi ; un peu plus de batterie tant qu'easyOSC est à l'écran. Activé par défaut. |
-| **Contour batterie faible** | sous ce niveau, les bords de l'écran s'allument en orange, puis en rouge, jamais une fenêtre. Pas pendant la charge. **Afficher le texte de batterie faible** l'écrit aussi. |
+| **Contour batterie faible** | sous ce niveau, les bords de l'écran s'allument en orange, puis en rouge, jamais une fenêtre. Pas pendant la charge. **Afficher le texte de batterie faible** l'écrit aussi. Les deux activés par défaut, à 10 %. |
 | **AUTORISATIONS DE L'APP…** | la page d'easyOSC dans les réglages du téléphone : ses autorisations, ses notifications et son stockage |
 | **RÉAFFICHER TOUS LES MESSAGES** | fait revenir chaque avertissement et astuce où vous aviez coché *ne plus afficher* |
 | **EXPORTER CONFIG**, **IMPORTER CONFIG** | vos réglages et les valeurs par défaut de vos éléments dans un fichier, pour un autre téléphone ; l'import les remplace, puis easyOSC redémarre |
