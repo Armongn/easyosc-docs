@@ -189,18 +189,20 @@ nav:
           - Install easyOSC: getting-started/install.md
           - Send OSC to a program: getting-started/connect.md
           - Your first layout: getting-started/first-layout.md
-      - OSC messages: osc/messages.md
-      - Layouts and EDIT: layouts/edit.md
-      # EDITORS (his words 2026-12-01: « Fais une section "tools" or "editors" pour par exemple le color picker, la edit window,
-      # la bar d'editions sur la fenêtre, les medias. Ainsi que le layout organiser »; his answers « Editors », « Dans DOCUMENTATION »).
-      - Editors:
-          - editors/index.md
-          - The EDIT window: layouts/edit-window.md
-          - The edit bar: layouts/edit-bar.md
-          - The colour picker: layouts/colour-picker.md
-          - MEDIA: layouts/media.md
-          - The layout organiser: layouts/layout-organiser.md
-          - The THEME EDITOR: editors/theme-editor.md
+      # ⚙️ ALSO HERE (his words 2026-12-06: « Mets les settings dans la documentation (en plus de la partie à part). C'est exactement la
+      # même chose juste donne aux settigns deux points d'entrée tu vois ? »): the same pages, reached from both.
+      - "⚙️ Settings":
+          - settings/index.md
+          - OSC: settings/osc.md
+          - DMX: settings/dmx.md
+          - NODE: settings/node.md
+          - BLUETOOTH: settings/bluetooth.md
+          - MISC: settings/misc.md
+          - LAYOUTS: settings/layouts.md
+          - SENSORS: settings/sensors.md
+          - THEME: settings/theme.md
+          - LOCK: settings/lock.md
+          - ABOUT: settings/about.md
       - Elements:
           - elements/index.md
           - "TRIGGER": elements/trigger.md
@@ -228,6 +230,16 @@ nav:
           - "ENLARGE": elements/enlarge.md
           - "STACK": elements/stack.md
           - "GROUPS": elements/groups.md
+      # EDITORS (his words 2026-12-01: « Fais une section "tools" or "editors" pour par exemple le color picker, la edit window,
+      # la bar d'editions sur la fenêtre, les medias. Ainsi que le layout organiser »; his answers « Editors », « Dans DOCUMENTATION »).
+      - Editors:
+          - editors/index.md
+          - The EDIT window: layouts/edit-window.md
+          - The edit bar: layouts/edit-bar.md
+          - The colour picker: layouts/colour-picker.md
+          - MEDIA: layouts/media.md
+          - The layout organiser: layouts/layout-organiser.md
+          - The THEME EDITOR: editors/theme-editor.md
       # THE SENSORS (his words 2026-12-01: « la liste des sensors dans une page a part [...] Chaque sensor a également une
       # page dédiée avec ses parametres. Fais les comme pour les éléments »).
       - Sensors:
@@ -250,20 +262,8 @@ nav:
           - "AIM": sensors/aim.md
           - "ROTATION": sensors/rotation.md
           - "PHONE CLOCK": sensors/phone-clock.md
-      # ⚙️ ALSO HERE (his words 2026-12-06: « Mets les settings dans la documentation (en plus de la partie à part). C'est exactement la
-      # même chose juste donne aux settigns deux points d'entrée tu vois ? »): the same pages, reached from both.
-      - "⚙️ Settings":
-          - settings/index.md
-          - OSC: settings/osc.md
-          - DMX: settings/dmx.md
-          - NODE: settings/node.md
-          - BLUETOOTH: settings/bluetooth.md
-          - MISC: settings/misc.md
-          - LAYOUTS: settings/layouts.md
-          - SENSORS: settings/sensors.md
-          - THEME: settings/theme.md
-          - LOCK: settings/lock.md
-          - ABOUT: settings/about.md
+      - OSC messages: osc/messages.md
+      - Layouts and EDIT: layouts/edit.md
       - Glossary: glossary.md
       - Licence: licence.md
   - Tutorials:
