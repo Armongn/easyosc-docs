@@ -21,7 +21,7 @@ montre un à la fois : page 1, page 2, page 3... au même endroit de l'écran. T
 ## L'ajouter
 
 1. En [EDIT](../layouts/edit-bar.md), cliquez sur **+ AJOUTER…**, puis **GROUPS**.
-2. Choisissez ses boutons comme pour une **GRILLE DE CONTRÔLES…** : combien, en largeur et en hauteur. Ils arrivent en bloc de
+2. Choisissez ses boutons comme pour une **GRILLE DE CONTRÔLES…** : combien, en largeur et en hauteur (4 × 1 au départ). Ils arrivent en bloc de
    [TOGGLES](toggle.md) exclusifs : un toujours allumé, le premier au départ, chacun montrant son groupe.
 3. La zone apparaît, sa bordure dans sa **COULEUR**.
 
