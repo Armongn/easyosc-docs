@@ -30,7 +30,15 @@ sensor's settings already move the element live: UPDATE keeps them, CANCEL takes
 ## LEARN
 
 **LEARN**, beside FORCE ADDRESS, listens on the [RECEIVE PORT](../settings/osc.md#port-and-root-path) for up to 15
-seconds: send a message from your program, choose it in the list, and its address becomes the element's.
+seconds: send a message from your program, choose it in the list, and its address becomes the element's - its argument too:
+
+- the type heard (INTEGER, FLOAT...);
+- a [FADER](../elements/fader.md), KNOB or X/Y PAD: MIN and MAX from the values heard;
+- a [TRIGGER](../elements/trigger.md): the value it sends when pressed;
+- a [TOGGLE](../elements/toggle.md): ON the value heard, OFF the other one.
+
+**GET OSC FEEDBACK** is switched on; **CANCEL** undoes it all. With several elements selected, the value learnt counts as
+typed: its **STEP** numbers each element, as the feedback's does.
 
 ## Several elements
 

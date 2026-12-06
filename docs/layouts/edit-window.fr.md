@@ -31,7 +31,15 @@ les réglages d'un capteur font déjà bouger l'élément en direct : VALIDER le
 
 **LEARN**, à côté de FORCER L'ADRESSE, écoute sur le [PORT DE RÉCEPTION](../settings/osc.md#port-and-root-path) pendant
 15 secondes au plus : envoyez un message depuis votre programme, choisissez-le dans la liste, et son adresse devient celle de
-l'élément.
+l'élément - son argument aussi :
+
+- le type entendu (INTEGER, FLOAT...) ;
+- un [FADER](../elements/fader.md), un POTARD ou un X/Y PAD : MIN et MAX d'après les valeurs entendues ;
+- un [TRIGGER](../elements/trigger.md) : la valeur qu'il envoie à l'appui ;
+- un [TOGGLE](../elements/toggle.md) : ON la valeur entendue, OFF l'autre.
+
+**RECEVOIR LE RETOUR OSC** s'active ; **ANNULER** défait tout. Avec plusieurs éléments sélectionnés, la valeur apprise compte
+comme tapée : son **PAS** numérote chaque élément, comme celui du retour.
 
 ## Plusieurs éléments
 
