@@ -1,83 +1,104 @@
 ---
 sources:
   - easyOSC/Views/LogoPage.cs
+  - easyOSC/Views/LogoPage.Tiles.cs
   - easyOSC/Lang/windows/pictures.txt
-checked: 8ab79c34
+checked: cfbaaec6
 ---
 
 # MEDIA
 
 ![A layout's MEDIA window](../images/en/editors/media.webp){ .phone-shot }
 
-A [layout](edit.md)'s pictures and videos: its background, its logo, the images on its elements. Open it from ⚙️
-[LAYOUTS](../settings/layouts.md): the square at the left of the layout's row.
+A [layout](edit.md)'s pictures and videos: its background, its tab's image, the images on its elements. Open it from ⚙️
+[LAYOUTS](../settings/layouts.md): the square at the left of the layout's row, or its ⋯ menu.
 
 !!! tip "Your own background image"
     A picture drawn for your layout, behind its controls, step by step:
     [Your own background image](../tutorials/background-image.md).
 
-## YOUR MEDIA
+## Its tiles { #its-tiles }
+
+The window opens on four tiles, as ⚙️ does:
+
+| Tile | Its round button | A tap on the tile |
+| --- | --- | --- |
+| **YOUR MEDIA** | - | your images and videos |
+| **TAB** | the image on the layout's tab, **On** or **Off** | its settings |
+| **SCREEN** | the image on the layout's screen, **On** or **Off** | its settings |
+| **CONTROLS** | your own pictures on the elements, **On** or **Off** | its settings |
+
+A section's band says **‹ BACK** at its left and **ON** (green) or **OFF** (red) at its right: a tap on it switches the
+section as its round button does. A section switched off shows its settings greyed. A media put on a place switches that
+place on.
+
+**PREVIEW**, the card above the tiles: a tap opens the layout as it will look, big, with its real elements. **DISPLAY
+CONTROLS** shows or hides them; **‹ BACK** returns.
+
+**↶** takes back the last change. **UPDATE** keeps it all, **CANCEL** (or **✕**) leaves everything as it was.
+
+## YOUR MEDIA { #your-media }
 
 ![YOUR MEDIA](../images/en/editors/media-your-media.webp){ .phone-shot }
 
-Every image and video you imported, shared by all the layouts. **+ IMPORT** brings one from the phone: a video is
-converted by the phone first.
+Every image and video you imported, shared by all the layouts. **IMPORT** brings one from the phone: a video is converted
+by the phone first. **THUMBNAILS** or **LIST**.
 
-Hold one (or its ⋯) for its menu: **PUT ON THE TAB**, **PUT ON THE SCREEN**, **CROP IMAGE…**, **PREVIEW**, **RENAME**,
-**DELETE**. Or drag it onto a **LOAD MEDIA** square.
+- **⋯** on a media opens its menu: **PUT ON THE TAB**, **PUT ON THE SCREEN**, **CROP IMAGE…**, **PREVIEW**, **RENAME**,
+  **DELETE**, **FILE IN…**.
+- **Hold** a media to drag it: onto a folder, or onto **TAB** / **SCREEN** in the band.
+- **FOLDERS**: **+ FOLDER** makes one; **ALL** shows everything; hold a folder to rename or delete it (its media stay).
+- A media deleted goes at once; **↶** brings it back with its places. It is deleted for good only at **UPDATE**.
 
-**EXPORT TAB'S LAYOUT SCREENSHOT…**: a picture of the layout, to draw your own background on.
+## TAB { #tab }
 
-| Choice | Does |
-| --- | --- |
-| **BACKGROUND** | **WITHOUT BACKGROUND**: the controls alone.<br>**WITH BACKGROUND**: over the layout's image |
-| **SCREEN SIZE** | **STANDARD**, **FULL SCREEN** (another resolution) or **BOTH** |
-| **TABS BAR** | **WITHOUT TABS** or **WITH TABS** |
+![TAB](../images/en/editors/media-on-the-tab.webp){ .phone-shot }
 
-## PUT ON THE TAB
+The image on the layout's tab, in the header.
 
-![PUT ON THE TAB](../images/en/editors/media-on-the-tab.webp){ .phone-shot }
+1. **THE IMAGE**: its picture and name, **CHANGE IMAGE**, **CROP**, **REMOVE THE IMAGE**. Removed, the tab shows none - never
+   the screen's - until you put one on it.
+2. **PLACEMENT**: **BEFORE TITLE** (the image before the tab's name) or **FULL** (the image fills the tab). **TITLE**: the
+   tab's name over a full image, at this opacity (0 % at first).
+3. **FRAMING**, with **FULL**: DEFAULT, FIT INSIDE, FIT OUTSIDE or STRETCH TO FIT.
 
-Tick it: the image goes on the layout's tab, in the header. Its **LOAD MEDIA** square, at the section's right, takes the
-image.
+## SCREEN { #screen }
 
-Hold the square for its menu: **CHANGE IMAGE**, **CROP**, **REMOVE THE IMAGE**. Removed, the tab shows none - never the
-screen's - until you put one on it.
+![SCREEN](../images/en/editors/media-on-the-screen.webp){ .phone-shot }
 
-| Choice | Does |
-| --- | --- |
-| **BEFORE TITLE** | the image before the tab's name |
-| **FULL** | the image fills the tab.<br>Its fit: DEFAULT, FIT INSIDE, FIT OUTSIDE or STRETCH TO FIT.<br>**TITLE**: the tab's name over the image, at this opacity (0 % at first) |
+The image, or a video, on the layout's screen.
 
-## PUT ON THE SCREEN
+1. **THE IMAGE**: its picture and name, **CHANGE IMAGE**, **CROP**, **REMOVE THE IMAGE** (the library keeps it; the screen
+   then shows its BACKGROUND COLOUR alone, never the tab's image).
+2. **FRAMING**:
 
-![PUT ON THE SCREEN](../images/en/editors/media-on-the-screen.webp){ .phone-shot }
+    | Fit | Does |
+    | --- | --- |
+    | **FIT PIXEL PERFECT** | the image at its own size |
+    | **FIT INSIDE** | the whole image, inside the screen |
+    | **FIT OUTSIDE** | the screen covered, the image cut at its edges |
+    | **STRETCH TO FIT** | the image covers the screen under the tabs exactly: for a picture drawn on the layout's screenshot |
 
-Tick it: the image, or a video, on the layout's screen. Two squares: **STANDARD** and **FULL SCREEN** (the layout on the
-whole screen), each its own image. The preview at the section's foot shows the result.
+3. **PREVIEW**: the result. Drag the frame to place the image; its corners resize it. **IMAGE MADE FOR**: PORTRAIT or
+   LANDSCAPE.
+4. **MIX WITH THE CONTROLS**:
 
-Hold a square for its menu: **CHANGE IMAGE**, **CROP**, **REMOVE THE IMAGE**. REMOVE THE IMAGE takes it off (the library
-keeps it) and switches the screen off; ticked again, the screen shows its BACKGROUND COLOUR alone, never the tab's image,
-until you put one on it.
+    | Setting | Does |
+    | --- | --- |
+    | **BACKGROUND COLOUR** | the layout's ground: its tab's colour until you choose one |
+    | **IMAGE POSITION** | **BACKGROUND**: behind the controls.<br>**FOREGROUND**: in front of them |
+    | **BACKGROUND OPACITY**, **FOREGROUND OPACITY** | how much of the image shows |
+    | **BLEND** | **NORMAL**, **ADDITIVE (LINEAR DODGE)**, **MULTIPLY** or **OVERLAY** |
+    | **CONTROLS OPACITY** | the image behind: how much of the controls shows |
 
-| Setting | Does |
-| --- | --- |
-| **BACKGROUND COLOUR** | the layout's ground: its tab's colour until you choose one |
-| **IMAGE POSITION** | **BACKGROUND**: behind the controls.<br>**FOREGROUND**: in front of them |
-| **BACKGROUND OPACITY**, **FOREGROUND OPACITY** | how much of the image shows |
-| **BLEND** | **NORMAL**, **ADDITIVE (LINEAR DODGE)**, **MULTIPLY** or **OVERLAY**.<br>Image behind: the controls over the image.<br>Image in front: the image over the controls |
-| **CONTROLS OPACITY** | the image behind: how much of the controls shows |
-| **FIT PIXEL PERFECT** | the image at its own size |
-| **FIT INSIDE** | the whole image, inside the screen |
-| **FIT OUTSIDE** | the screen covered, the image cut at its edges |
-| **STRETCH TO FIT** | the image covers the screen under the tabs exactly: for a picture drawn on the layout's screenshot |
+The image is made for the standard screen; the full screen shows the same image, pulled to its shape.
 
-## CUSTOM IMAGES FOR CONTROLS
+## CONTROLS { #controls }
 
-![CUSTOM IMAGES FOR CONTROLS](../images/en/editors/media-controls.webp){ .phone-shot }
+![CONTROLS](../images/en/editors/media-controls.webp){ .phone-shot }
 
-Tick it: your own pictures on the elements' moving parts, on every element of the layout. A line for each part, each with
-its **LOAD MEDIA** square; a part with no image is drawn by the theme.
+Your own pictures on the elements' moving parts, on every element of the layout. A line for each part, each with its
+**LOAD MEDIA** square; a part with no image is drawn by the theme.
 
 | Element | Its parts |
 | --- | --- |
@@ -95,3 +116,13 @@ Under the lines, for all the pictures:
 | --- | --- |
 | **OVER THE EDGES** | pictures may go past their element's edges.<br>Unticked: kept inside |
 | **DROP SHADOW** | a shadow under each picture: its colour, opacity, angle (0 up, 90 right), distance and size |
+
+## EXPORT TAB'S LAYOUT SCREENSHOT… { #export }
+
+Under the tiles: a picture of the layout, to draw your own background on. Then import your artwork with **STRETCH TO FIT**.
+
+| Choice | Does |
+| --- | --- |
+| **BACKGROUND** | **WITHOUT BACKGROUND**: the controls alone.<br>**WITH BACKGROUND**: over the layout's image |
+| **ORIENTATION** | **PORTRAIT**, **LANDSCAPE** or **BOTH** - from IMAGE MADE FOR; the phone turns a moment for the other |
+| **TABS BAR** | **WITHOUT TABS** or **WITH TABS** |
