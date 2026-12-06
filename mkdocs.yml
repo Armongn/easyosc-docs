@@ -227,6 +227,7 @@ nav:
           - "RESET": elements/reset.md
           - "ENLARGE": elements/enlarge.md
           - "STACK": elements/stack.md
+          - "GROUPS": elements/groups.md
       # THE SENSORS (his words 2026-12-01: « la liste des sensors dans une page a part [...] Chaque sensor a également une
       # page dédiée avec ses parametres. Fais les comme pour les éléments »).
       - Sensors:
