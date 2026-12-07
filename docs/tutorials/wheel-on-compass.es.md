@@ -48,8 +48,8 @@ Sin un interruptor, el sensor siempre está activo. Para iniciarlo y detenerlo e
 
 Siguiente: [enviarlo en OSC y en DMX](osc-and-dmx.md).
 
-## Video tutorial
+## Tutorial en video { #video-tutorial }
 
 Todo el tutorial en el teléfono: cada paso escrito abajo, un círculo ámbar donde toca el dedo.
 
-<video class="tutorial-video" controls loop muted playsinline preload="metadata" src="../../videos/en/wheel-on-compass.mp4"></video>
+<video class="tutorial-video" controls loop muted playsinline preload="metadata" src="../../../videos/en/wheel-on-compass.mp4"></video>

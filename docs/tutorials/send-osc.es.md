@@ -92,8 +92,8 @@ tarde y a ráfagas por Wi-Fi.
 - Prueba el hotspot del teléfono: la computadora se une al propio Wi-Fi del teléfono, sin nada en medio.
 - O un cable USB, a través de [easyOSCNode](connect-node.md).
 
-## Video tutorial
+## Tutorial en video { #video-tutorial }
 
 Todo el tutorial en dos minutos, en el teléfono: cada paso escrito abajo, un círculo ámbar donde toca el dedo.
 
-<video class="tutorial-video" controls loop muted playsinline preload="metadata" src="../../videos/en/send-osc.mp4"></video>
+<video class="tutorial-video" controls loop muted playsinline preload="metadata" src="../../../videos/en/send-osc.mp4"></video>
