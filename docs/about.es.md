@@ -11,7 +11,9 @@ que necesitaba:
 - enviar mensajes a matrices de video para cambiar entradas y salidas por [TCP](elements/tcp.md);
 - enviar DMX a los aparatos para controlar las luces;
 - enrutar mensajes DMX, OSC o [MIDI](glossary.md#midi) en [multicast](glossary.md#multicast) para manejar varios media
-  servers a la vez;
+  servers a la vez, para lo cual desarrollé el [NODE](node/index.md), que retransmite los mensajes;
+- usar mi teléfono como teclado y mouse Bluetooth y simular combinaciones de teclas para lanzar mi OBS o controlar mi
+  computadora a distancia;
 - apagar proyectores de video o monitores con el diodo infrarrojo de mi teléfono, o por PJLink;
 - convertir los sensores de mi teléfono en herramientas interactivas, como el Doppler ultrasónico que te permite tocar un
   theremín con tu teléfono;
