@@ -96,6 +96,8 @@ plugins:
             "Tutorials": "Tutoriels"
             "Send OSC to another machine": "Envoyer de l'OSC à une machine distante"
             "Feedback on a toggle and a fader": "Le retour sur un toggle et un fader"
+            "Set feedback with LEARN": "Régler le retour avec LEARN"
+            "Take an address from your program (LEARN)": "Prendre une adresse de votre logiciel (LEARN)"
             "A fader with three arguments": "Un fader avec trois arguments"
             "Rig a sensor to an element (a compass on the wheel)": "Lier un capteur à un élément (une boussole sur la roue)"
             "The same signal in OSC and DMX": "Le même signal en OSC et en DMX"
@@ -270,6 +272,7 @@ nav:
       - Tutorials: tutorials/index.md
       - Send OSC to another machine: tutorials/send-osc.md
       - Feedback on a toggle and a fader: tutorials/feedback.md
+      - Set feedback with LEARN: tutorials/set-feedback.md
       - A fader with three arguments: tutorials/fader-three-arguments.md
       - "Rig a sensor to an element (a compass on the wheel)": tutorials/wheel-on-compass.md
       - The same signal in OSC and DMX: tutorials/osc-and-dmx.md
@@ -293,6 +296,7 @@ nav:
       - Undo: tips/undo.md
       - Check before the show: tips/check-connections.md
       - Keyboard shortcuts: tips/keyboard-shortcuts.md
+      - Take an address from your program (LEARN): tips/learn.md
   # DOWNLOADS (1.9.1 (99), his words 2026-12-04: « Ajouter des layouts au téléchargement dans une page Downloads de la doc, avec
   # un Screenshot de chaque patch, une présentation et le .zip dans l'entete de la page, mettre un petit tuto qui explique comment
   # importer un patch »; his answers « Onglet en haut, 1 page (Recommandé) », « La page DOWNLOADS »): online just after 1.9.1.

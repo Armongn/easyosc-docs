@@ -20,3 +20,4 @@ Gestures and shortcuts that save time. A page each:
 | [Undo](undo.md) | ↶ takes back the last change |
 | [Check before the show](check-connections.md) | CHECK THE CONNECTIONS, at the top of ⚙️ |
 | [Keyboard shortcuts](keyboard-shortcuts.md) | on Windows: EDIT, + ADD, copy, paste... from the keyboard |
+| [Take an address from your program (LEARN)](learn.md) | an address, or the value that lights an element, taken from what your program sends |

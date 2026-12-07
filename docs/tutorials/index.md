@@ -7,6 +7,7 @@ Each tutorial makes one thing from start to end, step by step. What each setting
 | --- | --- |
 | ![](../images/en/icons/osc.png){ .add-icon } [Send OSC to another machine](send-osc.md) | the OSC that reaches your program on a computer, everything checked on the way |
 | ![](../images/en/add/receiver.png){ .add-icon } [Feedback on a toggle and a fader](feedback.md) | a fader and a toggle that follow what your program sends back |
+| ![](../images/en/add/receiver.png){ .add-icon } [Set feedback with LEARN](set-feedback.md) | a toggle's address and the value that lights it, taken from your program |
 | ![](../images/en/add/fader.png){ .add-icon } [A fader with three arguments](fader-three-arguments.md) | one fader sending an integer, a float and TRUE in one message |
 | ![](../images/en/sensors/icon-compass.png){ .add-icon } [Rig a sensor to an element (a compass on the wheel)](wheel-on-compass.md) | a wheel turned by the phone, pointing north |
 | ![](../images/en/icons/osc.png){ .add-icon } [The same signal in OSC and DMX](osc-and-dmx.md) | that wheel sent to a program and to a light at once |

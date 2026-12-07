@@ -20,3 +20,4 @@ Des gestes et des raccourcis qui font gagner du temps. Une page chacun :
 | [Annuler](undo.md) | ↶ annule le dernier changement |
 | [Vérifier avant le spectacle](check-connections.md) | VÉRIFIER LES CONNEXIONS, en haut de ⚙️ |
 | [Raccourcis clavier](keyboard-shortcuts.md) | sous Windows : EDIT, + AJOUTER, copier, coller... au clavier |
+| [Prendre une adresse de votre logiciel (LEARN)](learn.md) | une adresse, ou la valeur qui allume un élément, prise de ce que votre logiciel envoie |
