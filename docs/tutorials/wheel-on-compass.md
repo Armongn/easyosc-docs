@@ -45,3 +45,9 @@ Without a switch, the sensor is always on. To start and stop it on stage, either
     easyOSC Pro.
 
 Next: [send it in OSC and DMX](osc-and-dmx.md).
+
+## Video tutorial
+
+The whole tutorial on the phone: each step written at the bottom, an amber ring where the finger touches.
+
+<video class="tutorial-video" controls loop muted playsinline preload="metadata" src="../../videos/en/wheel-on-compass.mp4"></video>

@@ -91,6 +91,6 @@ bursts over Wi-Fi.
 
 ## Video tutorial
 
-The whole tutorial in two minutes, on the phone: each step written at the bottom, a dot where the finger touches.
+The whole tutorial in two minutes, on the phone: each step written at the bottom, an amber ring where the finger touches.
 
 <video class="tutorial-video" controls loop muted playsinline preload="metadata" src="../../videos/en/send-osc.mp4"></video>

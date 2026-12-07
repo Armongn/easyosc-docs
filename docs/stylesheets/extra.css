@@ -183,7 +183,8 @@
 
 /* A TUTORIAL WITH A VIDEO (« met une icone de video quand il y a un tutorial video »): a small play mark at its left in the menu.
    A new video: its page's slug added here (the easyosc-docs-update skill). */
-.md-nav--primary .md-nav__link[href*="send-osc"]::before {
+.md-nav--primary .md-nav__link[href*="send-osc"]::before,
+.md-nav--primary .md-nav__link[href*="wheel-on-compass"]::before {
   content: "▶"; position: absolute; left: -1.25em; top: 0.2em; font-size: 0.75em; color: #FFB020;
 }
 
