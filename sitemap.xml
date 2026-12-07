@@ -603,6 +603,13 @@
         <xhtml:link rel="alternate" hreflang="fr" href="https://armongn.github.io/easyosc-docs/fr/tips/keyboard-shortcuts/"/>
     </url>
     <url>
+        <loc>https://armongn.github.io/easyosc-docs/tips/learn/</loc>
+        <lastmod>2026-12-07</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://armongn.github.io/easyosc-docs/tips/learn/"/>
+        <xhtml:link rel="alternate" hreflang="fr" href="https://armongn.github.io/easyosc-docs/fr/tips/learn/"/>
+    </url>
+    <url>
         <loc>https://armongn.github.io/easyosc-docs/tips/multiple-selection/</loc>
         <lastmod>2026-12-07</lastmod>
         <changefreq>daily</changefreq>
@@ -720,6 +727,13 @@
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="en" href="https://armongn.github.io/easyosc-docs/tutorials/send-osc/"/>
         <xhtml:link rel="alternate" hreflang="fr" href="https://armongn.github.io/easyosc-docs/fr/tutorials/send-osc/"/>
+    </url>
+    <url>
+        <loc>https://armongn.github.io/easyosc-docs/tutorials/set-feedback/</loc>
+        <lastmod>2026-12-07</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://armongn.github.io/easyosc-docs/tutorials/set-feedback/"/>
+        <xhtml:link rel="alternate" hreflang="fr" href="https://armongn.github.io/easyosc-docs/fr/tutorials/set-feedback/"/>
     </url>
     <url>
         <loc>https://armongn.github.io/easyosc-docs/tutorials/wheel-on-compass/</loc>
@@ -1331,6 +1345,13 @@
         <xhtml:link rel="alternate" hreflang="en" href="https://armongn.github.io/easyosc-docs/tips/keyboard-shortcuts/"/>
     </url>
     <url>
+        <loc>https://armongn.github.io/easyosc-docs/fr/tips/learn/</loc>
+        <lastmod>2026-12-07</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="fr" href="https://armongn.github.io/easyosc-docs/fr/tips/learn/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://armongn.github.io/easyosc-docs/tips/learn/"/>
+    </url>
+    <url>
         <loc>https://armongn.github.io/easyosc-docs/fr/tips/multiple-selection/</loc>
         <lastmod>2026-12-07</lastmod>
         <changefreq>daily</changefreq>
@@ -1448,6 +1469,13 @@
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="fr" href="https://armongn.github.io/easyosc-docs/fr/tutorials/send-osc/"/>
         <xhtml:link rel="alternate" hreflang="en" href="https://armongn.github.io/easyosc-docs/tutorials/send-osc/"/>
+    </url>
+    <url>
+        <loc>https://armongn.github.io/easyosc-docs/fr/tutorials/set-feedback/</loc>
+        <lastmod>2026-12-07</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="fr" href="https://armongn.github.io/easyosc-docs/fr/tutorials/set-feedback/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://armongn.github.io/easyosc-docs/tutorials/set-feedback/"/>
     </url>
     <url>
         <loc>https://armongn.github.io/easyosc-docs/fr/tutorials/wheel-on-compass/</loc>
