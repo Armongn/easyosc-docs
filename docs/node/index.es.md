@@ -1,0 +1,52 @@
+---
+sources:
+  - easyOSCNode/NodeWindow.cs
+  - easyOSCNode/PhoneRows.cs
+  - easyOSC/Lang/windows/node.txt
+checked: ed70568e
+---
+
+# ![](../images/es/icons/node.png){ .add-icon } easyOSCNode
+
+![The NODE's window](../images/en/tutorials/connect-node-1.webp){ .pc-shot }
+
+easyOSCNode es un pequeño programa gratuito para Windows. El teléfono le envía, por cable USB o por Wi-Fi, y él reenvía
+desde la computadora: [OSC](../glossary.md#osc), [DMX](../glossary.md#dmx) y [MIDI](../glossary.md#midi). Úsalo para
+llegar a una red de show cableada que no tiene Wi-Fi, o para un enlace más estable. Paso a paso:
+[Conectar el NODE](../tutorials/connect-node.md).
+
+--8<-- "_includes/node-downloads.es.md"
+
+**En el teléfono:** [easyOSC Pro](https://play.google.com/store/apps/details?id=com.vincentlemoigne.easyosc.pro) o
+[easyOSC, la demo](https://play.google.com/store/apps/details?id=com.vincentlemoigne.easyosc), en Google Play.
+
+<div class="clear"></div>
+
+## Su ventana
+
+| Parte | Lo que hace |
+| --- | --- |
+| **ENRUTAMIENTO MIDI** | los dispositivos MIDI de esta computadora enviados a otras computadoras: [ENRUTAMIENTO MIDI](routing.md) |
+| **ESCANEO DE RED** | las máquinas de la red, su nombre, su IP y su fabricante: [ESCANEO DE RED](scan.md) |
+| **MONITOR** | el OSC, el DMX y el MIDI que entran y salen: [MONITOR](monitor.md) |
+| **CONEXIONES DE RED** | abre las Conexiones de red de Windows, para ajustar las direcciones IPv4 e IPv6 de esta computadora |
+| **☰** y **?** | [AJUSTES](settings.md) y [ACERCA DE](about.md) |
+| debajo de los botones | cada adaptador de red de esta computadora, su **dirección IPv4**, DHCP o fija: la dirección a la que envía el teléfono |
+| el estado | *Esperando un teléfono*, o los teléfonos por los que envía, y los mensajes por segundo |
+
+Cada teléfono enlazado tiene su columna: una línea por cada dirección a la que envía, con su tasa y su conteo a la
+izquierda, el OSC en verde, el DMX en amarillo, el MIDI en fucsia. Las casillas **OSC**, **DMX** y **MIDI** de arriba
+eligen lo que muestran las listas: DMX sin marcar al principio (sus líneas inundarían la ventana), cada casilla se queda
+como la dejas. Sin marcar, un tipo no se muestra ni se cuenta; el node lo sigue enviando.
+
+| Botón | Lo que hace |
+| --- | --- |
+| **PAUSA** / **REANUDAR** | ya no pasa nada más por este node para ese teléfono; el enlace se mantiene |
+| **BORRAR** | vacía la lista de mensajes de ese teléfono |
+| **BLACKOUT DMX** | envía negro en todos los universos DMX que ese teléfono envió por aquí |
+| **ACTUALIZAR** | vuelve a pedirle al teléfono sus ajustes; los destinos empiezan de cero |
+| **REVOCAR** | desconecta a ese teléfono ahora; cuando vuelva, se te pregunta si lo permites |
+| **AGREGAR UN TELÉFONO** | muestra un código QR para escanear con easyOSC: ese teléfono se enlaza con este node |
+| **DETALLES** | muestra u oculta, a la derecha, los ajustes de cada teléfono y sus mensajes por destino |
+| **MINIMIZAR** | oculta la ventana: el node sigue funcionando, con su ícono junto al reloj |
+| **SALIR** | detiene el node: los teléfonos pierden su enlace con esta computadora |

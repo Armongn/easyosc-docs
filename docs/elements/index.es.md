@@ -1,0 +1,33 @@
+---
+sources:
+  - easyOSC/Lang/windows/add.txt
+  - easyOSC/Lang/windows/main.txt
+  - easyOSC/Models/ControlCatalog.cs
+checked: c8d15ec5
+---
+
+# Elementos
+
+Todo lo que **+ AGREGAR…** pone en un [layout](../layouts/edit.md), en su orden: toca un nombre para ver su página. Lo que
+envía cada uno está en [Los mensajes OSC](../osc/messages.md).
+
+--8<-- "_generated/elements-es.md"
+
+## Varios a la vez
+
+Al final de la lista de + AGREGAR:
+
+| Fila | Pone en la pestaña |
+| --- | --- |
+| **CUADRÍCULA DE CONTROLES…** | una cuadrícula de un mismo elemento, hasta 12 columnas y 12 filas: primero se pregunta cuántos de cada uno |
+| **TOGGLES EXCLUSIVOS (uno a la vez)** | una cuadrícula de toggles donde solo uno está encendido: consulta [TOGGLE](toggle.md#exclusive-toggles) |
+
+El [CODIFICADOR](encoder.md), la [SPHERE](sphere.md), el [LFO](lfo.md), el [TECLADO](keyboard.md), el
+[RECEIVER](receiver.md), el [FEED](feed.md), el [TCP](tcp.md), el [INFRARROJO](infrared.md), el
+[FIXTURE TEST](fixture-test.md), el [STACK](stack.md), SENSORES, el [RESET](reset.md) y el [ENLARGE](enlarge.md) se
+agregan de uno en uno.
+
+!!! note "En la demo"
+    La demo tiene todos los elementos excepto SENSORES. Estos necesitan easyOSC Pro:
+
+    --8<-- "_generated/elements-demo-es.md"

@@ -1,0 +1,67 @@
+---
+sources:
+  - easyOSC/Services/TcpControl.cs
+  - easyOSC/Views/EditControlPopup.Tcp.cs
+  - easyOSC/Lang/elements/tcp.txt
+checked: c8d15ec5
+---
+
+# ![](../images/es/add/tcp.png){ .add-icon } TCP
+
+<div class="element-top" markdown>
+![The TCP](../images/es/elements/tcp.webp){ .element-shot }
+[![Its EDIT window: MISC SETTINGS](../images/es/elements/tcp-misc.webp){ .window-part }](../images/es/elements/tcp-misc.webp)
+</div>
+
+Un botón que le habla a un dispositivo en su propio idioma: el shutter de un proyector, la entrada de una matriz de video,
+una grabación en un programa de streaming. No envía OSC: su nombre es solo su etiqueta. En BETA.
+
+## Tocarlo
+
+Tócalo: envía su comando. El botón dice entonces lo que respondió el dispositivo: **ENVIADO**, **SIN RESPUESTA**,
+**CONTRASEÑA INCORRECTA**, **INALCANZABLE**...
+
+## Sus dispositivos
+
+Primero el **DISPOSITIVO**: no aparece nada más hasta que elijas uno.
+
+| DISPOSITIVO | Le habla | Puerto predeterminado |
+| --- | --- | --- |
+| **PJLink** | a los proyectores que hablan PJLink: encendido, shutter, entrada, congelar... | 4352 |
+| **Panasonic** | a los proyectores Panasonic | 1024 |
+| **Barco (Pulse)** | a los proyectores Barco que hablan Pulse | 9090 |
+| **Barco (antiguo, binario)** | a los proyectores Barco más antiguos: sus comandos salen a ciegas, no responde nada | 43680 |
+| **Lightware MX2** | a la matriz: una entrada a una salida o a varias, un preset, un bloqueo, un mute | 6107 |
+| **Datapath Fx4** | al controlador de video wall | 80 |
+| **OBS** | a OBS a través de su servidor WebSocket: escenas, grabación, transmisión, multimedia... | 4455 |
+| **Comando HTTP (genérico)** | cualquier GET, POST o PUT, con un cuerpo si hace falta | 80 |
+| **Personalizado (sin perfil)** | cualquier texto, enviado exactamente como se escribió | 23 |
+
+## Sus ajustes en EDIT
+
+| Ajuste | Lo que hace |
+| --- | --- |
+| **BUSCAR EN LA RED** | busca el dispositivo en las redes del teléfono y llena su dirección |
+| **ESCANEAR SU CÓDIGO QR** | OBS: lee su dirección y su contraseña desde su código QR de conexión (en OBS: Tools › WebSocket Server Settings › Show Connect Info) |
+| **DESTINO**, el puerto | la dirección del dispositivo, y su puerto |
+| **TIMEOUT** | cuánto espera una respuesta: de 100 a 30000 ms |
+| **CONTRASEÑA** | cuando el dispositivo pide una |
+| **ACCIÓN** | lo que hace el botón: encendido, shutter, entrada, una escena... y sus valores |
+| **SOLO ON** / **SOLO OFF** | un botón que solo enciende, o solo apaga |
+| **ESTADO · CONSULTAR AL DISPOSITIVO CADA** | cada cuánto le pregunta al dispositivo su estado, en segundos; 0 es nunca |
+| **SNIFF** | le pregunta al dispositivo lo que tiene: las entradas de un proyector, las entradas, salidas y presets de una matriz por su nombre |
+| **EN LA RED** | el propio comando. Escrito a mano, se envía exactamente como está; [RESET](reset.md) vuelve a poner el comando propio del dispositivo. |
+| **CONSULTAR AHORA** | le pregunta al dispositivo al instante, y muestra su respuesta |
+
+## Un solo envío, o un toggle
+
+Con un comando, un toque lo envía una vez. Con una segunda línea llena, los toques alternan entre los dos, y el botón se
+enciende según lo que responde el dispositivo: consultado al inicio, cada tantos segundos, y después de cada toque. Un
+dispositivo al que no se le puede preguntar conserva lo último que se le envió.
+
+!!! warning "Contraseñas sin cifrar"
+    Los dispositivos HTTP envían su contraseña sin cifrar (HTTP Basic) salvo que la dirección sea `https://`: cualquiera
+    en la misma red puede leerla.
+
+!!! note "En la demo"
+    Dos botones TCP. Un tercero necesita easyOSC Pro.

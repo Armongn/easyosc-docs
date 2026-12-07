@@ -134,7 +134,63 @@ plugins:
         # langs` says where each stands). Breton is no language of the site: /br/ leads to /fr/ (extra.language_redirects).
         - locale: es
           name: Español
-          build: false
+          build: true
+          site_name: Documentación de easyOSC
+          site_description: Cómo usar easyOSC, el control remoto en el teléfono que envía OSC, DMX y más.
+          copyright: '© 2026 Vincent Le Moigne. Todos los derechos reservados. · <a href="/easyosc-docs/es/licence/">Licencia</a>'
+          nav_translations:
+            "Documentation": "Documentación"
+            "Home": "Inicio"
+            "Getting started": "Primeros pasos"
+            "Install easyOSC": "Instalar easyOSC"
+            "Send OSC to a program": "Enviar OSC a un programa"
+            "Your first layout": "Tu primer layout"
+            "OSC messages": "Los mensajes OSC"
+            "Layouts and EDIT": "Los layouts y EDIT"
+            "Editors": "Editores"
+            "The EDIT window": "La ventana EDIT"
+            "The edit bar": "La barra de edición"
+            "The colour picker": "El selector de color"
+            "MEDIA": "MULTIMEDIA"
+            "The layout organiser": "El organizador de layouts"
+            "The THEME EDITOR": "El EDITOR DE TEMAS"
+            "Elements": "Elementos"
+            "Sensors": "Sensores"
+            "Glossary": "Glosario"
+            "Tutorials": "Tutoriales"
+            "Send OSC to another machine": "Enviar OSC a otra máquina"
+            "Feedback on a toggle and a fader": "El feedback en un toggle y un fader"
+            "Set feedback with LEARN": "Ajustar el feedback con APRENDER"
+            "Take an address from your program (LEARN)": "Tomar una dirección de tu programa (APRENDER)"
+            "A fader with three arguments": "Un fader con tres argumentos"
+            "Rig a sensor to an element (a compass on the wheel)": "Asignar un sensor a un elemento (una brújula en la rueda)"
+            "The same signal in OSC and DMX": "La misma señal en OSC y en DMX"
+            "Your own background image": "Tu propia imagen de fondo"
+            "Send DMX over Art-Net": "Enviar DMX por Art-Net"
+            "Send DMX over sACN": "Enviar DMX por sACN"
+            "Connect the NODE": "Conectar el NODE"
+            "A Bluetooth keyboard and gamepad": "Un teclado y un gamepad Bluetooth"
+            "Recall a preset of an MX2 matrix": "Recuperar un preset de una matriz MX2"
+            "Lock the app for an installation": "Bloquear la app para una instalación"
+            "Tips": "Consejos"
+            "Change a value by sliding": "Cambiar un valor deslizando"
+            "Choose and order the tabs": "Elegir y ordenar las pestañas"
+            "Copy a colour": "Copiar un color"
+            "Edit several elements at once": "Editar varios elementos a la vez"
+            "An element's defaults": "Los valores predeterminados de un elemento"
+            "Rounded corners": "Las esquinas redondeadas"
+            "Sweep across a row": "Barrer una fila"
+            "Undo": "Deshacer"
+            "Check before the show": "Verificar antes del show"
+            "Keyboard shortcuts": "Atajos de teclado"
+            "Downloads": "Descargas"
+            "⚙️ Settings": "⚙️ Ajustes"
+            "About": "Acerca de"
+            "MIDI ROUTING": "ENRUTAMIENTO MIDI"
+            "NETWORK SCAN": "ESCANEO DE RED"
+            "MONITOR": "MONITOR"
+            "SETTINGS (☰)": "AJUSTES (☰)"
+            "ABOUT (?)": "ACERCA DE (?)"
         - locale: it
           name: Italiano
           build: false

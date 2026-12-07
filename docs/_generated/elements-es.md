@@ -1,0 +1,27 @@
+| Elemento | Qué es | Qué hace |
+| --- | --- | --- |
+| ![](../images/es/add/trigger.png){ .add-icon } [**TRIGGER**](trigger.md) | presionar / soltar | Un botón que envía cuando lo presionas y otra vez cuando lo sueltas: un GO, una cue, un flash. |
+| ![](../images/es/add/toggle.png){ .add-icon } [**TOGGLE**](toggle.md) | on/off | Un interruptor: un toque lo enciende, el siguiente lo apaga. |
+| ![](../images/es/add/fader.png){ .add-icon } [**FADER**](fader.md) | deslizador | Un deslizador: un valor, de su MIN a su MAX. |
+| ![](../images/es/add/knob.png){ .add-icon } [**PERILLA**](knob.md) | potenciómetro | Un potenciómetro: un valor en un arco con un tope a cada lado, como el control giratorio de una consola. |
+| ![](../images/es/add/wheel.png){ .add-icon } [**RUEDA**](wheel.md) | vuelta completa | Un anillo que da la vuelta completa: un pan, una rueda de color, una posición en un círculo. |
+| ![](../images/es/add/encoder.png){ .add-icon } [**CODIFICADOR**](encoder.md) | pasos y vueltas | Un anillo sin fin que envía pasos, como el encoder de una consola de iluminación: el programa los suma. |
+| ![](../images/es/add/xy-pad.png){ .add-icon } [**X/Y PAD**](xy-pad.md) | trackpad | Un cuadrado con dos valores: **X** a lo ancho, **Y** de arriba abajo (1 arriba). |
+| ![](../images/es/add/polar-pad.png){ .add-icon } [**POLAR PAD**](polar-pad.md) | distancia + orientación | Un pad redondo con dos valores: un **ángulo** alrededor de su centro y una **distancia** desde él. |
+| ![](../images/es/add/colour.png){ .add-icon } [**COLOUR**](colour.md) | r g b | Un [selector de color](../layouts/colour-picker.md) para una luz o un programa: un cuadro para el matiz y una franja para el tono. |
+| ![](../images/es/add/sphere.png){ .add-icon } [**SPHERE**](sphere.md) | orientación 3d | Una bola que giras en 3D: la orientación de un objeto en un programa 3D, una luz robótica, una cámara. |
+| ![](../images/es/add/fixture-test.png){ .add-icon } [**FIXTURE TEST**](fixture-test.md) | color o valor DMX en un rango | Un probador DMX en tu teléfono: encuentra qué aparato responde en qué canal, o maneja una luz, canal por canal, para revisarla. |
+| ![](../images/es/add/timecode.png){ .add-icon } [**TIMECODE**](timecode.md) | reloj 24/25/30 fps | Un reloj en horas, minutos, segundos y cuadros, a 24, 25 o 30 cuadros por segundo: la línea de tiempo de un show, la posición de un video. |
+| ![](../images/es/add/raw-text.png){ .add-icon } [**TEXTO**](raw-text.md) | texto y paquetes UDP | Un botón que envía un texto que escribiste una vez: una línea de comando, el nombre de una cue. |
+| ![](../images/es/add/lfo.png){ .add-icon } [**LFO**](lfo.md) | tempo, una curva por pulso | Un botón que lleva un tempo y envía una curva en cada pulso: un pulso, una persecución, la respiración lenta de una luz, a tiempo con la música. |
+| ![](../images/es/add/keyboard.png){ .add-icon } [**TECLADO**](keyboard.md) | escribe texto | Un teclado en el [layout](../layouts/edit.md): escribe en una computadora por Bluetooth, o envía cada tecla como OSC. |
+| ![](../images/es/add/keys.png){ .add-icon } [**TECLAS**](keys.md) | atajos por Bluetooth | Un botón, un atajo: **CTRL+ALT+W**, una tecla multimedia, una tecla de función, enviado a una computadora por Bluetooth. |
+| ![](../images/es/add/receiver.png){ .add-icon } [**RECEIVER**](receiver.md) | muestra el OSC entrante | Una pantalla para lo que tus programas devuelven: el nombre de una cue, un nivel, un reloj. |
+| ![](../images/es/add/feed.png){ .add-icon } [**FEED**](feed.md) | rss/xml/json/html | Lee una página de internet y la muestra, o envía lo que lee: las noticias, el clima, un marcador, un calendario, un valor de un JSON. |
+| ![](../images/es/add/tcp.png){ .add-icon } [**TCP**](tcp.md) | matriz, proyector, pantallas | Un botón que le habla a un dispositivo en su propio idioma: el shutter de un proyector, la entrada de una matriz de video, una grabación en un programa de streaming. |
+| ![](../images/en/add/infrared.png){ .add-icon } [**INFRARROJO**](infrared.md) | control remoto TV | Un control remoto de televisor o de proyector, a través del propio emisor infrarrojo del teléfono: las pantallas y los proyectores de un recinto, sin sus controles remotos. |
+| ![](../images/es/add/sensors.png){ .add-icon } [**SENSORES**](sensors.md) | on / off de la pestaña | Un solo interruptor para toda la pestaña: activa todos los elementos de la pestaña que mueve un sensor, y los desactiva. |
+| ![](../images/es/add/reset.png){ .add-icon } [**RESET**](reset.md) | todo predeterminado | Un botón que regresa cada elemento de la pestaña a su valor predeterminado: los faders a su lugar, los toggles en reposo, los relojes en su inicio. |
+| ![](../images/es/add/enlarge.png){ .add-icon } [**ENLARGE**](enlarge.md) | esta pestaña a pantalla completa | La pestaña en toda la pantalla: el encabezado, las pestañas y las barras propias del teléfono desaparecen, el [layout](../layouts/edit.md) ocupa todo el espacio. |
+| ![](../images/en/add/groups.png){ .add-icon } [**GROUPS**](groups.md) | botones que muestran un grupo de elementos a la vez | Una zona de tu [layout](../layouts/edit.md) que contiene varios grupos de elementos, y un banco de botones que muestra un grupo a la vez: página 1, página 2, página 3... |
+| ![](../images/es/add/stack.png){ .add-icon } [**STACK**](stack.md) | una cue list en un botón | Una cue list en un botón: cada presión reproduce la línea siguiente. |
