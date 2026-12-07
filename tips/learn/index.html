@@ -4381,6 +4381,14 @@
 <li>Move the control in your program: each message coming in is listed, one line an address.</li>
 <li>Tap the line: its address goes into <strong>FORCE ADDRESS</strong>. <strong>CANCEL</strong> takes nothing.</li>
 </ol>
+<p>What it sends is set from the line too, in the window at once (its <strong>CANCEL</strong> undoes it all), and <strong>GET OSC FEEDBACK</strong> is ticked:</p>
+<ul>
+<li>a <strong>FADER</strong>, a <strong>KNOB</strong>, an <strong>XY PAD</strong>: each number becomes its VALUE (an XY PAD's first two its X and Y), INTEGER or FLOAT as
+  heard, MIN and MAX the smallest and the largest heard;</li>
+<li>a <strong>TRIGGER</strong>: the arguments heard, sent at its press;</li>
+<li>a <strong>TOGGLE</strong>: its first argument its VALUE, the one heard ON and the other one OFF;</li>
+<li>the others (an ENCODER, a COLOUR...): the address only.</li>
+</ul>
 <p>The same <strong>LEARN</strong> sits beside <strong>VALUE THAT LIGHTS IT</strong> (<a href="../../tutorials/set-feedback/">GET OSC FEEDBACK</a>): the line tapped
 gives its value, its first argument.</p>
 

@@ -4382,6 +4382,15 @@
 <li>Mueve el control en tu programa: cada mensaje que llega se lista, una línea por dirección.</li>
 <li>Toca la línea: su dirección va a <strong>FORZAR DIRECCIÓN</strong>. <strong>CANCELAR</strong> no toma nada.</li>
 </ol>
+<p>Lo que envía también se ajusta según la línea, al instante en la ventana (su <strong>CANCELAR</strong> lo deshace todo), y <strong>RECIBIR FEEDBACK
+OSC</strong> se activa:</p>
+<ul>
+<li>un <strong>FADER</strong>, un <strong>KNOB</strong>, un <strong>XY PAD</strong>: cada número se vuelve su VALOR (los dos primeros de un XY PAD su X y su Y), INTEGER o
+  FLOAT como llegó, MIN y MAX el menor y el mayor recibidos;</li>
+<li>un <strong>TRIGGER</strong>: los argumentos recibidos, enviados al presionarlo;</li>
+<li>un <strong>TOGGLE</strong>: su primer argumento su VALOR, el recibido en ON y el otro en OFF;</li>
+<li>los demás (un ENCODER, un COLOR...): solo la dirección.</li>
+</ul>
 <p>El mismo <strong>APRENDER</strong> está junto a <strong>VALOR QUE LO ENCIENDE</strong> (<a href="../../tutorials/set-feedback/">RECIBIR FEEDBACK OSC</a>): la
 línea que tocas da su valor, su primer argumento.</p>
 

@@ -4381,6 +4381,15 @@
 <li>Bougez le contrôle dans votre logiciel : chaque message reçu s'affiche, une ligne par adresse.</li>
 <li>Cliquez la ligne : son adresse va dans <strong>FORCER L'ADRESSE</strong>. <strong>ANNULER</strong> ne prend rien.</li>
 </ol>
+<p>Ce qu'il envoie est réglé d'après la ligne aussi, tout de suite dans la fenêtre (son <strong>ANNULER</strong> défait tout), et <strong>RECEVOIR LE
+RETOUR OSC</strong> est coché :</p>
+<ul>
+<li>un <strong>FADER</strong>, un <strong>KNOB</strong>, un <strong>XY PAD</strong> : chaque nombre devient sa VALEUR (les deux premiers d'un XY PAD son X et son Y), INTEGER
+  ou FLOAT comme reçu, MIN et MAX le plus petit et le plus grand reçus ;</li>
+<li>un <strong>TRIGGER</strong> : les arguments reçus, envoyés à l'appui ;</li>
+<li>un <strong>TOGGLE</strong> : son premier argument sa VALEUR, celle reçue à ON et l'autre à OFF ;</li>
+<li>les autres (un ENCODER, une COULEUR...) : l'adresse seule.</li>
+</ul>
 <p>Le même <strong>LEARN</strong> est à côté de <strong>VALEUR QUI L'ALLUME</strong> (<a href="../../tutorials/set-feedback/">RECEVOIR LE RETOUR OSC</a>) : la ligne
 cliquée donne sa valeur, son premier argument.</p>
 
