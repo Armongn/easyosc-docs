@@ -174,3 +174,16 @@
 
 /* (90) A TUTORIAL'S VIDEO (his answer 19 / 19, 2026-12-06: « Sur le site de la doc »): the phone's screen, small, looping, muted. */
 .md-typeset video.tutorial-video { display: block; width: 300px; max-width: 100%; margin: 0.6em 0; border-radius: 10px; }
+
+/* THE MENU, his words 2026-12-07: « mets un fond un peu different une ligne sur deux dans le menu »: every other row a lighter ground. */
+.md-nav--primary .md-nav .md-nav__list > .md-nav__item:nth-child(even) > .md-nav__link {
+  background: rgba(255, 255, 255, 0.045); border-radius: 4px;
+}
+.md-nav--primary .md-nav .md-nav__list > .md-nav__item > .md-nav__link { padding: 0.15em 0.3em; position: relative; }
+
+/* A TUTORIAL WITH A VIDEO (« met une icone de video quand il y a un tutorial video »): a small play mark at its left in the menu.
+   A new video: its page's slug added here (the easyosc-docs-update skill). */
+.md-nav--primary .md-nav__link[href*="send-osc"]::before {
+  content: "▶"; position: absolute; left: -1.25em; top: 0.2em; font-size: 0.75em; color: #FFB020;
+}
+
