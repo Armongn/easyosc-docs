@@ -11,7 +11,7 @@ interactive installations. Then, project after project, I added the features I n
 - sending DMX fixtures to control lights;
 - routing DMX, OSC or [MIDI](glossary.md#midi) messages in [multicast](glossary.md#multicast) to drive several media servers at once,
   for which I developed the [NODE](node/index.md) to relay the messages;
-- using my phone as a Bluetooth keyboard and mouse, and simulating key combinations to launch my OBS or control my computer
+- using my phone as a [Bluetooth](tutorials/bluetooth.md) keyboard and mouse, and simulating key combinations to launch my OBS or control my computer
   remotely;
 - switching off video projectors or monitors with my phone's infrared diode, or over PJLink;
 - turning my phone's sensors into interactive tools, like the ultrasound Doppler that lets you play a theremin with your

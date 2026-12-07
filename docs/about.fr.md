@@ -11,7 +11,7 @@ des installations interactives. Puis, projet après projet, j'ai ajouté les fon
 - envoyer du DMX aux projecteurs pour piloter les lumières ;
 - router des messages DMX, OSC ou [MIDI](glossary.md#midi) en [multicast](glossary.md#multicast) pour piloter plusieurs serveurs média à la fois, j'ai
   pour cela développé le [NODE](node/index.md) afin de relayer les messages ;
-- utiliser mon téléphone comme clavier et souris Bluetooth et simuler des combinaisons de touches pour lancer mon OBS ou
+- utiliser mon téléphone comme clavier et souris [Bluetooth](tutorials/bluetooth.md) et simuler des combinaisons de touches pour lancer mon OBS ou
   piloter mon ordinateur à distance ;
 - éteindre des vidéoprojecteurs ou des écrans avec la diode infrarouge de mon téléphone, ou en PJLink ;
 - faire des capteurs de mon téléphone des outils interactifs, comme le Doppler à ultrasons qui permet de jouer du thérémine
