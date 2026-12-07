@@ -3,7 +3,7 @@ sources:
   - easyOSC/Controls/FaderView.cs
   - easyOSC/Models/ControlKinds.cs
   - easyOSC/Lang/windows/edit.txt
-checked: c8d15ec5
+checked: a50051bc
 ---
 
 # ![](../images/es/add/fader.png){ .add-icon } FADER
@@ -35,6 +35,7 @@ MIN - MAX, como entero o como float, elige la forma del VALOR: consulta
 | **PREDETERMINADO** | donde empieza, y adonde lo regresa [RESET](reset.md) |
 | **REGRESO AL SOLTAR** | activado: regresa a su PREDETERMINADO en cuanto lo sueltas. Desactivado: se queda exactamente donde lo dejas. |
 | **TOMAR EL FOCO** | activado: el fader conserva un dedo que empezó sobre él. Desactivado: un dedo que se desliza ajusta cada elemento por el que pasa (el **⊙** de la [barra de selección](../layouts/edit-bar.md#the-selection-bar)). |
+| **APRENDER** | junto a **FORZAR DIRECCIÓN**: mueve el control en tu programa, toca su línea - su dirección, su número como VALOR (INTEGER o FLOAT como llegó, MIN y MAX el menor y el mayor recibidos) y RECIBIR FEEDBACK OSC activado. Ver [APRENDER](../tips/learn.md). |
 | **RECIBIR FEEDBACK OSC** | lo que regresa a su dirección lo mueve, nunca se reenvía. El PUERTO DE RECEPCIÓN de [⚙️ OSC](../settings/osc.md) debe estar activo. |
 
 **LO QUE SALE** muestra lo que sale, `/easyOSC/FADER ,f 0.0`, y una **PREVIEW**, que no es un ajuste: *al 0 %, la

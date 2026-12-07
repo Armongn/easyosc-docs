@@ -47,3 +47,9 @@ Sans interrupteur, le capteur est toujours actif. Pour le lancer et l'arrêter s
     n'importe quel élément à vous demande easyOSC Pro.
 
 Ensuite : [l'envoyer en OSC et en DMX](osc-and-dmx.md).
+
+## Tutoriel vidéo { #video-tutorial }
+
+Tout le tutoriel sur le téléphone : chaque étape écrite en bas, un cercle ambre là où le doigt touche.
+
+<video class="tutorial-video" controls loop muted playsinline preload="metadata" src="../../../videos/en/wheel-on-compass.mp4"></video>

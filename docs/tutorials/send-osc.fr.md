@@ -92,3 +92,9 @@ arrive en retard et par paquets en Wi-Fi.
 
 - Essayez le point d'accès du téléphone : l'ordinateur rejoint le Wi-Fi du téléphone lui-même, sans rien entre eux.
 - Ou un câble USB, par [easyOSCNode](connect-node.md).
+
+## Tutoriel vidéo { #video-tutorial }
+
+Tout le tutoriel en deux minutes, sur le téléphone : chaque étape écrite en bas, un cercle ambre là où le doigt touche.
+
+<video class="tutorial-video" controls loop muted playsinline preload="metadata" src="../../../videos/en/send-osc.mp4"></video>

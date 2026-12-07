@@ -3,7 +3,7 @@ sources:
   - easyOSC/Controls/FaderView.cs
   - easyOSC/Models/ControlKinds.cs
   - easyOSC/Lang/windows/edit.txt
-checked: c8d15ec5
+checked: a50051bc
 ---
 
 # ![](../images/en/add/fader.png){ .add-icon } FADER
@@ -35,6 +35,7 @@ integer or a float, choose the VALUE's form: see [OSC messages](../osc/messages.
 | **SPRING BACK ON RELEASE** | on: it returns to its DEFAULT as soon as you let go. Off: it stays exactly where you leave it. |
 | **GRAB FOCUS** | on: the fader keeps a finger that started on it. Off: a finger sliding across sets each element it passes (the **⊙** of the [selection bar](../layouts/edit-bar.md#the-selection-bar)). |
 | **GET OSC FEEDBACK** | what comes back at its address moves it, never sent back. The RECEIVE PORT of [⚙️ OSC](../settings/osc.md) must be on. |
+| **LEARN** | beside **FORCE ADDRESS**: move the control in your program, tap its line - its address, its number as the VALUE (INTEGER or FLOAT as heard, MIN and MAX the smallest and largest heard) and GET OSC FEEDBACK on. See [LEARN](../tips/learn.md). |
 
 **WHAT GOES OUT** shows what goes, `/easyOSC/FADER ,f 0.0`, and a **PREVIEW**, not a setting: *at 0 %, the screen reads 0*.
 
