@@ -29,5 +29,5 @@ En la [ventana EDIT](../layouts/edit-window.md) del elemento, **SENSORES**, una 
 Sus lecturas se suavizan con ⚙️ **SUAVIZAR EL ACELERÓMETRO**: 0 = lecturas en bruto, 100 = un promedio lento y fuerte
 que elimina el temblor de la mano.
 
-!!! note "En la demo"
-    Los sensores de la demo solo mueven las pestañas integradas. Un sensor en cualquier elemento propio es de easyOSC Pro.
+!!! note "En la edición básica"
+    Los sensores de la edición básica solo mueven las pestañas integradas. Un sensor en cualquier elemento propio es de easyOSC Pro.

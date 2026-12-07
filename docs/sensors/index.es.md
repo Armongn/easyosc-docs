@@ -39,6 +39,6 @@ DE SENSOR A ESTE CONTROL**), o un solo interruptor para toda la pestaña, el ele
 
 Paso a paso: [Asignar un sensor a un elemento (una brújula en la rueda)](../tutorials/wheel-on-compass.md).
 
-!!! note "En la demo"
-    Los sensores de la demo mueven las pestañas integradas (su GIROSCOPIO y su ACELERÓMETRO). Un sensor en cualquier
+!!! note "En la edición básica"
+    Los sensores de la edición básica mueven las pestañas integradas (su GIROSCOPIO y su ACELERÓMETRO). Un sensor en cualquier
     elemento propio es de easyOSC Pro.

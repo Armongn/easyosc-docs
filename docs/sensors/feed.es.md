@@ -29,5 +29,5 @@ En la [ventana EDIT](../layouts/edit-window.md) del elemento, **SENSORES**, una 
 
 En BETA, como el FEED.
 
-!!! note "En la demo"
-    Los sensores de la demo solo mueven las pestañas integradas. Un sensor en cualquier elemento propio es de easyOSC Pro.
+!!! note "En la edición básica"
+    Los sensores de la edición básica solo mueven las pestañas integradas. Un sensor en cualquier elemento propio es de easyOSC Pro.

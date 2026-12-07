@@ -11,7 +11,7 @@ checked: c8d15ec5
 
 ![BEFORE THE SHOW](../images/es/tips/check-connections.webp){ .phone-shot }
 
-Arriba en ⚙️, **COMPROBAR LAS CONEXIONES** prueba todo a la vez y lista lo que hay que revisar, **ANTES DEL SHOW**:
+Arriba en ⚙️, **VERIFICAR LAS CONEXIONES** prueba todo a la vez y lista lo que hay que revisar, **ANTES DEL SHOW**:
 
 | Línea | Dice |
 | --- | --- |

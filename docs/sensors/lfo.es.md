@@ -28,5 +28,5 @@ En la [ventana EDIT](../layouts/edit-window.md) del elemento, **SENSORES**, una 
 | **LIKE SOURCE LFO** | activado: su curva es la del LFO; cambia la curva de ese LFO y todos los elementos que la comparten la siguen. Toca su curva aquí y pasa a ser propia. |
 | **OFFSET** | dónde corre en su pulso respecto al LFO: 25 % más es un cuarto de ciclo de retraso. Cuatro elementos separados por un cuarto hacen una persecución. |
 
-!!! note "En la demo"
-    Los sensores de la demo solo mueven las pestañas integradas. Un sensor en cualquier elemento propio es de easyOSC Pro.
+!!! note "En la edición básica"
+    Los sensores de la edición básica solo mueven las pestañas integradas. Un sensor en cualquier elemento propio es de easyOSC Pro.

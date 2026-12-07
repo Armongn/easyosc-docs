@@ -37,5 +37,5 @@ En la [ventana EDIT](../layouts/edit-window.md) del elemento, **SENSORES**, una 
 | **SUAVIZADO SUBIDA**, **SUAVIZADO BAJADA** | qué tan lento sube y vuelve a bajar. 0 %: al instante; 30 % de bajada sostiene un bombo un momento. |
 | **HOLD-OFF** | en un botón: después de cada cambio, el sonido se ignora este tiempo, para que un nivel que ronda el UMBRAL no lo haga parpadear |
 
-!!! note "En la demo"
-    Los sensores de la demo solo mueven las pestañas integradas. Un sensor en cualquier elemento propio es de easyOSC Pro.
+!!! note "En la edición básica"
+    Los sensores de la edición básica solo mueven las pestañas integradas. Un sensor en cualquier elemento propio es de easyOSC Pro.

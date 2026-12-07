@@ -42,5 +42,5 @@ La ventana se queda en blanco y negro: solo la vista previa lleva el tema que es
 Guardado, un tema tiene su propio botón en ⚙️ TEMA, junto a los cuatro. Mantenlo presionado: **EDITAR…** lo vuelve a
 abrir aquí, **ELIMINAR** lo elimina.
 
-!!! note "En la demo"
+!!! note "En la edición básica"
     El EDITOR DE TEMAS necesita easyOSC Pro.

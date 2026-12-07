@@ -29,5 +29,5 @@ nuevas celdas), su tamaño de pantalla y su imagen de fondo.
 Las contraseñas (las de un botón [TCP](../elements/tcp.md)) no van en un archivo exportado: se vuelven a escribir después
 de importar.
 
-!!! note "En la demo"
+!!! note "En la edición básica"
     Un solo layout propio, MI LAYOUT. + NUEVO LAYOUT, IMPORTAR ARCHIVO DE LAYOUT… y la exportación necesitan easyOSC Pro.

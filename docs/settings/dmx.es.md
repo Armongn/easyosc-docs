@@ -45,4 +45,4 @@ marcar, conservan su último nivel.
 
 ## Verificarlo
 
-**COMPROBAR LAS CONEXIONES**, arriba en ⚙️, dice si el DMX está saliendo y si hay una máquina en cada dirección.
+**VERIFICAR LAS CONEXIONES**, arriba en ⚙️, dice si el DMX está saliendo y si hay una máquina en cada dirección.

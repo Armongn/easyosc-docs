@@ -66,5 +66,5 @@ Los dos tipos prueban una fila de aparatos, no solo uno:
 
 La ventana dice lo que esto cubre mientras escribes: *24 canales: de 1 a 24*.
 
-!!! note "En la demo"
+!!! note "En la edición básica"
     Un solo FIXTURE TEST. Un segundo necesita easyOSC Pro.

@@ -24,5 +24,5 @@ checked: c8d15ec5
 
 Un layout está en una sola pestaña a la vez.
 
-!!! note "En la demo"
+!!! note "En la edición básica"
     Un solo layout propio y cuatro pestañas: + NUEVO LAYOUT y + PESTAÑA después de la cuarta necesitan easyOSC Pro.

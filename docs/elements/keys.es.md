@@ -32,10 +32,10 @@ Presiónalo: las teclas bajan mientras lo tocas, y suben cuando lo sueltas, como
 
 ## Antes de que funcione
 
-Activa **BLUETOOTH** en ⚙️ y vincula el teléfono con la computadora; la [distribución](../layouts/edit.md) del teclado también se
+Activa **BLUETOOTH** en ⚙️ y vincula el teléfono con la computadora; la [distribución](../settings/bluetooth.md) del teclado también se
 ajusta ahí.
 Las teclas se dibujan para esa distribución: si la computadora usa otra, la puntuación escribe otros caracteres, como un
 teclado real configurado con la distribución equivocada.
 
-!!! note "En la demo"
+!!! note "En la edición básica"
     Una cuadrícula de botones TECLAS (**CUADRÍCULA DE CONTROLES…**) necesita easyOSC Pro.

@@ -19,7 +19,7 @@ apúntalo y una rueda gira. Para asignar un elemento a un sensor:
    TELÉFONO** (un pad, una SPHERE) o **ASIGNAR A UN SENSOR** (un botón), y elige el sensor.
 3. Toca **ACTUALIZAR** y luego **EDIT** para tocar: mueve el teléfono.
 
-Paso a paso: [una brújula en una rueda](tutorials/wheel-on-compass.md). En la demo, los sensores mueven las pestañas
+Paso a paso: [una brújula en una rueda](tutorials/wheel-on-compass.md). En la edición básica, los sensores mueven las pestañas
 integradas.
 
 ## Para saber más
@@ -33,6 +33,6 @@ integradas.
 
 Paso a paso, una cosa hecha de principio a fin: mira los [tutoriales](tutorials/index.md).
 
-!!! note "En la demo"
-    La demo gratuita tiene un solo layout propio y algunos límites, indicados en cada página donde aplican.
+!!! note "En la edición básica"
+    La edición básica gratuita tiene un solo layout propio y algunos límites, indicados en cada página donde aplican.
     Todo lo demás es igual que en easyOSC Pro.

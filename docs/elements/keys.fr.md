@@ -32,7 +32,7 @@ Appuyez dessus : les touches s'enfoncent tant que vous touchez, et remontent qua
 
 ## Avant que ça marche
 
-Activez **BLUETOOTH** dans ⚙️ et appairez le téléphone avec l'ordinateur ; la [disposition](../layouts/edit.md) du clavier
+Activez **BLUETOOTH** dans ⚙️ et appairez le téléphone avec l'ordinateur ; la [disposition](../settings/bluetooth.md) du clavier
 s'y règle aussi. Les touches sont dessinées pour cette disposition : si l'ordinateur en utilise une autre, la ponctuation
 tape d'autres caractères, comme un vrai clavier réglé sur la mauvaise disposition.
 

@@ -65,7 +65,7 @@ tarde y a ráfagas por Wi-Fi.
     ![](../images/es/tutorials/send-osc-2.webp){ .phone-shot .below }
    otra vez: su recuadro muestra los últimos mensajes puestos en la red, el más reciente arriba. Nada ahí: ENVIAR OSC está
    desactivado.
-2. Toca **COMPROBAR LAS CONEXIONES**, arriba en ⚙️. Su línea
+2. Toca **VERIFICAR LAS CONEXIONES**, arriba en ⚙️. Su línea
 
     ![](../images/es/tutorials/send-osc-3.webp){ .phone-shot .below }
    OSC dice si una máquina responde en esa dirección:

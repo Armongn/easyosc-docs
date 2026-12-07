@@ -31,5 +31,5 @@ pestaña cuando la pestaña tiene uno.
 
 Cómo asignar un sensor a un elemento: [el tutorial de la brújula](../tutorials/wheel-on-compass.md).
 
-!!! note "En la demo"
-    Asignar elementos a los sensores necesita easyOSC Pro: el + AGREGAR de la demo no tiene el interruptor SENSORES.
+!!! note "En la edición básica"
+    Asignar elementos a los sensores necesita easyOSC Pro: el + AGREGAR de la edición básica no tiene el interruptor SENSORES.

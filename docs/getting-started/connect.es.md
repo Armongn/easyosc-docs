@@ -17,7 +17,7 @@ misma red.
 4. **RUTA RAÍZ**: el inicio de cada dirección que envía easyOSC, `/easyOSC` de forma predeterminada. Consulta
    [Los mensajes OSC](../osc/messages.md#the-address).
 5. Activa **ENVIAR OSC**.
-6. Toca **COMPROBAR LAS CONEXIONES**, arriba en ⚙️: una línea por cada enlace, verde cuando funciona, amarilla cuando
+6. Toca **VERIFICAR LAS CONEXIONES**, arriba en ⚙️: una línea por cada enlace, verde cuando funciona, amarilla cuando
    podría estar mejor, roja cuando falla. Para OSC, verifica que easyOSC envía y que hay una máquina en la dirección que
    escribiste.
 

@@ -24,7 +24,7 @@ Layouts listos para tocar: descarga uno, impórtalo, ponlo en una pestaña.
    con él.
 3. Mantén presionada una pestaña y elige el layout (consulta [Elegir y ordenar las pestañas](../tips/organise-tabs.md)).
 
-!!! note "En la demo"
+!!! note "En la edición básica"
     IMPORTAR ARCHIVO DE LAYOUT… necesita easyOSC Pro.
 
 ## MADRIX DECK

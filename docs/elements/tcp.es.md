@@ -63,5 +63,5 @@ dispositivo al que no se le puede preguntar conserva lo último que se le envió
     Los dispositivos HTTP envían su contraseña sin cifrar (HTTP Basic) salvo que la dirección sea `https://`: cualquiera
     en la misma red puede leerla.
 
-!!! note "En la demo"
+!!! note "En la edición básica"
     Dos botones TCP. Un tercero necesita easyOSC Pro.

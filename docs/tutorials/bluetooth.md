@@ -21,7 +21,7 @@ The phone as the computer's game controller, keyboard and mouse: the GAMEPAD tab
 3. Tap **PAIRING**: the phone becomes visible.
 4. On the computer, its Bluetooth settings: add a device, choose **easyController**. If the computer already lists this
    phone, under any name, remove it there first.
-5. **COMPUTER KEYBOARD**: the computer's keyboard [layout](../layouts/edit.md), so the keys type the right characters.
+5. **COMPUTER KEYBOARD**: the computer's keyboard [layout](../settings/bluetooth.md), so the keys type the right characters.
 
 ## Every time
 

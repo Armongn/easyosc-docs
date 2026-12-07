@@ -71,5 +71,5 @@ da `CH_1_L`, `CH_2_L`...).
 pueden copiar a un layout propio; un layout propio empieza desde **+ NUEVO LAYOUT** en
 [⚙️ **LAYOUTS**](../settings/layouts.md).
 
-!!! note "En la demo"
-    La demo conserva un solo layout propio, MI LAYOUT. **GUARDAR COMO…** y **+ NUEVO LAYOUT** necesitan easyOSC Pro.
+!!! note "En la edición básica"
+    La edición básica conserva un solo layout propio, MI LAYOUT. **GUARDAR COMO…** y **+ NUEVO LAYOUT** necesitan easyOSC Pro.

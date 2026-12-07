@@ -49,5 +49,5 @@ Cada VALOR se llena con un valor leído en el enlace: un valor de un JSON, el t�
 El primer número leído, entre su MIN (0) y su MAX (255), en cada lectura o, con ENVIAR AL TOCAR, con un toque. Dos
 canales en [**16 BITS**](../glossary.md#16-bit). Consulta [⚙️ DMX](../settings/dmx.md).
 
-!!! note "En la demo"
+!!! note "En la edición básica"
     Un solo FEED. Un segundo necesita easyOSC Pro.

@@ -27,5 +27,5 @@ En la [ventana EDIT](../layouts/edit-window.md) del elemento, **SENSORES**, una 
 | **POINT 0** | **FIJADO**: SET HERE toma la lectura actual como MAX (100 %), así el rango se ajusta a la sala; luego el valor se puede escribir a mano.<br>**AL ACTIVAR**: la lectura en el momento en que el elemento se activa se vuelve MAX. |
 | la curva | LOG de forma predeterminada; tócala para cambiar su forma |
 
-!!! note "En la demo"
-    Los sensores de la demo solo mueven las pestañas integradas. Un sensor en cualquier elemento propio es de easyOSC Pro.
+!!! note "En la edición básica"
+    Los sensores de la edición básica solo mueven las pestañas integradas. Un sensor en cualquier elemento propio es de easyOSC Pro.

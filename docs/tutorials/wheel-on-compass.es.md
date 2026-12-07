@@ -42,8 +42,8 @@ Sin un interruptor, el sensor siempre está activo. Para iniciarlo y detenerlo e
   rueda;
 - o agregar un elemento **SENSORES** a la pestaña: un solo interruptor para todos los sensores de la pestaña.
 
-!!! note "En la demo"
-    Los sensores de la demo mueven las pestañas integradas (su GIROSCOPIO y su ACELERÓMETRO). Un sensor en cualquier
+!!! note "En la edición básica"
+    Los sensores de la edición básica mueven las pestañas integradas (su GIROSCOPIO y su ACELERÓMETRO). Un sensor en cualquier
     elemento propio es de easyOSC Pro.
 
 Siguiente: [enviarlo en OSC y en DMX](osc-and-dmx.md).

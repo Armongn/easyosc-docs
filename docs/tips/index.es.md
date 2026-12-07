@@ -18,6 +18,6 @@ Gestos y atajos que ahorran tiempo. Una página cada uno:
 | [Las esquinas redondeadas](rounded-corners.md) | mantén presionado ▢ en la [barra de selección](../layouts/edit-bar.md#the-selection-bar) |
 | [Barrer una fila](sweep-a-row.md) | ⊙ apagado: un pulgar ajusta una fila de faders |
 | [Deshacer](undo.md) | ↶ deshace el último cambio |
-| [Verificar antes del show](check-connections.md) | COMPROBAR LAS CONEXIONES, arriba en ⚙️ |
+| [Verificar antes del show](check-connections.md) | VERIFICAR LAS CONEXIONES, arriba en ⚙️ |
 | [Atajos de teclado](keyboard-shortcuts.md) | en Windows: EDIT, + AGREGAR, copiar, pegar... desde el teclado |
 | [Tomar una dirección de tu programa (APRENDER)](learn.md) | una dirección, o el valor que enciende un elemento, tomados de lo que envía tu programa |

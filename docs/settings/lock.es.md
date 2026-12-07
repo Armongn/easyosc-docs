@@ -41,5 +41,5 @@ Paso a paso: [Bloquear la app para una instalación](../tutorials/lock-installat
 rescate; cada uno funciona una sola vez. Si no, la única forma de volver es borrar los datos de easyOSC, lo que elimina
 sus layouts: expórtalos primero.
 
-!!! note "En la demo"
+!!! note "En la edición básica"
     Bloquear el dispositivo necesita easyOSC Pro.

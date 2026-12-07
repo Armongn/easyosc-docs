@@ -31,7 +31,7 @@ está haciendo: *ENVIANDO OSC*, *CONECTADO*... La primera vez que se abre ⚙️
 redondo rodeado de azul y la pestaña ⚙️ remarcada: *Toca un botón redondo para enviar (OSC, DMX, Bluetooth) o para
 conectar el NODE. Toca una sección para configurarla.*
 
-Encima de los mosaicos, **COMPROBAR LAS CONEXIONES** prueba todo antes de un show: consulta
+Encima de los mosaicos, **VERIFICAR LAS CONEXIONES** prueba todo antes de un show: consulta
 [Verificar antes del show](../tips/check-connections.md).
 
 ## Los mosaicos

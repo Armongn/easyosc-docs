@@ -64,5 +64,5 @@ puerto.
 
 ## Verificarlo
 
-**COMPROBAR LAS CONEXIONES**, arriba en ⚙️, dice en una línea si easyOSC envía y si hay una máquina en la dirección que
+**VERIFICAR LAS CONEXIONES**, arriba en ⚙️, dice en una línea si easyOSC envía y si hay una máquina en la dirección que
 escribiste: verde cuando funciona, amarillo cuando podría estar mejor, rojo cuando falla.

@@ -32,7 +32,7 @@ Press it: the keys go down while you touch, and up when you let go, as a real ke
 
 ## Before it works
 
-Turn on **BLUETOOTH** in ⚙️ and pair the phone with the computer; the keyboard [layout](../layouts/edit.md) is set there too. Keys are drawn for
+Turn on **BLUETOOTH** in ⚙️ and pair the phone with the computer; the keyboard [layout](../settings/bluetooth.md) is set there too. Keys are drawn for
 that layout: if the computer uses another, punctuation types other characters, like a real keyboard set to the wrong
 layout.
 

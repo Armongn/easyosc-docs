@@ -21,5 +21,5 @@ checked: c8d15ec5
 | **EXPORTAR CONFIG**, **IMPORTAR CONFIG** | todos los ajustes de ⚙️ y los valores predeterminados de los elementos en un solo archivo (`.json`), y de vuelta. No los layouts; el tema solo cuando es uno propio.<br>IMPORTAR CONFIG pregunta primero. |
 | **LICENCIAS…** | las licencias de lo que se usó para construir easyOSC |
 
-!!! note "En la demo"
-    ACERCA DE dice lo que tiene la demo y lo que agrega Pro, con **OBTENER easyOSC PRO**.
+!!! note "En la edición básica"
+    ACERCA DE dice lo que tiene la edición básica y lo que agrega Pro, con **OBTENER easyOSC PRO**.

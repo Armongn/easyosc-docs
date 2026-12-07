@@ -27,7 +27,7 @@ El [CODIFICADOR](encoder.md), la [SPHERE](sphere.md), el [LFO](lfo.md), el [TECL
 [FIXTURE TEST](fixture-test.md), el [STACK](stack.md), SENSORES, el [RESET](reset.md) y el [ENLARGE](enlarge.md) se
 agregan de uno en uno.
 
-!!! note "En la demo"
-    La demo tiene todos los elementos excepto SENSORES. Estos necesitan easyOSC Pro:
+!!! note "En la edición básica"
+    La edición básica tiene todos los elementos excepto SENSORES. Estos necesitan easyOSC Pro:
 
     --8<-- "_generated/elements-demo-es.md"

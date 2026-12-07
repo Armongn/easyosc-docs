@@ -21,7 +21,7 @@ programme, les boutons [TOUCHES](../elements/keys.md) envoient des raccourcis, l
 3. Cliquez sur **APPAIRAGE** : le téléphone devient visible.
 4. Sur l'ordinateur, dans ses réglages Bluetooth : ajoutez un appareil, choisissez **easyController**. Si l'ordinateur
    connaît déjà ce téléphone, sous n'importe quel nom, retirez-le d'abord.
-5. **CLAVIER DE L'ORDINATEUR** : la [disposition](../layouts/edit.md) du clavier de l'ordinateur, pour que les touches tapent
+5. **CLAVIER DE L'ORDINATEUR** : la [disposition](../settings/bluetooth.md) du clavier de l'ordinateur, pour que les touches tapent
    les bons caractères.
 
 ## À chaque fois { #every-time }

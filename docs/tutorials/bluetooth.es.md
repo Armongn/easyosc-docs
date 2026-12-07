@@ -21,7 +21,7 @@ programa, los botones [TECLAS](../elements/keys.md) envían atajos, el [TECLADO]
 3. Toca **VINCULAR**: el teléfono se vuelve visible.
 4. En la computadora, en sus ajustes de Bluetooth: agrega un dispositivo y elige **easyController**. Si la computadora ya
    tiene este teléfono en su lista, con cualquier nombre, quítalo ahí primero.
-5. **TECLADO DE LA COMPUTADORA**: la [distribución](../layouts/edit.md) del teclado de la computadora, para que las teclas
+5. **TECLADO DE LA COMPUTADORA**: la [distribución](../settings/bluetooth.md) del teclado de la computadora, para que las teclas
    escriban los caracteres correctos.
 
 ## Cada vez

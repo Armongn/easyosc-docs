@@ -18,7 +18,7 @@ llegar a una red de show cableada que no tiene Wi-Fi, o para un enlace más esta
 --8<-- "_includes/node-downloads.es.md"
 
 **En el teléfono:** [easyOSC Pro](https://play.google.com/store/apps/details?id=com.vincentlemoigne.easyosc.pro) o
-[easyOSC, la demo](https://play.google.com/store/apps/details?id=com.vincentlemoigne.easyosc), en Google Play.
+[easyOSC, la edición básica](https://play.google.com/store/apps/details?id=com.vincentlemoigne.easyosc), en Google Play.
 
 <div class="clear"></div>
 
