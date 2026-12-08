@@ -10,3 +10,5 @@ segundo): `chmod +x` al archivo, luego `sudo ./<file> install`.
 
 ¿Windows dice “Windows protegió su PC”? El node no está firmado: haz clic en **Más información** y luego en
 **Ejecutar de todas formas**.
+
+![Windows protegió su PC: Ejecutar de todas formas](../images/es/node/smartscreen.png){ .pc-shot }

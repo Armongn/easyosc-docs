@@ -9,3 +9,5 @@ Free. Windows 10 / 11: run the `.exe`. Linux (beta, a Raspberry Pi 3 / 4 / 5 on 
 </div>
 
 Windows says “Windows protected your PC”? The node is not signed: click **More info**, then **Run anyway**.
+
+![Windows protected your PC: Run anyway](../images/en/node/smartscreen.png){ .pc-shot }
