@@ -23,6 +23,8 @@ Appuyez dessus : la ligne suivante se joue. Avec **AFFICHER LE BOUTON RESET**, l
 
 ## La cue list
 
+![Sa fenêtre EDIT : CE QUI SORT et la cue list](../images/fr/elements/stack-edit.webp){ .phone-shot }
+
 Double clic dessus en EDIT : sa fenêtre contient la **CUE LIST**, une ligne par cue. **+ AJOUTER** en dessous ajoute une
 ligne : un nouvel élément, ou **UN ÉLÉMENT DE CET ONGLET…** comme référence.
 

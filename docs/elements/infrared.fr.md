@@ -29,6 +29,10 @@ réagit.
 
 ## Ses réglages en EDIT
 
+![Sa fenêtre EDIT : une télé Hisense](../images/fr/elements/infrared-edit.webp){ .phone-shot }
+
+Ici une télé Hisense : catégorie TV, la touche maintenue répétée toutes les 110 ms, les blocs Entrée / Alimentation et Navigation.
+
 | Réglage | Ce qu'il fait |
 | --- | --- |
 | **CATÉGORIE** | ce qu'elle pilote : TV, **PROJECTEUR**, VCR, DVD, SAT, AMP, HIFI, DVD-T, AUX (toutes les marques) |

@@ -30,6 +30,8 @@ Il affiche son adresse, et son **INDEX** dans une petite pastille. En jeu, le to
 
 ## Quels boutons le suivent
 
+![Sa fenêtre EDIT : les boutons TCP du layout, tous cochés](../images/fr/elements/ip-edit.webp){ .phone-shot }
+
 - cochez-les dans **BOUTONS TCP DU LAYOUT** ;
 - ou, dans la fenêtre du bouton TCP, **RÉGLAGES DIVERS** : **L'ÉLÉMENT IP CHANGE SON ADRESSE**, avec son **INDEX** ;
 - ou, en EDIT, faites glisser le bouton TCP sur l'IP ([l'astuce](../tips/drop-onto.md)).
