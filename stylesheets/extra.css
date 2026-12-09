@@ -28,6 +28,12 @@
   vertical-align: middle;
   margin-right: 0.45em;
 }
+/* IN THE TABLES, ALWAYS ABOVE ITS WORDS (his words 2026-12-08 14:03: « dans les tableaux de sensors et de elements, mets toujours le
+   texte en dessous des icones »): a wide column put GYROSCOPE X's icon beside its name, the others above theirs. */
+.md-typeset table img.add-icon {
+  display: block;
+  margin: 0 0 0.25em 0;
+}
 
 /* THE PHONE'S PICTURES (his answer 3 / 5: « Réduites, à côté du texte »): ~280 px beside the step, a click zooms (zoom.js); under the
    text on a phone. */
@@ -180,6 +186,27 @@
   background: rgba(255, 255, 255, 0.045); border-radius: 4px;
 }
 .md-nav--primary .md-nav .md-nav__list > .md-nav__item > .md-nav__link { padding: 0.15em 0.3em; position: relative; }
+
+/* THE PAGE CHOSEN, ON A GROUND OF ITS OWN AND NOT IN THE TITLES' AMBER (his words 2026-12-08 14:03: « quand une section est
+   selectionée [...] elle soit higlightée (background) pour que l'on sache ce qui est sélectionné. Faire la selection d'une sous
+   partie [...] d'une couleur différente que les titres »): an amber-tinted ground, its words in the text's own colour, bold - the
+   sections' titles stay amber. Over the every-other-row ground (hence !important). */
+.md-nav--primary .md-nav__link--active,
+.md-nav--primary .md-nav .md-nav__list > .md-nav__item > .md-nav__link.md-nav__link--active {
+  background: rgba(255, 176, 32, 0.18) !important;
+  color: var(--md-default-fg-color) !important;
+  font-weight: 700;
+  border-radius: 4px;
+}
+
+/* ⚙️'S TILE ICONS by the SETTINGS menu entries (his words 2026-12-08 14:03; assets/nav-icons.js puts them in). */
+.md-nav__link img.tile-icon {
+  height: 1.25em;
+  width: auto;
+  vertical-align: -0.25em;
+  margin: 0 0.45em 0 0;
+  flex: 0 0 auto;
+}
 
 /* A TUTORIAL WITH A VIDEO (« met une icone de video quand il y a un tutorial video »): a small play mark at its left in the menu.
    A new video: its page's slug added here (the easyosc-docs-update skill). */
