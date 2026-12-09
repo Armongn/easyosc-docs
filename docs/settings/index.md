@@ -2,7 +2,7 @@
 sources:
   - easyOSC/Views/SettingsPage.Tiles.cs
   - easyOSC/Lang/windows/settings.txt
-checked: c8d15ec5
+checked: 966406cc
 ---
 
 # ⚙️ Settings
@@ -28,7 +28,13 @@ OSC**, **SEND DMX**, **BLUETOOTH**, and the **NODE**'s link. Lit, it sends. The 
 *CONNECTED*... The first time ⚙️ opens, a slide shows it, the round button ringed in blue and the ⚙️ tab outlined: *Tap a round
 button to send (OSC, DMX, Bluetooth) or to connect the NODE. Tap a section to set it up.*
 
-Above the tiles, **CHECK THE CONNECTIONS** tests everything before a show: see [Check before the show](../tips/check-connections.md).
+Above the tiles, on one line:
+
+- **CHECK THE CONNECTIONS** tests everything before a show: see [Check before the show](../tips/check-connections.md). Its lamp
+  stays grey until a test, then turns red, orange or green.
+- Beside it, **Stays connected in the background**: tap the box, its switch or its words. On, OSC, DMX, the NODE and Bluetooth keep
+  running while the app is minimised, with a notification. An orange line under it: *Uses battery for as long as the connection is
+  active*.
 
 ## The tiles
 

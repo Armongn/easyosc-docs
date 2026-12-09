@@ -53,6 +53,8 @@ extra_javascript:
   - assets/editor.js
   # THE NODE'S DOWNLOAD BUTTONS: the latest release's version and files, asked of GitHub as the page opens.
   - assets/node-download.js
+  # ⚙️'S TILE ICONS by the SETTINGS menu entries (his words 2026-12-08 14:03, assets/nav-icons.js).
+  - assets/nav-icons.js
 
 plugins:
   - search
@@ -98,6 +100,7 @@ plugins:
             "Feedback on a toggle and a fader": "Le retour sur un toggle et un fader"
             "Set feedback with LEARN": "Régler le retour avec LEARN"
             "Take an address from your program (LEARN)": "Prendre une adresse de votre logiciel (LEARN)"
+            "Drop an element onto a STACK, an IP or GROUPS": "Déposer un élément sur un STACK, un IP ou GROUPS"
             "A fader with three arguments": "Un fader avec trois arguments"
             "Rig a sensor to an element (a compass on the wheel)": "Lier un capteur à un élément (une boussole sur la roue)"
             "The same signal in OSC and DMX": "Le même signal en OSC et en DMX"
@@ -162,6 +165,7 @@ plugins:
             "Feedback on a toggle and a fader": "El feedback en un toggle y un fader"
             "Set feedback with LEARN": "Ajustar el feedback con APRENDER"
             "Take an address from your program (LEARN)": "Tomar una dirección de tu programa (APRENDER)"
+            "Drop an element onto a STACK, an IP or GROUPS": "Soltar un elemento sobre un STACK, un IP o GROUPS"
             "A fader with three arguments": "Un fader con tres argumentos"
             "Rig a sensor to an element (a compass on the wheel)": "Asignar un sensor a un elemento (una brújula en la rueda)"
             "The same signal in OSC and DMX": "La misma señal en OSC y en DMX"
@@ -278,10 +282,12 @@ nav:
           - "RAW TEXT": elements/raw-text.md
           - "LFO": elements/lfo.md
           - "KEYBOARD": elements/keyboard.md
+          - "TRACKPAD": elements/trackpad.md
           - "KEYS": elements/keys.md
           - "RECEIVER": elements/receiver.md
           - "FEED": elements/feed.md
           - "TCP": elements/tcp.md
+          - "IP": elements/ip.md
           - "INFRARED": elements/infrared.md
           - "SENSORS": elements/sensors.md
           - "RESET": elements/reset.md
@@ -353,6 +359,7 @@ nav:
       - Check before the show: tips/check-connections.md
       - Keyboard shortcuts: tips/keyboard-shortcuts.md
       - Take an address from your program (LEARN): tips/learn.md
+      - "Drop an element onto a STACK, an IP or GROUPS": tips/drop-onto.md
   # DOWNLOADS (1.9.1 (99), his words 2026-12-04: « Ajouter des layouts au téléchargement dans une page Downloads de la doc, avec
   # un Screenshot de chaque patch, une présentation et le .zip dans l'entete de la page, mettre un petit tuto qui explique comment
   # importer un patch »; his answers « Onglet en haut, 1 page (Recommandé) », « La page DOWNLOADS »): online just after 1.9.1.

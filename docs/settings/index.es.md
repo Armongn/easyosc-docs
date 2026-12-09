@@ -2,7 +2,7 @@
 sources:
   - easyOSC/Views/SettingsPage.Tiles.cs
   - easyOSC/Lang/windows/settings.txt
-checked: c8d15ec5
+checked: 966406cc
 ---
 
 # ⚙️ Ajustes
@@ -31,8 +31,13 @@ está haciendo: *ENVIANDO OSC*, *CONECTADO*... La primera vez que se abre ⚙️
 redondo rodeado de azul y la pestaña ⚙️ remarcada: *Toca un botón redondo para enviar (OSC, DMX, Bluetooth) o para
 conectar el NODE. Toca una sección para configurarla.*
 
-Encima de los mosaicos, **VERIFICAR LAS CONEXIONES** prueba todo antes de un show: consulta
-[Verificar antes del show](../tips/check-connections.md).
+Encima de los mosaicos, en una línea:
+
+- **VERIFICAR LAS CONEXIONES** prueba todo antes de un show: consulta [Verificar antes del show](../tips/check-connections.md). Su
+  indicador queda gris hasta una prueba, luego pasa a rojo, naranja o verde.
+- Al lado, **Sigue conectado en segundo plano**: toca el recuadro, su interruptor o sus palabras. Encendido, el OSC, el DMX, el
+  NODE y el Bluetooth siguen con la app minimizada, con una notificación. Una línea naranja debajo: *Consume batería mientras la
+  conexión esté activa*.
 
 ## Los mosaicos
 

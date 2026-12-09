@@ -34,7 +34,7 @@ Always on screen in EDIT, at the bottom. **⌃** moves it to the top, **⌄** ba
 
 | Button | Does |
 | --- | --- |
-| **+ ADD…** | adds an element: the list of [elements](../elements/index.md) |
+| **+ ADD…** | adds an element: [the + ADD menu](edit-bar.md#the-add-menu), the list of [elements](../elements/index.md) |
 | **SAVE** | confirms the layout is saved: every change is saved as you make it |
 | **SAVE AS…** | saves a copy of the layout under a new name |
 | **↶** | undoes the last change |

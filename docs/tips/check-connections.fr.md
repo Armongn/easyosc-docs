@@ -1,7 +1,7 @@
 ---
 sources:
   - easyOSC/Lang/windows/settings.txt
-checked: c8d15ec5
+checked: 966406cc
 ---
 
 !!! tip "Astuce"
@@ -11,7 +11,8 @@ checked: c8d15ec5
 
 ![BEFORE THE SHOW](../images/fr/tips/check-connections.webp){ .phone-shot }
 
-En haut de ⚙️, **VÉRIFIER LES CONNEXIONS** teste tout à la fois et liste ce qu'il faut regarder, **AVANT LE SHOW** :
+En haut de ⚙️, **VÉRIFIER LES CONNEXIONS** teste tout à la fois et liste ce qu'il faut regarder, **AVANT LE SHOW**. Sa lampe,
+grise jusque-là, passe au rouge, à l'orange ou au vert selon le résultat.
 
 | Ligne | Dit |
 | --- | --- |

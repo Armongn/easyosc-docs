@@ -21,3 +21,4 @@ Gestos y atajos que ahorran tiempo. Una página cada uno:
 | [Verificar antes del show](check-connections.md) | VERIFICAR LAS CONEXIONES, arriba en ⚙️ |
 | [Atajos de teclado](keyboard-shortcuts.md) | en Windows: EDIT, + AGREGAR, copiar, pegar... desde el teclado |
 | [Tomar una dirección de tu programa (APRENDER)](learn.md) | una dirección, o el valor que enciende un elemento, tomados de lo que envía tu programa |
+| [Soltar un elemento sobre un STACK, un IP o GROUPS](drop-onto.md) | en EDIT, arrastra un elemento sobre otro: a un STACK, a la lista de un IP, a un grupo |

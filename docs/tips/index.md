@@ -21,3 +21,4 @@ Gestures and shortcuts that save time. A page each:
 | [Check before the show](check-connections.md) | CHECK THE CONNECTIONS, at the top of ⚙️ |
 | [Keyboard shortcuts](keyboard-shortcuts.md) | on Windows: EDIT, + ADD, copy, paste... from the keyboard |
 | [Take an address from your program (LEARN)](learn.md) | an address, or the value that lights an element, taken from what your program sends |
+| [Drop an element onto a STACK, an IP or GROUPS](drop-onto.md) | in EDIT, drag an element onto another: into a STACK, an IP's list, a group |

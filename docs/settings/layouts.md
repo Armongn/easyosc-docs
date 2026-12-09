@@ -2,7 +2,7 @@
 sources:
   - easyOSC/Views/SettingsPage.Layouts.cs
   - easyOSC/Lang/windows/settings.txt
-checked: c8d15ec5
+checked: 966406cc
 ---
 
 # LAYOUTS
@@ -16,7 +16,7 @@ also [Layouts and EDIT](../layouts/edit.md) and the [layout organiser](../layout
 | --- | --- |
 | **TABS** | how many tabs the header carries. Past six, they scroll. |
 | **ORGANISE THE TABS…** | opens the [layout organiser](../layouts/layout-organiser.md) |
-| **LAYOUTS LIST** | every layout, in your order. Its row's square opens its [MEDIA](../layouts/media.md); its **⋯**: **ASSIGN TO TAB**, **RENAME…**, **SET COLOUR…**, **PARAMETERS…**, duplicate, **EXPORT…**, delete. |
+| **LAYOUTS LIST** | every layout, in tiles or as a list, as in the [layout organiser](../layouts/layout-organiser.md): its search line, the list or tiles icon, the order. **Hold** a layout: a ring fills round it, then its [MEDIA](../layouts/media.md) open (a row's square too); its **⋯**: **ASSIGN TO TAB**, **RENAME…**, **SET COLOUR…**, **PARAMETERS…**, duplicate, **EXPORT…**, delete. |
 | **+ NEW LAYOUT** | an empty layout of your own |
 | **IMPORT LAYOUT FILE…** | an easyOSC layout, `.json` or `.zip`. A name already taken: **REPLACE BY NEW** or **KEEP BOTH**. |
 | **RESET DEFAULT TAB LAYOUTS** | puts STAGE, SHOW CONTROL and GAMEPAD back on TAB 01, 02 and 03, with their factory names, ranges and colours. Your own layouts are kept, just taken off the tabs. |

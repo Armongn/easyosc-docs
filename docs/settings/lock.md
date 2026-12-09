@@ -3,7 +3,7 @@ sources:
   - easyOSC/Views/LockDevicePage.cs
   - easyOSC/Lang/windows/lock.txt
   - easyOSC/Lang/windows/settings.txt
-checked: c8d15ec5
+checked: 966406cc
 ---
 
 # LOCK
@@ -28,8 +28,10 @@ Step by step: [Lock the app for an installation](../tutorials/lock-installation.
 | --- | --- |
 | **THE TABS IT KEEPS** | one at least; they stay in their order, with their colours. The others leave the header while it is locked. |
 | **SHOW ⚙️** | Unticked: no ⚙️ at all.<br>Ticked: only what you tick (BLUETOOTH, SENSORS, MISC SETTINGS: each its whole section). |
-| **WHAT IT SENDS** | OSC, DMX, Bluetooth.<br>Ticked: switched on when you lock and every time the app starts.<br>Unticked: switched off.<br>Unlocking puts everything back. |
+| **WHAT IT SENDS** | OSC, DMX, Bluetooth, staying connected, the NODE.<br>Ticked: switched on when you lock and every time the app starts.<br>Unticked: switched off.<br>Unlocking puts everything back. |
 | **AUTO CONNECT TO BLUETOOTH** | Bluetooth connected as it starts |
+| **STAY CONNECTED IN THE BACKGROUND** | *Stays connected in the background* on while locked: the app keeps sending when minimised |
+| **AUTO CONNECT TO THE NODE** | the NODE switched on as it starts, linked to the computers already paired, and tried again every 15 s |
 | **ON THE SCREEN** · **Full screen** | the layouts on the whole screen |
 | **EASYOSC AS THE HOME APP** | while locked, the phone starts on easyOSC and the home button brings you back to it |
 | **PIN THE APP** | while locked, Android pins easyOSC: home and recent apps do nothing, no other app opens. Tick both for a full lock. |

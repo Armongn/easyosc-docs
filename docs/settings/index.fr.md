@@ -2,7 +2,7 @@
 sources:
   - easyOSC/Views/SettingsPage.Tiles.cs
   - easyOSC/Lang/windows/settings.txt
-checked: c8d15ec5
+checked: 966406cc
 ---
 
 # ⚙️ Réglages
@@ -29,7 +29,13 @@ ce qu'elle fait : *ENVOI DE L'OSC*, *CONNECTÉ*... La première fois que ⚙️ 
 *Cliquez sur les pastilles pour envoyer les signaux (OSC, DMX, Bluetooth) ou pour connecter le NODE, et sur une section pour la
 configurer.*
 
-Au-dessus des tuiles, **VÉRIFIER LES CONNEXIONS** teste tout avant un spectacle : voir [Vérifier avant le spectacle](../tips/check-connections.md).
+Au-dessus des tuiles, sur une ligne :
+
+- **VÉRIFIER LES CONNEXIONS** teste tout avant un spectacle : voir [Vérifier avant le spectacle](../tips/check-connections.md). Sa
+  lampe reste grise jusqu'à un test, puis passe au rouge, à l'orange ou au vert.
+- À côté, **Reste connecté en arrière-plan** : touchez la box, son interrupteur ou ses mots. Allumé, l'OSC, le DMX, le NODE et le
+  Bluetooth continuent quand l'app est réduite, avec une notification. Une ligne orange dessous : *Consomme de la batterie tant que
+  la connexion est active*.
 
 ## Les tuiles { #the-tiles }
 

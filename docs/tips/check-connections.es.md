@@ -1,7 +1,7 @@
 ---
 sources:
   - easyOSC/Lang/windows/settings.txt
-checked: c8d15ec5
+checked: 966406cc
 ---
 
 !!! tip "Consejo"
@@ -11,7 +11,8 @@ checked: c8d15ec5
 
 ![BEFORE THE SHOW](../images/es/tips/check-connections.webp){ .phone-shot }
 
-Arriba en ⚙️, **VERIFICAR LAS CONEXIONES** prueba todo a la vez y lista lo que hay que revisar, **ANTES DEL SHOW**:
+Arriba en ⚙️, **VERIFICAR LAS CONEXIONES** prueba todo a la vez y lista lo que hay que revisar, **ANTES DEL SHOW**. Su
+indicador, gris hasta entonces, pasa a rojo, naranja o verde según el resultado.
 
 | Línea | Dice |
 | --- | --- |

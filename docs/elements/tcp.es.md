@@ -3,7 +3,7 @@ sources:
   - easyOSC/Services/TcpControl.cs
   - easyOSC/Views/EditControlPopup.Tcp.cs
   - easyOSC/Lang/elements/tcp.txt
-checked: c8d15ec5
+checked: 966406cc
 ---
 
 # ![](../images/es/add/tcp.png){ .add-icon } TCP
@@ -52,6 +52,7 @@ Primero el **DISPOSITIVO**: no aparece nada más hasta que elijas uno.
 | **SNIFF** | le pregunta al dispositivo lo que tiene: las entradas de un proyector, las entradas, salidas y presets de una matriz por su nombre |
 | **EN LA RED** | el propio comando. Escrito a mano, se envía exactamente como está; [RESET](reset.md) vuelve a poner el comando propio del dispositivo. |
 | **CONSULTAR AHORA** | le pregunta al dispositivo al instante, y muestra su respuesta |
+| **EL ELEMENTO IP CAMBIA SU DIRECCIÓN** (AJUSTES VARIOS) | activado, con su **ÍNDICE**: el botón toma la dirección del [IP](ip.md) con ese índice; su propia dirección queda en gris, *Fijada por IP 0*, y el botón muestra el índice en una pequeña pastilla, la dirección al pie. Desactivado: conserva su propia dirección. |
 
 ## Un solo envío, o un toggle
 

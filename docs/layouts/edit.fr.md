@@ -34,7 +34,7 @@ Toujours à l'écran en EDIT, en bas. **⌃** la met en haut, **⌄** la remet e
 
 | Bouton | Fait |
 | --- | --- |
-| **+ AJOUTER…** | ajoute un élément : la liste des [éléments](../elements/index.md) |
+| **+ AJOUTER…** | ajoute un élément : [le menu + AJOUTER](edit-bar.md#the-add-menu), la liste des [éléments](../elements/index.md) |
 | **ENREGISTRER** | confirme que le layout est enregistré : chaque changement est enregistré au moment où vous le faites |
 | **ENREGISTRER SOUS…** | enregistre une copie du layout sous un nouveau nom |
 | **↶** | annule le dernier changement |

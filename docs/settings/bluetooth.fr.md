@@ -26,7 +26,7 @@ Pas à pas : [Un clavier et une manette Bluetooth](../tutorials/bluetooth.md).
 | **CLAVIER DE L'ORDINATEUR** | la disposition du clavier de l'ordinateur, pour que les boutons TOUCHES tapent les bons caractères |
 | **CADENCE D'ENVOI** | à quelle fréquence un élément qui bouge est envoyé en Bluetooth. Le Wi-Fi n'est jamais limité. Baissez-la si CONFLATED ou DROPPED continuent de monter. |
 | **Démarrer automatiquement à l'ouverture de l'app** | le Bluetooth activé dès le démarrage d'easyOSC |
-| **Rester connecté quand l'app est réduite** | garde l'appairage Bluetooth et le flux DMX actifs en arrière-plan. Consomme de la batterie, et affiche une notification tant que c'est actif. |
+| **Reste connecté en arrière-plan** | désormais en haut de ⚙️, à côté de VÉRIFIER LES CONNEXIONS (voir [⚙️ Réglages](index.md)) : garde l'OSC, le DMX, le NODE et le Bluetooth actifs quand l'app est réduite. Consomme de la batterie, et affiche une notification tant que c'est actif. |
 | **OSC PAR BLUETOOTH** | l'OSC par [partage de connexion](../glossary.md#tethering) Bluetooth, en trois étapes : **1 - PARTAGE DE CONNEXION BLUETOOTH** sur le téléphone, **2 - SUR L'ORDINATEUR** rejoindre le réseau Bluetooth du téléphone, **3 - UTILISER L'ADRESSE BLUETOOTH** |
 | **AVANCÉ : OSC SUR PORT SÉRIE** | pour les logiciels qui lisent l'OSC sur un port COM : **ORDINATEUR APPAIRÉ**. Utilisez la méthode ci-dessus sauf si vous en avez besoin. |
 

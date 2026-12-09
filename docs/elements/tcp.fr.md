@@ -3,7 +3,7 @@ sources:
   - easyOSC/Services/TcpControl.cs
   - easyOSC/Views/EditControlPopup.Tcp.cs
   - easyOSC/Lang/elements/tcp.txt
-checked: c8d15ec5
+checked: 966406cc
 ---
 
 # ![](../images/fr/add/tcp.png){ .add-icon } TCP
@@ -52,6 +52,7 @@ Cliquez dessus : il envoie sa commande. Le bouton dit ensuite ce que l'appareil 
 | **SNIFF** | demande à l'appareil ce qu'il a : les entrées d'un vidéoprojecteur, les entrées, sorties et presets d'une matrice, par leur nom |
 | **SUR LE RÉSEAU** | la commande elle-même. Tapée à la main, elle part exactement telle quelle ; [RESET](reset.md) remet la commande propre à l'appareil. |
 | **INTERROGER** | interroge l'appareil tout de suite, et affiche sa réponse |
+| **L'ÉLÉMENT IP CHANGE SON ADRESSE** (RÉGLAGES DIVERS) | activé, avec son **INDEX** : le bouton prend l'adresse de l'[IP](ip.md) de cet index ; sa propre adresse est grisée, *Fixée par IP 0*, et le bouton montre l'index dans une petite pastille, l'adresse à son pied. Désactivé : il garde sa propre adresse. |
 
 ## Un coup, ou une bascule
 

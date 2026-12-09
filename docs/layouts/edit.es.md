@@ -34,7 +34,7 @@ Siempre en pantalla en EDIT, abajo. **⌃** la sube arriba, **⌄** la regresa a
 
 | Botón | Hace |
 | --- | --- |
-| **+ AGREGAR…** | agrega un elemento: la lista de [elementos](../elements/index.md) |
+| **+ AGREGAR…** | agrega un elemento: [el menú + AGREGAR](edit-bar.md#the-add-menu), la lista de [elementos](../elements/index.md) |
 | **GUARDAR** | confirma que el layout está guardado: cada cambio se guarda en cuanto lo haces |
 | **GUARDAR COMO…** | guarda una copia del layout con un nombre nuevo |
 | **↶** | deshace el último cambio |

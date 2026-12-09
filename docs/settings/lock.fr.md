@@ -3,7 +3,7 @@ sources:
   - easyOSC/Views/LockDevicePage.cs
   - easyOSC/Lang/windows/lock.txt
   - easyOSC/Lang/windows/settings.txt
-checked: c8d15ec5
+checked: 966406cc
 ---
 
 # VERROUILLAGE
@@ -29,8 +29,10 @@ Pas à pas : [Verrouiller l'app pour une installation](../tutorials/lock-install
 | --- | --- |
 | **LES ONGLETS QU'IL GARDE** | un au moins ; ils restent dans leur ordre, avec leurs couleurs. Les autres quittent l'en-tête tant que c'est verrouillé. |
 | **AFFICHER ⚙️** | Décoché : pas de ⚙️ du tout.<br>Coché : seulement ce que vous cochez (BLUETOOTH, CAPTEURS, RÉGLAGES DIVERS : chacun sa section entière). |
-| **CE QU'IL ENVOIE** | OSC, DMX, Bluetooth.<br>Cochés : activés au verrouillage et à chaque démarrage de l'app.<br>Décochés : coupés.<br>Le déverrouillage remet tout comme avant. |
+| **CE QU'IL ENVOIE** | OSC, DMX, Bluetooth, rester connecté, le NODE.<br>Cochés : activés au verrouillage et à chaque démarrage de l'app.<br>Décochés : coupés.<br>Le déverrouillage remet tout comme avant. |
 | **CONNEXION BLUETOOTH AUTOMATIQUE** | le Bluetooth connecté dès le démarrage |
+| **RESTER CONNECTÉ EN ARRIÈRE-PLAN** | *Reste connecté en arrière-plan* allumé tant que c'est verrouillé : l'app continue d'envoyer une fois réduite |
+| **CONNEXION AUTOMATIQUE AU NODE** | le NODE allumé dès le démarrage, relié aux ordinateurs déjà appairés, et réessayé toutes les 15 s |
 | **SUR L'ÉCRAN** · **Plein écran** | les layouts sur tout l'écran |
 | **EASYOSC COMME APP D'ACCUEIL** | tant que c'est verrouillé, le téléphone démarre sur easyOSC et le bouton d'accueil y ramène |
 | **ÉPINGLER L'APP** | tant que c'est verrouillé, Android épingle easyOSC : accueil et apps récentes ne font rien, aucune autre app ne s'ouvre. Cochez les deux pour un verrouillage complet. |

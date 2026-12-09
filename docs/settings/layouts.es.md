@@ -2,7 +2,7 @@
 sources:
   - easyOSC/Views/SettingsPage.Layouts.cs
   - easyOSC/Lang/windows/settings.txt
-checked: c8d15ec5
+checked: 966406cc
 ---
 
 # LAYOUTS
@@ -17,7 +17,7 @@ y todos los layouts. Consulta también [Los layouts y EDIT](../layouts/edit.md) 
 | --- | --- |
 | **PESTAÑAS** | cuántas pestañas tiene el encabezado. Con más de seis, se desplazan. |
 | **ORGANIZAR LAS PESTAÑAS…** | abre el [organizador de layouts](../layouts/layout-organiser.md) |
-| **LISTA DE LAYOUTS** | todos los layouts, en tu orden. El cuadro de su fila abre su [MULTIMEDIA](../layouts/media.md); su **⋯**: **ASIGNAR A UNA PESTAÑA**, **RENOMBRAR…**, **ELEGIR COLOR…**, **PARÁMETROS…**, duplicar, **EXPORTAR…**, eliminar. |
+| **LISTA DE LAYOUTS** | todos los layouts, en mosaicos o en lista, como en el [organizador de layouts](../layouts/layout-organiser.md): su línea de búsqueda, el ícono de lista o mosaicos, el orden. **Mantén presionado** un layout: un anillo se llena a su alrededor, luego se abre su [MULTIMEDIA](../layouts/media.md) (el cuadro de una fila también); su **⋯**: **ASIGNAR A UNA PESTAÑA**, **RENOMBRAR…**, **ELEGIR COLOR…**, **PARÁMETROS…**, duplicar, **EXPORTAR…**, eliminar. |
 | **+ NUEVO LAYOUT** | un layout propio vacío |
 | **IMPORTAR ARCHIVO DE LAYOUT…** | un layout de easyOSC, `.json` o `.zip`. Un nombre que ya está en uso: **REEMPLAZAR POR EL NUEVO** o **CONSERVAR AMBOS**. |
 | **RESTABLECER LOS LAYOUTS ORIGINALES** | vuelve a poner STAGE, SHOW CONTROL y GAMEPAD en TAB 01, 02 y 03, con sus nombres, rangos y colores de fábrica. Tus propios layouts se conservan, solo se quitan de las pestañas. |

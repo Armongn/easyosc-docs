@@ -1,7 +1,7 @@
 ---
 sources:
   - easyOSC/Lang/windows/settings.txt
-checked: c8d15ec5
+checked: 966406cc
 ---
 
 !!! tip "Tip"
@@ -11,7 +11,8 @@ checked: c8d15ec5
 
 ![BEFORE THE SHOW](../images/en/tips/check-connections.webp){ .phone-shot }
 
-At the top of ⚙️, **CHECK THE CONNECTIONS** tests everything at once and lists what to look at, **BEFORE THE SHOW**:
+At the top of ⚙️, **CHECK THE CONNECTIONS** tests everything at once and lists what to look at, **BEFORE THE SHOW**. Its lamp,
+grey until then, turns red, orange or green with the result.
 
 | Line | Says |
 | --- | --- |
