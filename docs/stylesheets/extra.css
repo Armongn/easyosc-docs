@@ -51,6 +51,13 @@
    autres sinon ce n'est pas lisible »): each step's picture after its text, on its own line - never beside it, never two side by side. */
 .md-typeset img.phone-shot.below { float: none; display: block; width: 280px; max-width: 100%; margin: 0.4em 0 1.2em; }
 
+/* TWO PICTURES UNDER THEIR TEXT, SIDE BY SIDE (his words 2026-12-09 on + ADD's section: « bouge les captures en dessous du texte comme
+   dans le screenshot » - the LIST at the left, the TILES at the right): one line, each its width; one under the other on a phone. */
+.md-typeset img.phone-shot.pair { float: none; display: inline-block; vertical-align: top; width: 280px; max-width: 47%; margin: 0.4em 1.2em 1.2em 0; }
+@media screen and (max-width: 44.9375em) {
+  .md-typeset img.phone-shot.pair { display: block; max-width: 100%; margin: 0.6em auto; }
+}
+
 /* THE TWO LOGOS AT THE TOP (his answers of 2026-11-30): easyOSC's icon a little bigger than Material's default, his VLM logo at
    the header's right end - a round black badge, as his own file draws it. */
 .md-header__button.md-logo img { height: 1.9rem; width: auto; }

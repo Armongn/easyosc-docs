@@ -26,13 +26,11 @@ Siempre en pantalla en EDIT.
 
 ## El menú + AGREGAR { #the-add-menu }
 
-![+ AGREGAR, en mosaicos](../images/es/editors/add-tiles.webp){ .phone-shot }
-
 **+ AGREGAR…** abre **AGREGAR UN CONTROL** en toda la pantalla: cada elemento, en **mosaicos** (la primera vez) o en **lista**, los
 dos íconos arriba a la derecha; se queda como lo dejaste. Toca un elemento: va al layout. Cada uno tiene su página en
 [los elementos](../elements/index.md).
 
-![+ AGREGAR, en lista](../images/es/editors/add-list.webp){ .phone-shot }
+![+ AGREGAR, en lista](../images/es/editors/add-list.webp){ .phone-shot .pair } ![+ AGREGAR, en mosaicos](../images/es/editors/add-tiles.webp){ .phone-shot .pair }
 
 ## La barra de selección { #the-selection-bar }
 

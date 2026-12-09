@@ -26,13 +26,11 @@ Toujours à l'écran en EDIT.
 
 ## Le menu + AJOUTER { #the-add-menu }
 
-![+ AJOUTER, en tuiles](../images/fr/editors/add-tiles.webp){ .phone-shot }
-
 **+ AJOUTER…** ouvre **AJOUTER UN CONTRÔLE** sur tout l'écran : chaque élément, en **tuiles** (la première fois) ou en **liste**,
 les deux icônes en haut à droite ; il reste comme vous l'avez laissé. Touchez un élément : il va sur le layout. Chacun a sa page
 dans [les éléments](../elements/index.md).
 
-![+ AJOUTER, en liste](../images/fr/editors/add-list.webp){ .phone-shot }
+![+ AJOUTER, en liste](../images/fr/editors/add-list.webp){ .phone-shot .pair } ![+ AJOUTER, en tuiles](../images/fr/editors/add-tiles.webp){ .phone-shot .pair }
 
 ## La barre de sélection { #the-selection-bar }
 

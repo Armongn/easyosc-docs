@@ -26,13 +26,11 @@ Always on screen in EDIT.
 
 ## The + ADD menu { #the-add-menu }
 
-![+ ADD, in tiles](../images/en/editors/add-tiles.webp){ .phone-shot }
-
 **+ ADD…** opens **ADD A CONTROL** over the whole screen: every element, in **tiles** (the first time) or as a **list**, the two
 icons at its top right; it stays as you left it. Tap an element: it goes on the layout. Each one has its page in
 [the elements](../elements/index.md).
 
-![+ ADD, as a list](../images/en/editors/add-list.webp){ .phone-shot }
+![+ ADD, as a list](../images/en/editors/add-list.webp){ .phone-shot .pair } ![+ ADD, in tiles](../images/en/editors/add-tiles.webp){ .phone-shot .pair }
 
 ## The selection bar
 
