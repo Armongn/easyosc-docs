@@ -15,7 +15,8 @@ Où easyOSC envoie son OSC, et où il écoute ce qui revient. Ce que chaque él�
 
 ## Envoyer l'OSC { #send-osc }
 
-La **pastille** ronde de la tuile OSC active et coupe l'envoi, sans ouvrir la tuile. Allumée, easyOSC envoie.
+La **pastille** ronde de la tuile OSC active et coupe l'envoi, sans ouvrir la tuile. Allumée, easyOSC envoie. Elle reste comme
+vous la laissez : allumée, easyOSC envoie de nouveau dès son prochain démarrage, comme le DMX.
 
 ## L'adresse de l'ordinateur { #the-address-of-the-computer }
 

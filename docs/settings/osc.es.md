@@ -15,7 +15,8 @@ Adónde envía easyOSC su OSC, y dónde escucha lo que regresa. Lo que envía ca
 
 ## Enviar OSC
 
-El **botón redondo** del mosaico OSC activa y desactiva el envío, sin abrir el mosaico. Encendido, easyOSC envía.
+El **botón redondo** del mosaico OSC activa y desactiva el envío, sin abrir el mosaico. Encendido, easyOSC envía. Se queda
+como lo dejas: encendido, easyOSC vuelve a enviar desde su siguiente inicio, como el DMX.
 
 ## La dirección de la computadora
 

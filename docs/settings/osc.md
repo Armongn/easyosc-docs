@@ -15,7 +15,8 @@ Where easyOSC sends its OSC, and where it listens for what comes back. What each
 
 ## Send OSC
 
-The **round button** on the OSC tile switches sending on and off, without opening the tile. Lit, easyOSC sends.
+The **round button** on the OSC tile switches sending on and off, without opening the tile. Lit, easyOSC sends. It stays as
+you leave it: on, easyOSC sends again from its next start, as DMX does.
 
 ## The address of the computer
 

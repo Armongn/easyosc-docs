@@ -24,7 +24,6 @@ Step by step: [A Bluetooth keyboard and gamepad](../tutorials/bluetooth.md).
 | **CONNECT TO…** | once paired: the computer to connect to |
 | **COMPUTER KEYBOARD** | the computer's keyboard layout, so KEYS buttons type the right characters |
 | **SEND RATE** | how often a moving element is sent over Bluetooth. Wi-Fi is never capped. Lower it if CONFLATED or DROPPED keep climbing. |
-| **Start automatically when app starts** | Bluetooth on as easyOSC starts |
 | **Stays connected in the background** | now at the top of ⚙️, beside CHECK THE CONNECTIONS (see [⚙️ Settings](index.md)): keeps OSC, DMX, the NODE and the Bluetooth link alive while the app is minimised. Uses battery, and shows a notification while it runs. |
 | **OSC THROUGH BLUETOOTH** | OSC over Bluetooth [tethering](../glossary.md#tethering), in three steps: **1 - BLUETOOTH TETHERING** on the phone, **2 - ON THE COMPUTER** join the phone's Bluetooth network, **3 - USE BLUETOOTH ADDRESS** |
 | **ADVANCED: OSC OVER SERIAL** | for software that reads OSC from a COM port: **PAIRED COMPUTER**. Use the method above unless you need this. |
