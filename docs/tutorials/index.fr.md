@@ -20,3 +20,13 @@ Chaque tutoriel fait une chose du début à la fin, pas à pas. Ce que fait chaq
 | ![](../images/fr/icons/lock.png){ .add-icon } [Verrouiller l'app pour une installation](lock-installation.md) | un téléphone au mur qui ne montre que ses onglets, un code PIN pour le déverrouiller |
 
 Gestes et raccourcis, une sélection multiple, les valeurs par défaut d'un élément : voir [Astuces](../tips/index.md).
+
+## En vidéo { #videos }
+
+| Vidéo | Vous voyez |
+| --- | --- |
+| [Présentation d'easyOSC](https://youtu.be/i6E20he6ycY) | l'application, en démonstration |
+| [easyOSC en quelques secondes](https://youtube.com/shorts/mYehVX7wDFI) | la courte présentation |
+| [Piloter SMODE avec de l'OSC](https://youtu.be/LJjF7UL-ll4) | un logiciel piloté en OSC depuis le téléphone - voir [Envoyer de l'OSC à une machine distante](send-osc.md) |
+| [Piloter Madrix avec easyOSC](https://youtu.be/E4KtRDlAliA) | un logiciel de lumière piloté depuis le téléphone |
+| [Le timecode dans SMODE avec easyOSC](https://youtu.be/W8myk-8LLYQ) | le [TIMECODE](../elements/timecode.md) d'easyOSC suivi par un logiciel |

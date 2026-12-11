@@ -14,6 +14,8 @@ checked: a55ed9b2
 Le téléphone envoie, votre programme écoute sur une autre machine : voici tout ce qu'il faut régler et vérifier pour que
 l'OSC arrive.
 
+En vidéo : [Piloter SMODE avec de l'OSC](https://youtu.be/LJjF7UL-ll4), [Piloter Madrix avec easyOSC](https://youtu.be/E4KtRDlAliA).
+
 ## 1. Le même réseau { #1-the-same-network }
 
 1. Mettez le téléphone et l'ordinateur sur le même réseau : le même Wi-Fi, ou l'ordinateur en câble sur le même routeur.
