@@ -6,7 +6,9 @@ checked: 966406cc
 
 # The layout organiser
 
-![The layout organiser](../images/en/editors/layout-organiser.webp){ .phone-shot }
+![The layout organiser, in tiles](../images/en/editors/layout-organiser.webp){ .phone-shot .pair } ![The layout organiser, as a list](../images/en/editors/layout-organiser-list.webp){ .phone-shot .pair }
+
+It shows either way: tiles or a list, the two icons on its search line.
 
 **Hold a tab** of the header (or double-tap it): the [layout](edit.md) organiser opens. It chooses what each tab shows, and orders
 the layouts.

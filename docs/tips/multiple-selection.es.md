@@ -31,6 +31,10 @@ seleccionar un solo elemento.
 
 ![](../images/es/tips/multiple-selection-2.webp){ .phone-shot } Toca **✎** en la [barra de selección](../layouts/edit.md#the-selection-bar): la ventana dice **EDITANDO TODOS LOS CONTROLES SELECCIONADOS**. (Un doble clic edita solo el elemento en el que hiciste clic.)
 
+![](../images/en/tips/multiple-selection-3.webp){ .phone-shot } **OK**: su única ventana. Lo que hace cada ajuste para todos:
+
+<div class="clear"></div>
+
 | Ajuste | Para varios elementos |
 | --- | --- |
 | **NOMBRE** | un **prefijo**: cada elemento conserva un número, en el orden de selección. `CH_` da `CH_1`, `CH_2`... Un `#` pone el número donde está: `CH_#_L` da `CH_1_L`, `CH_2_L`... Su **PASO** es 1 cada vez que se abre: 10 da `CH_1`, `CH_11`, `CH_21`... |

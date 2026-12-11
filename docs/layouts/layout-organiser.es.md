@@ -6,7 +6,9 @@ checked: 966406cc
 
 # El organizador de layouts
 
-![The layout organiser](../images/es/editors/layout-organiser.webp){ .phone-shot }
+![El organizador de layouts, en mosaicos](../images/en/editors/layout-organiser.webp){ .phone-shot .pair } ![El organizador de layouts, en lista](../images/en/editors/layout-organiser-list.webp){ .phone-shot .pair }
+
+Se muestra de las dos maneras: en mosaicos o en lista, los dos íconos de su línea de búsqueda.
 
 **Mantén presionada una pestaña** del encabezado (o haz doble clic en ella): se abre el organizador de
 [layouts](edit.md). Elige lo que muestra cada pestaña y ordena los layouts.

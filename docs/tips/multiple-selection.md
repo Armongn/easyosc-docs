@@ -30,6 +30,10 @@ order: the top row first, each row left to right. EDIT switched off and on again
 
 ![](../images/en/tips/multiple-selection-2.webp){ .phone-shot } Tap **✎** in the [selection bar](../layouts/edit.md#the-selection-bar): the window says **EDITING EVERY SELECTED CONTROL**. (A double click edits the one element clicked.)
 
+![](../images/en/tips/multiple-selection-3.webp){ .phone-shot } **OK**: their one window. What each setting does for all of them:
+
+<div class="clear"></div>
+
 | Setting | For several elements |
 | --- | --- |
 | **NAME** | a **prefix**: each element keeps a number, in the order selected. `CH_` gives `CH_1`, `CH_2`... A `#` puts the number where it stands: `CH_#_L` gives `CH_1_L`, `CH_2_L`... Its **STEP** is 1 at each opening: 10 gives `CH_1`, `CH_11`, `CH_21`... |

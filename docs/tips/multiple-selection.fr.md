@@ -31,6 +31,10 @@ réactivé revient à la sélection d'un seul élément.
 
 ![](../images/fr/tips/multiple-selection-2.webp){ .phone-shot } Cliquez sur **✎** dans la [barre de sélection](../layouts/edit.md#the-selection-bar) : la fenêtre dit **ÉDITION DE TOUS LES CONTRÔLES SÉLECTIONNÉS**. (Un double clic édite le seul élément cliqué.)
 
+![](../images/en/tips/multiple-selection-3.webp){ .phone-shot } **OK** : leur unique fenêtre. Ce que fait chaque réglage pour tous :
+
+<div class="clear"></div>
+
 | Réglage | Pour plusieurs éléments |
 | --- | --- |
 | **NOM** | un **préfixe** : chaque élément garde un numéro, dans l'ordre de sélection. `CH_` donne `CH_1`, `CH_2`... Un `#` place le numéro là où il est : `CH_#_G` donne `CH_1_G`, `CH_2_G`... Son **PAS** vaut 1 à chaque ouverture : 10 donne `CH_1`, `CH_11`, `CH_21`... |
