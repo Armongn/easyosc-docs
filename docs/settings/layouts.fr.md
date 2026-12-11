@@ -16,14 +16,16 @@ tous les layouts. Voir aussi [Les layouts et EDIT](../layouts/edit.md) et l'[org
 | --- | --- |
 | **ONGLETS** | combien d'onglets porte l'en-tête. Au-delà de six, ils défilent. |
 | **ORGANISER LES ONGLETS…** | ouvre l'[organiseur de layouts](../layouts/layout-organiser.md) |
-| **LISTE DES LAYOUTS** | tous les layouts, en tuiles ou en liste, comme dans l'[organiseur de layouts](../layouts/layout-organiser.md) : sa ligne de recherche, l'icône liste ou tuiles, l'ordre. **Gardez le doigt** sur un layout : un anneau se remplit autour, puis ses [MÉDIAS](../layouts/media.md) s'ouvrent (le carré d'une ligne aussi) ; son **⋯** : **PLACER SUR UN ONGLET**, **RENOMMER…**, **CHOISIR LA COULEUR…**, **PARAMÈTRES…**, dupliquer, **EXPORTER…**, supprimer. |
+| **LISTE DES LAYOUTS** | tous les layouts, en tuiles ou en liste, comme dans l'[organiseur de layouts](../layouts/layout-organiser.md) : sa ligne de recherche, l'icône liste ou tuiles, l'ordre. Le **⋯** rond d'un layout - ou **en gardant le doigt dessus**, un anneau se remplissant autour - ouvre ses **PARAMÈTRES** (pour un layout intégré : son menu). |
 | **+ NOUVEAU LAYOUT** | un layout vide à vous |
 | **IMPORTER UN FICHIER DE LAYOUT…** | un layout easyOSC, `.json` ou `.zip`. Un nom déjà pris : **REMPLACER PAR LE NOUVEAU** ou **GARDER LES DEUX**. |
 | **RÉTABLIR LES LAYOUTS D'ORIGINE** | remet STAGE, SHOW CONTROL et GAMEPAD sur l'ONGLET 01, 02 et 03, avec leurs noms, plages et couleurs d'origine. Vos propres layouts sont gardés, simplement retirés des onglets. |
 
-Les **PARAMÈTRES…** d'un layout : son **ORIENTATION** (LIBRE, PAYSAGE ou PORTRAIT tant qu'il est à l'écran), son **TAG DE
-COULEUR**, sa **GRILLE** (X en largeur, Y en hauteur : les éléments restent où ils sont, calés sur les nouvelles cases), sa
-taille d'écran et son image de fond.
+Les **PARAMÈTRES** d'un layout : son **NOM** ; son **HABILLAGE**, quatre carrés - **FOND**, **ONGLET** et **CONTRÔLES** ouvrent chacun
+ses [MÉDIAS](../layouts/media.md) sur cette partie, **COULEUR DE L'ONGLET** la couleur de l'onglet (une roue de couleurs tant qu'aucune
+n'est choisie) ; son **ORIENTATION** (LIBRE, PAYSAGE ou PORTRAIT tant qu'il est à l'écran) ; sa **GRILLE** (X en largeur, Y en
+hauteur : les éléments restent où ils sont, calés sur les nouvelles cases) ; puis **DUPLIQUER**, **EXPORTER…**, **PLACER SUR UN
+ONGLET…** et **SUPPRIMER**. Son ↶ annule un changement de grille.
 
 Les mots de passe (ceux d'un bouton [TCP](../elements/tcp.md)) ne sont pas dans un fichier exporté : ils se retapent après
 l'import.

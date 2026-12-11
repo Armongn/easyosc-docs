@@ -17,13 +17,13 @@ ce que montre chaque onglet, et range les layouts.
 | les onglets, en ligne | l'onglet en cours de réglage ; cliquez sur un autre pour le régler |
 | **RETIRER L'ONGLET**, **+ ONGLET** | retire de l'en-tête l'onglet du bout à droite, ou fait entrer le suivant |
 | la ligne de recherche | la zone de recherche (trouve un layout par son nom), l'icône liste ou tuiles, et l'ordre : le vôtre, ou A-Z |
-| les layouts | en tuiles (la première fois) ou en liste, chacun avec son image ou un petit dessin de ses éléments : cliquez sur l'un d'eux, il va sur l'onglet. L'organiseur s'ouvre sur le layout de l'onglet, et y va quand vous choisissez un autre onglet. |
-| **gardez le doigt** sur un layout | un anneau se remplit autour, puis ses [MÉDIAS](media.md) s'ouvrent |
-| son **⋯** | le menu du layout |
-| la **poignée** de chaque ligne (en liste, votre ordre) | fait glisser le layout à une autre place ; ⚙️ [LAYOUTS](../settings/layouts.md) suit le même ordre |
+| les layouts | en tuiles (la première fois) ou en liste, chacun avec son image ou un petit dessin de ses éléments : cliquez sur l'un d'eux, il va sur l'onglet. En A-Z, les layouts déjà sur un onglet viennent en premier, teintés. L'organiseur s'ouvre sur le layout de l'onglet, et y va quand vous choisissez un autre onglet. |
+| **gardez le doigt** sur un layout | un anneau se remplit autour, puis son menu s'ouvre, comme son **⋯** |
+| son **⋯** rond | le menu du layout |
+| la **poignée ⋮⋮** de chaque layout (votre ordre) | en liste ou en tuiles : fait glisser le layout à une autre place - une ligne jaune montre où il va ; ⚙️ [LAYOUTS](../settings/layouts.md) suit le même ordre |
 | **+ NOUVEAU LAYOUT** | un layout vide à vous |
 | **IMPORTER UN LAYOUT** | un fichier de layout, `.json` ou `.zip` |
-| **ANNULER** (ou **✕**), **↶**, **VALIDER** | laisse tout comme c'était, annule le dernier changement, garde tout |
+| **ANNULER** (ou **✕**), **↶**, **VALIDER** | laisse tout comme c'était, annule le dernier changement, garde tout. ↶ reprend encore ce que VALIDER a appliqué à la prochaine ouverture de l'organiseur - et depuis le ↶ de la [barre d'édition](edit-bar.md) |
 
 Un layout est sur un seul onglet à la fois.
 

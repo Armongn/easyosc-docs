@@ -22,13 +22,14 @@ Siempre en pantalla en EDIT.
 | **+ AGREGAR…** | agrega un elemento: consulta [el menú + AGREGAR](#the-add-menu) |
 | **GUARDAR** | confirma que el layout está guardado: cada cambio se guarda en cuanto lo haces |
 | **GUARDAR COMO…** | guarda una copia del layout con un nombre nuevo |
-| **↶** | [deshace](../tips/undo.md) el último cambio |
+| **↶** | [deshace](../tips/undo.md) el último cambio; **manteniéndolo presionado**, un pequeño ↷ encima rehace |
 
 ## El menú + AGREGAR { #the-add-menu }
 
 **+ AGREGAR…** abre **AGREGAR UN CONTROL** en toda la pantalla: cada elemento, en **mosaicos** (la primera vez) o en **lista**, los
-dos íconos arriba a la derecha; se queda como lo dejaste. Toca un elemento: va al layout. Cada uno tiene su página en
-[los elementos](../elements/index.md).
+dos íconos arriba a la derecha; se queda como lo dejaste. Toca un elemento: va al layout. Su **⋯** redondo - o **mantenerlo
+presionado** - ajusta los valores por defecto de su tipo ([los valores por defecto de un elemento](../tips/element-defaults.md)).
+Cada uno tiene su página en [los elementos](../elements/index.md).
 
 ![+ AGREGAR, en lista](../images/es/editors/add-list.webp){ .phone-shot .pair } ![+ AGREGAR, en mosaicos](../images/es/editors/add-tiles.webp){ .phone-shot .pair }
 

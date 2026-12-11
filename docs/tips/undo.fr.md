@@ -13,6 +13,10 @@ checked: c8d15ec5
 
 - en EDIT, sur la [barre d'édition](../layouts/edit-bar.md) : un élément ajouté, déplacé, redimensionné, supprimé, réglé ;
 - dans une [fenêtre EDIT](../layouts/edit-window.md), à côté de VALIDER : le dernier changement dans la fenêtre ;
-- dans l'[organiseur de layouts](../layouts/layout-organiser.md).
+- dans l'[organiseur de layouts](../layouts/layout-organiser.md) - et une fois fermé, le ↶ de la barre d'édition reprend ce qu'il a
+  mis sur les onglets, quand c'est la dernière chose faite.
+
+**Gardez le doigt sur ↶** dans la barre d'édition : un petit **↷** apparaît au-dessus. Chaque clic dessus rétablit une étape que ↶ a
+annulée.
 
 Sous Windows : **Ctrl+Z**, et **Ctrl+Y** pour rétablir (voir [Raccourcis clavier](keyboard-shortcuts.md)).

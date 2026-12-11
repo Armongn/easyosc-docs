@@ -22,12 +22,13 @@ Always on screen in EDIT.
 | **+ ADD…** | adds an element: see [the + ADD menu](#the-add-menu) |
 | **SAVE** | confirms the layout is saved: every change is saved as you make it |
 | **SAVE AS…** | saves a copy of the layout under a new name |
-| **↶** | [undoes](../tips/undo.md) the last change |
+| **↶** | [undoes](../tips/undo.md) the last change; **held**, a small ↷ above it redoes |
 
 ## The + ADD menu { #the-add-menu }
 
 **+ ADD…** opens **ADD A CONTROL** over the whole screen: every element, in **tiles** (the first time) or as a **list**, the two
-icons at its top right; it stays as you left it. Tap an element: it goes on the layout. Each one has its page in
+icons at its top right; it stays as you left it. Tap an element: it goes on the layout. Its round **⋯** - or **holding** it -
+sets the defaults of its kind ([an element's defaults](../tips/element-defaults.md)). Each one has its page in
 [the elements](../elements/index.md).
 
 ![+ ADD, as a list](../images/en/editors/add-list.webp){ .phone-shot .pair } ![+ ADD, in tiles](../images/en/editors/add-tiles.webp){ .phone-shot .pair }
