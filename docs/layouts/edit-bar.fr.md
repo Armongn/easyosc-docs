@@ -22,7 +22,7 @@ Toujours à l'écran en EDIT.
 | **+ AJOUTER…** | ajoute un élément : voir [le menu + AJOUTER](#the-add-menu) |
 | **ENREGISTRER** | confirme que le layout est enregistré : chaque changement est enregistré au moment où vous le faites |
 | **ENREGISTRER SOUS…** | enregistre une copie du layout sous un nouveau nom |
-| **↶** | [annule](../tips/undo.md) le dernier changement ; **gardez le doigt dessus** et glissez-le sur le ↷ au-dessus pour rétablir |
+| **↶** | [annule](../tips/undo.md) le dernier changement ; **gardez le doigt dessus** et glissez-le sur le ↷ au-dessus pour [rétablir](../tips/undo.md#retablir) |
 
 ## Le menu + AJOUTER { #the-add-menu }
 

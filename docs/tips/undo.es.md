@@ -20,7 +20,7 @@ checked: c8d15ec5
 ## Rehacer
 
 Igual en cada ↶: el de la barra de edición, de una ventana EDIT, del organizador de layouts, de los PARÁMETROS de un layout, de
-MEDIOS.
+MULTIMEDIA.
 
 1. **Mantén presionado ↶**: aparece un **↷** encima.
 2. Desliza el dedo hasta el **↷**: se ilumina.
