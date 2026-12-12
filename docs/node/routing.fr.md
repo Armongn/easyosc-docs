@@ -13,6 +13,9 @@ checked: 78cd3c28
 Envoie les appareils [MIDI](../glossary.md#midi) de cet ordinateur à d'autres ordinateurs où tourne easyOSCNode, et
 retour : un contrôleur branché sur un ordinateur joue sur un autre. Pensez à lancer un node sur les ordinateurs cibles.
 
+La première fois, les deux ordinateurs affichent le même code : **ACCEPTER** des deux côtés. Une fois relié, l'autre
+ordinateur peut aussi envoyer de l'OSC, du DMX et du TCP par celui-ci, et scanner son réseau.
+
 ## ENVOI { #sending }
 
 Une ligne par appareil MIDI de cet ordinateur, une colonne par ordinateur : cochez une case pour y envoyer cet appareil.

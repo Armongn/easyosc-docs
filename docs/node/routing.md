@@ -13,6 +13,9 @@ checked: 78cd3c28
 Sends this computer's [MIDI](../glossary.md#midi) devices to other computers running easyOSCNode, and back: a controller
 plugged into one computer plays on another. Remember to run a node on the target computers.
 
+The first time, both computers show the same code: **ACCEPT** on both. Once linked, the other computer can also send OSC,
+DMX and TCP through this one, and scan its network.
+
 ## SENDING
 
 A row for each MIDI device of this computer, a column for each computer: tick a box to send that device there. Orange: the

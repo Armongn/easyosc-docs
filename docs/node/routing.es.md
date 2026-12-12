@@ -13,6 +13,9 @@ checked: 78cd3c28
 Envía los dispositivos [MIDI](../glossary.md#midi) de esta computadora a otras computadoras que corren easyOSCNode, y de
 vuelta: un controlador conectado a una computadora toca en otra. Recuerda abrir un node en las computadoras de destino.
 
+La primera vez, las dos computadoras muestran el mismo código: **ACEPTAR** en las dos. Una vez enlazada, la otra
+computadora también puede enviar OSC, DMX y TCP a través de esta, y escanear su red.
+
 ## ENVÍO
 
 Una fila por cada dispositivo MIDI de esta computadora, una columna por cada computadora: marca una casilla para enviar
