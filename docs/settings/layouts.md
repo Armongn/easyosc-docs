@@ -21,7 +21,7 @@ also [Layouts and EDIT](../layouts/edit.md) and the [layout organiser](../layout
 | **IMPORT LAYOUT FILE…** | an easyOSC layout, `.json` or `.zip`. A name already taken: **REPLACE BY NEW** or **KEEP BOTH**. |
 | **RESET DEFAULT TAB LAYOUTS** | puts STAGE, SHOW CONTROL and GAMEPAD back on TAB 01, 02 and 03, with their factory names, ranges and colours. Your own layouts are kept, just taken off the tabs. |
 
-A layout's **PARAMETERS**: its **NAME**; its **STYLING**, four squares - **BACKGROUND**, **TAB** and **CONTROLS** each open its
+A layout's **PARAMETERS**: its **NAME**; its **STYLING**, four squares - **SCREEN**, **TAB** and **CONTROLS** each open its
 [MEDIA](../layouts/media.md) on that part, **TAB COLOUR** the tab's colour (a colour wheel while none is chosen); its **ORIENTATION**
 (FREE, LANDSCAPE or PORTRAIT while it is on screen); its **GRID** (X across, Y down: the elements stay where they are, snapped to the
 new cells); then **DUPLICATE**, **EXPORT…**, **ASSIGN TO TAB…** and **DELETE**. Its ↶ takes back a grid change.

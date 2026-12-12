@@ -7,7 +7,7 @@ checked: c8d15ec5
 !!! tip "Astuce"
     Un geste ou un raccourci bon à savoir. Le tout est dans la [documentation](../index.md).
 
-# Annuler
+# Annuler et rétablir
 
 **↶** annule le dernier changement, encore et encore :
 
@@ -16,7 +16,13 @@ checked: c8d15ec5
 - dans l'[organiseur de layouts](../layouts/layout-organiser.md) - et une fois fermé, le ↶ de la barre d'édition reprend ce qu'il a
   mis sur les onglets, quand c'est la dernière chose faite.
 
-**Gardez le doigt sur ↶** dans la barre d'édition : un petit **↷** apparaît au-dessus. Chaque clic dessus rétablit une étape que ↶ a
-annulée.
+## Rétablir
+
+1. Dans la [barre d'édition](../layouts/edit-bar.md), **gardez le doigt sur ↶** : un **↷** apparaît au-dessus.
+2. Glissez le doigt sur le **↷** : il s'allume.
+3. Relâchez : la dernière étape que ↶ a annulée est rétablie. Relâché ailleurs, rien ne change.
+
+Une étape à chaque fois, quoi que ↶ ait annulé : un élément, un layout mis sur un onglet, un contrôle d'un layout intégré. Un ↷ pâle :
+rien à rétablir - un nouveau changement le vide.
 
 Sous Windows : **Ctrl+Z**, et **Ctrl+Y** pour rétablir (voir [Raccourcis clavier](keyboard-shortcuts.md)).

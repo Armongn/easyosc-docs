@@ -33,7 +33,7 @@ Primero el **DISPOSITIVO**: no aparece nada más hasta que elijas uno.
 | **Barco (antiguo, binario)** | a los proyectores Barco más antiguos: sus comandos salen a ciegas, no responde nada | 43680 |
 | **Lightware MX2** | a la matriz: una entrada a una salida o a varias, un preset, un bloqueo, un mute | 6107 |
 | **Datapath Fx4** | al controlador de video wall | 80 |
-| **OBS** | a OBS a través de su servidor WebSocket: escenas, grabación, transmisión, multimedia... | 4455 |
+| **OBS** (BETA) | a OBS a través de su servidor WebSocket: escenas, grabación, transmisión, multimedia... | 4455 |
 | **Comando HTTP (genérico)** | cualquier GET, POST o PUT, con un cuerpo si hace falta | 80 |
 | **Personalizado (sin perfil)** | cualquier texto, enviado exactamente como se escribió | 23 |
 

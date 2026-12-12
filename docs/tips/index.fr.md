@@ -17,7 +17,7 @@ Des gestes et des raccourcis qui font gagner du temps. Une page chacun :
 | [Les valeurs par défaut d'un élément](element-defaults.md) | chaque nouveau [FADER](../elements/fader.md) commence comme vous le voulez |
 | [Coins arrondis](rounded-corners.md) | gardez le doigt sur ▢ dans la [barre de sélection](../layouts/edit-bar.md#the-selection-bar) |
 | [Balayer une rangée](sweep-a-row.md) | ⊙ désactivé : un seul pouce règle une rangée de faders |
-| [Annuler](undo.md) | ↶ annule le dernier changement |
+| [Annuler et rétablir](undo.md) | ↶ annule le dernier changement ; gardé puis glissé sur ↷, il le rétablit |
 | [Vérifier avant le spectacle](check-connections.md) | VÉRIFIER LES CONNEXIONS, en haut de ⚙️ |
 | [Raccourcis clavier](keyboard-shortcuts.md) | sous Windows : EDIT, + AJOUTER, copier, coller... au clavier |
 | [Prendre une adresse de votre logiciel (LEARN)](learn.md) | une adresse, ou la valeur qui allume un élément, prise de ce que votre logiciel envoie |

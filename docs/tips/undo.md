@@ -7,7 +7,7 @@ checked: c8d15ec5
 !!! tip "Tip"
     A gesture or a shortcut worth knowing. The whole of it is in the [documentation](../index.md).
 
-# Undo
+# Undo and redo
 
 **↶** takes back the last change, again and again:
 
@@ -16,6 +16,13 @@ checked: c8d15ec5
 - in the [layout organiser](../layouts/layout-organiser.md) - and once it is closed, the edit bar's ↶ takes back what it put on
   the tabs, when it is the last thing done.
 
-**Hold ↶** on the edit bar: a small **↷** shows above it. Each tap on it puts back a step ↶ took back.
+## Redo
+
+1. On the [edit bar](../layouts/edit-bar.md), **hold ↶**: a **↷** shows above it.
+2. Slide your finger onto the **↷**: it lights up.
+3. Let go: the last step ↶ took back is put back. Let go anywhere else, nothing changes.
+
+Each time, one step, whatever ↶ took back: an element, a layout put on a tab, a control of a built-in layout. A faint ↷: nothing to
+put back - a new change empties it.
 
 On Windows: **Ctrl+Z**, and **Ctrl+Y** to redo (see [Keyboard shortcuts](keyboard-shortcuts.md)).

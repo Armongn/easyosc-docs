@@ -21,7 +21,7 @@ tous les layouts. Voir aussi [Les layouts et EDIT](../layouts/edit.md) et l'[org
 | **IMPORTER UN FICHIER DE LAYOUT…** | un layout easyOSC, `.json` ou `.zip`. Un nom déjà pris : **REMPLACER PAR LE NOUVEAU** ou **GARDER LES DEUX**. |
 | **RÉTABLIR LES LAYOUTS D'ORIGINE** | remet STAGE, SHOW CONTROL et GAMEPAD sur l'ONGLET 01, 02 et 03, avec leurs noms, plages et couleurs d'origine. Vos propres layouts sont gardés, simplement retirés des onglets. |
 
-Les **PARAMÈTRES** d'un layout : son **NOM** ; son **HABILLAGE**, quatre carrés - **FOND**, **ONGLET** et **CONTRÔLES** ouvrent chacun
+Les **PARAMÈTRES** d'un layout : son **NOM** ; son **HABILLAGE**, quatre carrés - **ÉCRAN**, **ONGLET** et **CONTRÔLES** ouvrent chacun
 ses [MÉDIAS](../layouts/media.md) sur cette partie, **COULEUR DE L'ONGLET** la couleur de l'onglet (une roue de couleurs tant qu'aucune
 n'est choisie) ; son **ORIENTATION** (LIBRE, PAYSAGE ou PORTRAIT tant qu'il est à l'écran) ; sa **GRILLE** (X en largeur, Y en
 hauteur : les éléments restent où ils sont, calés sur les nouvelles cases) ; puis **DUPLIQUER**, **EXPORTER…**, **PLACER SUR UN

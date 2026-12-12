@@ -33,7 +33,7 @@ PASSWORD**, **UNREACHABLE**...
 | **Barco (older, binary)** | to older Barco projectors: its commands go out blind, it answers nothing | 43680 |
 | **Lightware MX2** | to the matrix: an input to one output or several, a preset, a lock, a mute | 6107 |
 | **Datapath Fx4** | to the wall controller | 80 |
-| **OBS** | to OBS through its WebSocket server: scenes, recording, streaming, media... | 4455 |
+| **OBS** (BETA) | to OBS through its WebSocket server: scenes, recording, streaming, media... | 4455 |
 | **HTTP command (generic)** | any GET, POST or PUT, with a body if needed | 80 |
 | **Custom (no profile)** | any text, sent exactly as typed | 23 |
 

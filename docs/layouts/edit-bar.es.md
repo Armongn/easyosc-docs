@@ -22,7 +22,7 @@ Siempre en pantalla en EDIT.
 | **+ AGREGAR…** | agrega un elemento: consulta [el menú + AGREGAR](#the-add-menu) |
 | **GUARDAR** | confirma que el layout está guardado: cada cambio se guarda en cuanto lo haces |
 | **GUARDAR COMO…** | guarda una copia del layout con un nombre nuevo |
-| **↶** | [deshace](../tips/undo.md) el último cambio; **manteniéndolo presionado**, un pequeño ↷ encima rehace |
+| **↶** | [deshace](../tips/undo.md) el último cambio; **mantenlo presionado** y desliza el dedo hasta el ↷ de encima para rehacer |
 
 ## El menú + AGREGAR { #the-add-menu }
 

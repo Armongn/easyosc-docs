@@ -22,7 +22,7 @@ y todos los layouts. Consulta también [Los layouts y EDIT](../layouts/edit.md) 
 | **IMPORTAR ARCHIVO DE LAYOUT…** | un layout de easyOSC, `.json` o `.zip`. Un nombre que ya está en uso: **REEMPLAZAR POR EL NUEVO** o **CONSERVAR AMBOS**. |
 | **RESTABLECER LOS LAYOUTS ORIGINALES** | vuelve a poner STAGE, SHOW CONTROL y GAMEPAD en TAB 01, 02 y 03, con sus nombres, rangos y colores de fábrica. Tus propios layouts se conservan, solo se quitan de las pestañas. |
 
-Los **PARÁMETROS** de un layout: su **NOMBRE**; su **ESTILO**, cuatro cuadros - **FONDO**, **PESTAÑA** y **CONTROLES** abren cada uno
+Los **PARÁMETROS** de un layout: su **NOMBRE**; su **ESTILO**, cuatro cuadros - **PANTALLA**, **PESTAÑA** y **CONTROLES** abren cada uno
 su [MULTIMEDIA](../layouts/media.md) en esa parte, **COLOR DE LA PESTAÑA** el color de la pestaña (una rueda de colores mientras no se
 elija ninguno); su **ORIENTACIÓN** (LIBRE, HORIZONTAL o VERTICAL mientras está en pantalla); su **CUADRÍCULA** (X a lo ancho, Y a lo
 alto: los elementos se quedan donde están, ajustados a las nuevas celdas); luego **DUPLICAR**, **EXPORTAR…**, **ASIGNAR A UNA

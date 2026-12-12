@@ -33,7 +33,7 @@ Cliquez dessus : il envoie sa commande. Le bouton dit ensuite ce que l'appareil 
 | **Barco (ancien, binaire)** | aux anciens vidéoprojecteurs Barco : ses commandes partent à l'aveugle, il ne répond rien | 43680 |
 | **Lightware MX2** | à la matrice : une entrée vers une sortie ou plusieurs, un preset, un verrouillage, une coupure | 6107 |
 | **Datapath Fx4** | au contrôleur de mur d'écrans | 80 |
-| **OBS** | à OBS par son serveur WebSocket : scènes, enregistrement, streaming, médias... | 4455 |
+| **OBS** (BETA) | à OBS par son serveur WebSocket : scènes, enregistrement, streaming, médias... | 4455 |
 | **Commande HTTP (générique)** | n'importe quel GET, POST ou PUT, avec un corps si besoin | 80 |
 | **Personnalisé (sans profil)** | n'importe quel texte, envoyé exactement tel que tapé | 23 |
 

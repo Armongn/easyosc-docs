@@ -119,7 +119,7 @@ plugins:
             "An element's defaults": "Les défauts d'un élément"
             "Rounded corners": "Les coins arrondis"
             "Sweep across a row": "Balayer une rangée"
-            "Undo": "Annuler"
+            "Undo and redo": "Annuler et rétablir"
             "Check before the show": "Vérifier avant le spectacle"
             "Keyboard shortcuts": "Raccourcis clavier"
             "Downloads": "Téléchargements"
@@ -184,7 +184,7 @@ plugins:
             "An element's defaults": "Los valores predeterminados de un elemento"
             "Rounded corners": "Las esquinas redondeadas"
             "Sweep across a row": "Barrer una fila"
-            "Undo": "Deshacer"
+            "Undo and redo": "Deshacer y rehacer"
             "Check before the show": "Verificar antes del show"
             "Keyboard shortcuts": "Atajos de teclado"
             "Downloads": "Descargas"
@@ -355,7 +355,7 @@ nav:
       - An element's defaults: tips/element-defaults.md
       - Rounded corners: tips/rounded-corners.md
       - Sweep across a row: tips/sweep-a-row.md
-      - Undo: tips/undo.md
+      - Undo and redo: tips/undo.md
       - Check before the show: tips/check-connections.md
       - Keyboard shortcuts: tips/keyboard-shortcuts.md
       - Take an address from your program (LEARN): tips/learn.md

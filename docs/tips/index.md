@@ -17,7 +17,7 @@ Gestures and shortcuts that save time. A page each:
 | [An element's defaults](element-defaults.md) | every new [FADER](../elements/fader.md) starts as you want |
 | [Rounded corners](rounded-corners.md) | hold ▢ in the [selection bar](../layouts/edit-bar.md#the-selection-bar) |
 | [Sweep across a row](sweep-a-row.md) | ⊙ off: one thumb sets a row of faders |
-| [Undo](undo.md) | ↶ takes back the last change |
+| [Undo and redo](undo.md) | ↶ takes back the last change; held and slid onto ↷, it puts it back |
 | [Check before the show](check-connections.md) | CHECK THE CONNECTIONS, at the top of ⚙️ |
 | [Keyboard shortcuts](keyboard-shortcuts.md) | on Windows: EDIT, + ADD, copy, paste... from the keyboard |
 | [Take an address from your program (LEARN)](learn.md) | an address, or the value that lights an element, taken from what your program sends |

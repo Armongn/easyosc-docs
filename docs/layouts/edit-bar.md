@@ -22,7 +22,7 @@ Always on screen in EDIT.
 | **+ ADD…** | adds an element: see [the + ADD menu](#the-add-menu) |
 | **SAVE** | confirms the layout is saved: every change is saved as you make it |
 | **SAVE AS…** | saves a copy of the layout under a new name |
-| **↶** | [undoes](../tips/undo.md) the last change; **held**, a small ↷ above it redoes |
+| **↶** | [undoes](../tips/undo.md) the last change; **held**, then slid onto the ↷ above it, it redoes |
 
 ## The + ADD menu { #the-add-menu }
 

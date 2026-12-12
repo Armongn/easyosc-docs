@@ -7,7 +7,7 @@ checked: c8d15ec5
 !!! tip "Consejo"
     Un gesto o un atajo que vale la pena conocer. Todo está en la [documentación](../index.md).
 
-# Deshacer
+# Deshacer y rehacer
 
 **↶** deshace el último cambio, una y otra vez:
 
@@ -17,6 +17,13 @@ checked: c8d15ec5
 - en el [organizador de layouts](../layouts/layout-organiser.md) - y una vez cerrado, el ↶ de la barra de edición deshace lo que
   puso en las pestañas, cuando es lo último que se hizo.
 
-**Mantén presionado ↶** en la barra de edición: aparece un pequeño **↷** encima. Cada toque en él rehace un paso que ↶ deshizo.
+## Rehacer
+
+1. En la [barra de edición](../layouts/edit-bar.md), **mantén presionado ↶**: aparece un **↷** encima.
+2. Desliza el dedo hasta el **↷**: se ilumina.
+3. Suelta: se rehace el último paso que ↶ deshizo. Si sueltas en otro lugar, nada cambia.
+
+Un paso cada vez, sea lo que sea que ↶ deshizo: un elemento, un layout puesto en una pestaña, un control de un layout integrado. Un ↷
+tenue: nada que rehacer - un cambio nuevo lo vacía.
 
 En Windows: **Ctrl+Z**, y **Ctrl+Y** para rehacer (consulta [Atajos de teclado](keyboard-shortcuts.md)).
