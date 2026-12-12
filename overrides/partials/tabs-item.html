@@ -1,0 +1,44 @@
+{#-
+  Material 9.8.2's own partials/tabs-item.html, but the icons: ONE BEFORE FOUR OF THE TOP BAR'S TABS (his words 2026-12-12: « en haut, met une
+  ampoule à coté de "astuces" et l'icone du node à coté du node et une icone à coté de documentation un petit point information (comme
+  dans l'app) à coté de 'a propos" ») - drawn in the bar's own ink: a book, a bulb, the app's NODE tile's (phone and computer), the
+  app's ABOUT tile's « i ». Found by where the tab leads, whatever the language.
+-#}
+{% macro tab_icon(url) %}
+  {% set at = "/" ~ url %}
+  {% if "/tips/" in at %}{% include ".icons/material/lightbulb-on-outline.svg" %}
+  {% elif "/node/" in at and "/settings/" not in at %}{% include ".icons/easyosc/node.svg" %}
+  {% elif "/about/" in at and "/settings/" not in at %}{% include ".icons/easyosc/about.svg" %}
+  {% elif url | length <= 3 %}{% include ".icons/material/book-open-page-variant-outline.svg" %}
+  {% endif %}
+{% endmacro %}
+{% macro render_content(nav_item, ref) %}
+  {% set ref = ref or nav_item %}
+  {{ tab_icon(nav_item.url or "") }}
+  {{ ref.title }}
+{% endmacro %}
+{% macro render(nav_item, ref) %}
+  {% set ref = ref or nav_item %}
+  {% set class = "md-tabs__item" %}
+  {% if ref.active %}
+    {% set class = class ~ " md-tabs__item--active" %}
+  {% endif %}
+  {% if nav_item.children %}
+    {% set first = nav_item.children | first %}
+    {% if first.children %}
+      {{ render(first, ref) }}
+    {% else %}
+      <li class="{{ class }}">
+        <a href="{{ first.url | url }}" class="md-tabs__link">
+          {{ render_content(first, ref) }}
+        </a>
+      </li>
+    {% endif %}
+  {% else %}
+    <li class="{{ class }}">
+      <a href="{{ nav_item.url | url }}" class="md-tabs__link">
+        {{ render_content(nav_item) }}
+      </a>
+    </li>
+  {% endif %}
+{% endmacro %}
