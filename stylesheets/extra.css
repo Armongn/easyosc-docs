@@ -107,6 +107,8 @@
   .vlm-lang--header summary > span { display: none; }
 }
 .md-tabs__list { flex: 1; }
+/* THE TOP BAR'S ICONS (his words 2026-12-12; overrides/partials/tabs-item.html), in the words' own ink. */
+.md-tabs__link svg { height: 1.3em; width: auto; vertical-align: -0.28em; margin-right: 0.35em; fill: currentColor; }
 .vlm-lang { position: relative; margin-left: auto; font-size: 0.7rem; font-weight: 700; }
 .vlm-lang summary { list-style: none; cursor: pointer; padding: 0.4rem 0.6rem; display: flex; align-items: center; gap: 0.4em; }
 .vlm-lang summary::-webkit-details-marker { display: none; }
