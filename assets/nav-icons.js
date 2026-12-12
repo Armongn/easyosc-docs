@@ -23,6 +23,8 @@
       var found = path.match(/\/(settings|elements|sensors)\/([a-z-]+)\/(index\.html)?$/);
       // SENSORS' own heading: the app's SENSORS tile's icon (his words 2026-12-12: « mettre l'icone "capteurs" a coté des capteurs »).
       if (!found && /\/sensors\/(index\.html)?$/.test(path)) found = [path, "settings", "sensors", "heading"];
+      // ELEMENTS' own: GROUPS' icon (his words the same day: « a coté de "elements", met l'icone des GROUPS qui est assez parlante »).
+      if (!found && /\/elements\/(index\.html)?$/.test(path)) found = [path, "elements", "groups", "heading"];
       if (!found) return;
       var icon = document.createElement("img");
       icon.className = "tile-icon" + (found[3] === "heading" ? " of-heading" : "");
