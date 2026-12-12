@@ -11,7 +11,11 @@ checked: 966406cc
 
 # Drop an element onto a STACK, an IP or GROUPS
 
+![An element dropped onto a STACK, an IP or GROUPS](../images/en/tips/drop-onto.webp){ .phone-shot }
+
 In **EDIT**, drag an element and let it go on another: no window to open.
+
+<div class="clear"></div>
 
 | Dropped onto | What happens |
 | --- | --- |

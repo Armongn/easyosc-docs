@@ -11,7 +11,11 @@ checked: 966406cc
 
 # Déposer un élément sur un STACK, un IP ou GROUPS
 
+![Un élément déposé sur un STACK, un IP ou GROUPS](../images/en/tips/drop-onto.webp){ .phone-shot }
+
 En **EDIT**, faites glisser un élément et lâchez-le sur un autre : aucune fenêtre à ouvrir.
+
+<div class="clear"></div>
 
 | Déposé sur | Ce qui se passe |
 | --- | --- |

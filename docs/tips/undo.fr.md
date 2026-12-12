@@ -18,7 +18,10 @@ checked: c8d15ec5
 
 ## Rétablir
 
-1. Dans la [barre d'édition](../layouts/edit-bar.md), **gardez le doigt sur ↶** : un **↷** apparaît au-dessus.
+Pareil sur chaque ↶ : celui de la barre d'édition, d'une fenêtre EDIT, de l'organiseur de layouts, des PARAMÈTRES d'un layout, de
+MÉDIAS.
+
+1. **Gardez le doigt sur ↶** : un **↷** apparaît au-dessus.
 2. Glissez le doigt sur le **↷** : il s'allume.
 3. Relâchez : la dernière étape que ↶ a annulée est rétablie. Relâché ailleurs, rien ne change.
 

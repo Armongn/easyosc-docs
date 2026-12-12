@@ -11,7 +11,11 @@ checked: 966406cc
 
 # Soltar un elemento sobre un STACK, un IP o GROUPS
 
+![Un elemento soltado sobre un STACK, un IP o GROUPS](../images/en/tips/drop-onto.webp){ .phone-shot }
+
 En **EDIT**, arrastra un elemento y suéltalo sobre otro: no hay ventana que abrir.
+
+<div class="clear"></div>
 
 | Soltado sobre | Lo que pasa |
 | --- | --- |

@@ -18,7 +18,9 @@ checked: c8d15ec5
 
 ## Redo
 
-1. On the [edit bar](../layouts/edit-bar.md), **hold ↶**: a **↷** shows above it.
+The same on every ↶: the edit bar's, an EDIT window's, the layout organiser's, a layout's PARAMETERS', MEDIA's.
+
+1. **Hold ↶**: a **↷** shows above it.
 2. Slide your finger onto the **↷**: it lights up.
 3. Let go: the last step ↶ took back is put back. Let go anywhere else, nothing changes.
 
