@@ -21,9 +21,11 @@
       if (link.querySelector("img.tile-icon")) return;
       var path = new URL(link.getAttribute("href"), location.href).pathname;
       var found = path.match(/\/(settings|elements|sensors)\/([a-z-]+)\/(index\.html)?$/);
+      // SENSORS' own heading: the app's SENSORS tile's icon (his words 2026-12-12: « mettre l'icone "capteurs" a coté des capteurs »).
+      if (!found && /\/sensors\/(index\.html)?$/.test(path)) found = [path, "settings", "sensors", "heading"];
       if (!found) return;
       var icon = document.createElement("img");
-      icon.className = "tile-icon";
+      icon.className = "tile-icon" + (found[3] === "heading" ? " of-heading" : "");
       icon.alt = "";
       icon.onerror = function () { icon.remove(); };
       icon.src = new URL(ICONS[found[1]] + found[2] + ".png", site).href;
