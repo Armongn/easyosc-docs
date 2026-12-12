@@ -3,7 +3,7 @@ sources:
   - easyOSCNode/ScanPage.cs
   - easyOSC/Services/NetworkScan.cs
   - easyOSC/Lang/windows/node.txt
-checked: 78cd3c28
+checked: 7c660eec
 ---
 
 # NETWORK SCAN

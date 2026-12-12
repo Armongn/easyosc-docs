@@ -2,7 +2,7 @@
 sources:
   - easyOSCNode/NodeMenu.cs
   - easyOSC/Lang/windows/node.txt
-checked: 78cd3c28
+checked: 7c660eec
 ---
 
 # AJUSTES

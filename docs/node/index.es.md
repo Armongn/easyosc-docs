@@ -4,7 +4,7 @@ sources:
   - easyOSCNode/NodeTabs.cs
   - easyOSCNode/PhoneRows.cs
   - easyOSC/Lang/windows/node.txt
-checked: 78cd3c28
+checked: 7c660eec
 ---
 
 # ![](../images/es/icons/node.png){ .add-icon } easyOSCNode
@@ -34,8 +34,21 @@ llegar a una red de show cableada que no tiene Wi-Fi, o para un enlace más esta
 | **CONEXIONES DE RED** | abre las Conexiones de red de Windows, para ajustar las direcciones IPv4 e IPv6 de esta computadora |
 | **☰** y **?** | [AJUSTES](settings.md) y [ACERCA DE](about.md) |
 
-**Una pestaña en su propia ventana:** arrástrala fuera de la ventana. Arrástrala de vuelta a las pestañas, o ciérrala: vuelve a
-su sitio. Arrastra las pestañas a lo largo de su fila para ponerlas en tu orden. Todo se conserva para el próximo inicio.
+## Una pestaña en su propia ventana { #own-window }
+
+![El DMX del MONITOR en su propia ventana, sobre el NODE](../images/es/node/popup.webp){ .pc-shot }
+
+Para vigilar el DMX y los teléfonos a la vez, o poner el MONITOR en otra pantalla:
+
+1. Presiona la pestaña y mantén el botón.
+2. Arrástrala fuera de la ventana y suelta: tiene su propia ventana. Muévela, cambia su tamaño, ponla donde quieras.
+3. Para devolverla a su sitio, cierra esa ventana o arrástrala sobre las pestañas.
+
+**ENRUTAMIENTO MIDI**, **ESCANEO DE RED** y **MONITOR** salen así, y también las pestañas del MONITOR: **OSC**, **DMX**,
+**MIDI** y **GAMEPAD**. Arrastra una pestaña a lo largo de su fila para cambiar el orden. Todo se conserva para el próximo
+inicio.
+
+<div class="clear"></div>
 
 ## NODE
 

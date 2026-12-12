@@ -4,7 +4,7 @@ sources:
   - easyOSCNode/NodeTabs.cs
   - easyOSCNode/PhoneRows.cs
   - easyOSC/Lang/windows/node.txt
-checked: 78cd3c28
+checked: 7c660eec
 ---
 
 # ![](../images/fr/icons/node.png){ .add-icon } easyOSCNode
@@ -34,9 +34,21 @@ Servez-vous-en pour joindre un réseau de spectacle câblé sans Wi-Fi, ou pour 
 | **CONNEXIONS RÉSEAU** | ouvre les Connexions réseau de Windows, pour régler les adresses IPv4 et IPv6 de cet ordinateur |
 | **☰** et **?** | les [RÉGLAGES](settings.md) et [À PROPOS](about.md) |
 
-**Un onglet dans sa propre fenêtre :** glissez-le hors de la fenêtre. Glissez-la sur les onglets, ou fermez-la : il reprend sa
-place. Glissez les onglets le long de leur rangée pour les mettre dans votre ordre. Tout est gardé pour le prochain
-démarrage.
+## Un onglet dans sa propre fenêtre { #own-window }
+
+![Le DMX du MONITEUR dans sa propre fenêtre, par-dessus le NODE](../images/fr/node/popup.webp){ .pc-shot }
+
+Pour surveiller le DMX et les téléphones en même temps, ou mettre le MONITEUR sur un autre écran :
+
+1. Appuyez sur l'onglet, et gardez le bouton enfoncé.
+2. Glissez-le hors de la fenêtre, puis lâchez : il a sa propre fenêtre. Déplacez-la, changez sa taille, mettez-la où vous
+   voulez.
+3. Pour le remettre, fermez cette fenêtre, ou glissez-la sur les onglets.
+
+**ROUTAGE MIDI**, **SCAN RÉSEAU** et **MONITEUR** sortent ainsi, et les onglets du MONITEUR aussi : **OSC**, **DMX**, **MIDI**
+et **GAMEPAD**. Glissez un onglet le long de sa rangée pour changer leur ordre. Tout est gardé pour le prochain démarrage.
+
+<div class="clear"></div>
 
 ## NODE
 

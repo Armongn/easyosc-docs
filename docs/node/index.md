@@ -4,7 +4,7 @@ sources:
   - easyOSCNode/NodeTabs.cs
   - easyOSCNode/PhoneRows.cs
   - easyOSC/Lang/windows/node.txt
-checked: 78cd3c28
+checked: 7c660eec
 ---
 
 # ![](../images/en/icons/node.png){ .add-icon } easyOSCNode
@@ -33,8 +33,20 @@ wired show network that has no Wi-Fi, or for a steadier link. Step by step: [Con
 | **NETWORK CONNECTIONS** | opens Windows' Network Connections, to set this computer's IPv4 and IPv6 addresses |
 | **☰** and **?** | [SETTINGS](settings.md) and [ABOUT](about.md) |
 
-**A tab in a window of its own:** drag it out of the window. Drag it back onto the tabs, or close it: it goes back in its
-place. Drag the tabs along their row to put them in your order. All of it is kept for the next start.
+## A tab in a window of its own { #own-window }
+
+![The MONITOR's DMX in a window of its own, over the NODE](../images/en/node/popup.webp){ .pc-shot }
+
+To watch the DMX and the phones at the same time, or to put the MONITOR on another screen:
+
+1. Press the tab, and keep the button down.
+2. Drag it out of the window, and let it go: it has a window of its own. Move it, resize it, put it where you want.
+3. To put it back, close that window, or drag it onto the tabs.
+
+**MIDI ROUTING**, **NETWORK SCAN** and **MONITOR** come out this way, and so do the MONITOR's own tabs: **OSC**, **DMX**,
+**MIDI** and **GAMEPAD**. Drag a tab along its row to change their order. All of it is kept for the next start.
+
+<div class="clear"></div>
 
 ## NODE
 

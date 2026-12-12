@@ -4,7 +4,7 @@ sources:
   - easyOSCNode/GamepadSends.cs
   - easyOSCNode/GamepadState.cs
   - easyOSC/Lang/windows/node.txt
-checked: 78cd3c28
+checked: 7c660eec
 ---
 
 # GAMEPAD
@@ -23,7 +23,7 @@ sa valeur, son adresse OSC et son MIDI.
 ## Envoyer en OSC { #send-in-osc }
 
 1. **OSC VERS** et **PORT** : où ça part, `127.0.0.1` (cet ordinateur) et `13000` au départ.
-2. Appuyez sur **ENVOYER**, le vert. Chaque bouton, stick et gâchette de chaque manette y part, même la fenêtre du node
+2. Appuyez sur **ENVOYER**, le vert : il dit **ON**. Chaque bouton, stick et gâchette de chaque manette y part, même la fenêtre du node
    cachée.
 
 | Réglage | Ce qu'il fait |
@@ -37,7 +37,7 @@ même modèle.
 ## Envoyer en MIDI { #send-in-midi }
 
 1. **CANAL MIDI** : de 1 à 16.
-2. Appuyez sur **ENVOYER**, le rose. Chaque manette devient un appareil MIDI de cet ordinateur.
+2. Appuyez sur **ENVOYER**, le rose : il dit **ON**. Chaque manette devient un appareil MIDI de cet ordinateur.
 3. Le **ROUTAGE MIDI** dit [où elle va](routing.md).
 
 ## Les valeurs { #the-values }

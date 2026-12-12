@@ -3,7 +3,7 @@ sources:
   - easyOSCNode/RoutingPage.cs
   - easyOSCNode/CrosspointMatrix.cs
   - easyOSC/Lang/windows/node.txt
-checked: 78cd3c28
+checked: 7c660eec
 ---
 
 # MIDI ROUTING

@@ -4,7 +4,7 @@ sources:
   - easyOSCNode/GamepadSends.cs
   - easyOSCNode/GamepadState.cs
   - easyOSC/Lang/windows/node.txt
-checked: 78cd3c28
+checked: 7c660eec
 ---
 
 # GAMEPAD
@@ -22,7 +22,7 @@ address and its MIDI.
 ## Send in OSC
 
 1. **OSC TO** and **PORT**: where it goes, `127.0.0.1` (this computer) and `13000` at first.
-2. Press the green **SEND**. Every button, stick and trigger of every pad goes there, the node's window hidden too.
+2. Press the green **SEND**: it says **ON**. Every button, stick and trigger of every pad goes there, the node's window hidden too.
 
 | Setting | What it does |
 | --- | --- |
@@ -35,7 +35,7 @@ model.
 ## Send in MIDI
 
 1. **MIDI CHANNEL**: 1 to 16.
-2. Press the pink **SEND**. Each pad becomes a MIDI device of this computer.
+2. Press the pink **SEND**: it says **ON**. Each pad becomes a MIDI device of this computer.
 3. **MIDI ROUTING** says [where it goes](routing.md).
 
 ## The values
