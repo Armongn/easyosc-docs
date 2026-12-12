@@ -39,7 +39,7 @@ rounded). See [OSC messages](../osc/messages.md#the-values-form).
 
 | Setting | What it does |
 | --- | --- |
-| **READ EVERY** | how often it reads |
+| **READ EVERY** | how often it reads: 1, 5, 15 or 60 minutes |
 | **SEND ON TAP** | on: sends only at a tap, its reads still shown. Off: sends each time what it reads changes, and at a tap. |
 | **ADD TITLES TO THE ADDRESS** | each VALUE goes alone, at the address with its name after it: `/FEED/temperature 16.3` |
 | **SHOW TITLES** | each value under its title: a value's name, a feed's text under its item's title |

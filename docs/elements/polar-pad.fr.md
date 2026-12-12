@@ -35,7 +35,8 @@ Chacune a sa propre VALEUR, sous les formes d'un fader : voir [Les messages OSC]
 
 ## Ses réglages en EDIT
 
-Les réglages d'un [X/Y PAD](xy-pad.md), pour l'angle et la distance. Sa place de repos est le centre : avec **RETOUR AU
+Les réglages d'un [X/Y PAD](xy-pad.md), pour l'angle et la distance : **MIN ANGLE**, **MAX ANGLE** et **ANGLE PAR DÉFAUT** (de 0 à
+360), **MIN DIST.**, **MAX DIST.** et **DIST. PAR DÉFAUT** (de 0 à 100), et un capteur pour les deux ou un chacun. Sa place de repos est le centre : avec **RETOUR AU
 RELÂCHEMENT**, il y revient. **CE QUI SORT** montre un exemple, pas un réglage : *l'écran affiche 90° à une distance de
 0.5*, d'après **APERÇU ANGLE** et **APERÇU DIST.**
 

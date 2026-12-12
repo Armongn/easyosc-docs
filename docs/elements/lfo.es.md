@@ -35,8 +35,11 @@ curva los alcanza.
 | Ajuste | Lo que hace |
 | --- | --- |
 | **CADENCIA** | el tempo, en BPM (de 1 a 6000) o como un pulso en ms (de 60,000 a 10): cada casilla mueve la otra |
-| **PRESIONAR / SOLTAR** · **CORRE** | **MIENTRAS ON** / **MIENTRAS OFF**: un toque lo cambia;<br>**MIENTRAS SE PRESIONA** / **MIENTRAS ESTÁ SUELTO**: corre mientras tu dedo está encima, o fuera. El primer pulso es el toque o la presión. |
-| **CURVA** · **EDITAR** | la forma de un pulso: ver abajo |
+| **TAP TEMPO** | toca a tiempo: desde el segundo toque, el BPM sigue tus toques |
+| **MODO** · **CORRE** | **TOGGLE**: un toque lo cambia, corre **MIENTRAS ON** o **MIENTRAS OFF**;<br>**PRESIONAR / SOLTAR**: corre **MIENTRAS SE PRESIONA**, o **MIENTRAS ESTÁ SUELTO**. El primer pulso es el toque o la presión. |
+| **CURVA** · **EDITAR** | la forma de un pulso: ver abajo. **OFFSET** mueve el punto donde empieza el pulso. |
+| **LIVE** | la curva tal como sale mientras corre, dibujada en un pulso |
+| **PREDETERMINADO** | encendido o apagado en reposo, y adonde lo devuelve [RESET](reset.md) |
 | **MOSTRAR EL TAP TEMPO** | la mitad inferior del botón es un TAP TEMPO. Desactivado: todo el botón inicia y detiene los pulsos. |
 | **VIBRAR EN CADA PULSO** | una vibración de 30 ms en cada pulso mientras corre |
 

@@ -35,7 +35,8 @@ Each has its own VALUE, in the forms of a fader: see [OSC messages](../osc/messa
 
 ## Its settings in EDIT
 
-The settings of an [X/Y PAD](xy-pad.md), for the angle and the distance. Its rest place is the centre: with **SPRING BACK
+The settings of an [X/Y PAD](xy-pad.md), for the angle and the distance: **MIN ANGLE**, **MAX ANGLE** and **DEFAULT ANGLE** (0 to
+360), **MIN DIST.**, **MAX DIST.** and **DEFAULT DIST.** (0 to 100), and one sensor for both or one each. Its rest place is the centre: with **SPRING BACK
 ON RELEASE**, it returns there. **WHAT GOES OUT** shows an example, not a setting: *the screen reads 90° at a distance of
 0.5*, from **PREVIEW ANGLE** and **PREVIEW DIST.**
 

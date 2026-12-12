@@ -35,6 +35,9 @@ Deux encodeurs sur sa face : **UNIVERS** à gauche, **CANAL** à droite. Chacun 
 
 Tournez CANAL jusqu'à ce qu'un projecteur s'allume : c'est son adresse.
 
+Dans sa fenêtre : **SON BOUTON**, si l'**ARC-EN-CIEL** est **ANIMÉ** ; et dans RÉGLAGES DIVERS, **PAS** (celui de l'anneau intérieur, 10),
+**PAS FIN** (celui de l'anneau extérieur, 1) et **CRANS PAR TOUR**, comme ceux d'un ENCODER.
+
 ## TYPE · PROJECTEUR
 
 Une lumière, d'après sa propre fiche DMX : sa face donne à chaque partie son contrôle.
@@ -56,7 +59,7 @@ Les deux types testent une rangée de projecteurs, pas seulement un :
 
 | Réglage | Ce qu'il fait |
 | --- | --- |
-| **DÉBUT** | l'UNIVERS et le CANAL du premier projecteur |
+| **DÉBUT PAR DÉFAUT** | l'UNIVERS et le CANAL du premier projecteur |
 | **COMBIEN** · NOMBRE | un nombre de projecteurs, l'un après l'autre |
 | **COMBIEN** · JUSQU'À | tous les projecteurs jusqu'à un canal de fin |
 | **GAP UNIVERS**, **GAP CANAUX** | l'espace entre deux projecteurs |

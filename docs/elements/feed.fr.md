@@ -39,7 +39,7 @@ nombre arrondi). Voir [Les messages OSC](../osc/messages.md#the-values-form).
 
 | Réglage | Ce qu'il fait |
 | --- | --- |
-| **LIRE TOUTES LES** | à quelle fréquence il lit |
+| **LIRE TOUTES LES** | à quelle fréquence il lit : 1, 5, 15 ou 60 minutes |
 | **ENVOYER À L'APPUI** | activé : n'envoie qu'à un clic, ses lectures restant affichées. Désactivé : envoie chaque fois que ce qu'il lit change, et à un clic. |
 | **AJOUTER LES TITRES À L'ADRESSE** | chaque VALEUR part seule, à l'adresse suivie de son nom : `/FEED/temperature 16.3` |
 | **AFFICHER LES TITRES** | chaque valeur sous son titre : le nom d'une valeur, le texte d'un flux sous le titre de son article |

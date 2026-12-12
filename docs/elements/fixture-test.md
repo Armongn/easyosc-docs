@@ -35,6 +35,9 @@ Two encoders on its face: **UNIVERSE** on the left, **CHANNEL** on the right. Ea
 
 Turn CHANNEL until a fixture lights: that is its address.
 
+In its window: **ITS BUTTON**, whether **RAINBOW** is **ANIMATED**; and in MISC SETTINGS **STEP** (the inner ring's, 10), **FINE STEP**
+(the outer ring's, 1) and **TICKS PER TURN**, as an ENCODER's.
+
 ## TYPE · FIXTURE
 
 One light, from its own DMX chart: its face gives each part its control.
@@ -56,7 +59,7 @@ Both types test a row of fixtures, not only one:
 
 | Setting | What it does |
 | --- | --- |
-| **START** | the first fixture's UNIVERSE and CHANNEL |
+| **DEFAULT START** | the first fixture's UNIVERSE and CHANNEL |
 | **HOW MANY** · NUMBER | a number of fixtures, one after another |
 | **HOW MANY** · UP TO | every fixture up to an end channel |
 | **GAP UNIVERSES**, **GAP CHANNELS** | the space between two fixtures |

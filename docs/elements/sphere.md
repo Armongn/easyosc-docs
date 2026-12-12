@@ -31,8 +31,8 @@ Two ways, set in its window:
 
 | Mode | Sends |
 | --- | --- |
-| **3D** | the three turns about X, Y and Z, in its **ROTATION ORDER**: -180° to 180° sent as 0 to 1 by default |
-| **4D** | the quaternion W, X, Y, Z: the rotation whole, with no gimbal lock. What 3D software reads. Raw, -1 to 1, by default. |
+| **3D SPHERE** | the three turns about X, Y and Z, in its **ROTATION ORDER**: -180° to 180° sent as 0 to 1 by default |
+| **4D SPHERE** | the quaternion W, X, Y, Z: the rotation whole, with no gimbal lock. What 3D software reads. Raw, -1 to 1, by default. |
 
 All values go in one message by default; their forms are on [OSC messages](../osc/messages.md#the-values-form).
 
@@ -44,7 +44,7 @@ All values go in one message by default; their forms are on [OSC messages](../os
 | **LOCK AN AXIS** | a locked axis does not turn under the finger. A sensor still turns it. |
 | **FREE ROTATION** | the ball turns under the finger as a trackball and spins on when flicked. The rings stay drawn, as guides. |
 | **DOUBLE TAP TO RESET POSITION** | a double tap glides it back to its DEFAULT |
-| **RESET · NO TURN** | what RESET does to it |
+| **RESET · NO TURN** | its DEFAULT back to no turn at all |
 
 ## DMX and sensors
 

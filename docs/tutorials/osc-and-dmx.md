@@ -32,7 +32,7 @@ OSC keeps going as before: see [Send OSC to a program](../getting-started/connec
 
     ![](../images/en/tutorials/osc-and-dmx-2.webp){ .phone-shot .below }
 3. **UNIVERSE**: leave it blank to use the one in [⚙️ DMX](../settings/dmx.md).
-4. Tick **16 BITS** for a finer move: it takes this channel and the next one.
+4. Tick **16-BIT** for a finer move: it takes this channel and the next one.
 5. Tap **UPDATE**, then **EDIT**.
 
 Turn around with the phone: the wheel sends `/easyOSC/HEADING` in OSC and its DMX level on its channel, together.

@@ -21,7 +21,7 @@ grupo a la vez: página 1, página 2, página 3... en el mismo lugar de la panta
 ## Agregarlo
 
 1. En [EDIT](../layouts/edit-bar.md), toca **+ AGREGAR…** y luego **GROUPS**.
-2. Elige sus botones como para una **CUADRÍCULA DE CONTROLES…**: cuántos, a lo ancho y a lo alto (4 × 1 al principio).
+2. Elige sus botones como para una **CUADRÍCULA DE CONTROLES…**: cuántas **COLUMNAS** y **FILAS** (4 × 1 al principio), luego **SIGUIENTE**.
    Llegan como un bloque de [TOGGLES](toggle.md) exclusivos: uno siempre encendido, el primero al inicio, cada uno
    mostrando su grupo.
 3. Aparece la zona, con su borde en su **COLOR**.

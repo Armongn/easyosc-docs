@@ -32,8 +32,8 @@ X et Y dans **un seul message**, deux floats de 0 à 1 par défaut, pour qu'ils 
 
 | Réglage | Ce qu'il fait |
 | --- | --- |
-| **MIN**, **MAX** · **MIN Y**, **MAX Y** | la plage de chaque axe, affichée sur le pad et envoyée avec les formes INTEGER ou FLOAT |
-| **PAR DÉFAUT** · **Y PAR DÉFAUT** | là où le point démarre, et là où [RESET](reset.md) le ramène |
+| **MIN X**, **MAX X** · **MIN Y**, **MAX Y** | la plage de chaque axe, affichée sur le pad et envoyée avec les formes INTEGER ou FLOAT |
+| **X PAR DÉFAUT** · **Y PAR DÉFAUT** | là où le point démarre, et là où [RESET](reset.md) le ramène |
 | **RETOUR AU RELÂCHEMENT** | le point revient à sa valeur PAR DÉFAUT dès que vous le lâchez |
 | **RECEVOIR LE RETOUR OSC** | ce qui revient à son adresse fait bouger le point, sans jamais être renvoyé |
 | **UTILISER COMME TRACKPAD** | activé : il déplace le pointeur de l'ordinateur en BLUETOOTH. Un clic pour cliquer, un clic à deux doigts pour le clic droit, glisser à deux doigts pour défiler. Pas d'OSC tant qu'il est activé. |
@@ -46,4 +46,4 @@ X et Y dans **un seul message**, deux floats de 0 à 1 par défaut, pour qu'ils 
 | --- | --- |
 | **DMX** | deux canaux, X puis Y (quatre en [**16 BITS**](../glossary.md#16-bit)) : voir [⚙️ DMX](../settings/dmx.md) |
 | [**MIDI**](../glossary.md#midi) | deux CC par [easyOSCNode](../glossary.md#easyoscnode) : X sur son numéro, Y sur le suivant |
-| **CAPTEURS** | l'inclinaison ou le mouvement du téléphone peut faire bouger le point. Son interrupteur CAPTEUR ON / OFF est sous le pad. |
+| **CAPTEURS** | l'inclinaison ou le mouvement du téléphone peut faire bouger le point. **AXE** : **TOUS**, une seule source fait bouger les deux axes ; **SÉPARÉS**, chaque axe a la sienne. Son interrupteur CAPTEUR ON / OFF est sous le pad. |

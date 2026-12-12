@@ -23,7 +23,7 @@ Press it: the keys go down while you touch, and up when you let go, as a real ke
 
 | Setting | What it does |
 | --- | --- |
-| [**KEYBOARD**](keyboard.md) / [**MEDIA**](../layouts/media.md) | a keyboard's keys, or a media key (play, volume...) |
+| **SENDS** | **KEYBOARD**: a keyboard's keys. **MEDIA**: a media key, chosen in **COMMAND** (PLAY / PAUSE, volume...) |
 | **HOLD** | the modifiers held: CTRL, ALT, SHIFT... |
 | **KEY**, **KEY 2** | the key, and a second one after it |
 | **DELAY** | off: the combination goes at once, as from a real keyboard. On: the modifiers first, the key after the delay, for software that reads a sequence. |

@@ -36,6 +36,9 @@ escribirlo.
 
 Gira CANAL hasta que un aparato se encienda: esa es su dirección.
 
+En su ventana: **SU BOTÓN**, si el **ARCOÍRIS** es **ANIMADO**; y en AJUSTES VARIOS, **PASO** (el del anillo interior, 10), **PASO FINO**
+(el del anillo exterior, 1) y **MUESCAS POR VUELTA**, como los de un ENCODER.
+
 ## TIPO · FOCO
 
 Una luz, a partir de su propia ficha DMX: su cara le da a cada parte su control.
@@ -57,7 +60,7 @@ Los dos tipos prueban una fila de aparatos, no solo uno:
 
 | Ajuste | Lo que hace |
 | --- | --- |
-| **INICIO** | el UNIVERSO y el CANAL del primer aparato |
+| **INICIO PREDETERMINADO** | el UNIVERSO y el CANAL del primer aparato |
 | **CUÁNTOS** · NÚMERO | un número de aparatos, uno tras otro |
 | **CUÁNTOS** · HASTA | todos los aparatos hasta un canal final |
 | **SALTO DE UNIVERSOS**, **SALTO DE CANALES** | el espacio entre dos aparatos |

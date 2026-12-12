@@ -35,8 +35,11 @@ courbe les atteint.
 | Réglage | Ce qu'il fait |
 | --- | --- |
 | **CADENCE** | le tempo, en BPM (de 1 à 6000) ou en durée d'un temps en ms (de 60 000 à 10) : chaque case fait bouger l'autre |
-| **APPUI / RELÂCHEMENT** · **TOURNE** | **TANT QUE ON** / **TANT QUE OFF** : un clic le bascule ;<br>**TANT QU'APPUYÉ** / **TANT QUE RELÂCHÉ** : il tourne tant que votre doigt est dessus, ou n'y est pas. Le premier temps est le clic ou l'appui. |
-| **COURBE** · **ÉDITER** | la forme d'un temps : voir plus bas |
+| **TAP TEMPO** | tapez en rythme : dès le second appui, le BPM suit vos appuis |
+| **MODE** · **TOURNE** | **TOGGLE** : un clic le bascule, il tourne **TANT QUE ON** ou **TANT QUE OFF** ;<br>**APPUI / RELÂCHEMENT** : il tourne **TANT QU'APPUYÉ**, ou **TANT QUE RELÂCHÉ**. Le premier temps est le clic ou l'appui. |
+| **COURBE** · **ÉDITER** | la forme d'un temps : voir plus bas. **OFFSET** déplace l'endroit où le temps y commence. |
+| **LIVE** | la courbe telle qu'elle sort pendant qu'il tourne, dessinée sur un temps |
+| **PAR DÉFAUT** | allumé ou éteint au repos, et là où [RESET](reset.md) le ramène |
 | **EXPOSER LE TAP TEMPO** | la moitié basse du bouton est un TAP TEMPO. Désactivé : tout le bouton lance et arrête les temps. |
 | **VIBRER À CHAQUE TEMPS** | une vibration de 30 ms à chaque temps tant qu'il tourne |
 

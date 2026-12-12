@@ -39,7 +39,7 @@ Cada VALOR se llena con un valor leído en el enlace: un valor de un JSON, el t�
 
 | Ajuste | Lo que hace |
 | --- | --- |
-| **LEER CADA** | cada cuánto lee |
+| **LEER CADA** | cada cuánto lee: 1, 5, 15 o 60 minutos |
 | **ENVIAR AL TOCAR** | activado: envía solo con un toque, y sus lecturas se siguen mostrando. Desactivado: envía cada vez que cambia lo que lee, y con un toque. |
 | **AGREGAR LOS TÍTULOS A LA DIRECCIÓN** | cada VALOR sale por separado, a la dirección seguida de su nombre: `/FEED/temperature 16.3` |
 | **MOSTRAR LOS TÍTULOS** | cada valor bajo su título: el nombre de un valor, el texto de un feed bajo el título de su artículo |

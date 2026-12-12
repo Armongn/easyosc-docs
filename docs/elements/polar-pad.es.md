@@ -36,7 +36,8 @@ Cada uno tiene su propio VALOR, en las formas de un fader: consulta
 
 ## Sus ajustes en EDIT
 
-Los ajustes de un [X/Y PAD](xy-pad.md), para el ángulo y la distancia. Su lugar de reposo es el centro: con
+Los ajustes de un [X/Y PAD](xy-pad.md), para el ángulo y la distancia: **MIN ÁNGULO**, **MAX ÁNGULO** y **ÁNGULO PREDETERMINADO** (de
+0 a 360), **MIN DIST.**, **MAX DIST.** y **DIST. PREDETERMINADO** (de 0 a 100), y un sensor para los dos o uno para cada uno. Su lugar de reposo es el centro: con
 **REGRESO AL SOLTAR**, regresa ahí. **LO QUE SALE** muestra un ejemplo, no un ajuste: *la pantalla muestra 90° a una
 distancia de 0.5*, a partir de **PREVIEW ÁNGULO** y **PREVIEW DIST.**
 

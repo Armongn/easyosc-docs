@@ -44,7 +44,7 @@ Toutes les valeurs partent dans un seul message par défaut ; leurs formes sont 
 | **VERROUILLER UN AXE** | un axe verrouillé ne tourne pas sous le doigt. Un capteur peut toujours le faire tourner. |
 | **ROTATION LIBRE** | la boule tourne sous le doigt comme un trackball et continue de tourner quand on la lance. Les anneaux restent dessinés, comme repères. |
 | **DOUBLE CLIC POUR REMETTRE LA POSITION** | un double clic la ramène en douceur à sa valeur PAR DÉFAUT |
-| **RESET · AUCUNE ROTATION** | ce que RESET lui fait |
+| **RESET · AUCUNE ROTATION** | sa valeur PAR DÉFAUT remise à aucune rotation |
 
 ## DMX et capteurs
 

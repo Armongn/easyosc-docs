@@ -19,18 +19,20 @@ setting is always in the same place. A part an element does not use is not shown
 | the element's own part | what only this kind has: an [LFO](../elements/lfo.md)'s tempo, a [STACK](../elements/stack.md)'s cue list, a [TCP](../elements/tcp.md) button's device... |
 | **OSC** | [what it sends](../osc/messages.md): MIN, MAX, DEFAULT, **WHAT GOES OUT**, **FORCE ADDRESS** and **LEARN** |
 | **BLUETOOTH** | what it sends to a computer over Bluetooth, for the elements that can |
-| **DMX** | its patch: **UNIVERSE**, **CHANNEL**, **16 BITS** - see [⚙️ DMX](../settings/dmx.md) |
+| **DMX** | its patch: **UNIVERSE**, **CHANNEL**, **16-BIT** - see [⚙️ DMX](../settings/dmx.md) |
 | [**MIDI**](../glossary.md#midi) | what it sends in MIDI through the NODE: CC or NOTE |
-| **SENSORS** | the phone's sensor that drives it - see [the compass tutorial](../tutorials/wheel-on-compass.md) |
-| **MISC** | the rest: a sensor switch on the element, what [**RESET**](../elements/reset.md) does to it, **SPRING BACK ON RELEASE**, **GRAB FOCUS**, **GET OSC FEEDBACK** |
+| **SENSORS** | the phone's sensor that drives it, chosen under **ASSIGN TO A SENSOR AXIS** (**TO PHONE MOTION** for a pad or a SPHERE, **TO A SENSOR** for a TIMECODE) - see [the compass tutorial](../tutorials/wheel-on-compass.md) |
+| **MISC SETTINGS** | the rest: a sensor switch on the element, what [**RESET**](../elements/reset.md) does to it, **SPRING BACK ON RELEASE**, **GRAB FOCUS**, **GET OSC FEEDBACK** |
+
+**SET**, at the top right, for most elements: ticked, the element is drawn alone over the window and follows each change.
 
 At the bottom, **UPDATE** keeps every change and **CANCEL** leaves the element as it was. While the window is open, a
 sensor's settings already move the element live: UPDATE keeps them, CANCEL takes them back.
 
 ## LEARN
 
-**LEARN**, beside FORCE ADDRESS, listens on the [RECEIVE PORT](../settings/osc.md#port-and-root-path) for up to 15
-seconds: send a message from your program, choose it in the list, and its address becomes the element's - its argument too:
+**LEARN**, beside FORCE ADDRESS, opens a window that listens on the [RECEIVE PORT](../settings/osc.md#port-and-root-path) as long as it is open: send a message
+from your program, tap its line, and its address becomes the element's - its argument too:
 
 - the type heard (INTEGER, FLOAT...);
 - a [FADER](../elements/fader.md), KNOB or X/Y PAD: MIN and MAX from the values heard;

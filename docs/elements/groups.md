@@ -21,7 +21,7 @@ at a time: page 1, page 2, page 3... in the same place on the screen. Every edit
 ## Add it
 
 1. In [EDIT](../layouts/edit-bar.md), tap **+ ADD…**, then **GROUPS**.
-2. Choose its buttons as for a **GRID OF CONTROLS…**: how many, across and down (4 × 1 at first). They come as a block of exclusive
+2. Choose its buttons as for a **GRID OF CONTROLS…**: how many **COLUMNS** and **ROWS** (4 × 1 at first), then **NEXT**. They come as a block of exclusive
    [TOGGLES](toggle.md): one always lit, the first at the start, each showing its group.
 3. The zone appears, its border in its **COLOUR**.
 

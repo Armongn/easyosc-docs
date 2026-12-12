@@ -21,7 +21,8 @@ Cada sensor, lo que lee y sus ajustes: consulta [Sensores](../sensors/index.md).
 ## Tocarlo
 
 Tócalo: activado, los sensores del teléfono mueven los elementos asignados a ellos; desactivado, se detienen y los
-dedos los vuelven a controlar.
+dedos los vuelven a controlar. **PREDETERMINADO**, en su ventana: encendido o apagado en reposo, y adonde lo devuelve
+[RESET](reset.md).
 
 ## Con los interruptores propios de los elementos
 

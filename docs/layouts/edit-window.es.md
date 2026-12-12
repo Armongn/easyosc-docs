@@ -21,16 +21,19 @@ mismo orden, así que un ajuste siempre está en el mismo lugar. Una parte que u
 | **BLUETOOTH** | lo que envía a una computadora por Bluetooth, en los elementos que pueden |
 | **DMX** | su patch: **UNIVERSO**, **CANAL**, **16 BITS** - consulta [⚙️ DMX](../settings/dmx.md) |
 | [**MIDI**](../glossary.md#midi) | lo que envía en MIDI a través del NODE: CC o NOTE |
-| **SENSORES** | el sensor del teléfono que lo mueve - consulta [el tutorial de la brújula](../tutorials/wheel-on-compass.md) |
+| **SENSORES** | el sensor del teléfono que lo mueve, elegido en **ASIGNAR A UN EJE DE SENSOR** (**AL MOVIMIENTO DEL TELÉFONO** para un pad o una SPHERE, **A UN SENSOR** para un TIMECODE) - consulta [el tutorial de la brújula](../tutorials/wheel-on-compass.md) |
 | **AJUSTES VARIOS** | lo demás: un interruptor de sensor en el elemento, lo que le hace [**RESET**](../elements/reset.md), **REGRESO AL SOLTAR**, **TOMAR EL FOCO**, **RECIBIR FEEDBACK OSC** |
+
+**AJUSTE**, arriba a la derecha, en la mayoría de los elementos: marcado, el elemento se dibuja solo sobre la ventana y sigue cada
+cambio.
 
 Abajo, **ACTUALIZAR** conserva todos los cambios y **CANCELAR** deja el elemento como estaba. Mientras la ventana está
 abierta, los ajustes de un sensor ya mueven el elemento en vivo: ACTUALIZAR los conserva, CANCELAR los deshace.
 
 ## APRENDER
 
-**APRENDER**, junto a FORZAR DIRECCIÓN, escucha en el [PUERTO DE RECEPCIÓN](../settings/osc.md#port-and-root-path)
-durante hasta 15 segundos: envía un mensaje desde tu programa, elígelo en la lista, y su dirección se vuelve la del
+**APRENDER**, junto a FORZAR DIRECCIÓN, abre una ventana que escucha en el [PUERTO DE RECEPCIÓN](../settings/osc.md#port-and-root-path)
+mientras está abierta: envía un mensaje desde tu programa, toca su línea, y su dirección se vuelve la del
 elemento, y también su argumento:
 
 - el tipo escuchado (INTEGER, FLOAT...);

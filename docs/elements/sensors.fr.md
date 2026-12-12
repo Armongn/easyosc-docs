@@ -21,7 +21,8 @@ Chaque capteur, ce qu'il lit et ses réglages : voir [Capteurs](../sensors/index
 ## En jouer
 
 Cliquez dessus : activé, les capteurs du téléphone font bouger les éléments qui leur sont associés ; désactivé, ils
-s'arrêtent et les doigts les reprennent.
+s'arrêtent et les doigts les reprennent. **PAR DÉFAUT**, dans sa fenêtre : allumé ou éteint au repos, et là où [RESET](reset.md) le
+ramène.
 
 ## Avec les interrupteurs des éléments eux-mêmes
 

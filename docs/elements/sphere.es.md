@@ -45,7 +45,7 @@ Todos los valores van en un solo mensaje de forma predeterminada; sus formas est
 | **BLOQUEAR UN EJE** | un eje bloqueado no gira bajo el dedo. Un sensor sí lo sigue girando. |
 | **ROTACIÓN LIBRE** | la bola gira bajo el dedo como un trackball y sigue girando al lanzarla. Los anillos siguen dibujados, como guías. |
 | **DOBLE TOQUE PARA RESTABLECER LA POSICIÓN** | un doble toque la regresa con suavidad a su PREDETERMINADO |
-| **RESET · SIN GIRO** | lo que le hace RESET |
+| **RESET · SIN GIRO** | su PREDETERMINADO de vuelta a ningún giro |
 
 ## DMX y sensores
 

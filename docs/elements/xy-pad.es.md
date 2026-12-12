@@ -33,8 +33,8 @@ X y Y en **un solo mensaje**, dos floats de 0 a 1 de forma predeterminada, así 
 
 | Ajuste | Lo que hace |
 | --- | --- |
-| **MIN**, **MAX** · **MIN Y**, **MAX Y** | el rango de cada eje, que se muestra en el pad y se envía con las formas INTEGER o FLOAT |
-| **PREDETERMINADO** · **Y PREDETERMINADO** | donde empieza el punto, y adonde lo regresa [RESET](reset.md) |
+| **MIN X**, **MAX X** · **MIN Y**, **MAX Y** | el rango de cada eje, que se muestra en el pad y se envía con las formas INTEGER o FLOAT |
+| **X PREDETERMINADO** · **Y PREDETERMINADO** | donde empieza el punto, y adonde lo regresa [RESET](reset.md) |
 | **REGRESO AL SOLTAR** | el punto regresa a su PREDETERMINADO en cuanto lo sueltas |
 | **RECIBIR FEEDBACK OSC** | lo que regresa a su dirección mueve el punto, nunca se reenvía |
 | **USAR COMO TRACKPAD** | activado: mueve el puntero de la computadora por BLUETOOTH. Toca para hacer clic, toca con dos dedos para el clic derecho, arrastra con dos dedos para desplazarte. Sin OSC mientras está activado. |
@@ -47,4 +47,4 @@ X y Y en **un solo mensaje**, dos floats de 0 a 1 de forma predeterminada, así 
 | --- | --- |
 | **DMX** | dos canales, X y luego Y (cuatro en [**16 BITS**](../glossary.md#16-bit)): consulta [⚙️ DMX](../settings/dmx.md) |
 | [**MIDI**](../glossary.md#midi) | dos CC a través de [easyOSCNode](../glossary.md#easyoscnode): X en su número, Y en el siguiente |
-| **SENSORES** | la inclinación o el movimiento del teléfono pueden mover el punto. Su interruptor SENSOR ON / OFF está debajo del pad. |
+| **SENSORES** | la inclinación o el movimiento del teléfono pueden mover el punto. **EJE**: **TODOS**, una sola fuente mueve los dos ejes; **SEPARADOS**, cada eje tiene la suya. Su interruptor SENSOR ON / OFF está debajo del pad. |

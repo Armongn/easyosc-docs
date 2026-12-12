@@ -21,16 +21,19 @@ ordre, si bien qu'un réglage est toujours au même endroit. Une partie qu'un é
 | **BLUETOOTH** | ce qu'il envoie à un ordinateur en Bluetooth, pour les éléments qui le peuvent |
 | **DMX** | son patch : **UNIVERS**, **CANAL**, **16 BITS** - voir [⚙️ DMX](../settings/dmx.md) |
 | [**MIDI**](../glossary.md#midi) | ce qu'il envoie en MIDI par le NODE : CC ou NOTE |
-| **CAPTEURS** | le capteur du téléphone qui le pilote - voir [le tutoriel de la boussole](../tutorials/wheel-on-compass.md) |
+| **CAPTEURS** | le capteur du téléphone qui le pilote, choisi sous **ASSOCIER À UN AXE DE CAPTEUR** (**AUX MOUVEMENTS DU TÉLÉPHONE** pour un pad ou une SPHERE, **À UN CAPTEUR** pour un TIMECODE) - voir [le tutoriel de la boussole](../tutorials/wheel-on-compass.md) |
 | **DIVERS** | le reste : un interrupteur de capteur sur l'élément, ce que [**RESET**](../elements/reset.md) lui fait, **RETOUR AU RELÂCHEMENT**, **GARDER LE FOCUS**, **RECEVOIR LE RETOUR OSC** |
+
+**RÉGLAGE**, en haut à droite, pour la plupart des éléments : coché, l'élément est dessiné seul par-dessus la fenêtre et suit
+chaque changement.
 
 En bas, **VALIDER** garde tous les changements et **ANNULER** laisse l'élément comme il était. Tant que la fenêtre est ouverte,
 les réglages d'un capteur font déjà bouger l'élément en direct : VALIDER les garde, ANNULER les reprend.
 
 ## LEARN
 
-**LEARN**, à côté de FORCER L'ADRESSE, écoute sur le [PORT DE RÉCEPTION](../settings/osc.md#port-and-root-path) pendant
-15 secondes au plus : envoyez un message depuis votre programme, choisissez-le dans la liste, et son adresse devient celle de
+**LEARN**, à côté de FORCER L'ADRESSE, ouvre une fenêtre qui écoute sur le [PORT DE RÉCEPTION](../settings/osc.md#port-and-root-path) tant qu'elle
+est ouverte : envoyez un message depuis votre programme, cliquez sur sa ligne, et son adresse devient celle de
 l'élément - son argument aussi :
 
 - le type entendu (INTEGER, FLOAT...) ;

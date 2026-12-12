@@ -23,7 +23,7 @@ Appuyez dessus : les touches s'enfoncent tant que vous touchez, et remontent qua
 
 | Réglage | Ce qu'il fait |
 | --- | --- |
-| [**CLAVIER**](keyboard.md) / [**MÉDIA**](../layouts/media.md) | les touches d'un clavier, ou une touche multimédia (lecture, volume...) |
+| **ENVOIE** | **CLAVIER** : les touches d'un clavier. **MÉDIA** : une touche multimédia, choisie dans **COMMANDE** (PLAY / PAUSE, volume...) |
 | **MAINTENIR** | les modificateurs tenus : CTRL, ALT, SHIFT... |
 | **TOUCHE**, **TOUCHE 2** | la touche, et une deuxième après elle |
 | **DÉLAI** | désactivé : la combinaison part d'un coup, comme d'un vrai clavier. Activé : les modificateurs d'abord, la touche après le délai, pour les logiciels qui lisent une séquence. |

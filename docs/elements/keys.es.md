@@ -23,7 +23,7 @@ Presiónalo: las teclas bajan mientras lo tocas, y suben cuando lo sueltas, como
 
 | Ajuste | Lo que hace |
 | --- | --- |
-| [**TECLADO**](keyboard.md) / [**MULTIMEDIA**](../layouts/media.md) | las teclas de un teclado, o una tecla multimedia (play, volumen...) |
+| **ENVÍA** | **TECLADO**: las teclas de un teclado. **MULTIMEDIA**: una tecla multimedia, elegida en **COMANDO** (PLAY / PAUSE, volumen...) |
 | **MANTENER** | los modificadores mantenidos: CTRL, ALT, SHIFT... |
 | **TECLA**, **TECLA 2** | la tecla, y una segunda después de ella |
 | **RETARDO** | desactivado: la combinación sale de una vez, como desde un teclado real. Activado: primero los modificadores, la tecla después del retardo, para el software que lee una secuencia. |

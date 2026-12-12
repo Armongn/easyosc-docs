@@ -19,7 +19,8 @@ Every sensor, what it reads and its settings: see [Sensors](../sensors/index.md)
 
 ## Play it
 
-Tap it: on, the phone's sensors move the elements rigged to them; off, they stop and the fingers have them back.
+Tap it: on, the phone's sensors move the elements rigged to them; off, they stop and the fingers have them back. **DEFAULT**, in its
+window: on or off at rest, and where [RESET](reset.md) brings it back.
 
 ## With the elements' own switches
 
