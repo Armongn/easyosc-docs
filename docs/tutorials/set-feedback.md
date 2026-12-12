@@ -24,6 +24,8 @@ A toggle on the phone that lights when your program says so, its address and its
 2. In **OSC**, tap **LEARN** beside **FORCE ADDRESS**: **LISTENING…**.
 3. In your program, switch on what the toggle follows: its message comes in. Tap its line: the address is the toggle's.
 
+    ![LEARN](../images/en/tutorials/set-feedback-1.webp){ .phone-shot .below }
+
 ## 3. The value, by LEARN
 
 1. Tick **GET OSC FEEDBACK**.

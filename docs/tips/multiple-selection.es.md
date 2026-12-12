@@ -31,7 +31,7 @@ seleccionar un solo elemento.
 
 ![](../images/es/tips/multiple-selection-2.webp){ .phone-shot } Toca **✎** en la [barra de selección](../layouts/edit.md#the-selection-bar): la ventana dice **EDITANDO TODOS LOS CONTROLES SELECCIONADOS**. (Un doble clic edita solo el elemento en el que hiciste clic.)
 
-![](../images/en/tips/multiple-selection-3.webp){ .phone-shot } **OK**: su única ventana. Lo que hace cada ajuste para todos:
+![](../images/es/tips/multiple-selection-3.webp){ .phone-shot } **OK**: su única ventana. Lo que hace cada ajuste para todos:
 
 <div class="clear"></div>
 

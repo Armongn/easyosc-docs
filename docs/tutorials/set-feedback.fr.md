@@ -24,6 +24,8 @@ Un toggle sur le téléphone qui s'allume quand votre logiciel le dit, son adres
 2. Dans **OSC**, cliquez **LEARN** à côté de **FORCER L'ADRESSE** : **ÉCOUTE…**.
 3. Dans votre logiciel, activez ce que le toggle suit : son message arrive. Cliquez sa ligne : l'adresse est celle du toggle.
 
+    ![LEARN](../images/fr/tutorials/set-feedback-1.webp){ .phone-shot .below }
+
 ## 3. La valeur, par LEARN
 
 1. Cochez **RECEVOIR LE RETOUR OSC**.

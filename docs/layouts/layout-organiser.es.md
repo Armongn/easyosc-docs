@@ -6,7 +6,7 @@ checked: 966406cc
 
 # El organizador de layouts
 
-![El organizador de layouts, en mosaicos](../images/en/editors/layout-organiser.webp){ .phone-shot .pair } ![El organizador de layouts, en lista](../images/en/editors/layout-organiser-list.webp){ .phone-shot .pair }
+![El organizador de layouts, en mosaicos](../images/es/editors/layout-organiser.webp){ .phone-shot .pair } ![El organizador de layouts, en lista](../images/es/editors/layout-organiser-list.webp){ .phone-shot .pair }
 
 Se muestra de las dos maneras: en mosaicos o en lista, los dos íconos de su línea de búsqueda.
 

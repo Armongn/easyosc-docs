@@ -7,7 +7,7 @@ translated: 8c86c61
 
 # L'organiseur de layouts
 
-![L'organiseur de layouts, en tuiles](../images/en/editors/layout-organiser.webp){ .phone-shot .pair } ![L'organiseur de layouts, en liste](../images/en/editors/layout-organiser-list.webp){ .phone-shot .pair }
+![L'organiseur de layouts, en tuiles](../images/fr/editors/layout-organiser.webp){ .phone-shot .pair } ![L'organiseur de layouts, en liste](../images/fr/editors/layout-organiser-list.webp){ .phone-shot .pair }
 
 Il s'affiche des deux manières : en tuiles ou en liste, les deux icônes de sa ligne de recherche.
 

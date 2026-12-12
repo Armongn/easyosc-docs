@@ -26,6 +26,8 @@ programa.
 2. En **OSC**, toca **APRENDER** junto a **FORZAR DIRECCIÓN**: **ESCUCHANDO…**.
 3. En tu programa, activa lo que sigue el toggle: llega su mensaje. Toca su línea: la dirección es la del toggle.
 
+    ![LEARN](../images/es/tutorials/set-feedback-1.webp){ .phone-shot .below }
+
 ## 3. El valor, con APRENDER
 
 1. Marca **RECIBIR FEEDBACK OSC**.
