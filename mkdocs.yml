@@ -296,16 +296,6 @@ nav:
           - "ENLARGE": elements/enlarge.md
           - "STACK": elements/stack.md
           - "GROUPS": elements/groups.md
-      # EDITORS (his words 2026-12-01: « Fais une section "tools" or "editors" pour par exemple le color picker, la edit window,
-      # la bar d'editions sur la fenêtre, les medias. Ainsi que le layout organiser »; his answers « Editors », « Dans DOCUMENTATION »).
-      - Editors:
-          - editors/index.md
-          - The EDIT window: layouts/edit-window.md
-          - The edit bar: layouts/edit-bar.md
-          - The colour picker: layouts/colour-picker.md
-          - MEDIA: layouts/media.md
-          - The layout organiser: layouts/layout-organiser.md
-          - The THEME EDITOR: editors/theme-editor.md
       # THE SENSORS (his words 2026-12-01: « la liste des sensors dans une page a part [...] Chaque sensor a également une
       # page dédiée avec ses parametres. Fais les comme pour les éléments »).
       - Sensors:
@@ -328,6 +318,17 @@ nav:
           - "AIM": sensors/aim.md
           - "ROTATION": sensors/rotation.md
           - "PHONE CLOCK": sensors/phone-clock.md
+      # UNDER THE SENSORS (his words 2026-12-12: « dans l'ordre mets Editeurs en dessous de capteurs »).
+      # EDITORS (his words 2026-12-01: « Fais une section "tools" or "editors" pour par exemple le color picker, la edit window,
+      # la bar d'editions sur la fenêtre, les medias. Ainsi que le layout organiser »; his answers « Editors », « Dans DOCUMENTATION »).
+      - Editors:
+          - editors/index.md
+          - The EDIT window: layouts/edit-window.md
+          - The edit bar: layouts/edit-bar.md
+          - The colour picker: layouts/colour-picker.md
+          - MEDIA: layouts/media.md
+          - The layout organiser: layouts/layout-organiser.md
+          - The THEME EDITOR: editors/theme-editor.md
       - OSC messages: osc/messages.md
       - Layouts and EDIT: layouts/edit.md
       - Glossary: glossary.md
