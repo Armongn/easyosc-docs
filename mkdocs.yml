@@ -218,6 +218,8 @@ plugins:
 hooks:
   - hooks/missing_pictures.py
   - hooks/language_redirects.py
+  # The search in the page's language alone, its answers short.
+  - hooks/search_by_language.py
 
 # The pieces tools/docs.py writes from the app's own words: included in the pages (--8<--), never pages of their own.
 exclude_docs: |
