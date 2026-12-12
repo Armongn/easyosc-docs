@@ -23,6 +23,8 @@ Presiónalo: se reproduce la línea siguiente. Con **MOSTRAR EL BOTÓN RESET**, 
 
 ## La cue list
 
+![Su ventana EDIT: LO QUE SALE y la cue list (en francés)](../images/es/elements/stack-edit.webp){ .phone-shot }
+
 Haz doble clic en él en EDIT: su ventana contiene la **CUE LIST**, una línea por cue. **+ AGREGAR** debajo de ella agrega
 una línea: un elemento nuevo, o **UN ELEMENTO DE ESTA PESTAÑA…** como referencia.
 

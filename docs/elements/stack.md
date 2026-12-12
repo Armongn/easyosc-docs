@@ -22,6 +22,8 @@ the list and clears its face.
 
 ## The cue list
 
+![Its EDIT window: WHAT GOES OUT and the cue list (in French)](../images/en/elements/stack-edit.webp){ .phone-shot }
+
 Double-click it in EDIT: its window holds the **CUE LIST**, a line per cue. **+ ADD** below it adds a line: a new
 element, or **AN ELEMENT OF THIS TAB…** as a reference.
 
