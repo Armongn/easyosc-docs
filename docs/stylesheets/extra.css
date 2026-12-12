@@ -267,3 +267,9 @@
 .md-search-result .md-typeset h2 {
   margin: 0.25rem 0 0;
 }
+
+/* DOWNLOADS ONCE IN THE LEFT COLUMN (his words 2026-12-12, the second one struck out: « pas la peine de faire un duplicata ici »): a
+   section of one page whose headings are listed there (toc_left, nav.html) - the section says the name, its page does not again. */
+@media screen and (min-width: 76.25em) {
+  .md-nav--integrated .md-nav__item--section > .md-nav > .md-nav__list > .md-nav__item--active > .md-nav__link { display: none; }
+}

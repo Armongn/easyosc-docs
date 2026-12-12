@@ -128,8 +128,8 @@ plugins:
             "MIDI ROUTING": "ROUTAGE MIDI"
             "NETWORK SCAN": "SCAN RÉSEAU"
             "MONITOR": "MONITEUR"
-            "SETTINGS (☰)": "RÉGLAGES (☰)"
-            "ABOUT (?)": "À PROPOS (?)"
+            "SETTINGS": "RÉGLAGES"
+            "ABOUT": "À PROPOS"
         # THE OTHER LANGUAGES, ONE AFTER THE OTHER (his words 2026-12-01: « régler le tool pour les 10 langues que l'on fera les
         # unes après les autres (sauf le breton qui renverra sur le français pour le moment). Dans l'ordre on fera l'espagnol
         # ensuite (je te dirai quand), après la release de la 2.0 en tout cas »): each listed, NOT BUILT until its pages are
@@ -193,8 +193,8 @@ plugins:
             "MIDI ROUTING": "ENRUTAMIENTO MIDI"
             "NETWORK SCAN": "ESCANEO DE RED"
             "MONITOR": "MONITOR"
-            "SETTINGS (☰)": "AJUSTES (☰)"
-            "ABOUT (?)": "ACERCA DE (?)"
+            "SETTINGS": "AJUSTES"
+            "ABOUT": "ACERCA DE"
         - locale: it
           name: Italiano
           build: false
@@ -387,8 +387,8 @@ nav:
       - MIDI ROUTING: node/routing.md
       - NETWORK SCAN: node/scan.md
       - MONITOR: node/monitor.md
-      - SETTINGS (☰): node/settings.md
-      - ABOUT (?): node/about.md
+      - SETTINGS: node/settings.md
+      - ABOUT: node/about.md
   - About: about.md
 
 # A LANGUAGE OF THE APP THE SITE DOES NOT HAVE YET, LED TO ANOTHER (his « sauf le breton qui renverra sur le français pour le
