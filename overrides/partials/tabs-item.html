@@ -1,21 +1,26 @@
 {#-
-  Material 9.8.2's own partials/tabs-item.html, but the icons: ONE BEFORE FOUR OF THE TOP BAR'S TABS (his words 2026-12-12: « en haut, met une
+  Material 9.8.2's own partials/tabs-item.html, but the icons: ONE BEFORE EACH OF THE TOP BAR'S TABS (his words 2026-12-12: « en haut, met une
   ampoule à coté de "astuces" et l'icone du node à coté du node et une icone à coté de documentation un petit point information (comme
-  dans l'app) à coté de 'a propos" ») - drawn in the bar's own ink: a book, a bulb, the app's NODE tile's (phone and computer), the
-  app's ABOUT tile's « i ». Found by where the tab leads, whatever the language.
+  dans l'app) à coté de 'a propos" », then « fais un icone pour téléchargement et pour tutoriel aussi [...] les icones doivent etre un peu
+  uniformes (même design et taille entre elles) settings peut être plus foncé vu que le fond est clair »): one line-drawn family on one
+  24 x 24 box, in the words' own ink - the ⚙️ of SETTINGS' name drawn so too, here. NODE's is the app's drawing, on the same box. Found
+  by where the tab leads, whatever the language.
 -#}
 {% macro tab_icon(url) %}
   {% set at = "/" ~ url %}
-  {% if "/tips/" in at %}{% include ".icons/material/lightbulb-on-outline.svg" %}
-  {% elif "/node/" in at and "/settings/" not in at %}{% include ".icons/easyosc/node.svg" %}
-  {% elif "/about/" in at and "/settings/" not in at %}{% include ".icons/easyosc/about.svg" %}
-  {% elif url | length <= 3 %}{% include ".icons/material/book-open-page-variant-outline.svg" %}
+  {% if "/tutorials/" in at %}{% include ".icons/material/school-outline.svg" %}
+  {% elif "/tips/" in at %}{% include ".icons/material/lightbulb-outline.svg" %}
+  {% elif "/downloads/" in at %}{% include ".icons/material/tray-arrow-down.svg" %}
+  {% elif "/settings/" in at %}{% include ".icons/material/cog-outline.svg" %}
+  {% elif "/node/" in at %}{% include ".icons/easyosc/node.svg" %}
+  {% elif "/about/" in at %}{% include ".icons/material/information-outline.svg" %}
+  {% elif url | length <= 3 %}{% include ".icons/material/book-open-variant-outline.svg" %}
   {% endif %}
 {% endmacro %}
 {% macro render_content(nav_item, ref) %}
   {% set ref = ref or nav_item %}
   {{ tab_icon(nav_item.url or "") }}
-  {{ ref.title }}
+  <span>{{ ref.title | replace("⚙️ ", "") }}</span>
 {% endmacro %}
 {% macro render(nav_item, ref) %}
   {% set ref = ref or nav_item %}
