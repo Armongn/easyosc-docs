@@ -1,9 +1,9 @@
 ---
 sources:
-  - easyOSCNode/RoutingWindow.cs
+  - easyOSCNode/RoutingPage.cs
   - easyOSCNode/CrosspointMatrix.cs
   - easyOSC/Lang/windows/node.txt
-checked: ed70568e
+checked: 78cd3c28
 ---
 
 # ROUTAGE MIDI
@@ -16,7 +16,8 @@ retour : un contrôleur branché sur un ordinateur joue sur un autre. Pensez à 
 ## ENVOI { #sending }
 
 Une ligne par appareil MIDI de cet ordinateur, une colonne par ordinateur : cochez une case pour y envoyer cet appareil.
-Orange : l'ordinateur n'est pas joint.
+Orange : l'ordinateur n'est pas joint. Les téléphones reliés à ce node, et les manettes de [GAMEPAD](gamepad.md) qui
+envoient, ont leur ligne aussi. Le point vert de l'onglet : un appareil est routé.
 
 <div class="clear"></div>
 

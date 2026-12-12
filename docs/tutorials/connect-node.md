@@ -2,7 +2,7 @@
 sources:
   - easyOSC/Lang/windows/settings.txt
   - easyOSC/Lang/windows/node.txt
-checked: c8d15ec5
+checked: 78cd3c28
 ---
 
 !!! abstract "Tutorial"
@@ -10,7 +10,7 @@ checked: c8d15ec5
 
 # ![](../images/en/icons/node.png){ .add-icon } Connect the NODE
 
-![easyOSCNode on the computer](../images/en/tutorials/connect-node-1.webp){ .pc-shot }
+![easyOSCNode on the computer, waiting for a phone](../images/en/node/window.webp){ .pc-shot }
 
 The [NODE](../settings/node.md) ([easyOSCNode](../glossary.md#easyoscnode)) relays the phone through a Windows computer: everything easyOSC sends leaves
 from the computer, on its own networks - a wired show network with no Wi-Fi, for instance.
@@ -35,14 +35,16 @@ from the computer, on its own networks - a wired show network with no Wi-Fi, for
 
 ## Then
 
+![The NODE, a phone linked](../images/en/node/phone.webp){ .pc-shot }
+
 ⚙️'s NODE tile says *CONNECTED*. The NODE's window lists what goes out, to where, and **PAUSE** stops it.
 **COMPUTERS KNOWN**, on the phone, reconnects or forgets a computer.
 
-![The NODE's MONITOR](../images/en/tutorials/node-monitor.webp){ .pc-shot }
+<div class="clear"></div>
 
-**MONITOR**, at the top of the NODE's window, shows what comes in and goes out, in three tabs: **OSC**, **DMX** and
-**MIDI**. **IN** is what arrives on the IP and port typed (`0.0.0.0` and `13000` at first) once you click **LISTEN**; **OUT** is
-what the NODE sends. DMX shows Art-Net or sACN in a grid of 512 universes, lit by the rule chosen (a channel above 0, a
-packet received, a value that changes): click one to see its channels, as a grid or a table, in 0-255 or %. A port the show
-program already listens on, on the same PC, cannot be heard too; Art-Net broadcast and sACN can. Closed, it listens to
-nothing.
+## See what goes through { #see-what-goes-through }
+
+![The NODE's MONITOR](../images/en/node/dmx.webp){ .pc-shot }
+
+The **MONITOR** tab shows what comes in and goes out, live: OSC, DMX, MIDI and the gamepads. Nothing comes? An orange line
+says why. All of it: [MONITOR](../node/monitor.md).

@@ -1,14 +1,14 @@
 ---
 sources:
-  - easyOSCNode/ScanWindow.cs
+  - easyOSCNode/ScanPage.cs
   - easyOSC/Services/NetworkScan.cs
   - easyOSC/Lang/windows/node.txt
-checked: ed70568e
+checked: 78cd3c28
 ---
 
 # ESCANEO DE RED
 
-![NETWORK SCAN](../images/en/node/scan.webp){ .pc-shot }
+![ESCANEO DE RED](../images/es/node/scan.webp){ .pc-shot }
 
 Lista las máquinas de las redes de esta computadora: su nombre, su dirección IP, su MAC y su fabricante, y lo que
 responde a [Art-Net](../glossary.md#art-net). **ESCANEAR** vuelve a preguntar; el deslizador de la derecha fija qué tan

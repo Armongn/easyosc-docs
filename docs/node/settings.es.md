@@ -2,12 +2,16 @@
 sources:
   - easyOSCNode/NodeMenu.cs
   - easyOSC/Lang/windows/node.txt
-checked: ed70568e
+checked: 78cd3c28
 ---
 
 # AJUSTES
 
-**☰** arriba a la derecha del node.
+![AJUSTES](../images/es/node/settings.webp){ .pc-shot }
+
+**☰** arriba a la derecha del node. Un clic al lado, o ESC, lo cierra.
+
+<div class="clear"></div>
 
 | Ajuste | Lo que hace |
 | --- | --- |

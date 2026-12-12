@@ -332,6 +332,9 @@ nav:
       - OSC messages: osc/messages.md
       - Layouts and EDIT: layouts/edit.md
       - Glossary: glossary.md
+      # THE CHANGELOGS (his words 2026-12-12: « Ajoute une page "changelogs" dans la doc, une page changelogs pour l'app dans la doc
+      # principale, une page changelogs dans la secion node »): the app's written by tools/docs.py gen, the node's by hand.
+      - Changelogs: changelogs.md
       - Licence: licence.md
   - Tutorials:
       - Tutorials: tutorials/index.md
@@ -387,8 +390,10 @@ nav:
       - MIDI ROUTING: node/routing.md
       - NETWORK SCAN: node/scan.md
       - MONITOR: node/monitor.md
+      - GAMEPAD: node/gamepad.md
       - SETTINGS: node/settings.md
       - ABOUT: node/about.md
+      - Changelogs: node/changelogs.md
   - About: about.md
 
 # A LANGUAGE OF THE APP THE SITE DOES NOT HAVE YET, LED TO ANOTHER (his « sauf le breton qui renverra sur le français pour le

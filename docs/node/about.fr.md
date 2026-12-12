@@ -2,10 +2,12 @@
 sources:
   - easyOSCNode/NodeMenu.cs
   - easyOSC/Lang/windows/node.txt
-checked: ed70568e
+checked: 78cd3c28
 ---
 
 # À PROPOS
+
+![À PROPOS](../images/fr/node/about.webp){ .pc-shot }
 
 **?** en haut à droite du node : qui a fait le node, le site, easyOSC sur Google Play, la **POLITIQUE DE
 CONFIDENTIALITÉ** et les **LICENCES** des bibliothèques qu'il utilise. easyOSC et son Node sont gratuits, pour toujours, et

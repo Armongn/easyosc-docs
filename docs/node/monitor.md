@@ -1,26 +1,74 @@
 ---
 sources:
-  - easyOSCNode/MonitorWindow.cs
+  - easyOSCNode/MonitorPage.cs
+  - easyOSCNode/MonitorDmx.cs
+  - easyOSCNode/MonitorLines.cs
   - easyOSC/Models/DmxMonitor.cs
   - easyOSC/Lang/windows/node.txt
-checked: ed70568e
+checked: 78cd3c28
 ---
 
 # MONITOR
 
-![MONITOR](../images/en/tutorials/node-monitor.webp){ .pc-shot }
+![MONITOR, its DMX tab](../images/en/node/dmx.webp){ .pc-shot }
 
-What comes in and goes out, in three tabs: **OSC**, **DMX** and **MIDI**. **IN** is what arrives on the IP and port typed
-(`0.0.0.0`, every address of this computer, and `13000`, the app's sending port, at first) once you click **LISTEN**;
-**OUT** is what the node sends. A port the show program already listens on, on the same computer, cannot be heard here too;
-Art-Net broadcast and sACN can. Closed, it listens to nothing.
+What comes in and what goes out of this computer, in four tabs: **OSC** in green, **DMX** in yellow, **MIDI** in pink, and
+[**GAMEPAD**](gamepad.md) in violet. It listens by itself to the tab shown, and to nothing once it is closed.
+
+To watch two at once, drag a tab out of the window: it gets a window of its own. Close it, and it goes back in its place.
+**CLEAR** empties what is shown.
 
 <div class="clear"></div>
 
-| Tab | What it shows |
-| --- | --- |
-| **OSC** | a line for each address, as in the node's window: IN in green, OUT in blue |
-| **DMX** | **ART-NET** or **sACN** (universes 1 to 512), **IN** or **OUT**: a grid of 512 universes, each lit by the rule chosen in **LIT WHEN** (a channel above 0, a packet received, a value that changes); click one to see its channels, as a **GRID** or a **TABLE**, in 0-255 or **%** |
-| **MIDI** | an **INPUT** of this computer: IN in pink; what the node plays to its routes: OUT in purple |
+## DMX
 
-**CLEAR** empties every tab.
+Who sends [Art-Net](../glossary.md#art-net) or sACN, and what. It works beside the show program on the same computer:
+both hear, whichever was opened first.
+
+| Part | What it does |
+| --- | --- |
+| **IP**, **PORT** | where it listens: `0.0.0.0` (every address of this computer) and `6454` (Art-Net) at first. The magnifier lists this computer's addresses. |
+| **DMX DETECTED ON** | who sends, a line each: a program of this computer, another machine, a phone through the NODE. Its universes, its packets a second. Click a line to see that one alone. |
+| **GRID**, **TABLE** | 512 universes at the left, the channels of the universe chosen at the right, as a grid or as a table |
+| **EVERYTHING** | at the left, every channel of the 512 universes at once, a point each |
+| **‹** **›** | the 512 universes before, or after. Or type a universe and press ENTER. |
+| **%** | the values in %, instead of 0-255 |
+| **LIT WHEN** | what lights a universe: a channel above 0, a packet received, or a value that changes |
+| **CHANNEL … · LAST 10 SECONDS** | the curve of the channel you clicked |
+
+The arrow keys move in the grids. Values in grey: that sender has stopped.
+
+### Nothing comes? { #nothing-comes }
+
+The orange line at the bottom says why:
+
+| It says | What to do |
+| --- | --- |
+| *Nothing comes from …* | the program sends nothing, or to a single address: set it to the address the line gives |
+| *… is not an address of this PC* | a program hears only what arrives on its own computer: pick `0.0.0.0` |
+| *… hears only what is sent to it on this PC* | `127.0.0.1` never hears what goes to everyone: pick `0.0.0.0` |
+| *Wi-Fi saturated* | a program floods the Wi-Fi with broadcast: use a cable, or send to one precise address |
+
+## OSC
+
+![MONITOR, its OSC tab](../images/en/node/osc.webp){ .pc-shot }
+
+**←** is what arrives on the **IP** and **PORT** typed (`0.0.0.0` and `13000`, the app's sending port, at first); **→** is
+what the node sends. A line for each address, its rate and its count at the left.
+
+A port the show program already listens on, on this computer, cannot be heard here too. And this port stays taken while
+the tab is open.
+
+<div class="clear"></div>
+
+| Button | What it does |
+| --- | --- |
+| **TIME** | each message on its own line, with the time it came, to the millisecond |
+| **FILTER** | only the lines that hold these words: `/fader`, `192.168.1.20`... |
+| **COPY** | the last messages, with their times, ready to paste |
+| **SAVE** | the same in a text file, to keep or to send to someone |
+
+## MIDI
+
+**INPUT**: the MIDI input of this computer to listen to. What the node plays to its [routes](routing.md) shows too.
+**TIME**, **FILTER**, **COPY** and **SAVE** are the same as in OSC.

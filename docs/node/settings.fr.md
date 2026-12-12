@@ -2,12 +2,16 @@
 sources:
   - easyOSCNode/NodeMenu.cs
   - easyOSC/Lang/windows/node.txt
-checked: ed70568e
+checked: 78cd3c28
 ---
 
 # RÉGLAGES
 
-**☰** en haut à droite du node.
+![RÉGLAGES](../images/fr/node/settings.webp){ .pc-shot }
+
+**☰** en haut à droite du node. Un clic à côté, ou ÉCHAP, le ferme.
+
+<div class="clear"></div>
 
 | Réglage | Ce qu'il fait |
 | --- | --- |

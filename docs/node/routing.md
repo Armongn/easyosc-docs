@@ -1,9 +1,9 @@
 ---
 sources:
-  - easyOSCNode/RoutingWindow.cs
+  - easyOSCNode/RoutingPage.cs
   - easyOSCNode/CrosspointMatrix.cs
   - easyOSC/Lang/windows/node.txt
-checked: ed70568e
+checked: 78cd3c28
 ---
 
 # MIDI ROUTING
@@ -16,7 +16,8 @@ plugged into one computer plays on another. Remember to run a node on the target
 ## SENDING
 
 A row for each MIDI device of this computer, a column for each computer: tick a box to send that device there. Orange: the
-computer is not reached.
+computer is not reached. The phones linked to this node, and the pads of [GAMEPAD](gamepad.md) that send, are rows too.
+The tab's green dot: a device is routed.
 
 <div class="clear"></div>
 

@@ -1,26 +1,74 @@
 ---
 sources:
-  - easyOSCNode/MonitorWindow.cs
+  - easyOSCNode/MonitorPage.cs
+  - easyOSCNode/MonitorDmx.cs
+  - easyOSCNode/MonitorLines.cs
   - easyOSC/Models/DmxMonitor.cs
   - easyOSC/Lang/windows/node.txt
-checked: ed70568e
+checked: 78cd3c28
 ---
 
 # MONITEUR
 
-![MONITEUR](../images/fr/tutorials/node-monitor.webp){ .pc-shot }
+![MONITEUR, son onglet DMX](../images/fr/node/dmx.webp){ .pc-shot }
 
-Ce qui entre et ce qui sort, en trois onglets : **OSC**, **DMX** et **MIDI**. **ENTRÉE** est ce qui arrive sur l'IP et le
-port tapés (`0.0.0.0`, toutes les adresses de cet ordinateur, et `13000`, le port d'envoi de l'app, au départ) une fois
-**ÉCOUTER** cliqué ; **SORTIE** est ce que le node envoie. Un port que le logiciel du spectacle écoute déjà, sur le même
-ordinateur, ne peut pas être écouté ici aussi ; le broadcast Art-Net et le sACN le peuvent. Fermé, il n'écoute rien.
+Ce qui entre dans cet ordinateur et ce qui en sort, en quatre onglets : **OSC** en vert, **DMX** en jaune, **MIDI** en rose,
+et [**GAMEPAD**](gamepad.md) en violet. Il écoute tout seul l'onglet affiché, et plus rien une fois fermé.
+
+Pour en surveiller deux à la fois, glissez un onglet hors de la fenêtre : il en aura une à lui. Fermez-la, il reprend sa
+place. **EFFACER** vide ce qui est affiché.
 
 <div class="clear"></div>
 
-| Onglet | Ce qu'il montre |
-| --- | --- |
-| **OSC** | une ligne par adresse, comme dans la fenêtre du node : l'ENTRÉE en vert, la SORTIE en bleu |
-| **DMX** | **ART-NET** ou **sACN** (univers 1 à 512), **ENTRÉE** ou **SORTIE** : une grille de 512 univers, chacun allumé selon la règle choisie dans **ALLUMÉ QUAND** (un canal au-dessus de 0, un paquet reçu, une valeur qui change) ; cliquez sur l'un d'eux pour voir ses canaux, en **GRILLE** ou en **TABLEAU**, en 0-255 ou en **%** |
-| **MIDI** | une **ENTRÉE** de cet ordinateur : l'ENTRÉE en rose ; ce que le node joue vers ses routes : la SORTIE en pourpre |
+## DMX
 
-**EFFACER** vide chaque onglet.
+Qui envoie de l'[Art-Net](../glossary.md#art-net) ou du sACN, et quoi. Il marche à côté du logiciel du spectacle sur le même
+ordinateur : les deux entendent, peu importe lequel a été ouvert en premier.
+
+| Partie | Ce qu'elle fait |
+| --- | --- |
+| **IP**, **PORT** | où il écoute : `0.0.0.0` (toutes les adresses de cet ordinateur) et `6454` (Art-Net) au départ. La loupe liste les adresses de cet ordinateur. |
+| **DMX DÉTECTÉ SUR** | qui envoie, une ligne chacun : un programme de cet ordinateur, une autre machine, un téléphone par le NODE. Ses univers, ses paquets par seconde. Cliquez sur une ligne pour ne voir que celui-là. |
+| **GRILLE**, **TABLEAU** | 512 univers à gauche, les canaux de l'univers choisi à droite, en grille ou en tableau |
+| **TOUT** | à gauche, tous les canaux des 512 univers d'un coup, un point chacun |
+| **‹** **›** | les 512 univers d'avant, ou d'après. Ou tapez un univers puis ENTRÉE. |
+| **%** | les valeurs en %, au lieu de 0-255 |
+| **ALLUMÉ QUAND** | ce qui allume un univers : un canal au-dessus de 0, un paquet reçu, ou une valeur qui change |
+| **CANAL … · LES 10 DERNIÈRES SECONDES** | la courbe du canal sur lequel vous avez cliqué |
+
+Les flèches du clavier se déplacent dans les grilles. Des valeurs en gris : celui-là n'envoie plus.
+
+### Rien n'arrive ? { #nothing-comes }
+
+La ligne orange, en bas, dit pourquoi :
+
+| Elle dit | Que faire |
+| --- | --- |
+| *Rien ne vient de …* | le logiciel n'envoie rien, ou à une seule adresse : réglez-le sur l'adresse que donne la ligne |
+| *… n'est pas une adresse de ce PC* | un logiciel n'entend que ce qui arrive sur son ordinateur : choisissez `0.0.0.0` |
+| *… n'entend que ce qui lui est envoyé sur ce PC* | `127.0.0.1` n'entend jamais ce qui part à tout le monde : choisissez `0.0.0.0` |
+| *Wi-Fi saturé* | un logiciel inonde le Wi-Fi en broadcast : utilisez un câble, ou envoyez à une adresse précise |
+
+## OSC
+
+![MONITEUR, son onglet OSC](../images/fr/node/osc.webp){ .pc-shot }
+
+**←** est ce qui arrive sur l'**IP** et le **PORT** tapés (`0.0.0.0` et `13000`, le port d'envoi de l'app, au départ) ;
+**→** est ce que le node envoie. Une ligne par adresse, son débit et son compte à gauche.
+
+Un port que le logiciel du spectacle écoute déjà, sur cet ordinateur, ne peut pas être écouté ici aussi. Et ce port reste
+occupé tant que l'onglet est ouvert.
+
+<div class="clear"></div>
+
+| Bouton | Ce qu'il fait |
+| --- | --- |
+| **HEURE** | chaque message sur sa ligne, avec l'heure où il est arrivé, à la milliseconde |
+| **FILTRE** | seulement les lignes qui contiennent ces mots : `/fader`, `192.168.1.20`... |
+| **COPIER** | les derniers messages, avec leur heure, prêts à coller |
+| **ENREGISTRER** | la même chose dans un fichier texte, à garder ou à envoyer à quelqu'un |
+
+## MIDI
+
+**ENTRÉE** : l'entrée MIDI de cet ordinateur à écouter. Ce que le node joue vers ses [routes](routing.md) s'affiche aussi.
+**HEURE**, **FILTRE**, **COPIER** et **ENREGISTRER** sont les mêmes qu'en OSC.

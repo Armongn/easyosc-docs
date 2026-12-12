@@ -2,7 +2,7 @@
 sources:
   - easyOSC/Lang/windows/settings.txt
   - easyOSC/Lang/windows/node.txt
-checked: c8d15ec5
+checked: 78cd3c28
 ---
 
 !!! abstract "Tutoriel"
@@ -10,7 +10,7 @@ checked: c8d15ec5
 
 # ![](../images/fr/icons/node.png){ .add-icon } Connecter le NODE
 
-![easyOSCNode on the computer](../images/fr/tutorials/connect-node-1.webp){ .pc-shot }
+![easyOSCNode sur l'ordinateur, en attente d'un téléphone](../images/fr/node/window.webp){ .pc-shot }
 
 Le [NODE](../settings/node.md) ([easyOSCNode](../glossary.md#easyoscnode)) relaie le téléphone par un ordinateur Windows : tout ce qu'envoie easyOSC part
 de l'ordinateur, sur ses propres réseaux, un réseau de spectacle câblé sans Wi-Fi par exemple.
@@ -36,14 +36,16 @@ de l'ordinateur, sur ses propres réseaux, un réseau de spectacle câblé sans 
 
 ## Ensuite { #then }
 
+![Le NODE, un téléphone relié](../images/fr/node/phone.webp){ .pc-shot }
+
 La tuile NODE de ⚙️ dit *CONNECTÉ*. La fenêtre du NODE liste ce qui sort, et vers où, et **PAUSE** l'arrête.
 **ORDINATEURS CONNUS**, sur le téléphone, reconnecte ou oublie un ordinateur.
 
-![Le MONITEUR du NODE](../images/fr/tutorials/node-monitor.webp){ .pc-shot }
+<div class="clear"></div>
 
-**MONITEUR**, en haut de la fenêtre du NODE, montre ce qui entre et ce qui sort, en trois onglets : **OSC**, **DMX** et
-**MIDI**. **ENTRÉE** est ce qui arrive sur l'IP et le port tapés (`0.0.0.0` et `13000` au départ) une fois **ÉCOUTER** cliqué ;
-**SORTIE** est ce que le NODE envoie. Le DMX montre l'Art-Net ou le sACN dans une grille de 512 univers, allumés selon la
-règle choisie (un canal au-dessus de 0, un paquet reçu, une valeur qui change) : cliquez sur l'un d'eux pour voir ses
-canaux, en grille ou en tableau, en 0-255 ou en %. Un port que le logiciel du spectacle écoute déjà, sur le même PC, ne
-peut pas être écouté aussi ; le broadcast Art-Net et le sACN le peuvent. Fermé, il n'écoute rien.
+## Voir ce qui passe { #see-what-goes-through }
+
+![Le MONITEUR du NODE](../images/fr/node/dmx.webp){ .pc-shot }
+
+L'onglet **MONITEUR** montre ce qui entre et ce qui sort, en direct : l'OSC, le DMX, le MIDI et les manettes. Rien n'arrive ?
+Une ligne orange dit pourquoi. Tout est là : [MONITEUR](../node/monitor.md).

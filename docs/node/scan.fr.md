@@ -1,9 +1,9 @@
 ---
 sources:
-  - easyOSCNode/ScanWindow.cs
+  - easyOSCNode/ScanPage.cs
   - easyOSC/Services/NetworkScan.cs
   - easyOSC/Lang/windows/node.txt
-checked: ed70568e
+checked: 78cd3c28
 ---
 
 # SCAN RÉSEAU

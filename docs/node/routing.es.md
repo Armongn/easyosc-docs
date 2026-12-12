@@ -1,14 +1,14 @@
 ---
 sources:
-  - easyOSCNode/RoutingWindow.cs
+  - easyOSCNode/RoutingPage.cs
   - easyOSCNode/CrosspointMatrix.cs
   - easyOSC/Lang/windows/node.txt
-checked: ed70568e
+checked: 78cd3c28
 ---
 
 # ENRUTAMIENTO MIDI
 
-![MIDI ROUTING](../images/en/node/routing.webp){ .pc-shot }
+![ENRUTAMIENTO MIDI](../images/es/node/routing.webp){ .pc-shot }
 
 Envía los dispositivos [MIDI](../glossary.md#midi) de esta computadora a otras computadoras que corren easyOSCNode, y de
 vuelta: un controlador conectado a una computadora toca en otra. Recuerda abrir un node en las computadoras de destino.
@@ -16,7 +16,8 @@ vuelta: un controlador conectado a una computadora toca en otra. Recuerda abrir 
 ## ENVÍO
 
 Una fila por cada dispositivo MIDI de esta computadora, una columna por cada computadora: marca una casilla para enviar
-ese dispositivo ahí. Naranja: no se llega a la computadora.
+ese dispositivo ahí. Naranja: no se llega a la computadora. Los teléfonos enlazados con este node, y los mandos de
+[GAMEPAD](gamepad.md) que envían, también tienen su fila. El punto verde de la pestaña: hay un dispositivo enrutado.
 
 <div class="clear"></div>
 
