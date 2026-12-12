@@ -67,6 +67,17 @@
 
     
     
+  
+  <script>
+    (function () {
+      var open = XMLHttpRequest.prototype.open;
+      XMLHttpRequest.prototype.open = function (method, url) {
+        arguments[1] = String(url).replace(/search\/search_index\.json$/, "search/search_index.en.json");
+        return open.apply(this, arguments);
+      };
+    })();
+  </script>
+
   </head>
   
   
@@ -3672,7 +3683,7 @@
   <span class="md-ellipsis">
     
   
-    Undo
+    Undo and redo
   
 
     
@@ -4555,7 +4566,8 @@
 <p>One switch for the whole tab: it arms every element of the tab that a sensor drives, and disarms them. One per tab.</p>
 <p>Every sensor, what it reads and its settings: see <a href="../../sensors/">Sensors</a>.</p>
 <h2 id="play-it">Play it<a class="headerlink" href="#play-it" title="Permanent link">&para;</a></h2>
-<p>Tap it: on, the phone's sensors move the elements rigged to them; off, they stop and the fingers have them back.</p>
+<p>Tap it: on, the phone's sensors move the elements rigged to them; off, they stop and the fingers have them back. <strong>DEFAULT</strong>, in its
+window: on or off at rest, and where <a href="../reset/">RESET</a> brings it back.</p>
 <h2 id="with-the-elements-own-switches">With the elements' own switches<a class="headerlink" href="#with-the-elements-own-switches" title="Permanent link">&para;</a></h2>
 <p>An element rigged to a sensor can carry its own <strong>SENSOR ON / OFF</strong> switch (<strong>ADD A SENSOR SWITCH TO THIS CONTROL</strong>, in its
 window). Without one, its sensor is always armed, or armed by the tab's SENSORS switch when the tab has one.</p>

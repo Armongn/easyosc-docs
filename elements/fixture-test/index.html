@@ -67,6 +67,17 @@
 
     
     
+  
+  <script>
+    (function () {
+      var open = XMLHttpRequest.prototype.open;
+      XMLHttpRequest.prototype.open = function (method, url) {
+        arguments[1] = String(url).replace(/search\/search_index\.json$/, "search/search_index.en.json");
+        return open.apply(this, arguments);
+      };
+    })();
+  </script>
+
   </head>
   
   
@@ -3683,7 +3694,7 @@
   <span class="md-ellipsis">
     
   
-    Undo
+    Undo and redo
   
 
     
@@ -4611,6 +4622,8 @@ there, it sends nothing.</p>
 </tbody>
 </table>
 <p>Turn CHANNEL until a fixture lights: that is its address.</p>
+<p>In its window: <strong>ITS BUTTON</strong>, whether <strong>RAINBOW</strong> is <strong>ANIMATED</strong>; and in MISC SETTINGS <strong>STEP</strong> (the inner ring's, 10), <strong>FINE STEP</strong>
+(the outer ring's, 1) and <strong>TICKS PER TURN</strong>, as an ENCODER's.</p>
 <h2 id="type-fixture">TYPE · FIXTURE<a class="headerlink" href="#type-fixture" title="Permanent link">&para;</a></h2>
 <p>One light, from its own DMX chart: its face gives each part its control.</p>
 <table>
@@ -4650,7 +4663,7 @@ first channel) and its NAME. PAN, TILT, R G B W, DIMMER and FINE are recognised.
 </thead>
 <tbody>
 <tr>
-<td><strong>START</strong></td>
+<td><strong>DEFAULT START</strong></td>
 <td>the first fixture's UNIVERSE and CHANNEL</td>
 </tr>
 <tr>

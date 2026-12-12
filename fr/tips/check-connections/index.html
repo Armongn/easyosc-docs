@@ -67,6 +67,17 @@
 
     
     
+  
+  <script>
+    (function () {
+      var open = XMLHttpRequest.prototype.open;
+      XMLHttpRequest.prototype.open = function (method, url) {
+        arguments[1] = String(url).replace(/search\/search_index\.json$/, "search/search_index.fr.json");
+        return open.apply(this, arguments);
+      };
+    })();
+  </script>
+
   </head>
   
   
@@ -3601,7 +3612,7 @@
   <span class="md-ellipsis">
     
   
-    Annuler
+    Annuler et rétablir
   
 
     
@@ -4537,7 +4548,7 @@ est joignable, pas qu'un programme y écoute : seul quelque chose qui bouge à l
       <nav class="md-footer__inner md-grid" aria-label="Pied de page" >
         
           
-          <a href="../undo/" class="md-footer__link md-footer__link--prev" aria-label="Précédent: Annuler">
+          <a href="../undo/" class="md-footer__link md-footer__link--prev" aria-label="Précédent: Annuler et rétablir">
             <div class="md-footer__button md-icon">
               
               <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
@@ -4547,7 +4558,7 @@ est joignable, pas qu'un programme y écoute : seul quelque chose qui bouge à l
                 Précédent
               </span>
               <div class="md-ellipsis">
-                Annuler
+                Annuler et rétablir
               </div>
             </div>
           </a>

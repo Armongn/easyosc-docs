@@ -67,6 +67,17 @@
 
     
     
+  
+  <script>
+    (function () {
+      var open = XMLHttpRequest.prototype.open;
+      XMLHttpRequest.prototype.open = function (method, url) {
+        arguments[1] = String(url).replace(/search\/search_index\.json$/, "search/search_index.fr.json");
+        return open.apply(this, arguments);
+      };
+    })();
+  </script>
+
   </head>
   
   
@@ -3694,7 +3705,7 @@
   <span class="md-ellipsis">
     
   
-    Annuler
+    Annuler et rétablir
   
 
     
@@ -4603,7 +4614,7 @@ montre un à la fois : page 1, page 2, page 3... au même endroit de l'écran. T
 <h2 id="lajouter">L'ajouter<a class="headerlink" href="#lajouter" title="Permanent link">&para;</a></h2>
 <ol>
 <li>En <a href="../../layouts/edit-bar/">EDIT</a>, cliquez sur <strong>+ AJOUTER…</strong>, puis <strong>GROUPS</strong>.</li>
-<li>Choisissez ses boutons comme pour une <strong>GRILLE DE CONTRÔLES…</strong> : combien, en largeur et en hauteur (4 × 1 au départ). Ils arrivent en bloc de
+<li>Choisissez ses boutons comme pour une <strong>GRILLE DE CONTRÔLES…</strong> : combien de <strong>COLONNES</strong> et de <strong>LIGNES</strong> (4 × 1 au départ), puis <strong>SUIVANT</strong>. Ils arrivent en bloc de
    <a href="../toggle/">TOGGLES</a> exclusifs : un toujours allumé, le premier au départ, chacun montrant son groupe.</li>
 <li>La zone apparaît, sa bordure dans sa <strong>COULEUR</strong>.</li>
 </ol>

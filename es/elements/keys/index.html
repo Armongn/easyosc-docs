@@ -67,6 +67,17 @@
 
     
     
+  
+  <script>
+    (function () {
+      var open = XMLHttpRequest.prototype.open;
+      XMLHttpRequest.prototype.open = function (method, url) {
+        arguments[1] = String(url).replace(/search\/search_index\.json$/, "search/search_index.es.json");
+        return open.apply(this, arguments);
+      };
+    })();
+  </script>
+
   </head>
   
   
@@ -3683,7 +3694,7 @@
   <span class="md-ellipsis">
     
   
-    Deshacer
+    Deshacer y rehacer
   
 
     
@@ -4587,8 +4598,8 @@ El comando de un programa en un botón.</p>
 </thead>
 <tbody>
 <tr>
-<td><a href="../keyboard/"><strong>TECLADO</strong></a> / <a href="../../layouts/media/"><strong>MULTIMEDIA</strong></a></td>
-<td>las teclas de un teclado, o una tecla multimedia (play, volumen...)</td>
+<td><strong>ENVÍA</strong></td>
+<td><strong>TECLADO</strong>: las teclas de un teclado. <strong>MULTIMEDIA</strong>: una tecla multimedia, elegida en <strong>COMANDO</strong> (PLAY / PAUSE, volumen...)</td>
 </tr>
 <tr>
 <td><strong>MANTENER</strong></td>

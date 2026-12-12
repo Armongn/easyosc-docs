@@ -67,6 +67,17 @@
 
     
     
+  
+  <script>
+    (function () {
+      var open = XMLHttpRequest.prototype.open;
+      XMLHttpRequest.prototype.open = function (method, url) {
+        arguments[1] = String(url).replace(/search\/search_index\.json$/, "search/search_index.es.json");
+        return open.apply(this, arguments);
+      };
+    })();
+  </script>
+
   </head>
   
   
@@ -3613,7 +3624,7 @@
   <span class="md-ellipsis">
     
   
-    Deshacer
+    Deshacer y rehacer
   
 
     
@@ -4458,7 +4469,7 @@
 
 
 <h1 id="el-organizador-de-layouts">El organizador de layouts<a class="headerlink" href="#el-organizador-de-layouts" title="Permanent link">&para;</a></h1>
-<p><img alt="El organizador de layouts, en mosaicos" class="phone-shot pair" src="../../../images/en/editors/layout-organiser.webp" /> <img alt="El organizador de layouts, en lista" class="phone-shot pair" src="../../../images/en/editors/layout-organiser-list.webp" /></p>
+<p><img alt="El organizador de layouts, en mosaicos" class="phone-shot pair" src="../../../images/es/editors/layout-organiser.webp" /> <img alt="El organizador de layouts, en lista" class="phone-shot pair" src="../../../images/es/editors/layout-organiser-list.webp" /></p>
 <p>Se muestra de las dos maneras: en mosaicos o en lista, los dos íconos de su línea de búsqueda.</p>
 <p><strong>Mantén presionada una pestaña</strong> del encabezado (o haz doble clic en ella): se abre el organizador de
 <a href="../edit/">layouts</a>. Elige lo que muestra cada pestaña y ordena los layouts.</p>

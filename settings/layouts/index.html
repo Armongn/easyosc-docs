@@ -67,6 +67,17 @@
 
     
     
+  
+  <script>
+    (function () {
+      var open = XMLHttpRequest.prototype.open;
+      XMLHttpRequest.prototype.open = function (method, url) {
+        arguments[1] = String(url).replace(/search\/search_index\.json$/, "search/search_index.en.json");
+        return open.apply(this, arguments);
+      };
+    })();
+  </script>
+
   </head>
   
   
@@ -3606,7 +3617,7 @@
   <span class="md-ellipsis">
     
   
-    Undo
+    Undo and redo
   
 
     
@@ -4503,7 +4514,7 @@ also <a href="../../layouts/edit/">Layouts and EDIT</a> and the <a href="../../l
 </tr>
 </tbody>
 </table>
-<p>A layout's <strong>PARAMETERS</strong>: its <strong>NAME</strong>; its <strong>STYLING</strong>, four squares - <strong>BACKGROUND</strong>, <strong>TAB</strong> and <strong>CONTROLS</strong> each open its
+<p>A layout's <strong>PARAMETERS</strong>: its <strong>NAME</strong>; its <strong>STYLING</strong>, four squares - <strong>SCREEN</strong>, <strong>TAB</strong> and <strong>CONTROLS</strong> each open its
 <a href="../../layouts/media/">MEDIA</a> on that part, <strong>TAB COLOUR</strong> the tab's colour (a colour wheel while none is chosen); its <strong>ORIENTATION</strong>
 (FREE, LANDSCAPE or PORTRAIT while it is on screen); its <strong>GRID</strong> (X across, Y down: the elements stay where they are, snapped to the
 new cells); then <strong>DUPLICATE</strong>, <strong>EXPORT…</strong>, <strong>ASSIGN TO TAB…</strong> and <strong>DELETE</strong>. Its ↶ takes back a grid change.</p>

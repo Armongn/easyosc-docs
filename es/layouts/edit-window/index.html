@@ -67,6 +67,17 @@
 
     
     
+  
+  <script>
+    (function () {
+      var open = XMLHttpRequest.prototype.open;
+      XMLHttpRequest.prototype.open = function (method, url) {
+        arguments[1] = String(url).replace(/search\/search_index\.json$/, "search/search_index.es.json");
+        return open.apply(this, arguments);
+      };
+    })();
+  </script>
+
   </head>
   
   
@@ -3683,7 +3694,7 @@
   <span class="md-ellipsis">
     
   
-    Deshacer
+    Deshacer y rehacer
   
 
     
@@ -4610,7 +4621,7 @@ mismo orden, así que un ajuste siempre está en el mismo lugar. Una parte que u
 </tr>
 <tr>
 <td><strong>SENSORES</strong></td>
-<td>el sensor del teléfono que lo mueve - consulta <a href="../../tutorials/wheel-on-compass/">el tutorial de la brújula</a></td>
+<td>el sensor del teléfono que lo mueve, elegido en <strong>ASIGNAR A UN EJE DE SENSOR</strong> (<strong>AL MOVIMIENTO DEL TELÉFONO</strong> para un pad o una SPHERE, <strong>A UN SENSOR</strong> para un TIMECODE) - consulta <a href="../../tutorials/wheel-on-compass/">el tutorial de la brújula</a></td>
 </tr>
 <tr>
 <td><strong>AJUSTES VARIOS</strong></td>
@@ -4618,11 +4629,13 @@ mismo orden, así que un ajuste siempre está en el mismo lugar. Una parte que u
 </tr>
 </tbody>
 </table>
+<p><strong>AJUSTE</strong>, arriba a la derecha, en la mayoría de los elementos: marcado, el elemento se dibuja solo sobre la ventana y sigue cada
+cambio.</p>
 <p>Abajo, <strong>ACTUALIZAR</strong> conserva todos los cambios y <strong>CANCELAR</strong> deja el elemento como estaba. Mientras la ventana está
 abierta, los ajustes de un sensor ya mueven el elemento en vivo: ACTUALIZAR los conserva, CANCELAR los deshace.</p>
 <h2 id="aprender">APRENDER<a class="headerlink" href="#aprender" title="Permanent link">&para;</a></h2>
-<p><strong>APRENDER</strong>, junto a FORZAR DIRECCIÓN, escucha en el <a href="../../settings/osc/#port-and-root-path">PUERTO DE RECEPCIÓN</a>
-durante hasta 15 segundos: envía un mensaje desde tu programa, elígelo en la lista, y su dirección se vuelve la del
+<p><strong>APRENDER</strong>, junto a FORZAR DIRECCIÓN, abre una ventana que escucha en el <a href="../../settings/osc/#port-and-root-path">PUERTO DE RECEPCIÓN</a>
+mientras está abierta: envía un mensaje desde tu programa, toca su línea, y su dirección se vuelve la del
 elemento, y también su argumento:</p>
 <ul>
 <li>el tipo escuchado (INTEGER, FLOAT...);</li>

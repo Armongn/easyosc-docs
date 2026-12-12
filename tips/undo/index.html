@@ -33,7 +33,7 @@
     
     
       
-        <title>Undo - easyOSC documentation</title>
+        <title>Undo and redo - easyOSC documentation</title>
       
     
     
@@ -67,6 +67,17 @@
 
     
     
+  
+  <script>
+    (function () {
+      var open = XMLHttpRequest.prototype.open;
+      XMLHttpRequest.prototype.open = function (method, url) {
+        arguments[1] = String(url).replace(/search\/search_index\.json$/, "search/search_index.en.json");
+        return open.apply(this, arguments);
+      };
+    })();
+  </script>
+
   </head>
   
   
@@ -86,7 +97,7 @@
     <div data-md-component="skip">
       
         
-        <a href="#undo" class="md-skip">
+        <a href="#undo-and-redo" class="md-skip">
           Skip to content
         </a>
       
@@ -121,7 +132,7 @@
         <div class="md-header__topic" data-md-component="header-topic">
           <span class="md-ellipsis">
             
-              Undo
+              Undo and redo
             
           </span>
         </div>
@@ -3603,6 +3614,24 @@
         
       
       
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Undo and redo
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
       <a href="./" class="md-nav__link md-nav__link--active">
         
   
@@ -3610,7 +3639,7 @@
   <span class="md-ellipsis">
     
   
-    Undo
+    Undo and redo
   
 
     
@@ -3619,6 +3648,36 @@
   
 
       </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#redo" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Redo
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
       
     </li>
   
@@ -4432,6 +4491,25 @@
     
   
   
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#redo" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Redo
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
 </nav>
                   </div>
                 </div>
@@ -4459,7 +4537,7 @@
 <p class="admonition-title">Tip</p>
 <p>A gesture or a shortcut worth knowing. The whole of it is in the <a href="../../">documentation</a>.</p>
 </div>
-<h1 id="undo">Undo<a class="headerlink" href="#undo" title="Permanent link">&para;</a></h1>
+<h1 id="undo-and-redo">Undo and redo<a class="headerlink" href="#undo-and-redo" title="Permanent link">&para;</a></h1>
 <p><strong>↶</strong> takes back the last change, again and again:</p>
 <ul>
 <li>in EDIT, on the <a href="../../layouts/edit-bar/">edit bar</a>: an element added, moved, resized, deleted, set;</li>
@@ -4467,7 +4545,14 @@
 <li>in the <a href="../../layouts/layout-organiser/">layout organiser</a> - and once it is closed, the edit bar's ↶ takes back what it put on
   the tabs, when it is the last thing done.</li>
 </ul>
-<p><strong>Hold ↶</strong> on the edit bar: a small <strong>↷</strong> shows above it. Each tap on it puts back a step ↶ took back.</p>
+<h2 id="redo">Redo<a class="headerlink" href="#redo" title="Permanent link">&para;</a></h2>
+<ol>
+<li>On the <a href="../../layouts/edit-bar/">edit bar</a>, <strong>hold ↶</strong>: a <strong>↷</strong> shows above it.</li>
+<li>Slide your finger onto the <strong>↷</strong>: it lights up.</li>
+<li>Let go: the last step ↶ took back is put back. Let go anywhere else, nothing changes.</li>
+</ol>
+<p>Each time, one step, whatever ↶ took back: an element, a layout put on a tab, a control of a built-in layout. A faint ↷: nothing to
+put back - a new change empties it.</p>
 <p>On Windows: <strong>Ctrl+Z</strong>, and <strong>Ctrl+Y</strong> to redo (see <a href="../keyboard-shortcuts/">Keyboard shortcuts</a>).</p>
 
 

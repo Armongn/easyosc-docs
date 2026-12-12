@@ -67,6 +67,17 @@
 
     
     
+  
+  <script>
+    (function () {
+      var open = XMLHttpRequest.prototype.open;
+      XMLHttpRequest.prototype.open = function (method, url) {
+        arguments[1] = String(url).replace(/search\/search_index\.json$/, "search/search_index.es.json");
+        return open.apply(this, arguments);
+      };
+    })();
+  </script>
+
   </head>
   
   
@@ -3694,7 +3705,7 @@
   <span class="md-ellipsis">
     
   
-    Deshacer
+    Deshacer y rehacer
   
 
     
@@ -4627,7 +4638,8 @@ superior derecha. Se queda redondo, sea cual sea la forma de su recuadro.</p>
 <p>Cada uno tiene su propio VALOR, en las formas de un fader: consulta
 <a href="../../osc/messages/#the-values-form">Los mensajes OSC</a>.</p>
 <h2 id="sus-ajustes-en-edit">Sus ajustes en EDIT<a class="headerlink" href="#sus-ajustes-en-edit" title="Permanent link">&para;</a></h2>
-<p>Los ajustes de un <a href="../xy-pad/">X/Y PAD</a>, para el ángulo y la distancia. Su lugar de reposo es el centro: con
+<p>Los ajustes de un <a href="../xy-pad/">X/Y PAD</a>, para el ángulo y la distancia: <strong>MIN ÁNGULO</strong>, <strong>MAX ÁNGULO</strong> y <strong>ÁNGULO PREDETERMINADO</strong> (de
+0 a 360), <strong>MIN DIST.</strong>, <strong>MAX DIST.</strong> y <strong>DIST. PREDETERMINADO</strong> (de 0 a 100), y un sensor para los dos o uno para cada uno. Su lugar de reposo es el centro: con
 <strong>REGRESO AL SOLTAR</strong>, regresa ahí. <strong>LO QUE SALE</strong> muestra un ejemplo, no un ajuste: <em>la pantalla muestra 90° a una
 distancia de 0.5</em>, a partir de <strong>PREVIEW ÁNGULO</strong> y <strong>PREVIEW DIST.</strong></p>
 <h2 id="dmx-midi-y-sensores">DMX, MIDI y sensores<a class="headerlink" href="#dmx-midi-y-sensores" title="Permanent link">&para;</a></h2>

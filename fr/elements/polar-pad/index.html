@@ -67,6 +67,17 @@
 
     
     
+  
+  <script>
+    (function () {
+      var open = XMLHttpRequest.prototype.open;
+      XMLHttpRequest.prototype.open = function (method, url) {
+        arguments[1] = String(url).replace(/search\/search_index\.json$/, "search/search_index.fr.json");
+        return open.apply(this, arguments);
+      };
+    })();
+  </script>
+
   </head>
   
   
@@ -3694,7 +3705,7 @@
   <span class="md-ellipsis">
     
   
-    Annuler
+    Annuler et rétablir
   
 
     
@@ -4626,7 +4637,8 @@ haut à droite. Il reste rond, quelle que soit la forme de son cadre.</p>
 </table>
 <p>Chacune a sa propre VALEUR, sous les formes d'un fader : voir <a href="../../osc/messages/#the-values-form">Les messages OSC</a>.</p>
 <h2 id="ses-reglages-en-edit">Ses réglages en EDIT<a class="headerlink" href="#ses-reglages-en-edit" title="Permanent link">&para;</a></h2>
-<p>Les réglages d'un <a href="../xy-pad/">X/Y PAD</a>, pour l'angle et la distance. Sa place de repos est le centre : avec <strong>RETOUR AU
+<p>Les réglages d'un <a href="../xy-pad/">X/Y PAD</a>, pour l'angle et la distance : <strong>MIN ANGLE</strong>, <strong>MAX ANGLE</strong> et <strong>ANGLE PAR DÉFAUT</strong> (de 0 à
+360), <strong>MIN DIST.</strong>, <strong>MAX DIST.</strong> et <strong>DIST. PAR DÉFAUT</strong> (de 0 à 100), et un capteur pour les deux ou un chacun. Sa place de repos est le centre : avec <strong>RETOUR AU
 RELÂCHEMENT</strong>, il y revient. <strong>CE QUI SORT</strong> montre un exemple, pas un réglage : <em>l'écran affiche 90° à une distance de
 0.5</em>, d'après <strong>APERÇU ANGLE</strong> et <strong>APERÇU DIST.</strong></p>
 <h2 id="dmx-midi-et-capteurs">DMX, MIDI et capteurs<a class="headerlink" href="#dmx-midi-et-capteurs" title="Permanent link">&para;</a></h2>

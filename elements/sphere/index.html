@@ -67,6 +67,17 @@
 
     
     
+  
+  <script>
+    (function () {
+      var open = XMLHttpRequest.prototype.open;
+      XMLHttpRequest.prototype.open = function (method, url) {
+        arguments[1] = String(url).replace(/search\/search_index\.json$/, "search/search_index.en.json");
+        return open.apply(this, arguments);
+      };
+    })();
+  </script>
+
   </head>
   
   
@@ -3694,7 +3705,7 @@
   <span class="md-ellipsis">
     
   
-    Undo
+    Undo and redo
   
 
     
@@ -4635,11 +4646,11 @@
 </thead>
 <tbody>
 <tr>
-<td><strong>3D</strong></td>
+<td><strong>3D SPHERE</strong></td>
 <td>the three turns about X, Y and Z, in its <strong>ROTATION ORDER</strong>: -180° to 180° sent as 0 to 1 by default</td>
 </tr>
 <tr>
-<td><strong>4D</strong></td>
+<td><strong>4D SPHERE</strong></td>
 <td>the quaternion W, X, Y, Z: the rotation whole, with no gimbal lock. What 3D software reads. Raw, -1 to 1, by default.</td>
 </tr>
 </tbody>
@@ -4672,7 +4683,7 @@
 </tr>
 <tr>
 <td><strong>RESET · NO TURN</strong></td>
-<td>what RESET does to it</td>
+<td>its DEFAULT back to no turn at all</td>
 </tr>
 </tbody>
 </table>

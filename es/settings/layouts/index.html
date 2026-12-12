@@ -67,6 +67,17 @@
 
     
     
+  
+  <script>
+    (function () {
+      var open = XMLHttpRequest.prototype.open;
+      XMLHttpRequest.prototype.open = function (method, url) {
+        arguments[1] = String(url).replace(/search\/search_index\.json$/, "search/search_index.es.json");
+        return open.apply(this, arguments);
+      };
+    })();
+  </script>
+
   </head>
   
   
@@ -3606,7 +3617,7 @@
   <span class="md-ellipsis">
     
   
-    Deshacer
+    Deshacer y rehacer
   
 
     
@@ -4504,7 +4515,7 @@ y todos los layouts. Consulta también <a href="../../layouts/edit/">Los layouts
 </tr>
 </tbody>
 </table>
-<p>Los <strong>PARÁMETROS</strong> de un layout: su <strong>NOMBRE</strong>; su <strong>ESTILO</strong>, cuatro cuadros - <strong>FONDO</strong>, <strong>PESTAÑA</strong> y <strong>CONTROLES</strong> abren cada uno
+<p>Los <strong>PARÁMETROS</strong> de un layout: su <strong>NOMBRE</strong>; su <strong>ESTILO</strong>, cuatro cuadros - <strong>PANTALLA</strong>, <strong>PESTAÑA</strong> y <strong>CONTROLES</strong> abren cada uno
 su <a href="../../layouts/media/">MULTIMEDIA</a> en esa parte, <strong>COLOR DE LA PESTAÑA</strong> el color de la pestaña (una rueda de colores mientras no se
 elija ninguno); su <strong>ORIENTACIÓN</strong> (LIBRE, HORIZONTAL o VERTICAL mientras está en pantalla); su <strong>CUADRÍCULA</strong> (X a lo ancho, Y a lo
 alto: los elementos se quedan donde están, ajustados a las nuevas celdas); luego <strong>DUPLICAR</strong>, <strong>EXPORTAR…</strong>, <strong>ASIGNAR A UNA

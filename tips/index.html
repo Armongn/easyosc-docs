@@ -67,6 +67,17 @@
 
     
     
+  
+  <script>
+    (function () {
+      var open = XMLHttpRequest.prototype.open;
+      XMLHttpRequest.prototype.open = function (method, url) {
+        arguments[1] = String(url).replace(/search\/search_index\.json$/, "search/search_index.en.json");
+        return open.apply(this, arguments);
+      };
+    })();
+  </script>
+
   </head>
   
   
@@ -3601,7 +3612,7 @@
   <span class="md-ellipsis">
     
   
-    Undo
+    Undo and redo
   
 
     
@@ -4484,8 +4495,8 @@
 <td>⊙ off: one thumb sets a row of faders</td>
 </tr>
 <tr>
-<td><a href="undo/">Undo</a></td>
-<td>↶ takes back the last change</td>
+<td><a href="undo/">Undo and redo</a></td>
+<td>↶ takes back the last change; held and slid onto ↷, it puts it back</td>
 </tr>
 <tr>
 <td><a href="check-connections/">Check before the show</a></td>

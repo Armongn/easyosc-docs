@@ -67,6 +67,17 @@
 
     
     
+  
+  <script>
+    (function () {
+      var open = XMLHttpRequest.prototype.open;
+      XMLHttpRequest.prototype.open = function (method, url) {
+        arguments[1] = String(url).replace(/search\/search_index\.json$/, "search/search_index.en.json");
+        return open.apply(this, arguments);
+      };
+    })();
+  </script>
+
   </head>
   
   
@@ -3683,7 +3694,7 @@
   <span class="md-ellipsis">
     
   
-    Undo
+    Undo and redo
   
 
     
@@ -4602,7 +4613,7 @@ setting is always in the same place. A part an element does not use is not shown
 </tr>
 <tr>
 <td><strong>DMX</strong></td>
-<td>its patch: <strong>UNIVERSE</strong>, <strong>CHANNEL</strong>, <strong>16 BITS</strong> - see <a href="../../settings/dmx/">⚙️ DMX</a></td>
+<td>its patch: <strong>UNIVERSE</strong>, <strong>CHANNEL</strong>, <strong>16-BIT</strong> - see <a href="../../settings/dmx/">⚙️ DMX</a></td>
 </tr>
 <tr>
 <td><a href="../../glossary/#midi"><strong>MIDI</strong></a></td>
@@ -4610,19 +4621,20 @@ setting is always in the same place. A part an element does not use is not shown
 </tr>
 <tr>
 <td><strong>SENSORS</strong></td>
-<td>the phone's sensor that drives it - see <a href="../../tutorials/wheel-on-compass/">the compass tutorial</a></td>
+<td>the phone's sensor that drives it, chosen under <strong>ASSIGN TO A SENSOR AXIS</strong> (<strong>TO PHONE MOTION</strong> for a pad or a SPHERE, <strong>TO A SENSOR</strong> for a TIMECODE) - see <a href="../../tutorials/wheel-on-compass/">the compass tutorial</a></td>
 </tr>
 <tr>
-<td><strong>MISC</strong></td>
+<td><strong>MISC SETTINGS</strong></td>
 <td>the rest: a sensor switch on the element, what <a href="../../elements/reset/"><strong>RESET</strong></a> does to it, <strong>SPRING BACK ON RELEASE</strong>, <strong>GRAB FOCUS</strong>, <strong>GET OSC FEEDBACK</strong></td>
 </tr>
 </tbody>
 </table>
+<p><strong>SET</strong>, at the top right, for most elements: ticked, the element is drawn alone over the window and follows each change.</p>
 <p>At the bottom, <strong>UPDATE</strong> keeps every change and <strong>CANCEL</strong> leaves the element as it was. While the window is open, a
 sensor's settings already move the element live: UPDATE keeps them, CANCEL takes them back.</p>
 <h2 id="learn">LEARN<a class="headerlink" href="#learn" title="Permanent link">&para;</a></h2>
-<p><strong>LEARN</strong>, beside FORCE ADDRESS, listens on the <a href="../../settings/osc/#port-and-root-path">RECEIVE PORT</a> for up to 15
-seconds: send a message from your program, choose it in the list, and its address becomes the element's - its argument too:</p>
+<p><strong>LEARN</strong>, beside FORCE ADDRESS, opens a window that listens on the <a href="../../settings/osc/#port-and-root-path">RECEIVE PORT</a> as long as it is open: send a message
+from your program, tap its line, and its address becomes the element's - its argument too:</p>
 <ul>
 <li>the type heard (INTEGER, FLOAT...);</li>
 <li>a <a href="../../elements/fader/">FADER</a>, KNOB or X/Y PAD: MIN and MAX from the values heard;</li>

@@ -67,6 +67,17 @@
 
     
     
+  
+  <script>
+    (function () {
+      var open = XMLHttpRequest.prototype.open;
+      XMLHttpRequest.prototype.open = function (method, url) {
+        arguments[1] = String(url).replace(/search\/search_index\.json$/, "search/search_index.fr.json");
+        return open.apply(this, arguments);
+      };
+    })();
+  </script>
+
   </head>
   
   
@@ -3692,7 +3703,7 @@
   <span class="md-ellipsis">
     
   
-    Annuler
+    Annuler et rétablir
   
 
     
@@ -4603,7 +4614,10 @@
 <ol>
 <li>Posez un <a href="../../elements/toggle/">TOGGLE</a> sur votre layout, puis double cliquez-le en EDIT.</li>
 <li>Dans <strong>OSC</strong>, cliquez <strong>LEARN</strong> à côté de <strong>FORCER L'ADRESSE</strong> : <strong>ÉCOUTE…</strong>.</li>
-<li>Dans votre logiciel, activez ce que le toggle suit : son message arrive. Cliquez sa ligne : l'adresse est celle du toggle.</li>
+<li>
+<p>Dans votre logiciel, activez ce que le toggle suit : son message arrive. Cliquez sa ligne : l'adresse est celle du toggle.</p>
+<p><img alt="LEARN" class="phone-shot below" src="../../../images/fr/tutorials/set-feedback-1.webp" /></p>
+</li>
 </ol>
 <h2 id="3-la-valeur-par-learn">3. La valeur, par LEARN<a class="headerlink" href="#3-la-valeur-par-learn" title="Permanent link">&para;</a></h2>
 <ol>

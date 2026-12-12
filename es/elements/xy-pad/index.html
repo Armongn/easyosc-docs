@@ -67,6 +67,17 @@
 
     
     
+  
+  <script>
+    (function () {
+      var open = XMLHttpRequest.prototype.open;
+      XMLHttpRequest.prototype.open = function (method, url) {
+        arguments[1] = String(url).replace(/search\/search_index\.json$/, "search/search_index.es.json");
+        return open.apply(this, arguments);
+      };
+    })();
+  </script>
+
   </head>
   
   
@@ -3694,7 +3705,7 @@
   <span class="md-ellipsis">
     
   
-    Deshacer
+    Deshacer y rehacer
   
 
     
@@ -4616,11 +4627,11 @@ derecha.</p>
 </thead>
 <tbody>
 <tr>
-<td><strong>MIN</strong>, <strong>MAX</strong> · <strong>MIN Y</strong>, <strong>MAX Y</strong></td>
+<td><strong>MIN X</strong>, <strong>MAX X</strong> · <strong>MIN Y</strong>, <strong>MAX Y</strong></td>
 <td>el rango de cada eje, que se muestra en el pad y se envía con las formas INTEGER o FLOAT</td>
 </tr>
 <tr>
-<td><strong>PREDETERMINADO</strong> · <strong>Y PREDETERMINADO</strong></td>
+<td><strong>X PREDETERMINADO</strong> · <strong>Y PREDETERMINADO</strong></td>
 <td>donde empieza el punto, y adonde lo regresa <a href="../reset/">RESET</a></td>
 </tr>
 <tr>
@@ -4664,7 +4675,7 @@ derecha.</p>
 </tr>
 <tr>
 <td><strong>SENSORES</strong></td>
-<td>la inclinación o el movimiento del teléfono pueden mover el punto. Su interruptor SENSOR ON / OFF está debajo del pad.</td>
+<td>la inclinación o el movimiento del teléfono pueden mover el punto. <strong>EJE</strong>: <strong>TODOS</strong>, una sola fuente mueve los dos ejes; <strong>SEPARADOS</strong>, cada eje tiene la suya. Su interruptor SENSOR ON / OFF está debajo del pad.</td>
 </tr>
 </tbody>
 </table>

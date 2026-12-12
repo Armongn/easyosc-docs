@@ -67,6 +67,17 @@
 
     
     
+  
+  <script>
+    (function () {
+      var open = XMLHttpRequest.prototype.open;
+      XMLHttpRequest.prototype.open = function (method, url) {
+        arguments[1] = String(url).replace(/search\/search_index\.json$/, "search/search_index.en.json");
+        return open.apply(this, arguments);
+      };
+    })();
+  </script>
+
   </head>
   
   
@@ -3611,7 +3622,7 @@
   <span class="md-ellipsis">
     
   
-    Undo
+    Undo and redo
   
 
     
@@ -4520,13 +4531,13 @@ It is the <a href="../../layouts/edit/#the-selection-bar"><strong>GRAB FOCUS</st
         
         
           
-          <a href="../undo/" class="md-footer__link md-footer__link--next" aria-label="Next: Undo">
+          <a href="../undo/" class="md-footer__link md-footer__link--next" aria-label="Next: Undo and redo">
             <div class="md-footer__title">
               <span class="md-footer__direction">
                 Next
               </span>
               <div class="md-ellipsis">
-                Undo
+                Undo and redo
               </div>
             </div>
             <div class="md-footer__button md-icon">

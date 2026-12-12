@@ -67,6 +67,17 @@
 
     
     
+  
+  <script>
+    (function () {
+      var open = XMLHttpRequest.prototype.open;
+      XMLHttpRequest.prototype.open = function (method, url) {
+        arguments[1] = String(url).replace(/search\/search_index\.json$/, "search/search_index.es.json");
+        return open.apply(this, arguments);
+      };
+    })();
+  </script>
+
   </head>
   
   
@@ -3692,7 +3703,7 @@
   <span class="md-ellipsis">
     
   
-    Deshacer
+    Deshacer y rehacer
   
 
     
@@ -4605,7 +4616,10 @@ programa.</p>
 <ol>
 <li>Pon un <a href="../../elements/toggle/">TOGGLE</a> en tu layout y luego haz doble clic en él en EDIT.</li>
 <li>En <strong>OSC</strong>, toca <strong>APRENDER</strong> junto a <strong>FORZAR DIRECCIÓN</strong>: <strong>ESCUCHANDO…</strong>.</li>
-<li>En tu programa, activa lo que sigue el toggle: llega su mensaje. Toca su línea: la dirección es la del toggle.</li>
+<li>
+<p>En tu programa, activa lo que sigue el toggle: llega su mensaje. Toca su línea: la dirección es la del toggle.</p>
+<p><img alt="LEARN" class="phone-shot below" src="../../../images/es/tutorials/set-feedback-1.webp" /></p>
+</li>
 </ol>
 <h2 id="3-el-valor-con-aprender">3. El valor, con APRENDER<a class="headerlink" href="#3-el-valor-con-aprender" title="Permanent link">&para;</a></h2>
 <ol>

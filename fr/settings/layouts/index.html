@@ -67,6 +67,17 @@
 
     
     
+  
+  <script>
+    (function () {
+      var open = XMLHttpRequest.prototype.open;
+      XMLHttpRequest.prototype.open = function (method, url) {
+        arguments[1] = String(url).replace(/search\/search_index\.json$/, "search/search_index.fr.json");
+        return open.apply(this, arguments);
+      };
+    })();
+  </script>
+
   </head>
   
   
@@ -3606,7 +3617,7 @@
   <span class="md-ellipsis">
     
   
-    Annuler
+    Annuler et rétablir
   
 
     
@@ -4503,7 +4514,7 @@ tous les layouts. Voir aussi <a href="../../layouts/edit/">Les layouts et EDIT</
 </tr>
 </tbody>
 </table>
-<p>Les <strong>PARAMÈTRES</strong> d'un layout : son <strong>NOM</strong> ; son <strong>HABILLAGE</strong>, quatre carrés - <strong>FOND</strong>, <strong>ONGLET</strong> et <strong>CONTRÔLES</strong> ouvrent chacun
+<p>Les <strong>PARAMÈTRES</strong> d'un layout : son <strong>NOM</strong> ; son <strong>HABILLAGE</strong>, quatre carrés - <strong>ÉCRAN</strong>, <strong>ONGLET</strong> et <strong>CONTRÔLES</strong> ouvrent chacun
 ses <a href="../../layouts/media/">MÉDIAS</a> sur cette partie, <strong>COULEUR DE L'ONGLET</strong> la couleur de l'onglet (une roue de couleurs tant qu'aucune
 n'est choisie) ; son <strong>ORIENTATION</strong> (LIBRE, PAYSAGE ou PORTRAIT tant qu'il est à l'écran) ; sa <strong>GRILLE</strong> (X en largeur, Y en
 hauteur : les éléments restent où ils sont, calés sur les nouvelles cases) ; puis <strong>DUPLIQUER</strong>, <strong>EXPORTER…</strong>, <strong>PLACER SUR UN

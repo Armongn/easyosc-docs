@@ -67,6 +67,17 @@
 
     
     
+  
+  <script>
+    (function () {
+      var open = XMLHttpRequest.prototype.open;
+      XMLHttpRequest.prototype.open = function (method, url) {
+        arguments[1] = String(url).replace(/search\/search_index\.json$/, "search/search_index.es.json");
+        return open.apply(this, arguments);
+      };
+    })();
+  </script>
+
   </head>
   
   
@@ -3705,7 +3716,7 @@
   <span class="md-ellipsis">
     
   
-    Deshacer
+    Deshacer y rehacer
   
 
     
@@ -4642,12 +4653,24 @@ curva los alcanza.</p>
 <td>el tempo, en BPM (de 1 a 6000) o como un pulso en ms (de 60,000 a 10): cada casilla mueve la otra</td>
 </tr>
 <tr>
-<td><strong>PRESIONAR / SOLTAR</strong> · <strong>CORRE</strong></td>
-<td><strong>MIENTRAS ON</strong> / <strong>MIENTRAS OFF</strong>: un toque lo cambia;<br><strong>MIENTRAS SE PRESIONA</strong> / <strong>MIENTRAS ESTÁ SUELTO</strong>: corre mientras tu dedo está encima, o fuera. El primer pulso es el toque o la presión.</td>
+<td><strong>TAP TEMPO</strong></td>
+<td>toca a tiempo: desde el segundo toque, el BPM sigue tus toques</td>
+</tr>
+<tr>
+<td><strong>MODO</strong> · <strong>CORRE</strong></td>
+<td><strong>TOGGLE</strong>: un toque lo cambia, corre <strong>MIENTRAS ON</strong> o <strong>MIENTRAS OFF</strong>;<br><strong>PRESIONAR / SOLTAR</strong>: corre <strong>MIENTRAS SE PRESIONA</strong>, o <strong>MIENTRAS ESTÁ SUELTO</strong>. El primer pulso es el toque o la presión.</td>
 </tr>
 <tr>
 <td><strong>CURVA</strong> · <strong>EDITAR</strong></td>
-<td>la forma de un pulso: ver abajo</td>
+<td>la forma de un pulso: ver abajo. <strong>OFFSET</strong> mueve el punto donde empieza el pulso.</td>
+</tr>
+<tr>
+<td><strong>LIVE</strong></td>
+<td>la curva tal como sale mientras corre, dibujada en un pulso</td>
+</tr>
+<tr>
+<td><strong>PREDETERMINADO</strong></td>
+<td>encendido o apagado en reposo, y adonde lo devuelve <a href="../reset/">RESET</a></td>
 </tr>
 <tr>
 <td><strong>MOSTRAR EL TAP TEMPO</strong></td>

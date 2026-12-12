@@ -67,6 +67,17 @@
 
     
     
+  
+  <script>
+    (function () {
+      var open = XMLHttpRequest.prototype.open;
+      XMLHttpRequest.prototype.open = function (method, url) {
+        arguments[1] = String(url).replace(/search\/search_index\.json$/, "search/search_index.fr.json");
+        return open.apply(this, arguments);
+      };
+    })();
+  </script>
+
   </head>
   
   
@@ -3683,7 +3694,7 @@
   <span class="md-ellipsis">
     
   
-    Annuler
+    Annuler et rétablir
   
 
     
@@ -4610,7 +4621,7 @@ ordre, si bien qu'un réglage est toujours au même endroit. Une partie qu'un é
 </tr>
 <tr>
 <td><strong>CAPTEURS</strong></td>
-<td>le capteur du téléphone qui le pilote - voir <a href="../../tutorials/wheel-on-compass/">le tutoriel de la boussole</a></td>
+<td>le capteur du téléphone qui le pilote, choisi sous <strong>ASSOCIER À UN AXE DE CAPTEUR</strong> (<strong>AUX MOUVEMENTS DU TÉLÉPHONE</strong> pour un pad ou une SPHERE, <strong>À UN CAPTEUR</strong> pour un TIMECODE) - voir <a href="../../tutorials/wheel-on-compass/">le tutoriel de la boussole</a></td>
 </tr>
 <tr>
 <td><strong>DIVERS</strong></td>
@@ -4618,11 +4629,13 @@ ordre, si bien qu'un réglage est toujours au même endroit. Une partie qu'un é
 </tr>
 </tbody>
 </table>
+<p><strong>RÉGLAGE</strong>, en haut à droite, pour la plupart des éléments : coché, l'élément est dessiné seul par-dessus la fenêtre et suit
+chaque changement.</p>
 <p>En bas, <strong>VALIDER</strong> garde tous les changements et <strong>ANNULER</strong> laisse l'élément comme il était. Tant que la fenêtre est ouverte,
 les réglages d'un capteur font déjà bouger l'élément en direct : VALIDER les garde, ANNULER les reprend.</p>
 <h2 id="learn">LEARN<a class="headerlink" href="#learn" title="Permanent link">&para;</a></h2>
-<p><strong>LEARN</strong>, à côté de FORCER L'ADRESSE, écoute sur le <a href="../../settings/osc/#port-and-root-path">PORT DE RÉCEPTION</a> pendant
-15 secondes au plus : envoyez un message depuis votre programme, choisissez-le dans la liste, et son adresse devient celle de
+<p><strong>LEARN</strong>, à côté de FORCER L'ADRESSE, ouvre une fenêtre qui écoute sur le <a href="../../settings/osc/#port-and-root-path">PORT DE RÉCEPTION</a> tant qu'elle
+est ouverte : envoyez un message depuis votre programme, cliquez sur sa ligne, et son adresse devient celle de
 l'élément - son argument aussi :</p>
 <ul>
 <li>le type entendu (INTEGER, FLOAT...) ;</li>

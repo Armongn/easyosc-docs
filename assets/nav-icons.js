@@ -2,8 +2,11 @@
 // l'app pour les mettre a coté des menus »): each SETTINGS page's entry in the menu gets its tile's icon, as the app draws it
 // (images/en/icons/<tile>.png - icons are English's in every language). Found by where each link leads (its path ends with
 // settings/<tile>/), whatever the language's prefix; the site's root read from Material's own config, so a page deep down finds it.
+// THE ELEMENTS' AND THE SENSORS' TOO (his words 2026-12-09 ~03:30: « like in the settings part of the doc, put the elements icons and the
+// sensors icons there », and 2026-12-12 ~02:35): + ADD's icons (images/en/add/<slug>.png) and the SENSORS menu's
+// (images/en/sensors/icon-<slug>.png) - the pages' own names; a page with no icon stays as it was.
 (function () {
-  var TILES = ["osc", "dmx", "node", "bluetooth", "misc", "layouts", "sensors", "theme", "lock", "about"];
+  var ICONS = { settings: "images/en/icons/", elements: "images/en/add/", sensors: "images/en/sensors/icon-" };
 
   function root() {
     var config = document.getElementById("__config");
@@ -17,12 +20,13 @@
     document.querySelectorAll(".md-nav__link[href]").forEach(function (link) {
       if (link.querySelector("img.tile-icon")) return;
       var path = new URL(link.getAttribute("href"), location.href).pathname;
-      var found = path.match(/\/settings\/([a-z]+)\/(index\.html)?$/);
-      if (!found || TILES.indexOf(found[1]) < 0) return;
+      var found = path.match(/\/(settings|elements|sensors)\/([a-z-]+)\/(index\.html)?$/);
+      if (!found) return;
       var icon = document.createElement("img");
       icon.className = "tile-icon";
       icon.alt = "";
-      icon.src = new URL("images/en/icons/" + found[1] + ".png", site).href;
+      icon.onerror = function () { icon.remove(); };
+      icon.src = new URL(ICONS[found[1]] + found[2] + ".png", site).href;
       link.insertBefore(icon, link.firstChild);
     });
   }

@@ -67,6 +67,17 @@
 
     
     
+  
+  <script>
+    (function () {
+      var open = XMLHttpRequest.prototype.open;
+      XMLHttpRequest.prototype.open = function (method, url) {
+        arguments[1] = String(url).replace(/search\/search_index\.json$/, "search/search_index.en.json");
+        return open.apply(this, arguments);
+      };
+    })();
+  </script>
+
   </head>
   
   
@@ -3694,7 +3705,7 @@
   <span class="md-ellipsis">
     
   
-    Undo
+    Undo and redo
   
 
     
@@ -4626,7 +4637,8 @@ corner. It stays round, whatever the shape of its box.</p>
 </table>
 <p>Each has its own VALUE, in the forms of a fader: see <a href="../../osc/messages/#the-values-form">OSC messages</a>.</p>
 <h2 id="its-settings-in-edit">Its settings in EDIT<a class="headerlink" href="#its-settings-in-edit" title="Permanent link">&para;</a></h2>
-<p>The settings of an <a href="../xy-pad/">X/Y PAD</a>, for the angle and the distance. Its rest place is the centre: with <strong>SPRING BACK
+<p>The settings of an <a href="../xy-pad/">X/Y PAD</a>, for the angle and the distance: <strong>MIN ANGLE</strong>, <strong>MAX ANGLE</strong> and <strong>DEFAULT ANGLE</strong> (0 to
+360), <strong>MIN DIST.</strong>, <strong>MAX DIST.</strong> and <strong>DEFAULT DIST.</strong> (0 to 100), and one sensor for both or one each. Its rest place is the centre: with <strong>SPRING BACK
 ON RELEASE</strong>, it returns there. <strong>WHAT GOES OUT</strong> shows an example, not a setting: <em>the screen reads 90° at a distance of
 0.5</em>, from <strong>PREVIEW ANGLE</strong> and <strong>PREVIEW DIST.</strong></p>
 <h2 id="dmx-midi-and-sensors">DMX, MIDI and sensors<a class="headerlink" href="#dmx-midi-and-sensors" title="Permanent link">&para;</a></h2>

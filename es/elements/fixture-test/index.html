@@ -67,6 +67,17 @@
 
     
     
+  
+  <script>
+    (function () {
+      var open = XMLHttpRequest.prototype.open;
+      XMLHttpRequest.prototype.open = function (method, url) {
+        arguments[1] = String(url).replace(/search\/search_index\.json$/, "search/search_index.es.json");
+        return open.apply(this, arguments);
+      };
+    })();
+  </script>
+
   </head>
   
   
@@ -3683,7 +3694,7 @@
   <span class="md-ellipsis">
     
   
-    Deshacer
+    Deshacer y rehacer
   
 
     
@@ -4612,6 +4623,8 @@ escribirlo.</p>
 </tbody>
 </table>
 <p>Gira CANAL hasta que un aparato se encienda: esa es su dirección.</p>
+<p>En su ventana: <strong>SU BOTÓN</strong>, si el <strong>ARCOÍRIS</strong> es <strong>ANIMADO</strong>; y en AJUSTES VARIOS, <strong>PASO</strong> (el del anillo interior, 10), <strong>PASO FINO</strong>
+(el del anillo exterior, 1) y <strong>MUESCAS POR VUELTA</strong>, como los de un ENCODER.</p>
 <h2 id="tipo-foco">TIPO · FOCO<a class="headerlink" href="#tipo-foco" title="Permanent link">&para;</a></h2>
 <p>Una luz, a partir de su propia ficha DMX: su cara le da a cada parte su control.</p>
 <table>
@@ -4651,7 +4664,7 @@ una desde un archivo. <strong>FICHA DMX</strong>: marca lo que va en su cara.</p
 </thead>
 <tbody>
 <tr>
-<td><strong>INICIO</strong></td>
+<td><strong>INICIO PREDETERMINADO</strong></td>
 <td>el UNIVERSO y el CANAL del primer aparato</td>
 </tr>
 <tr>

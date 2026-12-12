@@ -67,6 +67,17 @@
 
     
     
+  
+  <script>
+    (function () {
+      var open = XMLHttpRequest.prototype.open;
+      XMLHttpRequest.prototype.open = function (method, url) {
+        arguments[1] = String(url).replace(/search\/search_index\.json$/, "search/search_index.en.json");
+        return open.apply(this, arguments);
+      };
+    })();
+  </script>
+
   </head>
   
   
@@ -3694,7 +3705,7 @@
   <span class="md-ellipsis">
     
   
-    Undo
+    Undo and redo
   
 
     
@@ -4615,11 +4626,11 @@ Over Bluetooth it can also be the computer's trackpad.</p>
 </thead>
 <tbody>
 <tr>
-<td><strong>MIN</strong>, <strong>MAX</strong> · <strong>MIN Y</strong>, <strong>MAX Y</strong></td>
+<td><strong>MIN X</strong>, <strong>MAX X</strong> · <strong>MIN Y</strong>, <strong>MAX Y</strong></td>
 <td>each axis's range, shown on the pad and sent with the INTEGER or FLOAT forms</td>
 </tr>
 <tr>
-<td><strong>DEFAULT</strong> · <strong>DEFAULT Y</strong></td>
+<td><strong>DEFAULT X</strong> · <strong>DEFAULT Y</strong></td>
 <td>where the point starts, and where <a href="../reset/">RESET</a> brings it back</td>
 </tr>
 <tr>
@@ -4663,7 +4674,7 @@ Over Bluetooth it can also be the computer's trackpad.</p>
 </tr>
 <tr>
 <td><strong>SENSORS</strong></td>
-<td>the phone's tilt or motion can move the point. Its SENSOR ON / OFF switch sits under the pad.</td>
+<td>the phone's tilt or motion can move the point. <strong>AXIS</strong>: <strong>ALL</strong>, one source moves both axes; <strong>SEPARATE</strong>, each axis has its own. Its SENSOR ON / OFF switch sits under the pad.</td>
 </tr>
 </tbody>
 </table>

@@ -67,6 +67,17 @@
 
     
     
+  
+  <script>
+    (function () {
+      var open = XMLHttpRequest.prototype.open;
+      XMLHttpRequest.prototype.open = function (method, url) {
+        arguments[1] = String(url).replace(/search\/search_index\.json$/, "search/search_index.fr.json");
+        return open.apply(this, arguments);
+      };
+    })();
+  </script>
+
   </head>
   
   
@@ -3670,7 +3681,7 @@
   <span class="md-ellipsis">
     
   
-    Annuler
+    Annuler et rétablir
   
 
     
@@ -4563,7 +4574,7 @@ est numéroté dans l'ordre de lecture : la rangée du haut d'abord, chaque rang
 réactivé revient à la sélection d'un seul élément.</p>
 <h2 id="set-them">Les régler<a class="headerlink" href="#set-them" title="Permanent link">&para;</a></h2>
 <p><img alt="" class="phone-shot" src="../../../images/fr/tips/multiple-selection-2.webp" /> Cliquez sur <strong>✎</strong> dans la <a href="../../layouts/edit/#the-selection-bar">barre de sélection</a> : la fenêtre dit <strong>ÉDITION DE TOUS LES CONTRÔLES SÉLECTIONNÉS</strong>. (Un double clic édite le seul élément cliqué.)</p>
-<p><img alt="" class="phone-shot" src="../../../images/en/tips/multiple-selection-3.webp" /> <strong>OK</strong> : leur unique fenêtre. Ce que fait chaque réglage pour tous :</p>
+<p><img alt="" class="phone-shot" src="../../../images/fr/tips/multiple-selection-3.webp" /> <strong>OK</strong> : leur unique fenêtre. Ce que fait chaque réglage pour tous :</p>
 <div class="clear"></div>
 
 <table>

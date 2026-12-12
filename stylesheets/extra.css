@@ -206,10 +206,12 @@
   border-radius: 4px;
 }
 
-/* ⚙️'S TILE ICONS by the SETTINGS menu entries (his words 2026-12-08 14:03; assets/nav-icons.js puts them in). */
+/* ⚙️'S TILE ICONS by the SETTINGS menu entries (his words 2026-12-08 14:03; assets/nav-icons.js puts them in) - the elements' and the
+   sensors' too (2026-12-12): each in a box of one width, so that the names stand in line. */
 .md-nav__link img.tile-icon {
   height: 1.25em;
-  width: auto;
+  width: 1.7em;
+  object-fit: contain;
   vertical-align: -0.25em;
   margin: 0 0.45em 0 0;
   flex: 0 0 auto;
@@ -226,3 +228,21 @@
   -webkit-mask: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 22'><path fill-rule='evenodd' d='M3 1h18a2 2 0 0 1 2 2v16a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V3a2 2 0 0 1 2-2zM2.5 3h2v2.5h-2zM2.5 7.2h2v2.5h-2zM2.5 11.4h2v2.5h-2zM2.5 15.6h2v2.5h-2zM19.5 3h2v2.5h-2zM19.5 7.2h2v2.5h-2zM19.5 11.4h2v2.5h-2zM19.5 15.6h2v2.5h-2zM9 6.2v9.6l7.6-4.8z'/></svg>") no-repeat center / contain; mask: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 22'><path fill-rule='evenodd' d='M3 1h18a2 2 0 0 1 2 2v16a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V3a2 2 0 0 1 2-2zM2.5 3h2v2.5h-2zM2.5 7.2h2v2.5h-2zM2.5 11.4h2v2.5h-2zM2.5 15.6h2v2.5h-2zM19.5 3h2v2.5h-2zM19.5 7.2h2v2.5h-2zM19.5 11.4h2v2.5h-2zM19.5 15.6h2v2.5h-2zM9 6.2v9.6l7.6-4.8z'/></svg>") no-repeat center / contain;
 }
 
+/* THE SEARCH'S ANSWERS SHORT (his words 2026-12-12: « faire les resultats plus synthétiques, pas des gros pavés de texte pour chaque
+   topic »): the title, and two lines of text at most. */
+.md-search-result__article > p:not(.md-search-result__terms) {
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+  line-clamp: 2;
+  overflow: hidden;
+  margin: 0.2em 0 0;
+}
+.md-search-result__article {
+  padding-top: 0.35rem;
+  padding-bottom: 0.45rem;
+}
+.md-search-result .md-typeset h1,
+.md-search-result .md-typeset h2 {
+  margin: 0.25rem 0 0;
+}

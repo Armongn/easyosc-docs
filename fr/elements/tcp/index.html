@@ -67,6 +67,17 @@
 
     
     
+  
+  <script>
+    (function () {
+      var open = XMLHttpRequest.prototype.open;
+      XMLHttpRequest.prototype.open = function (method, url) {
+        arguments[1] = String(url).replace(/search\/search_index\.json$/, "search/search_index.fr.json");
+        return open.apply(this, arguments);
+      };
+    })();
+  </script>
+
   </head>
   
   
@@ -3694,7 +3705,7 @@
   <span class="md-ellipsis">
     
   
-    Annuler
+    Annuler et rétablir
   
 
     
@@ -4642,7 +4653,7 @@ vidéo, un enregistrement dans un logiciel de streaming. Il n'envoie pas d'OSC :
 <td>80</td>
 </tr>
 <tr>
-<td><strong>OBS</strong></td>
+<td><strong>OBS</strong> (BETA)</td>
 <td>à OBS par son serveur WebSocket : scènes, enregistrement, streaming, médias...</td>
 <td>4455</td>
 </tr>

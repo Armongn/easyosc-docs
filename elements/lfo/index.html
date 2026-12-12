@@ -67,6 +67,17 @@
 
     
     
+  
+  <script>
+    (function () {
+      var open = XMLHttpRequest.prototype.open;
+      XMLHttpRequest.prototype.open = function (method, url) {
+        arguments[1] = String(url).replace(/search\/search_index\.json$/, "search/search_index.en.json");
+        return open.apply(this, arguments);
+      };
+    })();
+  </script>
+
   </head>
   
   
@@ -3705,7 +3716,7 @@
   <span class="md-ellipsis">
     
   
-    Undo
+    Undo and redo
   
 
     
@@ -4640,12 +4651,24 @@ with <strong>+ ARGUMENT</strong> says when it goes: <strong>MIN</strong>, <stron
 <td>the tempo, in BPM (1 to 6000) or as one beat in ms (60,000 to 10): either box moves the other</td>
 </tr>
 <tr>
-<td><strong>PRESS / RELEASE</strong> · <strong>RUNS</strong></td>
-<td><strong>WHILE ON</strong> / <strong>WHILE OFF</strong>: a tap switches it;<br><strong>WHILE HELD</strong> / <strong>WHILE RELEASED</strong>: it runs while your finger is on it, or off it. The first beat is the tap or the press.</td>
+<td><strong>TAP TEMPO</strong></td>
+<td>tap in time: from the second tap, the BPM follows your taps</td>
+</tr>
+<tr>
+<td><strong>MODE</strong> · <strong>RUNS</strong></td>
+<td><strong>TOGGLE</strong>: a tap switches it, it runs <strong>WHILE ON</strong> or <strong>WHILE OFF</strong>;<br><strong>PRESS / RELEASE</strong>: it runs <strong>WHILE HELD</strong>, or <strong>WHILE RELEASED</strong>. The first beat is the tap or the press.</td>
 </tr>
 <tr>
 <td><strong>CURVE</strong> · <strong>EDIT</strong></td>
-<td>the shape of one beat: see below</td>
+<td>the shape of one beat: see below. <strong>OFFSET</strong> moves where the beat starts in it.</td>
+</tr>
+<tr>
+<td><strong>LIVE</strong></td>
+<td>the curve as it goes out while it runs, drawn on one beat</td>
+</tr>
+<tr>
+<td><strong>DEFAULT</strong></td>
+<td>on or off at rest, and where <a href="../reset/">RESET</a> brings it back</td>
 </tr>
 <tr>
 <td><strong>EXPOSE TAP TEMPO</strong></td>

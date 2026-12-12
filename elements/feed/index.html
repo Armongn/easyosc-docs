@@ -67,6 +67,17 @@
 
     
     
+  
+  <script>
+    (function () {
+      var open = XMLHttpRequest.prototype.open;
+      XMLHttpRequest.prototype.open = function (method, url) {
+        arguments[1] = String(url).replace(/search\/search_index\.json$/, "search/search_index.en.json");
+        return open.apply(this, arguments);
+      };
+    })();
+  </script>
+
   </head>
   
   
@@ -3694,7 +3705,7 @@
   <span class="md-ellipsis">
     
   
-    Undo
+    Undo and redo
   
 
     
@@ -4620,7 +4631,7 @@ rounded). See <a href="../../osc/messages/#the-values-form">OSC messages</a>.</p
 <tbody>
 <tr>
 <td><strong>READ EVERY</strong></td>
-<td>how often it reads</td>
+<td>how often it reads: 1, 5, 15 or 60 minutes</td>
 </tr>
 <tr>
 <td><strong>SEND ON TAP</strong></td>

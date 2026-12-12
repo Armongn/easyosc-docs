@@ -67,6 +67,17 @@
 
     
     
+  
+  <script>
+    (function () {
+      var open = XMLHttpRequest.prototype.open;
+      XMLHttpRequest.prototype.open = function (method, url) {
+        arguments[1] = String(url).replace(/search\/search_index\.json$/, "search/search_index.fr.json");
+        return open.apply(this, arguments);
+      };
+    })();
+  </script>
+
   </head>
   
   
@@ -3705,7 +3716,7 @@
   <span class="md-ellipsis">
     
   
-    Annuler
+    Annuler et rétablir
   
 
     
@@ -4642,12 +4653,24 @@ courbe les atteint.</p>
 <td>le tempo, en BPM (de 1 à 6000) ou en durée d'un temps en ms (de 60 000 à 10) : chaque case fait bouger l'autre</td>
 </tr>
 <tr>
-<td><strong>APPUI / RELÂCHEMENT</strong> · <strong>TOURNE</strong></td>
-<td><strong>TANT QUE ON</strong> / <strong>TANT QUE OFF</strong> : un clic le bascule ;<br><strong>TANT QU'APPUYÉ</strong> / <strong>TANT QUE RELÂCHÉ</strong> : il tourne tant que votre doigt est dessus, ou n'y est pas. Le premier temps est le clic ou l'appui.</td>
+<td><strong>TAP TEMPO</strong></td>
+<td>tapez en rythme : dès le second appui, le BPM suit vos appuis</td>
+</tr>
+<tr>
+<td><strong>MODE</strong> · <strong>TOURNE</strong></td>
+<td><strong>TOGGLE</strong> : un clic le bascule, il tourne <strong>TANT QUE ON</strong> ou <strong>TANT QUE OFF</strong> ;<br><strong>APPUI / RELÂCHEMENT</strong> : il tourne <strong>TANT QU'APPUYÉ</strong>, ou <strong>TANT QUE RELÂCHÉ</strong>. Le premier temps est le clic ou l'appui.</td>
 </tr>
 <tr>
 <td><strong>COURBE</strong> · <strong>ÉDITER</strong></td>
-<td>la forme d'un temps : voir plus bas</td>
+<td>la forme d'un temps : voir plus bas. <strong>OFFSET</strong> déplace l'endroit où le temps y commence.</td>
+</tr>
+<tr>
+<td><strong>LIVE</strong></td>
+<td>la courbe telle qu'elle sort pendant qu'il tourne, dessinée sur un temps</td>
+</tr>
+<tr>
+<td><strong>PAR DÉFAUT</strong></td>
+<td>allumé ou éteint au repos, et là où <a href="../reset/">RESET</a> le ramène</td>
 </tr>
 <tr>
 <td><strong>EXPOSER LE TAP TEMPO</strong></td>

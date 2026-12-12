@@ -67,6 +67,17 @@
 
     
     
+  
+  <script>
+    (function () {
+      var open = XMLHttpRequest.prototype.open;
+      XMLHttpRequest.prototype.open = function (method, url) {
+        arguments[1] = String(url).replace(/search\/search_index\.json$/, "search/search_index.fr.json");
+        return open.apply(this, arguments);
+      };
+    })();
+  </script>
+
   </head>
   
   
@@ -3672,7 +3683,7 @@
   <span class="md-ellipsis">
     
   
-    Annuler
+    Annuler et rétablir
   
 
     
@@ -4557,7 +4568,8 @@ par onglet.</p>
 <p>Chaque capteur, ce qu'il lit et ses réglages : voir <a href="../../sensors/">Capteurs</a>.</p>
 <h2 id="en-jouer">En jouer<a class="headerlink" href="#en-jouer" title="Permanent link">&para;</a></h2>
 <p>Cliquez dessus : activé, les capteurs du téléphone font bouger les éléments qui leur sont associés ; désactivé, ils
-s'arrêtent et les doigts les reprennent.</p>
+s'arrêtent et les doigts les reprennent. <strong>PAR DÉFAUT</strong>, dans sa fenêtre : allumé ou éteint au repos, et là où <a href="../reset/">RESET</a> le
+ramène.</p>
 <h2 id="avec-les-interrupteurs-des-elements-eux-memes">Avec les interrupteurs des éléments eux-mêmes<a class="headerlink" href="#avec-les-interrupteurs-des-elements-eux-memes" title="Permanent link">&para;</a></h2>
 <p>Un élément associé à un capteur peut porter son propre interrupteur <strong>CAPTEUR ON / OFF</strong> (<strong>AJOUTER UN INTERRUPTEUR DE
 CAPTEUR À CE CONTRÔLE</strong>, dans sa fenêtre). Sans lui, son capteur est toujours actif, ou activé par l'interrupteur CAPTEURS

@@ -67,6 +67,17 @@
 
     
     
+  
+  <script>
+    (function () {
+      var open = XMLHttpRequest.prototype.open;
+      XMLHttpRequest.prototype.open = function (method, url) {
+        arguments[1] = String(url).replace(/search\/search_index\.json$/, "search/search_index.es.json");
+        return open.apply(this, arguments);
+      };
+    })();
+  </script>
+
   </head>
   
   
@@ -3670,7 +3681,7 @@
   <span class="md-ellipsis">
     
   
-    Deshacer
+    Deshacer y rehacer
   
 
     
@@ -4563,7 +4574,7 @@ lectura: primero la fila de arriba, cada fila de izquierda a derecha. Si desacti
 seleccionar un solo elemento.</p>
 <h2 id="configurarlos">Configurarlos<a class="headerlink" href="#configurarlos" title="Permanent link">&para;</a></h2>
 <p><img alt="" class="phone-shot" src="../../../images/es/tips/multiple-selection-2.webp" /> Toca <strong>✎</strong> en la <a href="../../layouts/edit/#the-selection-bar">barra de selección</a>: la ventana dice <strong>EDITANDO TODOS LOS CONTROLES SELECCIONADOS</strong>. (Un doble clic edita solo el elemento en el que hiciste clic.)</p>
-<p><img alt="" class="phone-shot" src="../../../images/en/tips/multiple-selection-3.webp" /> <strong>OK</strong>: su única ventana. Lo que hace cada ajuste para todos:</p>
+<p><img alt="" class="phone-shot" src="../../../images/es/tips/multiple-selection-3.webp" /> <strong>OK</strong>: su única ventana. Lo que hace cada ajuste para todos:</p>
 <div class="clear"></div>
 
 <table>

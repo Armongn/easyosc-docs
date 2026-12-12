@@ -67,6 +67,17 @@
 
     
     
+  
+  <script>
+    (function () {
+      var open = XMLHttpRequest.prototype.open;
+      XMLHttpRequest.prototype.open = function (method, url) {
+        arguments[1] = String(url).replace(/search\/search_index\.json$/, "search/search_index.en.json");
+        return open.apply(this, arguments);
+      };
+    })();
+  </script>
+
   </head>
   
   
@@ -3670,7 +3681,7 @@
   <span class="md-ellipsis">
     
   
-    Undo
+    Undo and redo
   
 
     
@@ -4570,7 +4581,7 @@
 <p>In <strong>DMX</strong>, type the <strong>CHANNEL</strong>: 1 to 512, the light's pan channel.</p>
 <p><img alt="" class="phone-shot below" src="../../images/en/tutorials/osc-and-dmx-2.webp" />
 3. <strong>UNIVERSE</strong>: leave it blank to use the one in <a href="../../settings/dmx/">⚙️ DMX</a>.
-4. Tick <strong>16 BITS</strong> for a finer move: it takes this channel and the next one.
+4. Tick <strong>16-BIT</strong> for a finer move: it takes this channel and the next one.
 5. Tap <strong>UPDATE</strong>, then <strong>EDIT</strong>.</p>
 </li>
 </ol>

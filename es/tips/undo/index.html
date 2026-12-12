@@ -33,7 +33,7 @@
     
     
       
-        <title>Deshacer - Documentación de easyOSC</title>
+        <title>Deshacer y rehacer - Documentación de easyOSC</title>
       
     
     
@@ -67,6 +67,17 @@
 
     
     
+  
+  <script>
+    (function () {
+      var open = XMLHttpRequest.prototype.open;
+      XMLHttpRequest.prototype.open = function (method, url) {
+        arguments[1] = String(url).replace(/search\/search_index\.json$/, "search/search_index.es.json");
+        return open.apply(this, arguments);
+      };
+    })();
+  </script>
+
   </head>
   
   
@@ -86,7 +97,7 @@
     <div data-md-component="skip">
       
         
-        <a href="#deshacer" class="md-skip">
+        <a href="#deshacer-y-rehacer" class="md-skip">
           Saltar a contenido
         </a>
       
@@ -121,7 +132,7 @@
         <div class="md-header__topic" data-md-component="header-topic">
           <span class="md-ellipsis">
             
-              Deshacer
+              Deshacer y rehacer
             
           </span>
         </div>
@@ -3603,6 +3614,24 @@
         
       
       
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Deshacer y rehacer
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
       <a href="./" class="md-nav__link md-nav__link--active">
         
   
@@ -3610,7 +3639,7 @@
   <span class="md-ellipsis">
     
   
-    Deshacer
+    Deshacer y rehacer
   
 
     
@@ -3619,6 +3648,36 @@
   
 
       </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="Tabla de contenidos">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Tabla de contenidos
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#rehacer" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Rehacer
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
       
     </li>
   
@@ -4432,6 +4491,25 @@
     
   
   
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Tabla de contenidos
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#rehacer" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Rehacer
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
 </nav>
                   </div>
                 </div>
@@ -4459,7 +4537,7 @@
 <p class="admonition-title">Consejo</p>
 <p>Un gesto o un atajo que vale la pena conocer. Todo está en la <a href="../../">documentación</a>.</p>
 </div>
-<h1 id="deshacer">Deshacer<a class="headerlink" href="#deshacer" title="Permanent link">&para;</a></h1>
+<h1 id="deshacer-y-rehacer">Deshacer y rehacer<a class="headerlink" href="#deshacer-y-rehacer" title="Permanent link">&para;</a></h1>
 <p><strong>↶</strong> deshace el último cambio, una y otra vez:</p>
 <ul>
 <li>en EDIT, en la <a href="../../layouts/edit-bar/">barra de edición</a>: un elemento agregado, movido, cambiado de tamaño, eliminado,
@@ -4468,7 +4546,14 @@
 <li>en el <a href="../../layouts/layout-organiser/">organizador de layouts</a> - y una vez cerrado, el ↶ de la barra de edición deshace lo que
   puso en las pestañas, cuando es lo último que se hizo.</li>
 </ul>
-<p><strong>Mantén presionado ↶</strong> en la barra de edición: aparece un pequeño <strong>↷</strong> encima. Cada toque en él rehace un paso que ↶ deshizo.</p>
+<h2 id="rehacer">Rehacer<a class="headerlink" href="#rehacer" title="Permanent link">&para;</a></h2>
+<ol>
+<li>En la <a href="../../layouts/edit-bar/">barra de edición</a>, <strong>mantén presionado ↶</strong>: aparece un <strong>↷</strong> encima.</li>
+<li>Desliza el dedo hasta el <strong>↷</strong>: se ilumina.</li>
+<li>Suelta: se rehace el último paso que ↶ deshizo. Si sueltas en otro lugar, nada cambia.</li>
+</ol>
+<p>Un paso cada vez, sea lo que sea que ↶ deshizo: un elemento, un layout puesto en una pestaña, un control de un layout integrado. Un ↷
+tenue: nada que rehacer - un cambio nuevo lo vacía.</p>
 <p>En Windows: <strong>Ctrl+Z</strong>, y <strong>Ctrl+Y</strong> para rehacer (consulta <a href="../keyboard-shortcuts/">Atajos de teclado</a>).</p>
 
 

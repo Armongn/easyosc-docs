@@ -67,6 +67,17 @@
 
     
     
+  
+  <script>
+    (function () {
+      var open = XMLHttpRequest.prototype.open;
+      XMLHttpRequest.prototype.open = function (method, url) {
+        arguments[1] = String(url).replace(/search\/search_index\.json$/, "search/search_index.es.json");
+        return open.apply(this, arguments);
+      };
+    })();
+  </script>
+
   </head>
   
   
@@ -3672,7 +3683,7 @@
   <span class="md-ellipsis">
     
   
-    Deshacer
+    Deshacer y rehacer
   
 
     
@@ -4557,7 +4568,8 @@ Uno por pestaña.</p>
 <p>Cada sensor, lo que lee y sus ajustes: consulta <a href="../../sensors/">Sensores</a>.</p>
 <h2 id="tocarlo">Tocarlo<a class="headerlink" href="#tocarlo" title="Permanent link">&para;</a></h2>
 <p>Tócalo: activado, los sensores del teléfono mueven los elementos asignados a ellos; desactivado, se detienen y los
-dedos los vuelven a controlar.</p>
+dedos los vuelven a controlar. <strong>PREDETERMINADO</strong>, en su ventana: encendido o apagado en reposo, y adonde lo devuelve
+<a href="../reset/">RESET</a>.</p>
 <h2 id="con-los-interruptores-propios-de-los-elementos">Con los interruptores propios de los elementos<a class="headerlink" href="#con-los-interruptores-propios-de-los-elementos" title="Permanent link">&para;</a></h2>
 <p>Un elemento asignado a un sensor puede llevar su propio interruptor <strong>SENSOR ON / OFF</strong> (<strong>AGREGAR UN INTERRUPTOR DE
 SENSOR A ESTE CONTROL</strong>, en su ventana). Sin él, su sensor siempre está activo, o lo activa el interruptor SENSORES de la

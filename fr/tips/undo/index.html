@@ -33,7 +33,7 @@
     
     
       
-        <title>Annuler - Documentation easyOSC</title>
+        <title>Annuler et rétablir - Documentation easyOSC</title>
       
     
     
@@ -67,6 +67,17 @@
 
     
     
+  
+  <script>
+    (function () {
+      var open = XMLHttpRequest.prototype.open;
+      XMLHttpRequest.prototype.open = function (method, url) {
+        arguments[1] = String(url).replace(/search\/search_index\.json$/, "search/search_index.fr.json");
+        return open.apply(this, arguments);
+      };
+    })();
+  </script>
+
   </head>
   
   
@@ -86,7 +97,7 @@
     <div data-md-component="skip">
       
         
-        <a href="#annuler" class="md-skip">
+        <a href="#annuler-et-retablir" class="md-skip">
           Aller au contenu
         </a>
       
@@ -121,7 +132,7 @@
         <div class="md-header__topic" data-md-component="header-topic">
           <span class="md-ellipsis">
             
-              Annuler
+              Annuler et rétablir
             
           </span>
         </div>
@@ -3603,6 +3614,24 @@
         
       
       
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Annuler et rétablir
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
       <a href="./" class="md-nav__link md-nav__link--active">
         
   
@@ -3610,7 +3639,7 @@
   <span class="md-ellipsis">
     
   
-    Annuler
+    Annuler et rétablir
   
 
     
@@ -3619,6 +3648,36 @@
   
 
       </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="Table des matières">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table des matières
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#retablir" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Rétablir
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
       
     </li>
   
@@ -4432,6 +4491,25 @@
     
   
   
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table des matières
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#retablir" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Rétablir
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
 </nav>
                   </div>
                 </div>
@@ -4459,7 +4537,7 @@
 <p class="admonition-title">Astuce</p>
 <p>Un geste ou un raccourci bon à savoir. Le tout est dans la <a href="../../">documentation</a>.</p>
 </div>
-<h1 id="annuler">Annuler<a class="headerlink" href="#annuler" title="Permanent link">&para;</a></h1>
+<h1 id="annuler-et-retablir">Annuler et rétablir<a class="headerlink" href="#annuler-et-retablir" title="Permanent link">&para;</a></h1>
 <p><strong>↶</strong> annule le dernier changement, encore et encore :</p>
 <ul>
 <li>en EDIT, sur la <a href="../../layouts/edit-bar/">barre d'édition</a> : un élément ajouté, déplacé, redimensionné, supprimé, réglé ;</li>
@@ -4467,8 +4545,14 @@
 <li>dans l'<a href="../../layouts/layout-organiser/">organiseur de layouts</a> - et une fois fermé, le ↶ de la barre d'édition reprend ce qu'il a
   mis sur les onglets, quand c'est la dernière chose faite.</li>
 </ul>
-<p><strong>Gardez le doigt sur ↶</strong> dans la barre d'édition : un petit <strong>↷</strong> apparaît au-dessus. Chaque clic dessus rétablit une étape que ↶ a
-annulée.</p>
+<h2 id="retablir">Rétablir<a class="headerlink" href="#retablir" title="Permanent link">&para;</a></h2>
+<ol>
+<li>Dans la <a href="../../layouts/edit-bar/">barre d'édition</a>, <strong>gardez le doigt sur ↶</strong> : un <strong>↷</strong> apparaît au-dessus.</li>
+<li>Glissez le doigt sur le <strong>↷</strong> : il s'allume.</li>
+<li>Relâchez : la dernière étape que ↶ a annulée est rétablie. Relâché ailleurs, rien ne change.</li>
+</ol>
+<p>Une étape à chaque fois, quoi que ↶ ait annulé : un élément, un layout mis sur un onglet, un contrôle d'un layout intégré. Un ↷ pâle :
+rien à rétablir - un nouveau changement le vide.</p>
 <p>Sous Windows : <strong>Ctrl+Z</strong>, et <strong>Ctrl+Y</strong> pour rétablir (voir <a href="../keyboard-shortcuts/">Raccourcis clavier</a>).</p>
 
 

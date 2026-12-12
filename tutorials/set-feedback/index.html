@@ -67,6 +67,17 @@
 
     
     
+  
+  <script>
+    (function () {
+      var open = XMLHttpRequest.prototype.open;
+      XMLHttpRequest.prototype.open = function (method, url) {
+        arguments[1] = String(url).replace(/search\/search_index\.json$/, "search/search_index.en.json");
+        return open.apply(this, arguments);
+      };
+    })();
+  </script>
+
   </head>
   
   
@@ -3692,7 +3703,7 @@
   <span class="md-ellipsis">
     
   
-    Undo
+    Undo and redo
   
 
     
@@ -4603,7 +4614,10 @@
 <ol>
 <li>Put a <a href="../../elements/toggle/">TOGGLE</a> on your layout, then double-click it in EDIT.</li>
 <li>In <strong>OSC</strong>, tap <strong>LEARN</strong> beside <strong>FORCE ADDRESS</strong>: <strong>LISTENING…</strong>.</li>
-<li>In your program, switch on what the toggle follows: its message comes in. Tap its line: the address is the toggle's.</li>
+<li>
+<p>In your program, switch on what the toggle follows: its message comes in. Tap its line: the address is the toggle's.</p>
+<p><img alt="LEARN" class="phone-shot below" src="../../images/en/tutorials/set-feedback-1.webp" /></p>
+</li>
 </ol>
 <h2 id="3-the-value-by-learn">3. The value, by LEARN<a class="headerlink" href="#3-the-value-by-learn" title="Permanent link">&para;</a></h2>
 <ol>
