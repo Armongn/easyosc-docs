@@ -497,6 +497,8 @@
       
         
       
+        
+      
     
     
     
@@ -2853,6 +2855,33 @@
   
   
     <li class="md-nav__item">
+      <a href="../../changelogs/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Changelogs
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
       <a href="../../licence/" class="md-nav__link">
         
   
@@ -3323,6 +3352,17 @@
     <span class="md-ellipsis">
       
         Ensuite
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#see-what-goes-through" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Voir ce qui passe
       
     </span>
   </a>
@@ -4297,6 +4337,10 @@
       
         
       
+        
+      
+        
+      
     
     
     
@@ -4437,6 +4481,33 @@
   
   
     <li class="md-nav__item">
+      <a href="../../node/gamepad/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    GAMEPAD
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
       <a href="../../node/settings/" class="md-nav__link">
         
   
@@ -4472,6 +4543,33 @@
     
   
     À PROPOS
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../node/changelogs/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Changelogs
   
 
     
@@ -4588,6 +4686,17 @@
   
 </li>
       
+        <li class="md-nav__item">
+  <a href="#see-what-goes-through" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Voir ce qui passe
+      
+    </span>
+  </a>
+  
+</li>
+      
     </ul>
   
 </nav>
@@ -4618,7 +4727,7 @@
 <p>Pas à pas, du début à la fin. Chaque réglage utilisé est expliqué dans la <a href="../../">documentation</a>.</p>
 </div>
 <h1 id="connecter-le-node"><img alt="" class="add-icon" src="../../../images/fr/icons/node.png" /> Connecter le NODE<a class="headerlink" href="#connecter-le-node" title="Permanent link">&para;</a></h1>
-<p><img alt="easyOSCNode on the computer" class="pc-shot" src="../../../images/fr/tutorials/connect-node-1.webp" /></p>
+<p><img alt="easyOSCNode sur l'ordinateur, en attente d'un téléphone" class="pc-shot" src="../../../images/fr/node/window.webp" /></p>
 <p>Le <a href="../../settings/node/">NODE</a> (<a href="../../glossary/#easyoscnode">easyOSCNode</a>) relaie le téléphone par un ordinateur Windows : tout ce qu'envoie easyOSC part
 de l'ordinateur, sur ses propres réseaux, un réseau de spectacle câblé sans Wi-Fi par exemple.</p>
 <h2 id="install-it">L'installer<a class="headerlink" href="#install-it" title="Permanent link">&para;</a></h2>
@@ -4641,15 +4750,15 @@ de l'ordinateur, sur ses propres réseaux, un réseau de spectacle câblé sans 
 <li>Lancez le NODE : il se connecte tout seul.</li>
 </ol>
 <h2 id="then">Ensuite<a class="headerlink" href="#then" title="Permanent link">&para;</a></h2>
+<p><img alt="Le NODE, un téléphone relié" class="pc-shot" src="../../../images/fr/node/phone.webp" /></p>
 <p>La tuile NODE de ⚙️ dit <em>CONNECTÉ</em>. La fenêtre du NODE liste ce qui sort, et vers où, et <strong>PAUSE</strong> l'arrête.
 <strong>ORDINATEURS CONNUS</strong>, sur le téléphone, reconnecte ou oublie un ordinateur.</p>
-<p><img alt="Le MONITEUR du NODE" class="pc-shot" src="../../../images/fr/tutorials/node-monitor.webp" /></p>
-<p><strong>MONITEUR</strong>, en haut de la fenêtre du NODE, montre ce qui entre et ce qui sort, en trois onglets : <strong>OSC</strong>, <strong>DMX</strong> et
-<strong>MIDI</strong>. <strong>ENTRÉE</strong> est ce qui arrive sur l'IP et le port tapés (<code>0.0.0.0</code> et <code>13000</code> au départ) une fois <strong>ÉCOUTER</strong> cliqué ;
-<strong>SORTIE</strong> est ce que le NODE envoie. Le DMX montre l'Art-Net ou le sACN dans une grille de 512 univers, allumés selon la
-règle choisie (un canal au-dessus de 0, un paquet reçu, une valeur qui change) : cliquez sur l'un d'eux pour voir ses
-canaux, en grille ou en tableau, en 0-255 ou en %. Un port que le logiciel du spectacle écoute déjà, sur le même PC, ne
-peut pas être écouté aussi ; le broadcast Art-Net et le sACN le peuvent. Fermé, il n'écoute rien.</p>
+<div class="clear"></div>
+
+<h2 id="see-what-goes-through">Voir ce qui passe<a class="headerlink" href="#see-what-goes-through" title="Permanent link">&para;</a></h2>
+<p><img alt="Le MONITEUR du NODE" class="pc-shot" src="../../../images/fr/node/dmx.webp" /></p>
+<p>L'onglet <strong>MONITEUR</strong> montre ce qui entre et ce qui sort, en direct : l'OSC, le DMX, le MIDI et les manettes. Rien n'arrive ?
+Une ligne orange dit pourquoi. Tout est là : <a href="../../node/monitor/">MONITEUR</a>.</p>
 
 
 

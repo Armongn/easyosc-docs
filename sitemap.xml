@@ -17,6 +17,14 @@
         <xhtml:link rel="alternate" hreflang="fr" href="https://armongn.github.io/easyosc-docs/fr/about/"/>
     </url>
     <url>
+        <loc>https://armongn.github.io/easyosc-docs/changelogs/</loc>
+        <lastmod>2026-12-12</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://armongn.github.io/easyosc-docs/changelogs/"/>
+        <xhtml:link rel="alternate" hreflang="es" href="https://armongn.github.io/easyosc-docs/es/changelogs/"/>
+        <xhtml:link rel="alternate" hreflang="fr" href="https://armongn.github.io/easyosc-docs/fr/changelogs/"/>
+    </url>
+    <url>
         <loc>https://armongn.github.io/easyosc-docs/glossary/</loc>
         <lastmod>2026-12-12</lastmod>
         <changefreq>daily</changefreq>
@@ -375,6 +383,22 @@
         <xhtml:link rel="alternate" hreflang="en" href="https://armongn.github.io/easyosc-docs/node/about/"/>
         <xhtml:link rel="alternate" hreflang="es" href="https://armongn.github.io/easyosc-docs/es/node/about/"/>
         <xhtml:link rel="alternate" hreflang="fr" href="https://armongn.github.io/easyosc-docs/fr/node/about/"/>
+    </url>
+    <url>
+        <loc>https://armongn.github.io/easyosc-docs/node/changelogs/</loc>
+        <lastmod>2026-12-12</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://armongn.github.io/easyosc-docs/node/changelogs/"/>
+        <xhtml:link rel="alternate" hreflang="es" href="https://armongn.github.io/easyosc-docs/es/node/changelogs/"/>
+        <xhtml:link rel="alternate" hreflang="fr" href="https://armongn.github.io/easyosc-docs/fr/node/changelogs/"/>
+    </url>
+    <url>
+        <loc>https://armongn.github.io/easyosc-docs/node/gamepad/</loc>
+        <lastmod>2026-12-12</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://armongn.github.io/easyosc-docs/node/gamepad/"/>
+        <xhtml:link rel="alternate" hreflang="es" href="https://armongn.github.io/easyosc-docs/es/node/gamepad/"/>
+        <xhtml:link rel="alternate" hreflang="fr" href="https://armongn.github.io/easyosc-docs/fr/node/gamepad/"/>
     </url>
     <url>
         <loc>https://armongn.github.io/easyosc-docs/node/monitor/</loc>
@@ -889,6 +913,14 @@
         <xhtml:link rel="alternate" hreflang="es" href="https://armongn.github.io/easyosc-docs/es/about/"/>
     </url>
     <url>
+        <loc>https://armongn.github.io/easyosc-docs/fr/changelogs/</loc>
+        <lastmod>2026-12-12</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="fr" href="https://armongn.github.io/easyosc-docs/fr/changelogs/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://armongn.github.io/easyosc-docs/changelogs/"/>
+        <xhtml:link rel="alternate" hreflang="es" href="https://armongn.github.io/easyosc-docs/es/changelogs/"/>
+    </url>
+    <url>
         <loc>https://armongn.github.io/easyosc-docs/fr/glossary/</loc>
         <lastmod>2026-12-12</lastmod>
         <changefreq>daily</changefreq>
@@ -1247,6 +1279,22 @@
         <xhtml:link rel="alternate" hreflang="fr" href="https://armongn.github.io/easyosc-docs/fr/node/about/"/>
         <xhtml:link rel="alternate" hreflang="en" href="https://armongn.github.io/easyosc-docs/node/about/"/>
         <xhtml:link rel="alternate" hreflang="es" href="https://armongn.github.io/easyosc-docs/es/node/about/"/>
+    </url>
+    <url>
+        <loc>https://armongn.github.io/easyosc-docs/fr/node/changelogs/</loc>
+        <lastmod>2026-12-12</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="fr" href="https://armongn.github.io/easyosc-docs/fr/node/changelogs/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://armongn.github.io/easyosc-docs/node/changelogs/"/>
+        <xhtml:link rel="alternate" hreflang="es" href="https://armongn.github.io/easyosc-docs/es/node/changelogs/"/>
+    </url>
+    <url>
+        <loc>https://armongn.github.io/easyosc-docs/fr/node/gamepad/</loc>
+        <lastmod>2026-12-12</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="fr" href="https://armongn.github.io/easyosc-docs/fr/node/gamepad/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://armongn.github.io/easyosc-docs/node/gamepad/"/>
+        <xhtml:link rel="alternate" hreflang="es" href="https://armongn.github.io/easyosc-docs/es/node/gamepad/"/>
     </url>
     <url>
         <loc>https://armongn.github.io/easyosc-docs/fr/node/monitor/</loc>
@@ -1761,6 +1809,14 @@
         <xhtml:link rel="alternate" hreflang="fr" href="https://armongn.github.io/easyosc-docs/fr/about/"/>
     </url>
     <url>
+        <loc>https://armongn.github.io/easyosc-docs/es/changelogs/</loc>
+        <lastmod>2026-12-12</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="es" href="https://armongn.github.io/easyosc-docs/es/changelogs/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://armongn.github.io/easyosc-docs/changelogs/"/>
+        <xhtml:link rel="alternate" hreflang="fr" href="https://armongn.github.io/easyosc-docs/fr/changelogs/"/>
+    </url>
+    <url>
         <loc>https://armongn.github.io/easyosc-docs/es/glossary/</loc>
         <lastmod>2026-12-12</lastmod>
         <changefreq>daily</changefreq>
@@ -2119,6 +2175,22 @@
         <xhtml:link rel="alternate" hreflang="es" href="https://armongn.github.io/easyosc-docs/es/node/about/"/>
         <xhtml:link rel="alternate" hreflang="en" href="https://armongn.github.io/easyosc-docs/node/about/"/>
         <xhtml:link rel="alternate" hreflang="fr" href="https://armongn.github.io/easyosc-docs/fr/node/about/"/>
+    </url>
+    <url>
+        <loc>https://armongn.github.io/easyosc-docs/es/node/changelogs/</loc>
+        <lastmod>2026-12-12</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="es" href="https://armongn.github.io/easyosc-docs/es/node/changelogs/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://armongn.github.io/easyosc-docs/node/changelogs/"/>
+        <xhtml:link rel="alternate" hreflang="fr" href="https://armongn.github.io/easyosc-docs/fr/node/changelogs/"/>
+    </url>
+    <url>
+        <loc>https://armongn.github.io/easyosc-docs/es/node/gamepad/</loc>
+        <lastmod>2026-12-12</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="es" href="https://armongn.github.io/easyosc-docs/es/node/gamepad/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://armongn.github.io/easyosc-docs/node/gamepad/"/>
+        <xhtml:link rel="alternate" hreflang="fr" href="https://armongn.github.io/easyosc-docs/fr/node/gamepad/"/>
     </url>
     <url>
         <loc>https://armongn.github.io/easyosc-docs/es/node/monitor/</loc>
