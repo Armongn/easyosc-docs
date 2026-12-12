@@ -6,7 +6,9 @@
 // sensors icons there », and 2026-12-12 ~02:35): + ADD's icons (images/en/add/<slug>.png) and the SENSORS menu's
 // (images/en/sensors/icon-<slug>.png) - the pages' own names; a page with no icon stays as it was.
 (function () {
-  var ICONS = { settings: "images/en/icons/", elements: "images/en/add/", sensors: "images/en/sensors/icon-" };
+  // THE NODE'S PAGES (his words 2026-12-12: « dans la doc, tu mettras tout les icones des tabs à gauche (comme partout ailleurs) »): its own
+  // drawings (NodeRender glyphs), ☰ and ? with them.
+  var ICONS = { settings: "images/en/icons/", elements: "images/en/add/", sensors: "images/en/sensors/icon-", node: "images/en/icons/node-" };
 
   function root() {
     var config = document.getElementById("__config");
@@ -20,7 +22,7 @@
     document.querySelectorAll(".md-nav__link[href]").forEach(function (link) {
       if (link.querySelector("img.tile-icon")) return;
       var path = new URL(link.getAttribute("href"), location.href).pathname;
-      var found = path.match(/\/(settings|elements|sensors)\/([a-z-]+)\/(index\.html)?$/);
+      var found = path.match(/\/(settings|elements|sensors|node)\/([a-z-]+)\/(index\.html)?$/);
       // SENSORS' own heading: the app's SENSORS tile's icon (his words 2026-12-12: « mettre l'icone "capteurs" a coté des capteurs »).
       if (!found && /\/sensors\/(index\.html)?$/.test(path)) found = [path, "settings", "sensors", "heading"];
       // ELEMENTS' own: GROUPS' icon (his words the same day: « a coté de "elements", met l'icone des GROUPS qui est assez parlante »).
