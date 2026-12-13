@@ -29,7 +29,7 @@
   margin-right: 0.45em;
 }
 /* A PROGRAM'S OWN ICON before its name (DOWNLOADS, his red squares of 2026-12-13: « put the app and node icons there »): the app's and
-   the node's, as Windows shows them - taller than a menu's icon. */
+   the node's (icons/node.png, as its own page) - taller than a menu's icon. */
 .md-typeset img.add-icon.app-icon { height: 2.1em; margin-right: 0.5em; }
 
 /* IN THE TABLES, ALWAYS ABOVE ITS WORDS (his words 2026-12-08 14:03: « dans les tableaux de sensors et de elements, mets toujours le
