@@ -1,13 +1,29 @@
 ---
 sources:
   - easyOSC/Lang/windows/settings.txt
-checked: df63afdd
+checked: e7a12c61
 toc_left: true
 hide:
   - toc
 ---
 
 # Descargas
+
+## easyOSC para Windows
+
+easyOSC mismo en una computadora: los mismos elementos y los mismos layouts que en el teléfono, con el mouse y su rueda. Lo que
+solo tiene el teléfono (sus sensores, el infrarrojo, el Bluetooth) se queda en el teléfono.
+
+--8<-- "_includes/windows-downloads.es.md"
+
+**Para abrirlo**, una vez por computadora, con [easyOSC Pro](https://play.google.com/store/apps/details?id=com.vincentlemoigne.easyosc.pro):
+
+1. Abre easyOSC en la computadora: muestra un código QR.
+2. En el teléfono, en easyOSC Pro: **⚙️** > **VINCULACIÓN CON EL NODE** > **ESCANEAR UN QR**, y escanéalo.
+3. Escribe en la computadora el código que muestra el teléfono y luego **DESBLOQUEAR**.
+
+¿Windows dice “Windows protegió su PC”? El instalador no está firmado: haz clic en **Más información** y luego en
+**Ejecutar de todas formas**.
 
 ## easyOSCNode
 

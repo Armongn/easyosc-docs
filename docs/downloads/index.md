@@ -1,13 +1,28 @@
 ---
 sources:
   - easyOSC/Lang/windows/settings.txt
-checked: df63afdd
+checked: e7a12c61
 toc_left: true
 hide:
   - toc
 ---
 
 # Downloads
+
+## easyOSC for Windows
+
+easyOSC itself on a computer: the same elements and the same layouts as on the phone, with the mouse and its wheel. What the
+phone alone has (its sensors, infrared, Bluetooth) stays on the phone.
+
+--8<-- "_includes/windows-downloads.md"
+
+**To open it**, once for each computer, with [easyOSC Pro](https://play.google.com/store/apps/details?id=com.vincentlemoigne.easyosc.pro):
+
+1. Run easyOSC on the computer: it shows a QR code.
+2. On the phone, in easyOSC Pro: **⚙️** > **NODE PAIRING** > **SCAN A QR**, and scan it.
+3. Type the code the phone shows on the computer, then **UNLOCK**.
+
+Windows says “Windows protected your PC”? The installer is not signed: click **More info**, then **Run anyway**.
 
 ## easyOSCNode
 
