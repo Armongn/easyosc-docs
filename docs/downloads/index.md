@@ -24,7 +24,7 @@ phone alone has (its sensors, infrared, Bluetooth) stays on the phone.
 
 Windows says “Windows protected your PC”? The installer is not signed: click **More info**, then **Run anyway**.
 
-## ![](../images/en/icons/app-node.png){ .add-icon .app-icon } easyOSCNode
+## ![](../images/en/icons/node.png){ .add-icon .app-icon } easyOSCNode
 
 The free program the phone sends through, from a computer: [easyOSCNode](../node/index.md).
 

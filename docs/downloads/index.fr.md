@@ -24,7 +24,7 @@ Ce que seul le téléphone possède (ses capteurs, l'infrarouge, le Bluetooth) r
 
 Windows affiche « Windows a protégé votre ordinateur » ? L'installateur n'est pas signé : cliquez sur **Informations complémentaires**, puis sur **Exécuter quand même**.
 
-## ![](../images/en/icons/app-node.png){ .add-icon .app-icon } easyOSCNode
+## ![](../images/en/icons/node.png){ .add-icon .app-icon } easyOSCNode
 
 Le programme gratuit par lequel le téléphone envoie, depuis un ordinateur : [easyOSCNode](../node/index.md).
 

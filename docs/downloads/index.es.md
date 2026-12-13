@@ -25,7 +25,7 @@ solo tiene el teléfono (sus sensores, el infrarrojo, el Bluetooth) se queda en 
 ¿Windows dice “Windows protegió su PC”? El instalador no está firmado: haz clic en **Más información** y luego en
 **Ejecutar de todas formas**.
 
-## ![](../images/en/icons/app-node.png){ .add-icon .app-icon } easyOSCNode
+## ![](../images/en/icons/node.png){ .add-icon .app-icon } easyOSCNode
 
 El programa gratuito a través del cual envía el teléfono, desde una computadora: [easyOSCNode](../node/index.md).
 
