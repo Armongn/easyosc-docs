@@ -9,7 +9,7 @@ hide:
 
 # Downloads
 
-## easyOSC for Windows
+## ![](../images/en/icons/app-windows.svg){ .add-icon .app-icon } easyOSC for Windows
 
 easyOSC itself on a computer: the same elements and the same layouts as on the phone, with the mouse and its wheel. What the
 phone alone has (its sensors, infrared, Bluetooth) stays on the phone.
@@ -24,7 +24,7 @@ phone alone has (its sensors, infrared, Bluetooth) stays on the phone.
 
 Windows says “Windows protected your PC”? The installer is not signed: click **More info**, then **Run anyway**.
 
-## easyOSCNode
+## ![](../images/en/icons/app-node.png){ .add-icon .app-icon } easyOSCNode
 
 The free program the phone sends through, from a computer: [easyOSCNode](../node/index.md).
 

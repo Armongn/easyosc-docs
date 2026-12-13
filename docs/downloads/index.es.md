@@ -9,7 +9,7 @@ hide:
 
 # Descargas
 
-## easyOSC para Windows
+## ![](../images/en/icons/app-windows.svg){ .add-icon .app-icon } easyOSC para Windows
 
 easyOSC mismo en una computadora: los mismos elementos y los mismos layouts que en el teléfono, con el mouse y su rueda. Lo que
 solo tiene el teléfono (sus sensores, el infrarrojo, el Bluetooth) se queda en el teléfono.
@@ -25,7 +25,7 @@ solo tiene el teléfono (sus sensores, el infrarrojo, el Bluetooth) se queda en 
 ¿Windows dice “Windows protegió su PC”? El instalador no está firmado: haz clic en **Más información** y luego en
 **Ejecutar de todas formas**.
 
-## easyOSCNode
+## ![](../images/en/icons/app-node.png){ .add-icon .app-icon } easyOSCNode
 
 El programa gratuito a través del cual envía el teléfono, desde una computadora: [easyOSCNode](../node/index.md).
 
