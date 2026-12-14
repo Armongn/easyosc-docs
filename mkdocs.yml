@@ -3,7 +3,7 @@ site_url: https://armongn.github.io/easyosc-docs/
 site_description: How to use easyOSC, the phone remote that sends OSC, DMX and more.
 # THE MENTION (his « pense bien à rajouter les mentions de copyright dans la doc partout ou c'est nécessaire », 2026-12-02;
 # docs/copyright/4-mentions-et-licence.md): at the foot of every page, its LICENCE linked - French in the fr block below.
-copyright: '© 2026 Vincent Le Moigne. All rights reserved. · <a href="/easyosc-docs/licence/">Licence</a>'
+copyright: '© 2026 Vincent Le Moigne. All rights reserved. · <a href="/easyosc-docs/licence/">Licence</a> · <a href="/easyosc-docs/privacy/">Privacy</a>'
 # THE ✎ ON EACH PAGE opens its file (in the language shown) in GitHub's editor - hidden from visitors, shown in a browser
 # that opened the site once with ?vlm-edit in its address (assets/editor.js; ?vlm-edit=off hides it again).
 repo_url: https://github.com/Armongn/easyosc-docs
@@ -75,8 +75,9 @@ plugins:
           build: true
           site_name: Documentation easyOSC
           site_description: Comment utiliser easyOSC, la télécommande sur téléphone qui envoie de l'OSC, du DMX et plus.
-          copyright: '© 2026 Vincent Le Moigne. Tous droits réservés. · <a href="/easyosc-docs/fr/licence/">Licence</a>'
+          copyright: '© 2026 Vincent Le Moigne. Tous droits réservés. · <a href="/easyosc-docs/fr/licence/">Licence</a> · <a href="/easyosc-docs/fr/privacy/">Confidentialité</a>'
           nav_translations:
+            "Privacy policy": "Confidentialité"
             "Documentation": "Documentation"
             "Home": "Accueil"
             "Getting started": "Premiers pas"
@@ -140,8 +141,9 @@ plugins:
           build: true
           site_name: Documentación de easyOSC
           site_description: Cómo usar easyOSC, el control remoto en el teléfono que envía OSC, DMX y más.
-          copyright: '© 2026 Vincent Le Moigne. Todos los derechos reservados. · <a href="/easyosc-docs/es/licence/">Licencia</a>'
+          copyright: '© 2026 Vincent Le Moigne. Todos los derechos reservados. · <a href="/easyosc-docs/es/licence/">Licencia</a> · <a href="/easyosc-docs/es/privacy/">Privacidad</a>'
           nav_translations:
+            "Privacy policy": "Privacidad"
             "Documentation": "Documentación"
             "Home": "Inicio"
             "Getting started": "Primeros pasos"
@@ -336,6 +338,7 @@ nav:
       # principale, une page changelogs dans la secion node »): the app's written by tools/docs.py gen, the node's by hand.
       - Changelogs: changelogs.md
       - Licence: licence.md
+      - Privacy policy: privacy.md
   - Tutorials:
       - Tutorials: tutorials/index.md
       - Send OSC to another machine: tutorials/send-osc.md
