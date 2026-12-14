@@ -6,7 +6,7 @@ sources:
 checked: c8d15ec5
 ---
 
-# ![](../images/es/sensors/icon-aim.png){ .add-icon } APUNTAR
+# ![](../images/en/sensors/icon-aim.png){ .add-icon } APUNTAR
 
 ![Its settings in the EDIT window](../images/es/sensors/aim.webp){ .phone-shot }
 

@@ -6,7 +6,7 @@ sources:
 checked: c8d15ec5
 ---
 
-# ![](../images/es/sensors/icon-rotation.png){ .add-icon } ROTACIÓN
+# ![](../images/en/sensors/icon-rotation.png){ .add-icon } ROTACIÓN
 
 ![Its settings in the EDIT window](../images/es/sensors/rotation.webp){ .phone-shot }
 

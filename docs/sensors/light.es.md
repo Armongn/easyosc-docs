@@ -6,7 +6,7 @@ sources:
 checked: c8d15ec5
 ---
 
-# ![](../images/es/sensors/icon-light.png){ .add-icon } LUZ
+# ![](../images/en/sensors/icon-light.png){ .add-icon } LUZ
 
 ![Its settings in the EDIT window](../images/es/sensors/light.webp){ .phone-shot }
 

@@ -5,7 +5,7 @@ sources:
 checked: 3725c96f
 ---
 
-# ![](../images/es/icons/osc.png){ .add-icon } La misma señal en OSC y en DMX
+# ![](../images/en/icons/osc.png){ .add-icon } La misma señal en OSC y en DMX
 
 !!! abstract "Tutorial"
     Paso a paso, de principio a fin. Cada ajuste que usa se explica en la [documentación](../index.md).

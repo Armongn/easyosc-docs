@@ -6,7 +6,7 @@ sources:
 checked: c8d15ec5
 ---
 
-# ![](../images/es/sensors/icon-heading.png){ .add-icon } RUMBO
+# ![](../images/en/sensors/icon-heading.png){ .add-icon } RUMBO
 
 ![Its settings in the EDIT window](../images/es/sensors/heading.webp){ .phone-shot }
 

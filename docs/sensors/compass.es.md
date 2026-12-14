@@ -6,7 +6,7 @@ sources:
 checked: c8d15ec5
 ---
 
-# ![](../images/es/sensors/icon-compass.png){ .add-icon } BRÚJULA
+# ![](../images/en/sensors/icon-compass.png){ .add-icon } BRÚJULA
 
 ![Its settings in the EDIT window](../images/es/sensors/compass.webp){ .phone-shot }
 

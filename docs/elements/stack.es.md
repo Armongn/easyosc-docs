@@ -5,7 +5,7 @@ sources:
 checked: c8d15ec5
 ---
 
-# ![](../images/es/add/stack.png){ .add-icon } STACK
+# ![](../images/en/add/stack.png){ .add-icon } STACK
 
 <div class="element-top" markdown>
 ![The STACK](../images/es/elements/stack.webp){ .element-shot }

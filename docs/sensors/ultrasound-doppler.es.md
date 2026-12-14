@@ -6,7 +6,7 @@ sources:
 checked: c8d15ec5
 ---
 
-# ![](../images/es/sensors/icon-ultrasound-doppler.png){ .add-icon } DOPPLER ULTRASÓNICO
+# ![](../images/en/sensors/icon-ultrasound-doppler.png){ .add-icon } DOPPLER ULTRASÓNICO
 
 ![Its settings in the EDIT window](../images/es/sensors/ultrasound-doppler.webp){ .phone-shot }
 

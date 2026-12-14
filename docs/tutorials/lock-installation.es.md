@@ -8,7 +8,7 @@ checked: c8d15ec5
 !!! abstract "Tutorial"
     Paso a paso, de principio a fin. Cada ajuste que usa se explica en la [documentación](../index.md).
 
-# ![](../images/es/icons/lock.png){ .add-icon } Bloquear la app para una instalación
+# ![](../images/en/icons/lock.png){ .add-icon } Bloquear la app para una instalación
 
 Un teléfono o una tableta que se queda en una pared o en un escritorio: un museo, una sala de juntas, una tienda.
 Bloqueado, solo muestra las pestañas que conservas, sin EDIT, hasta que un PIN lo desbloquea.

@@ -5,7 +5,7 @@ sources:
 checked: c8d15ec5
 ---
 
-# ![](../images/es/add/keys.png){ .add-icon } TECLAS
+# ![](../images/en/add/keys.png){ .add-icon } TECLAS
 
 <div class="element-top" markdown>
 ![The KEYS](../images/es/elements/keys.webp){ .element-shot }

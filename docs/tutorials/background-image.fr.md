@@ -5,7 +5,7 @@ sources:
 checked: cfbaaec6
 ---
 
-# ![](../images/fr/icons/picture.svg){ .add-icon } Votre propre image de fond
+# ![](../images/en/icons/picture.svg){ .add-icon } Votre propre image de fond
 
 !!! abstract "Tutoriel"
     Pas à pas, du début à la fin. Chaque réglage utilisé est expliqué dans la [documentation](../index.md).

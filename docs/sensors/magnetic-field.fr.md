@@ -6,7 +6,7 @@ sources:
 checked: c8d15ec5
 ---
 
-# ![](../images/fr/sensors/icon-magnetic-field.png){ .add-icon } CHAMP MAGNÉTIQUE
+# ![](../images/en/sensors/icon-magnetic-field.png){ .add-icon } CHAMP MAGNÉTIQUE
 
 ![Its settings in the EDIT window](../images/fr/sensors/magnetic-field.webp){ .phone-shot }
 

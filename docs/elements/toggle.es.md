@@ -7,7 +7,7 @@ sources:
 checked: c8d15ec5
 ---
 
-# ![](../images/es/add/toggle.png){ .add-icon } TOGGLE
+# ![](../images/en/add/toggle.png){ .add-icon } TOGGLE
 
 <div class="element-top" markdown>
 ![The TOGGLE](../images/es/elements/toggle.webp){ .element-shot }

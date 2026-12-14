@@ -7,7 +7,7 @@ sources:
 checked: c8d15ec5
 ---
 
-# ![](../images/es/add/trigger.png){ .add-icon } TRIGGER
+# ![](../images/en/add/trigger.png){ .add-icon } TRIGGER
 
 <div class="element-top" markdown>
 ![The TRIGGER](../images/es/elements/trigger.webp){ .element-shot }

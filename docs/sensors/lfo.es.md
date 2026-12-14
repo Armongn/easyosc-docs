@@ -6,7 +6,7 @@ sources:
 checked: c8d15ec5
 ---
 
-# ![](../images/es/sensors/icon-lfo.png){ .add-icon } LFO
+# ![](../images/en/sensors/icon-lfo.png){ .add-icon } LFO
 
 ![Its settings in the EDIT window](../images/es/sensors/lfo.webp){ .phone-shot }
 

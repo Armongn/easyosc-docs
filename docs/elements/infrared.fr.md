@@ -6,7 +6,7 @@ sources:
 checked: c8d15ec5
 ---
 
-# ![](../images/fr/add/infrared.png){ .add-icon } INFRAROUGE
+# ![](../images/en/add/infrared.png){ .add-icon } INFRAROUGE
 
 <div class="element-top" markdown>
 ![The INFRARED](../images/fr/elements/infrared.webp){ .element-shot }

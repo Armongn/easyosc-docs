@@ -6,7 +6,7 @@ sources:
 checked: c8d15ec5
 ---
 
-# ![](../images/es/sensors/icon-phone-clock.png){ .add-icon } RELOJ DEL TELÉFONO
+# ![](../images/en/sensors/icon-phone-clock.png){ .add-icon } RELOJ DEL TELÉFONO
 
 ![Its settings in the EDIT window](../images/es/sensors/phone-clock.webp){ .phone-shot }
 

@@ -7,7 +7,7 @@ sources:
 checked: c8d15ec5
 ---
 
-# ![](../images/es/add/fixture-test.png){ .add-icon } FIXTURE TEST
+# ![](../images/en/add/fixture-test.png){ .add-icon } FIXTURE TEST
 
 <div class="element-top" markdown>
 ![The FIXTURE TEST](../images/es/elements/fixture-test.webp){ .element-shot }

@@ -6,7 +6,7 @@ sources:
 checked: c8d15ec5
 ---
 
-# ![](../images/fr/add/colour.png){ .add-icon } COLOUR
+# ![](../images/en/add/colour.png){ .add-icon } COLOUR
 
 <div class="element-top" markdown>
 ![The COLOUR](../images/fr/elements/colour.webp){ .element-shot }

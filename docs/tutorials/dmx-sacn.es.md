@@ -7,7 +7,7 @@ checked: c8d15ec5
 !!! abstract "Tutorial"
     Paso a paso, de principio a fin. Cada ajuste que usa se explica en la [documentación](../index.md).
 
-# ![](../images/es/icons/dmx.png){ .add-icon } Enviar DMX por sACN
+# ![](../images/en/icons/dmx.png){ .add-icon } Enviar DMX por sACN
 
 [sACN](../glossary.md#sacn) (E1.31) también lleva el [DMX](../glossary.md#dmx) por la red, en
 [multicast](../glossary.md#multicast): cada universo tiene su propio grupo, y los receptores que lo quieren se unen a él.

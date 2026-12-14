@@ -6,7 +6,7 @@ sources:
 checked: 966406cc
 ---
 
-# ![](../images/fr/add/tcp.png){ .add-icon } TCP
+# ![](../images/en/add/tcp.png){ .add-icon } TCP
 
 <div class="element-top" markdown>
 ![The TCP](../images/fr/elements/tcp.webp){ .element-shot }

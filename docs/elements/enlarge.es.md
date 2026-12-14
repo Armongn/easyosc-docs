@@ -5,7 +5,7 @@ sources:
 checked: c8d15ec5
 ---
 
-# ![](../images/es/add/enlarge.png){ .add-icon } ENLARGE
+# ![](../images/en/add/enlarge.png){ .add-icon } ENLARGE
 
 <div class="element-top" markdown>
 ![The ENLARGE](../images/es/elements/enlarge.webp){ .element-shot }

@@ -5,7 +5,7 @@ sources:
 checked: c8d15ec5
 ---
 
-# ![](../images/es/add/keyboard.png){ .add-icon } TECLADO
+# ![](../images/en/add/keyboard.png){ .add-icon } TECLADO
 
 <div class="element-top" markdown>
 ![The KEYBOARD](../images/es/elements/keyboard.webp){ .element-shot }

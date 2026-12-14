@@ -6,7 +6,7 @@ sources:
 checked: c8d15ec5
 ---
 
-# ![](../images/es/add/timecode.png){ .add-icon } TIMECODE
+# ![](../images/en/add/timecode.png){ .add-icon } TIMECODE
 
 <div class="element-top" markdown>
 ![The TIMECODE](../images/es/elements/timecode.webp){ .element-shot }

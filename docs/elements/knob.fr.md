@@ -6,7 +6,7 @@ sources:
 checked: c8d15ec5
 ---
 
-# ![](../images/fr/add/knob.png){ .add-icon } POTARD
+# ![](../images/en/add/knob.png){ .add-icon } POTARD
 
 <div class="element-top" markdown>
 ![The KNOB](../images/fr/elements/knob.webp){ .element-shot }

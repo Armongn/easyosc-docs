@@ -8,7 +8,7 @@ checked: 78cd3c28
 !!! abstract "Tutorial"
     Paso a paso, de principio a fin. Cada ajuste que usa se explica en la [documentación](../index.md).
 
-# ![](../images/es/icons/node.png){ .add-icon } Conectar el NODE
+# ![](../images/en/icons/node.png){ .add-icon } Conectar el NODE
 
 ![easyOSCNode en la computadora, esperando un teléfono](../images/es/node/window.webp){ .pc-shot }
 

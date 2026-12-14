@@ -7,7 +7,7 @@ sources:
 checked: 7c660eec
 ---
 
-# ![](../images/es/icons/node.png){ .add-icon } easyOSCNode
+# ![](../images/en/icons/node.png){ .add-icon } easyOSCNode
 
 ![La ventana del NODE, un teléfono enlazado](../images/es/node/phone.webp){ .pc-shot }
 

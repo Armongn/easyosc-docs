@@ -6,7 +6,7 @@ sources:
 checked: c8d15ec5
 ---
 
-# ![](../images/es/sensors/icon-magnetic-field.png){ .add-icon } CAMPO MAGNÉTICO
+# ![](../images/en/sensors/icon-magnetic-field.png){ .add-icon } CAMPO MAGNÉTICO
 
 ![Its settings in the EDIT window](../images/es/sensors/magnetic-field.webp){ .phone-shot }
 

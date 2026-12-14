@@ -6,7 +6,7 @@ sources:
 checked: c8d15ec5
 ---
 
-# ![](../images/es/sensors/icon-tilt.png){ .add-icon } INCLINACIÓN
+# ![](../images/en/sensors/icon-tilt.png){ .add-icon } INCLINACIÓN
 
 ![Its settings in the EDIT window](../images/es/sensors/tilt.webp){ .phone-shot }
 

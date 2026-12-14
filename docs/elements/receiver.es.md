@@ -5,7 +5,7 @@ sources:
 checked: c8d15ec5
 ---
 
-# ![](../images/es/add/receiver.png){ .add-icon } RECEIVER
+# ![](../images/en/add/receiver.png){ .add-icon } RECEIVER
 
 <div class="element-top" markdown>
 ![The RECEIVER](../images/es/elements/receiver.webp){ .element-shot }

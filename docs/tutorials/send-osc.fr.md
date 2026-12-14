@@ -6,7 +6,7 @@ sources:
 checked: a55ed9b2
 ---
 
-# ![](../images/fr/icons/osc.png){ .add-icon } Envoyer de l'OSC à une machine distante
+# ![](../images/en/icons/osc.png){ .add-icon } Envoyer de l'OSC à une machine distante
 
 !!! abstract "Tutoriel"
     Pas à pas, du début à la fin. Chaque réglage utilisé est expliqué dans la [documentation](../index.md).

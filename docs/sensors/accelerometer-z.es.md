@@ -6,7 +6,7 @@ sources:
 checked: c8d15ec5
 ---
 
-# ![](../images/es/sensors/icon-accelerometer-z.png){ .add-icon } ACELERÓMETRO Z
+# ![](../images/en/sensors/icon-accelerometer-z.png){ .add-icon } ACELERÓMETRO Z
 
 ![Its settings in the EDIT window](../images/es/sensors/accelerometer-z.webp){ .phone-shot }
 

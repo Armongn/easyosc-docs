@@ -7,7 +7,7 @@ checked: c8d15ec5
 !!! abstract "Tutorial"
     Paso a paso, de principio a fin. Cada ajuste que usa se explica en la [documentación](../index.md).
 
-# ![](../images/es/icons/bluetooth.png){ .add-icon } Un teclado y un gamepad Bluetooth
+# ![](../images/en/icons/bluetooth.png){ .add-icon } Un teclado y un gamepad Bluetooth
 
 El teléfono como control de juego, teclado y mouse de la computadora: la pestaña GAMEPAD juega un juego o maneja un
 programa, los botones [TECLAS](../elements/keys.md) envían atajos, el [TECLADO](../elements/keyboard.md) escribe.

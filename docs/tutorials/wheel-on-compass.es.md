@@ -5,7 +5,7 @@ sources:
 checked: 3725c96f
 ---
 
-# ![](../images/es/sensors/icon-compass.png){ .add-icon } Asignar un sensor a un elemento (una brújula en la rueda)
+# ![](../images/en/sensors/icon-compass.png){ .add-icon } Asignar un sensor a un elemento (una brújula en la rueda)
 
 !!! abstract "Tutorial"
     Paso a paso, de principio a fin. Cada ajuste que usa se explica en la [documentación](../index.md).

@@ -5,7 +5,7 @@ sources:
 checked: c8d15ec5
 ---
 
-# ![](../images/es/add/sensors.png){ .add-icon } SENSORES
+# ![](../images/en/add/sensors.png){ .add-icon } SENSORES
 
 <div class="element-top" markdown>
 ![The SENSORS switch](../images/es/elements/sensors.webp){ .element-shot }

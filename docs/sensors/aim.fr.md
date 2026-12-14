@@ -6,7 +6,7 @@ sources:
 checked: c8d15ec5
 ---
 
-# ![](../images/fr/sensors/icon-aim.png){ .add-icon } VISÉE
+# ![](../images/en/sensors/icon-aim.png){ .add-icon } VISÉE
 
 ![Its settings in the EDIT window](../images/fr/sensors/aim.webp){ .phone-shot }
 

@@ -7,7 +7,7 @@ sources:
 checked: a55ed9b2
 ---
 
-# ![](../images/fr/add/receiver.png){ .add-icon } Le retour sur un toggle et un fader
+# ![](../images/en/add/receiver.png){ .add-icon } Le retour sur un toggle et un fader
 
 !!! abstract "Tutoriel"
     Pas à pas, du début à la fin. Chaque réglage utilisé est expliqué dans la [documentation](../index.md).

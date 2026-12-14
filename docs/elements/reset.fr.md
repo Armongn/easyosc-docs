@@ -5,7 +5,7 @@ sources:
 checked: c8d15ec5
 ---
 
-# ![](../images/fr/add/reset.png){ .add-icon } RESET
+# ![](../images/en/add/reset.png){ .add-icon } RESET
 
 <div class="element-top" markdown>
 ![The RESET](../images/fr/elements/reset.webp){ .element-shot }

@@ -6,7 +6,7 @@ sources:
 checked: c8d15ec5
 ---
 
-# ![](../images/es/add/feed.png){ .add-icon } FEED
+# ![](../images/en/add/feed.png){ .add-icon } FEED
 
 <div class="element-top" markdown>
 ![The FEED](../images/es/elements/feed.webp){ .element-shot }

@@ -6,7 +6,7 @@ sources:
 checked: c8d15ec5
 ---
 
-# ![](../images/fr/add/encoder.png){ .add-icon } ENCODEUR
+# ![](../images/en/add/encoder.png){ .add-icon } ENCODEUR
 
 <div class="element-top" markdown>
 ![The ENCODER](../images/fr/elements/encoder.webp){ .element-shot }

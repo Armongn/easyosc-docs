@@ -7,7 +7,7 @@ sources:
 checked: a55ed9b2
 ---
 
-# ![](../images/es/add/receiver.png){ .add-icon } El feedback en un toggle y un fader
+# ![](../images/en/add/receiver.png){ .add-icon } El feedback en un toggle y un fader
 
 !!! abstract "Tutorial"
     Paso a paso, de principio a fin. Cada ajuste que usa se explica en la [documentación](../index.md).

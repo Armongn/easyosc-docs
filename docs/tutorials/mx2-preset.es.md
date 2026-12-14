@@ -8,7 +8,7 @@ checked: c8d15ec5
 !!! abstract "Tutorial"
     Paso a paso, de principio a fin. Cada ajuste que usa se explica en la [documentación](../index.md).
 
-# ![](../images/es/add/tcp.png){ .add-icon } Recuperar un preset de una matriz MX2
+# ![](../images/en/add/tcp.png){ .add-icon } Recuperar un preset de una matriz MX2
 
 Un botón [TCP](../elements/tcp.md) que recupera un preset de una matriz de video Lightware MX2: un toque, y sus entradas
 van a sus salidas como dice el preset.

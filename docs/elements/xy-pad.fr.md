@@ -6,7 +6,7 @@ sources:
 checked: c8d15ec5
 ---
 
-# ![](../images/fr/add/xy-pad.png){ .add-icon } X/Y PAD
+# ![](../images/en/add/xy-pad.png){ .add-icon } X/Y PAD
 
 <div class="element-top" markdown>
 ![The X/Y PAD](../images/fr/elements/xy-pad.webp){ .element-shot }

@@ -6,7 +6,7 @@ sources:
 checked: c8d15ec5
 ---
 
-# ![](../images/fr/add/sphere.png){ .add-icon } SPHERE
+# ![](../images/en/add/sphere.png){ .add-icon } SPHERE
 
 <div class="element-top" markdown>
 ![The SPHERE](../images/fr/elements/sphere.webp){ .element-shot }

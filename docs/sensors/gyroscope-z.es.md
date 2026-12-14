@@ -6,7 +6,7 @@ sources:
 checked: c8d15ec5
 ---
 
-# ![](../images/es/sensors/icon-gyroscope-z.png){ .add-icon } GIROSCOPIO Z
+# ![](../images/en/sensors/icon-gyroscope-z.png){ .add-icon } GIROSCOPIO Z
 
 ![Its settings in the EDIT window](../images/es/sensors/gyroscope-z.webp){ .phone-shot }
 

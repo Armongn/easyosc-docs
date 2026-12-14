@@ -6,7 +6,7 @@ sources:
 checked: c8d15ec5
 ---
 
-# ![](../images/fr/sensors/icon-heading.png){ .add-icon } CAP
+# ![](../images/en/sensors/icon-heading.png){ .add-icon } CAP
 
 ![Its settings in the EDIT window](../images/fr/sensors/heading.webp){ .phone-shot }
 

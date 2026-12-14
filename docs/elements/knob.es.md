@@ -6,7 +6,7 @@ sources:
 checked: c8d15ec5
 ---
 
-# ![](../images/es/add/knob.png){ .add-icon } PERILLA
+# ![](../images/en/add/knob.png){ .add-icon } PERILLA
 
 <div class="element-top" markdown>
 ![The KNOB](../images/es/elements/knob.webp){ .element-shot }

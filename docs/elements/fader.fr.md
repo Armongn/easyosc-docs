@@ -6,7 +6,7 @@ sources:
 checked: a50051bc
 ---
 
-# ![](../images/fr/add/fader.png){ .add-icon } FADER
+# ![](../images/en/add/fader.png){ .add-icon } FADER
 
 <div class="element-top" markdown>
 ![The FADER](../images/fr/elements/fader.webp){ .element-shot }

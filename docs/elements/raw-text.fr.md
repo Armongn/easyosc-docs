@@ -5,7 +5,7 @@ sources:
 checked: c8d15ec5
 ---
 
-# ![](../images/fr/add/raw-text.png){ .add-icon } TEXTE BRUT
+# ![](../images/en/add/raw-text.png){ .add-icon } TEXTE BRUT
 
 <div class="element-top" markdown>
 ![The RAW TEXT](../images/fr/elements/raw-text.webp){ .element-shot }

@@ -6,7 +6,7 @@ sources:
 checked: c8d15ec5
 ---
 
-# ![](../images/fr/add/wheel.png){ .add-icon } ROUE
+# ![](../images/en/add/wheel.png){ .add-icon } ROUE
 
 <div class="element-top" markdown>
 ![The WHEEL](../images/fr/elements/wheel.webp){ .element-shot }

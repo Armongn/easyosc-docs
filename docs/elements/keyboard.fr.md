@@ -5,7 +5,7 @@ sources:
 checked: c8d15ec5
 ---
 
-# ![](../images/fr/add/keyboard.png){ .add-icon } CLAVIER
+# ![](../images/en/add/keyboard.png){ .add-icon } CLAVIER
 
 <div class="element-top" markdown>
 ![The KEYBOARD](../images/fr/elements/keyboard.webp){ .element-shot }

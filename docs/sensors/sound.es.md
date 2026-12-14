@@ -6,7 +6,7 @@ sources:
 checked: c8d15ec5
 ---
 
-# ![](../images/es/sensors/icon-sound.png){ .add-icon } SONIDO
+# ![](../images/en/sensors/icon-sound.png){ .add-icon } SONIDO
 
 ![Its settings in the EDIT window](../images/es/sensors/sound.webp){ .phone-shot }
 

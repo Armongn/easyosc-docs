@@ -6,7 +6,7 @@ sources:
 checked: c8d15ec5
 ---
 
-# ![](../images/es/add/polar-pad.png){ .add-icon } POLAR PAD
+# ![](../images/en/add/polar-pad.png){ .add-icon } POLAR PAD
 
 <div class="element-top" markdown>
 ![The POLAR PAD](../images/es/elements/polar-pad.webp){ .element-shot }

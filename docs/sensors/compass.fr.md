@@ -6,7 +6,7 @@ sources:
 checked: c8d15ec5
 ---
 
-# ![](../images/fr/sensors/icon-compass.png){ .add-icon } BOUSSOLE
+# ![](../images/en/sensors/icon-compass.png){ .add-icon } BOUSSOLE
 
 ![Its settings in the EDIT window](../images/fr/sensors/compass.webp){ .phone-shot }
 

@@ -7,7 +7,7 @@ sources:
 checked: c8d15ec5
 ---
 
-# ![](../images/fr/add/lfo.png){ .add-icon } LFO
+# ![](../images/en/add/lfo.png){ .add-icon } LFO
 
 <div class="element-top" markdown>
 ![The LFO](../images/fr/elements/lfo.webp){ .element-shot }

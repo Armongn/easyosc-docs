@@ -5,7 +5,7 @@ sources:
 checked: c8d15ec5
 ---
 
-# ![](../images/fr/add/keys.png){ .add-icon } TOUCHES
+# ![](../images/en/add/keys.png){ .add-icon } TOUCHES
 
 <div class="element-top" markdown>
 ![The KEYS](../images/fr/elements/keys.webp){ .element-shot }

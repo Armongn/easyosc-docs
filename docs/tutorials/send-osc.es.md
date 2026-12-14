@@ -6,7 +6,7 @@ sources:
 checked: a55ed9b2
 ---
 
-# ![](../images/es/icons/osc.png){ .add-icon } Enviar OSC a otra máquina
+# ![](../images/en/icons/osc.png){ .add-icon } Enviar OSC a otra máquina
 
 !!! abstract "Tutorial"
     Paso a paso, de principio a fin. Cada ajuste que usa se explica en la [documentación](../index.md).
