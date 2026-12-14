@@ -9,6 +9,12 @@ hide:
 
 # Downloads
 
+## ![](../images/en/icons/app-windows.svg){ .add-icon .app-icon } easyOSC for Android
+
+easyOSC on the phone or the tablet: the whole controller. New here? [Install easyOSC](../getting-started/install.md).
+
+--8<-- "_includes/app-downloads.md"
+
 ## ![](../images/en/icons/app-windows.svg){ .add-icon .app-icon } easyOSC for Windows
 
 easyOSC itself on a computer: the same elements and the same layouts as on the phone, with the mouse and its wheel. What the

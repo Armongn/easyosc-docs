@@ -17,7 +17,8 @@
   }
 
   function fill() {
-    document.querySelectorAll(".node-dl").forEach(function (box) {
+    // easyOSC for Android is on Google Play, not on GitHub: its box is written by docs.py gen (data-play).
+    document.querySelectorAll(".node-dl:not([data-play])").forEach(function (box) {
       latest(box.getAttribute("data-repo") || "easyOSCNode").then(function (release) {
         if (!release) return;
         var assets = release.assets || [];

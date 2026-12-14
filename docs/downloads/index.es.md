@@ -9,6 +9,12 @@ hide:
 
 # Descargas
 
+## ![](../images/en/icons/app-windows.svg){ .add-icon .app-icon } easyOSC para Android
+
+easyOSC en el teléfono o la tableta: el controlador completo. ¿Estás empezando? [Instalar easyOSC](../getting-started/install.md).
+
+--8<-- "_includes/app-downloads.es.md"
+
 ## ![](../images/en/icons/app-windows.svg){ .add-icon .app-icon } easyOSC para Windows
 
 easyOSC mismo en una computadora: los mismos elementos y los mismos layouts que en el teléfono, con el mouse y su rueda. Lo que
