@@ -2,7 +2,7 @@
 sources:
   - easyOSC/Views/SettingsPage.xaml
   - easyOSC/Lang/windows/settings.txt
-checked: c8d15ec5
+checked: 87affaa8
 ---
 
 # VARIOS
@@ -18,7 +18,8 @@ activado o desactivado.
 | **Pantalla completa (ocultar las barras de estado y de navegación)** | les da toda la pantalla a los [layouts](../layouts/edit.md). Desliza desde un borde para que las barras del sistema vuelvan un momento. |
 | **BLOQUEAR EDIT EN EL ENCABEZADO** | desactiva el botón EDIT del encabezado, para que un toque por error no pase un show en curso al modo edición |
 | **Toca dos veces una pestaña para elegir su layout** | un doble clic en una pestaña abre el [organizador de layouts](../layouts/layout-organiser.md); mantenerla presionada también funciona |
-| **CUADRÍCULA** | cuántas celdas a lo ancho (X) y a lo alto (Y) tiene un layout nuevo. Cada layout tiene la suya, en sus PARÁMETROS. **RESTABLECER** la regresa. |
+| **Lazo: seleccionar en el orden del barrido** | apagado: lo que toma un recuadro se numera de izquierda a derecha y luego de arriba abajo. Encendido: en el orden del barrido; una fila entera de izquierda a derecha, una columna entera de arriba abajo. Un recuadro nuevo se suma a la selección: consulta [Editar varios elementos a la vez](../tips/multiple-selection.md) |
+| **CUADRÍCULA** | cuántas celdas a lo ancho (X) y a lo alto (Y) tiene un layout nuevo, en una línea. Cada layout tiene la suya, en sus PARÁMETROS. **RESTABLECER** la regresa. |
 | **PANTALLA** | la pantalla para la que se hace un layout nuevo: la de este teléfono, o un tamaño escrito (1080 x 2400). Cada layout tiene la suya, en sus PARÁMETROS. |
 | **Respuesta háptica (vibrar al presionar)** | un clic bajo el dedo; **FUERZA DEL CLIC**: 100 % es el clic nativo del teléfono, menos da un pulso más suave |
 | **Wi-Fi de baja latencia** | tiempos de OSC más estables por Wi-Fi; un poco más de batería mientras easyOSC está en pantalla. Activado de forma predeterminada. |

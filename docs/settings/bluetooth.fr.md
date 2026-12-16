@@ -2,7 +2,7 @@
 sources:
   - easyOSC/Views/SettingsPage.Bluetooth.cs
   - easyOSC/Lang/windows/settings.txt
-checked: c8d15ec5
+checked: 87affaa8
 ---
 
 # BLUETOOTH
@@ -11,8 +11,8 @@ checked: c8d15ec5
 
 Le Bluetooth fait du téléphone la **manette de jeu**, le **clavier** et la **souris** d'un ordinateur : l'onglet
 [GAMEPAD](../layouts/edit.md#the-built-in-tabs) comme manette, les éléments [TOUCHES](../elements/keys.md) et
-[CLAVIER](../elements/keyboard.md) qui tapent, le [X/Y PAD](../elements/xy-pad.md) comme trackpad. Il peut aussi
-transporter de l'OSC.
+[CLAVIER](../elements/keyboard.md) qui tapent, le [X/Y PAD](../elements/xy-pad.md) comme trackpad, une télécommande
+[INFRAROUGE](../elements/infrared.md) en BLUETOOTH pour une télé. Il peut aussi transporter de l'OSC.
 
 Pas à pas : [Un clavier et une manette Bluetooth](../tutorials/bluetooth.md).
 

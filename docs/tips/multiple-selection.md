@@ -4,7 +4,7 @@ sources:
   - easyOSC/Controls/OscArgumentsView.cs
   - easyOSC/Lang/windows/main.txt
   - easyOSC/Lang/windows/arguments.txt
-checked: c8d15ec5
+checked: 87affaa8
 ---
 
 # Edit several elements at once
@@ -24,7 +24,9 @@ In EDIT, three ways:
 - tap **+** in the [selection bar](../layouts/edit-bar.md#the-selection-bar), then each element, one after another.
 
 ![](../images/en/tips/multiple-selection-1.webp){ .phone-shot } The order you select them in is the order they are numbered in. What a box takes is numbered in reading
-order: the top row first, each row left to right. EDIT switched off and on again goes back to selecting one element.
+order: the top row first, each row left to right (or in the order swept: ⚙️ [MISC](../settings/misc.md),
+**Lasso: select in the order swept**). A box drawn turns **+** on: draw another and it adds to the selection, after the
+first. With **+** on, a tap on a selected element takes it out. EDIT switched off and on again goes back to selecting one element.
 
 ## Set them
 

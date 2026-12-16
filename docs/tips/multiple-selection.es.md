@@ -4,7 +4,7 @@ sources:
   - easyOSC/Controls/OscArgumentsView.cs
   - easyOSC/Lang/windows/main.txt
   - easyOSC/Lang/windows/arguments.txt
-checked: c8d15ec5
+checked: 87affaa8
 ---
 
 # Editar varios elementos a la vez
@@ -24,7 +24,9 @@ En EDIT, de tres maneras:
 - toca **+** en la [barra de selección](../layouts/edit-bar.md#the-selection-bar) y luego cada elemento, uno tras otro.
 
 ![](../images/es/tips/multiple-selection-1.webp){ .phone-shot } El orden en que los seleccionas es el orden en que se numeran. Lo que toma un recuadro se numera en orden de
-lectura: primero la fila de arriba, cada fila de izquierda a derecha. Si desactivas y vuelves a activar EDIT, se vuelve a
+lectura: primero la fila de arriba, cada fila de izquierda a derecha (o en el orden del barrido: ⚙️ [VARIOS](../settings/misc.md),
+**Lazo: seleccionar en el orden del barrido**). Un recuadro dibujado enciende **+**: dibuja otro y se suma a la selección,
+después del primero. Con **+** encendido, un toque en un elemento seleccionado lo quita. Si desactivas y vuelves a activar EDIT, se vuelve a
 seleccionar un solo elemento.
 
 ## Configurarlos

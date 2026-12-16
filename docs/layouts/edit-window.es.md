@@ -2,7 +2,7 @@
 sources:
   - easyOSC/Views/EditControlPopup.xaml
   - easyOSC/Lang/windows/edit.txt
-checked: c8d15ec5
+checked: 87affaa8
 ---
 
 # La ventana EDIT
@@ -19,7 +19,7 @@ mismo orden, así que un ajuste siempre está en el mismo lugar. Una parte que u
 | la parte propia del elemento | lo que solo tiene este tipo: el tempo de un [LFO](../elements/lfo.md), la cue list de un [STACK](../elements/stack.md), el dispositivo de un botón [TCP](../elements/tcp.md)... |
 | **OSC** | [lo que envía](../osc/messages.md): MIN, MAX, PREDETERMINADO, **LO QUE SALE**, **FORZAR DIRECCIÓN** y **APRENDER** |
 | **BLUETOOTH** | lo que envía a una computadora por Bluetooth, en los elementos que pueden |
-| **DMX** | su patch: **UNIVERSO**, **CANAL**, **16 BITS** - consulta [⚙️ DMX](../settings/dmx.md) |
+| **DMX** | su patch: **UNIVERSO**, **CANAL**, **16 BITS** (apagado al principio). Un canal que ya ocupa otro elemento de una pestaña se indica en rojo, con el nombre de esa pestaña; uno de un layout que no está en ninguna pestaña se indica aparte. Consulta [⚙️ DMX](../settings/dmx.md) |
 | [**MIDI**](../glossary.md#midi) | lo que envía en MIDI a través del NODE: CC o NOTE |
 | **SENSORES** | el sensor del teléfono que lo mueve, elegido en **ASIGNAR A UN EJE DE SENSOR** (**AL MOVIMIENTO DEL TELÉFONO** para un pad o una SPHERE, **A UN SENSOR** para un TIMECODE) - consulta [el tutorial de la brújula](../tutorials/wheel-on-compass.md) |
 | **AJUSTES VARIOS** | lo demás: un interruptor de sensor en el elemento, lo que le hace [**RESET**](../elements/reset.md), **REGRESO AL SOLTAR**, **TOMAR EL FOCO**, **RECIBIR FEEDBACK OSC** |

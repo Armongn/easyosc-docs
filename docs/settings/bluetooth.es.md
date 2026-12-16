@@ -2,7 +2,7 @@
 sources:
   - easyOSC/Views/SettingsPage.Bluetooth.cs
   - easyOSC/Lang/windows/settings.txt
-checked: c8d15ec5
+checked: 87affaa8
 ---
 
 # BLUETOOTH
@@ -11,8 +11,8 @@ checked: c8d15ec5
 
 El Bluetooth convierte el teléfono en el **control de juego**, el **teclado** y el **mouse** de una computadora: la
 pestaña [GAMEPAD](../layouts/edit.md#the-built-in-tabs) como control, los elementos [TECLAS](../elements/keys.md) y
-[TECLADO](../elements/keyboard.md) escribiendo, el [X/Y PAD](../elements/xy-pad.md) como trackpad. También puede llevar
-OSC.
+[TECLADO](../elements/keyboard.md) escribiendo, el [X/Y PAD](../elements/xy-pad.md) como trackpad, un control
+[INFRARROJO](../elements/infrared.md) en BLUETOOTH para una tele. También puede llevar OSC.
 
 Paso a paso: [Un teclado y un gamepad Bluetooth](../tutorials/bluetooth.md).
 

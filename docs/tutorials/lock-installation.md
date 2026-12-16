@@ -2,7 +2,7 @@
 sources:
   - easyOSC/Views/LockDevicePage.cs
   - easyOSC/Lang/windows/lock.txt
-checked: c8d15ec5
+checked: 87affaa8
 ---
 
 !!! abstract "Tutorial"
@@ -10,8 +10,8 @@ checked: c8d15ec5
 
 # ![](../images/en/icons/lock.png){ .add-icon } Lock the app for an installation
 
-A phone or a tablet left on a wall or a desk: a museum, a meeting room, a shop. Locked, it shows only the tabs you keep,
-no EDIT, until a PIN unlocks it.
+A phone or a tablet left on a wall or a desk: a museum, a meeting room, a shop. Locked, it shows only the tabs you keep, or a
+PRESENTATION with no tabs at all, full screen, no EDIT, until a PIN unlocks it.
 
 ## Before: make it yours
 
@@ -24,11 +24,12 @@ Its [layout](../layouts/edit.md), with its own background and its own elements: 
 
     ![LOCK THIS DEVICE…](../images/en/tutorials/lock-installation-1.webp){ .phone-shot .below }
    **LOCK THIS DEVICE…**.
-2. **THE TABS IT KEEPS**: tick the tabs the visitors see.
+2. **TABS**, then **THE TABS IT KEEPS**: tick the tabs the visitors see. Or **PRESENTATION**: no tabs, easyOSC opens on
+   its **HOME** layout and your [NAVIGATION](../elements/navigation.md) buttons lead from one layout to the next
+   ([PRESENTATION](../settings/lock.md#presentation)).
 3. **SHOW ⚙️**: unticked, no settings at all.
 4. **WHAT IT SENDS**: tick OSC, DMX, Bluetooth: switched on when it locks, and every time the app starts.
-5. **ON THE SCREEN**: **Full screen**; **EASYOSC AS THE HOME APP** and **PIN THE APP** for a full lock (home and recent
-   apps do nothing).
+5. **EASYOSC AS THE HOME APP** and **PIN THE APP** for a full lock (home and recent apps do nothing).
 6. **PIN** and **CONFIRM PIN**: 4 to 8 digits.
 
     ![The PIN](../images/en/tutorials/lock-installation-2.webp){ .phone-shot .below }
@@ -36,7 +37,7 @@ Its [layout](../layouts/edit.md), with its own background and its own elements: 
 
 ## Unlock it
 
-Hold a tab for 3 s: **UNLOCK**, then the PIN. Everything comes back as it was before the lock.
+Hold a tab (in a PRESENTATION, a NAVIGATION button) for 3 s: **UNLOCK**, then the PIN. Everything comes back as it was before the lock.
 
 !!! warning "Keep the PIN"
     A forgotten PIN: **FORGOTTEN THE PIN?** gives a DEVICE CODE for easyOSC's support. Otherwise the only way back is to

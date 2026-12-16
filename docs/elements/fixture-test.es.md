@@ -4,7 +4,7 @@ sources:
   - easyOSC/Controls/FixturePresetView.cs
   - easyOSC/Views/EditControlPopup.Fixture.cs
   - easyOSC/Lang/elements/fixture.txt
-checked: c8d15ec5
+checked: 87affaa8
 ---
 
 # ![](../images/en/add/fixture-test.png){ .add-icon } FIXTURE TEST
@@ -35,6 +35,9 @@ escribirlo.
 | **ON / OFF** | arriba a la derecha: envía, o no |
 
 Gira CANAL hasta que un aparato se encienda: esa es su dirección.
+
+Los encoders ocupan como mucho la mitad de la cara; los ajustes de abajo se desplazan cuando no caben: arrastra hacia arriba
+o hacia abajo, de lado para ajustar uno. Uno nuevo se crea en su tamaño más pequeño.
 
 En su ventana: **SU BOTÓN**, si el **ARCOÍRIS** es **ANIMADO**; y en AJUSTES VARIOS, **PASO** (el del anillo interior, 10), **PASO FINO**
 (el del anillo exterior, 1) y **MUESCAS POR VUELTA**, como los de un ENCODER.

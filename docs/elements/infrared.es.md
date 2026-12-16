@@ -3,7 +3,7 @@ sources:
   - easyOSC/Controls/IrRemoteView.cs
   - easyOSC/Views/EditControlPopup.InfraRed.cs
   - easyOSC/Lang/elements/infrared.txt
-checked: c8d15ec5
+checked: 87affaa8
 ---
 
 # ![](../images/en/add/infrared.png){ .add-icon } INFRARROJO
@@ -13,11 +13,11 @@ checked: c8d15ec5
 [![Its EDIT window: MISC SETTINGS](../images/en/elements/infrared-misc.webp){ .window-part }](../images/en/elements/infrared-misc.webp)
 </div>
 
-Un control remoto de televisor o de proyector, a través del propio emisor infrarrojo del teléfono: las pantallas y los
+Un control remoto de televisor o de proyector, a través del propio emisor infrarrojo del teléfono o por Bluetooth: las pantallas y los
 proyectores de un recinto, sin sus controles remotos. Su nombre predeterminado es **INFRARROJO**; el nombre es solo su
 etiqueta.
 
-Solo en un teléfono con **emisor infrarrojo**: + AGREGAR solo lo ofrece ahí.
+Un teléfono sin **emisor infrarrojo** lo inicia en **BLUETOOTH**.
 
 ## Tocarlo
 
@@ -32,8 +32,9 @@ televisor reaccione.
 
 | Ajuste | Lo que hace |
 | --- | --- |
+| **INFRARROJO** / **BLUETOOTH** | cómo llega a la pantalla. **BLUETOOTH**: la pantalla se empareja con este teléfono como con un teclado ([⚙️ BLUETOOTH](../settings/bluetooth.md)); las flechas, OK, EXIT y los dígitos son teclas de teclado, el resto las de un teclado multimedia, y una tecla que no tiene (INPUT, las fuentes) aparece en gris. Sin marca, categoría ni repetición entonces. Encender una pantalla puede no funcionar: en reposo, muchas ya no escuchan. |
 | **CATEGORÍA** | lo que controla: TV, **PROYECTOR**, VCR, DVD, SAT, AMP, HIFI, DVD-T, AUX (todas las marcas) |
-| **MARCA** | la marca del aparato, dentro de su categoría. Cada una dice si sus códigos se probaron: los de Hisense sí, en un 65A7HQTUK. Los proyectores (Barco, Panasonic, Epson, Sony, NEC, Optoma, BenQ...) vienen de bases de datos públicas y nunca se probaron; un control remoto por marca y protocolo (« Epson PROYECTOR »), el código que dan la mayoría de las tablas para cada tecla. |
+| **MARCA** | la marca del aparato, dentro de su categoría. Cada una dice si sus códigos se probaron: los de Hisense (en un 65A7HQTUK), Samsung, TCL y los televisores Panasonic sí. Los proyectores (Barco, Panasonic, Epson, Sony, NEC, Optoma, BenQ...) vienen de bases de datos públicas y nunca se probaron; un control remoto por marca y protocolo (« Epson PROYECTOR »), el código que dan la mayoría de las tablas para cada tecla. |
 | **TECLA MANTENIDA SE REPITE CADA** | milisegundos entre repeticiones mientras VOL, CH o una flecha se mantienen presionados. 110: la cadencia NEC, como el control remoto del propio televisor. 80 es el mínimo. |
 | **BLOQUES** | las partes del control remoto que se muestran: Entrada / Encendido, Teclado numérico, Navegación, Volumen / Canales, Fuentes, Reproducción, Proyector (BLANK, FREEZE, PATTERN, AUTO, ASPECT, ZOOM, FOCUS). Un proyector muestra sus bloques Fuentes y Proyector, no el teclado numérico. |
 

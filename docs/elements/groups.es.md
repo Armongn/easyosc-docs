@@ -3,7 +3,7 @@ sources:
   - easyOSC/Models/ControlCatalog.cs
   - easyOSC/Controls/LayoutHostView.cs
   - easyOSC/Lang/elements/groups.txt
-checked: cfbaaec6
+checked: 87affaa8
 ---
 
 # ![](../images/en/add/groups.png){ .add-icon } GROUPS
@@ -28,6 +28,9 @@ grupo a la vez: página 1, página 2, página 3... en el mismo lugar de la panta
 En EDIT, una barra **1 2 3...** está encima de la zona: toca un número y luego pon elementos en la zona; pertenecen a ese
 grupo. Un elemento que sueltas dentro de la zona se une al grupo mostrado; arrastrado afuera, lo deja. Cada botón lleva
 el pequeño cuadro de su grupo en su esquina.
+
+**DUPLICAR** sobre botones de grupos pregunta primero: **EN EL MISMO GROUPS** (un grupo más en este GROUPS por cada uno,
+sus elementos copiados) o **EN UN NUEVO GROUPS** (un GROUPS nuevo al lado, con sus propios botones).
 
 Cambia el tamaño de la zona con sus manijas: sola, conserva sus elementos como están (selecciónalos también para cambiar
 el tamaño de todo).

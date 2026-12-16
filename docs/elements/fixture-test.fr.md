@@ -4,7 +4,7 @@ sources:
   - easyOSC/Controls/FixturePresetView.cs
   - easyOSC/Views/EditControlPopup.Fixture.cs
   - easyOSC/Lang/elements/fixture.txt
-checked: c8d15ec5
+checked: 87affaa8
 ---
 
 # ![](../images/en/add/fixture-test.png){ .add-icon } FIXTURE TEST
@@ -34,6 +34,9 @@ Deux encodeurs sur sa face : **UNIVERS** à gauche, **CANAL** à droite. Chacun 
 | **ON / OFF** | en haut à droite : envoie, ou pas |
 
 Tournez CANAL jusqu'à ce qu'un projecteur s'allume : c'est son adresse.
+
+Les encodeurs prennent au plus la moitié de la face ; les réglages dessous défilent quand ils ne tiennent pas : glissez vers
+le haut ou le bas, en travers pour en régler un. Un nouveau est créé à sa plus petite taille.
 
 Dans sa fenêtre : **SON BOUTON**, si l'**ARC-EN-CIEL** est **ANIMÉ** ; et dans RÉGLAGES DIVERS, **PAS** (celui de l'anneau intérieur, 10),
 **PAS FIN** (celui de l'anneau extérieur, 1) et **CRANS PAR TOUR**, comme ceux d'un ENCODER.

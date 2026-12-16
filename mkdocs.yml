@@ -101,7 +101,7 @@ plugins:
             "Feedback on a toggle and a fader": "Le retour sur un toggle et un fader"
             "Set feedback with LEARN": "Régler le retour avec LEARN"
             "Take an address from your program (LEARN)": "Prendre une adresse de votre logiciel (LEARN)"
-            "Drop an element onto a STACK, an IP or GROUPS": "Déposer un élément sur un STACK, un IP ou GROUPS"
+            "Drop an element onto a STACK, an IP or GROUPS": "Déposer un élément sur un STACK, un IP ou un GROUPE"
             "A fader with three arguments": "Un fader avec trois arguments"
             "Rig a sensor to an element (a compass on the wheel)": "Lier un capteur à un élément (une boussole sur la roue)"
             "The same signal in OSC and DMX": "Le même signal en OSC et en DMX"

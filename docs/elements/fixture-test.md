@@ -4,7 +4,7 @@ sources:
   - easyOSC/Controls/FixturePresetView.cs
   - easyOSC/Views/EditControlPopup.Fixture.cs
   - easyOSC/Lang/elements/fixture.txt
-checked: c8d15ec5
+checked: 87affaa8
 ---
 
 # ![](../images/en/add/fixture-test.png){ .add-icon } FIXTURE TEST
@@ -34,6 +34,9 @@ Two encoders on its face: **UNIVERSE** on the left, **CHANNEL** on the right. Ea
 | **ON / OFF** | top right: sends, or not |
 
 Turn CHANNEL until a fixture lights: that is its address.
+
+The encoders take half the face at most; the settings under them scroll when they do not fit: drag up or down, across to
+set one. A new one is made at its smallest size.
 
 In its window: **ITS BUTTON**, whether **RAINBOW** is **ANIMATED**; and in MISC SETTINGS **STEP** (the inner ring's, 10), **FINE STEP**
 (the outer ring's, 1) and **TICKS PER TURN**, as an ENCODER's.

@@ -2,7 +2,7 @@
 sources:
   - easyOSC/Views/EditControlPopup.xaml
   - easyOSC/Lang/windows/edit.txt
-checked: c8d15ec5
+checked: 87affaa8
 ---
 
 # The EDIT window
@@ -19,7 +19,7 @@ setting is always in the same place. A part an element does not use is not shown
 | the element's own part | what only this kind has: an [LFO](../elements/lfo.md)'s tempo, a [STACK](../elements/stack.md)'s cue list, a [TCP](../elements/tcp.md) button's device... |
 | **OSC** | [what it sends](../osc/messages.md): MIN, MAX, DEFAULT, **WHAT GOES OUT**, **FORCE ADDRESS** and **LEARN** |
 | **BLUETOOTH** | what it sends to a computer over Bluetooth, for the elements that can |
-| **DMX** | its patch: **UNIVERSE**, **CHANNEL**, **16-BIT** - see [⚙️ DMX](../settings/dmx.md) |
+| **DMX** | its patch: **UNIVERSE**, **CHANNEL**, **16-BIT** (off at first). A channel another element of a tab already takes is said in red, with that tab's name; one on a layout on no tab is said apart. See [⚙️ DMX](../settings/dmx.md) |
 | [**MIDI**](../glossary.md#midi) | what it sends in MIDI through the NODE: CC or NOTE |
 | **SENSORS** | the phone's sensor that drives it, chosen under **ASSIGN TO A SENSOR AXIS** (**TO PHONE MOTION** for a pad or a SPHERE, **TO A SENSOR** for a TIMECODE) - see [the compass tutorial](../tutorials/wheel-on-compass.md) |
 | **MISC SETTINGS** | the rest: a sensor switch on the element, what [**RESET**](../elements/reset.md) does to it, **SPRING BACK ON RELEASE**, **GRAB FOCUS**, **GET OSC FEEDBACK** |

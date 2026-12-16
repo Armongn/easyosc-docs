@@ -1,21 +1,21 @@
 ---
 sources:
   - easyOSC/Controls/LayoutPickerView.cs
-checked: 966406cc
+checked: 87affaa8
 ---
 
 # The layout organiser
 
 ![The layout organiser, in tiles](../images/en/editors/layout-organiser.webp){ .phone-shot .pair } ![The layout organiser, as a list](../images/en/editors/layout-organiser-list.webp){ .phone-shot .pair }
 
-It shows either way: tiles or a list, the two icons on its search line.
+Over the whole screen, it shows either way: tiles or a list, the two icons on its search line.
 
 **Hold a tab** of the header (or double-tap it): the [layout](edit.md) organiser opens. It chooses what each tab shows, and orders
 the layouts.
 
 | Part | Does |
 | --- | --- |
-| the tabs, in a row | the tab being set; tap another to set it |
+| the tabs, in a row | the tab being set, outlined (the tab you held); tap another to set it |
 | **REMOVE TAB**, **+ TAB** | take the tab at the right end off the header, or bring the next one in |
 | the search line | the search box (finds a layout by its name), the list or tiles icon, and the order: yours, or A-Z |
 | the layouts | in tiles (the first time) or as a list, each with its image or a small drawing of its elements: tap one, it goes on the tab. In A-Z the layouts already on a tab come first, tinted. The organiser opens on the tab's layout, and goes to it when you choose another tab. |

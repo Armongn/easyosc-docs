@@ -2,7 +2,7 @@
 sources:
   - easyOSC/Views/SettingsPage.Bluetooth.cs
   - easyOSC/Lang/windows/settings.txt
-checked: c8d15ec5
+checked: 87affaa8
 ---
 
 # BLUETOOTH
@@ -11,7 +11,8 @@ checked: c8d15ec5
 
 Bluetooth makes the phone a computer's **game controller**, **keyboard** and **mouse**: the [GAMEPAD](../layouts/edit.md#the-built-in-tabs)
 tab as a controller, the [KEYS](../elements/keys.md) and [KEYBOARD](../elements/keyboard.md) elements typing, the
-[X/Y PAD](../elements/xy-pad.md) as a trackpad. It can also carry OSC.
+[X/Y PAD](../elements/xy-pad.md) as a trackpad, an [INFRARED](../elements/infrared.md) remote on BLUETOOTH for a TV. It can also
+carry OSC.
 
 Step by step: [A Bluetooth keyboard and gamepad](../tutorials/bluetooth.md).
 

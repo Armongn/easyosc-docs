@@ -2,7 +2,7 @@
 sources:
   - easyOSC/Views/EditControlPopup.xaml
   - easyOSC/Lang/windows/edit.txt
-checked: c8d15ec5
+checked: 87affaa8
 ---
 
 # La fenêtre EDIT
@@ -19,7 +19,7 @@ ordre, si bien qu'un réglage est toujours au même endroit. Une partie qu'un é
 | la partie propre à l'élément | ce que seul ce type a : le tempo d'un [LFO](../elements/lfo.md), la cue list d'un [STACK](../elements/stack.md), l'appareil d'un bouton [TCP](../elements/tcp.md)... |
 | **OSC** | [ce qu'il envoie](../osc/messages.md) : MIN, MAX, PAR DÉFAUT, **CE QUI SORT**, **FORCER L'ADRESSE** et **LEARN** |
 | **BLUETOOTH** | ce qu'il envoie à un ordinateur en Bluetooth, pour les éléments qui le peuvent |
-| **DMX** | son patch : **UNIVERS**, **CANAL**, **16 BITS** - voir [⚙️ DMX](../settings/dmx.md) |
+| **DMX** | son patch : **UNIVERS**, **CANAL**, **16 BITS** (éteint au départ). Un canal déjà pris par un autre élément d'un onglet est signalé en rouge, avec le nom de cet onglet ; un canal d'un layout sur aucun onglet est signalé à part. Voir [⚙️ DMX](../settings/dmx.md) |
 | [**MIDI**](../glossary.md#midi) | ce qu'il envoie en MIDI par le NODE : CC ou NOTE |
 | **CAPTEURS** | le capteur du téléphone qui le pilote, choisi sous **ASSOCIER À UN AXE DE CAPTEUR** (**AUX MOUVEMENTS DU TÉLÉPHONE** pour un pad ou une SPHERE, **À UN CAPTEUR** pour un TIMECODE) - voir [le tutoriel de la boussole](../tutorials/wheel-on-compass.md) |
 | **DIVERS** | le reste : un interrupteur de capteur sur l'élément, ce que [**RESET**](../elements/reset.md) lui fait, **RETOUR AU RELÂCHEMENT**, **GARDER LE FOCUS**, **RECEVOIR LE RETOUR OSC** |

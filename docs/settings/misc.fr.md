@@ -2,7 +2,7 @@
 sources:
   - easyOSC/Views/SettingsPage.xaml
   - easyOSC/Lang/windows/settings.txt
-checked: c8d15ec5
+checked: 87affaa8
 ---
 
 # RÉGLAGES DIVERS
@@ -18,7 +18,8 @@ non.
 | **Plein écran (masquer les barres d'état et de navigation)** | donne tout l'écran aux [layouts](../layouts/edit.md). Glissez depuis un bord pour faire revenir un instant les barres du système. |
 | **VERROUILLER EDIT DANS L'EN-TÊTE** | empêche le bouton EDIT de l'en-tête de marcher, pour qu'un clic de travers ne fasse pas passer un spectacle en cours en mode édition |
 | **Double clic sur un onglet pour choisir son layout** | un double clic sur un onglet ouvre l'[organiseur de layouts](../layouts/layout-organiser.md) ; un clic long aussi |
-| **GRILLE** | combien de cases en largeur (X) et en hauteur (Y) a un nouveau layout. Chaque layout a la sienne, dans ses PARAMÈTRES. **VALEURS PAR DÉFAUT** la remet. |
+| **Lasso : sélectionner dans l'ordre du balayage** | éteint : ce qu'un cadre prend est numéroté de gauche à droite, puis de haut en bas. Allumé : dans l'ordre du balayage ; une ligne entière de gauche à droite, une colonne entière de haut en bas. Un nouveau cadre s'ajoute à la sélection : voir [Modifier plusieurs éléments à la fois](../tips/multiple-selection.md) |
+| **GRILLE** | combien de cases en largeur (X) et en hauteur (Y) a un nouveau layout, sur une ligne. Chaque layout a la sienne, dans ses PARAMÈTRES. **VALEURS PAR DÉFAUT** la remet. |
 | **ÉCRAN** | l'écran pour lequel un nouveau layout est fait : celui de ce téléphone, ou une taille tapée (1080 x 2400). Chaque layout a le sien, dans ses PARAMÈTRES. |
 | **Retour haptique (vibration à l'appui)** | un clic sous le doigt ; **FORCE DU CLIC** : à 100 %, c'est le clic natif du téléphone, en dessous la vibration est plus douce |
 | **Wi-Fi à faible latence** | un timing OSC plus régulier en Wi-Fi ; un peu plus de batterie tant qu'easyOSC est à l'écran. Activé par défaut. |

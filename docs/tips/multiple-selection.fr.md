@@ -4,7 +4,7 @@ sources:
   - easyOSC/Controls/OscArgumentsView.cs
   - easyOSC/Lang/windows/main.txt
   - easyOSC/Lang/windows/arguments.txt
-checked: c8d15ec5
+checked: 87affaa8
 ---
 
 # Éditer plusieurs éléments à la fois
@@ -24,7 +24,10 @@ En EDIT, trois façons :
 - cliquez sur **+** dans la [barre de sélection](../layouts/edit-bar.md#the-selection-bar), puis sur chaque élément, l'un après l'autre.
 
 ![](../images/fr/tips/multiple-selection-1.webp){ .phone-shot } L'ordre dans lequel vous les sélectionnez est l'ordre dans lequel ils sont numérotés. Ce qu'un cadre prend
-est numéroté dans l'ordre de lecture : la rangée du haut d'abord, chaque rangée de gauche à droite. EDIT désactivé puis
+est numéroté dans l'ordre de lecture : la rangée du haut d'abord, chaque rangée de gauche à droite (ou dans l'ordre du
+balayage : ⚙️ [RÉGLAGES DIVERS](../settings/misc.md), **Lasso : sélectionner dans l'ordre du balayage**). Un cadre tracé allume **+** :
+tracez-en un autre, il s'ajoute à la sélection, après le premier. Avec **+** allumé, un toucher sur un élément sélectionné
+l'en retire. EDIT désactivé puis
 réactivé revient à la sélection d'un seul élément.
 
 ## Les régler { #set-them }

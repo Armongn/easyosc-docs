@@ -3,7 +3,7 @@ sources:
   - easyOSC/Models/ControlCatalog.cs
   - easyOSC/Controls/LayoutHostView.cs
   - easyOSC/Lang/elements/groups.txt
-checked: cfbaaec6
+checked: 87affaa8
 ---
 
 # ![](../images/en/add/groups.png){ .add-icon } GROUPS
@@ -27,6 +27,9 @@ at a time: page 1, page 2, page 3... in the same place on the screen. Every edit
 In EDIT, a bar **1 2 3...** sits above the zone: tap a number, then put elements in the zone - they belong to that group.
 An element dropped inside the zone joins the group shown; dragged out, it leaves it. Each button carries its group's small
 square at its corner.
+
+**DUPLICATE** on GROUPS buttons asks first: **IN THE SAME GROUPS** (one group more in this GROUPS for each, its
+elements copied) or **IN A NEW GROUPS** (a new GROUPS beside, with buttons of its own).
 
 Resize the zone with its handles: alone, it keeps its elements as they are (select them too to resize everything).
 

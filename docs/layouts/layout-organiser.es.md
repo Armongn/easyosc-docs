@@ -1,21 +1,21 @@
 ---
 sources:
   - easyOSC/Controls/LayoutPickerView.cs
-checked: 966406cc
+checked: 87affaa8
 ---
 
 # El organizador de layouts
 
 ![El organizador de layouts, en mosaicos](../images/es/editors/layout-organiser.webp){ .phone-shot .pair } ![El organizador de layouts, en lista](../images/es/editors/layout-organiser-list.webp){ .phone-shot .pair }
 
-Se muestra de las dos maneras: en mosaicos o en lista, los dos íconos de su línea de búsqueda.
+En toda la pantalla, se muestra de las dos maneras: en mosaicos o en lista, los dos íconos de su línea de búsqueda.
 
 **Mantén presionada una pestaña** del encabezado (o haz doble clic en ella): se abre el organizador de
 [layouts](edit.md). Elige lo que muestra cada pestaña y ordena los layouts.
 
 | Parte | Hace |
 | --- | --- |
-| las pestañas, en fila | la pestaña que se está configurando; toca otra para configurarla |
+| las pestañas, en fila | la pestaña que se está configurando, con su contorno (la que mantuviste presionada); toca otra para configurarla |
 | **QUITAR LA PESTAÑA**, **+ PESTAÑA** | quita del encabezado la pestaña del extremo derecho, o agrega la siguiente |
 | la línea de búsqueda | el cuadro de búsqueda (encuentra un layout por su nombre), el ícono de lista o mosaicos, y el orden: el tuyo, o A-Z |
 | los layouts | en mosaicos (la primera vez) o en lista, cada uno con su imagen o un pequeño dibujo de sus elementos: toca uno y va a la pestaña. En A-Z, los layouts que ya están en una pestaña aparecen primero, teñidos. El organizador se abre en el layout de la pestaña, y va a él cuando eliges otra pestaña. |
