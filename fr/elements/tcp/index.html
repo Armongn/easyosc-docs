@@ -1148,6 +1148,8 @@
       
         
       
+        
+      
     
     
     
@@ -1900,6 +1902,33 @@
     
   
     SENSORS
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../navigation/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    NAVIGATION
   
 
     
@@ -3885,7 +3914,7 @@
   <span class="md-ellipsis">
     
   
-    Déposer un élément sur un STACK, un IP ou GROUPS
+    Déposer un élément sur un STACK, un IP ou un GROUPE
   
 
     
@@ -4737,7 +4766,7 @@
 <a href="../../../images/fr/elements/tcp-misc.webp"><img alt="Its EDIT window: MISC SETTINGS" class="window-part" src="../../../images/fr/elements/tcp-misc.webp" /></a></p>
 </div>
 <p>Un bouton qui parle à un appareil dans sa propre langue : l'obturateur d'un vidéoprojecteur, l'entrée d'une matrice
-vidéo, un enregistrement dans un logiciel de streaming. Il n'envoie pas d'OSC : son nom n'est que son étiquette. En BETA.</p>
+vidéo, un enregistrement dans un logiciel de streaming. Il n'envoie pas d'OSC : son nom n'est que son étiquette.</p>
 <h2 id="en-jouer">En jouer<a class="headerlink" href="#en-jouer" title="Permanent link">&para;</a></h2>
 <p>Cliquez dessus : il envoie sa commande. Le bouton dit ensuite ce que l'appareil a répondu : <strong>ENVOYÉ</strong>, <strong>PAS DE RÉPONSE</strong>,
 <strong>MOT DE PASSE INCORRECT</strong>, <strong>INJOIGNABLE</strong>...</p>
@@ -4776,6 +4805,36 @@ vidéo, un enregistrement dans un logiciel de streaming. Il n'envoie pas d'OSC :
 <td><strong>Lightware MX2</strong></td>
 <td>à la matrice : une entrée vers une sortie ou plusieurs, un preset, un verrouillage, une coupure</td>
 <td>6107</td>
+</tr>
+<tr>
+<td><strong>Blackmagic Videohub</strong> (BETA)</td>
+<td>à la grille : une entrée vers une ou plusieurs sorties, une sortie verrouillée</td>
+<td>9990</td>
+</tr>
+<tr>
+<td><strong>Blackmagic HyperDeck</strong> (BETA)</td>
+<td>à l'enregistreur : lecture, enregistrement, stop, un clip, boucle</td>
+<td>9993</td>
+</tr>
+<tr>
+<td><strong>vMix</strong> (BETA)</td>
+<td>cut, fondu, une entrée en preview ou en programme, overlays, enregistrement, streaming, le texte d'un titre, volume</td>
+<td>8099</td>
+</tr>
+<tr>
+<td><strong>Bitfocus Companion</strong> (BETA)</td>
+<td>un bouton de sa grille appuyé, maintenu ou tourné, un texte, une variable</td>
+<td>8000</td>
+</tr>
+<tr>
+<td><strong>Resolume Arena / Avenue</strong> (BETA)</td>
+<td>un clip, une colonne, une couche vidée, en bypass ou en solo, les niveaux, le tempo</td>
+<td>8080</td>
+</tr>
+<tr>
+<td><strong>PIXERA</strong> (BETA)</td>
+<td>au serveur média par son API</td>
+<td>1400</td>
 </tr>
 <tr>
 <td><strong>Datapath Fx4</strong></td>
@@ -4841,6 +4900,10 @@ vidéo, un enregistrement dans un logiciel de streaming. Il n'envoie pas d'OSC :
 <tr>
 <td><strong>ÉTAT · INTERROGER L'APPAREIL TOUTES LES</strong></td>
 <td>à quelle fréquence il demande son état à l'appareil, en secondes ; 0 = jamais</td>
+</tr>
+<tr>
+<td><strong>LEARN</strong></td>
+<td>pour un appareil qui dit ce qui change sur lui (Lightware MX2, Videohub, HyperDeck, vMix, OBS) : faites-le là-bas, il s'affiche ; touchez-le et le bouton le prend</td>
 </tr>
 <tr>
 <td><strong>SNIFF</strong></td>

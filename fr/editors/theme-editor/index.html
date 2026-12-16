@@ -1146,6 +1146,8 @@
       
         
       
+        
+      
     
     
     
@@ -1807,6 +1809,33 @@
     
   
     SENSORS
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../elements/navigation/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    NAVIGATION
   
 
     
@@ -3874,7 +3903,7 @@
   <span class="md-ellipsis">
     
   
-    Déposer un élément sur un STACK, un IP ou GROUPS
+    Déposer un élément sur un STACK, un IP ou un GROUPE
   
 
     
@@ -4712,7 +4741,7 @@
 <h1 id="lediteur-de-theme">L'ÉDITEUR DE THÈME<a class="headerlink" href="#lediteur-de-theme" title="Permanent link">&para;</a></h1>
 <p><img alt="L'ÉDITEUR DE THÈME" class="phone-shot" src="../../../images/fr/editors/theme-editor.webp" /></p>
 <p>Votre propre thème : la façon dont les éléments sont dessinés, et les couleurs de ⚙️ et de ses fenêtres. Dans ⚙️
-<a href="../../settings/theme/">THÈME</a>, cliquez sur <strong>ÉDITEUR DE THÈME…</strong>. Il est encore en <strong>ALPHA</strong> : ce qu'il contient peut changer.</p>
+<a href="../../settings/theme/">THÈME</a>, cliquez sur <strong>ÉDITEUR DE THÈME…</strong>. Il est encore en <strong>BETA</strong> : ce qu'il contient peut changer. Il se rouvre comme vous l'avez laissé : ses parties ouvertes ou repliées, son défilement, sa lumière.</p>
 <p>La fenêtre reste en noir et blanc : seul l'aperçu porte le thème que vous faites.</p>
 <h2 id="at-the-top">En haut<a class="headerlink" href="#at-the-top" title="Permanent link">&para;</a></h2>
 <table>
@@ -4760,7 +4789,7 @@
 </tr>
 <tr>
 <td><strong>ASPECT</strong></td>
-<td>pour <strong>ALL</strong>, tous les éléments, ou un type : <strong>POLICE</strong>, <strong>COINS</strong>, <strong>RELIEF</strong>, <strong>NETTETÉ</strong>, <strong>GRADUATIONS</strong>. <strong>TEL QUE DESSINÉ</strong> : comme son thème le dessine.</td>
+<td>pour <strong>ALL</strong>, tous les éléments, ou un type : <strong>POLICE</strong>, <strong>COINS</strong>, <strong>RELIEF</strong> (sous 0 en creux, au-dessus de 0 en relief ; il marque l'arrêt à 0 au passage), <strong>NETTETÉ</strong>, <strong>GRADUATIONS</strong>. <strong>TEL QUE DESSINÉ</strong> : comme son thème le dessine.</td>
 </tr>
 <tr>
 <td><strong>CONTOURS</strong></td>
@@ -4768,7 +4797,19 @@
 </tr>
 <tr>
 <td><strong>LUMIÈRE</strong></td>
-<td>jusqu'à trois lumières pour le RELIEF : faites glisser la marque d'une lumière sur l'aperçu ; sa <strong>HAUTEUR</strong>, sa <strong>PUISSANCE</strong>, sa <strong>TAILLE</strong>, sa <strong>COULEUR</strong>, les ombres</td>
+<td><strong>LUMIÈRE 1</strong>, <strong>2</strong>, <strong>3</strong> : chacune avec son interrupteur, son icône (point ou directionnelle) et son carré de couleur : touchez-le pour choisir la couleur, grisé tant que la lumière est éteinte</td>
+</tr>
+<tr>
+<td><strong>ÉCLAIRE</strong></td>
+<td>ce que les lumières éclairent : <strong>SURFACE</strong> (le dessus des éléments), <strong>CÔTÉS</strong>, <strong>FOND</strong></td>
+</tr>
+<tr>
+<td>Une lumière</td>
+<td><strong>POINT</strong> : faites glisser sa marque sur l'aperçu, ou son X et son Y dans le carré ; <strong>HAUTEUR</strong> et <strong>TAILLE</strong> à côté. <strong>DIRECTIONNELLE</strong> : <strong>ANGLE</strong> et <strong>INCLINAISON</strong>, ou tournez sa flèche sur l'aperçu. Les deux : <strong>PUISSANCE</strong></td>
+</tr>
+<tr>
+<td><strong>OMBRES</strong></td>
+<td>posées au pied des éléments, à l'opposé de LUMIÈRE 1 : <strong>TAILLE DES OMBRES</strong>, <strong>OPACITÉ DES OMBRES</strong>. Puis <strong>RUGOSITÉ</strong></td>
 </tr>
 <tr>
 <td><strong>⚙️ &amp; FENÊTRES</strong></td>
@@ -4779,8 +4820,8 @@
 <td>un thème en fichier (<code>.json</code>), pour le partager ou en faire entrer un</td>
 </tr>
 <tr>
-<td><strong>ANNULER</strong>, <strong>ENREGISTRER</strong></td>
-<td><strong>ENREGISTRER</strong> met le thème</td>
+<td><strong>ANNULER</strong>, <strong>↶</strong>, <strong>ENREGISTRER</strong></td>
+<td><strong>↶</strong> annule le dernier changement (gardé et glissé sur ↷ : rétablit) ; <strong>ENREGISTRER</strong> met le thème</td>
 </tr>
 </tbody>
 </table>

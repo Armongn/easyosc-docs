@@ -1148,6 +1148,8 @@
       
         
       
+        
+      
     
     
     
@@ -1900,6 +1902,33 @@
     
   
     SENSORS
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../navigation/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    NAVIGATION
   
 
     
@@ -4737,7 +4766,7 @@
 <a href="../../../images/es/elements/tcp-misc.webp"><img alt="Its EDIT window: MISC SETTINGS" class="window-part" src="../../../images/es/elements/tcp-misc.webp" /></a></p>
 </div>
 <p>Un botón que le habla a un dispositivo en su propio idioma: el shutter de un proyector, la entrada de una matriz de video,
-una grabación en un programa de streaming. No envía OSC: su nombre es solo su etiqueta. En BETA.</p>
+una grabación en un programa de streaming. No envía OSC: su nombre es solo su etiqueta.</p>
 <h2 id="tocarlo">Tocarlo<a class="headerlink" href="#tocarlo" title="Permanent link">&para;</a></h2>
 <p>Tócalo: envía su comando. El botón dice entonces lo que respondió el dispositivo: <strong>ENVIADO</strong>, <strong>SIN RESPUESTA</strong>,
 <strong>CONTRASEÑA INCORRECTA</strong>, <strong>INALCANZABLE</strong>...</p>
@@ -4776,6 +4805,36 @@ una grabación en un programa de streaming. No envía OSC: su nombre es solo su 
 <td><strong>Lightware MX2</strong></td>
 <td>a la matriz: una entrada a una salida o a varias, un preset, un bloqueo, un mute</td>
 <td>6107</td>
+</tr>
+<tr>
+<td><strong>Blackmagic Videohub</strong> (BETA)</td>
+<td>al router: una entrada a una o varias salidas, una salida bloqueada</td>
+<td>9990</td>
+</tr>
+<tr>
+<td><strong>Blackmagic HyperDeck</strong> (BETA)</td>
+<td>al grabador: reproducir, grabar, parar, un clip, bucle</td>
+<td>9993</td>
+</tr>
+<tr>
+<td><strong>vMix</strong> (BETA)</td>
+<td>corte, fundido, una entrada a preview o a programa, overlays, grabación, transmisión, el texto de un título, volumen</td>
+<td>8099</td>
+</tr>
+<tr>
+<td><strong>Bitfocus Companion</strong> (BETA)</td>
+<td>un botón de su cuadrícula pulsado, mantenido o girado, un texto, una variable</td>
+<td>8000</td>
+</tr>
+<tr>
+<td><strong>Resolume Arena / Avenue</strong> (BETA)</td>
+<td>un clip, una columna, una capa vaciada, en bypass o en solo, los niveles, el tempo</td>
+<td>8080</td>
+</tr>
+<tr>
+<td><strong>PIXERA</strong> (BETA)</td>
+<td>al servidor de medios a través de su API</td>
+<td>1400</td>
 </tr>
 <tr>
 <td><strong>Datapath Fx4</strong></td>
@@ -4839,6 +4898,10 @@ una grabación en un programa de streaming. No envía OSC: su nombre es solo su 
 <tr>
 <td><strong>ESTADO · CONSULTAR AL DISPOSITIVO CADA</strong></td>
 <td>cada cuánto le pregunta al dispositivo su estado, en segundos; 0 es nunca</td>
+</tr>
+<tr>
+<td><strong>APRENDER</strong></td>
+<td>para un dispositivo que dice lo que cambia en él (Lightware MX2, Videohub, HyperDeck, vMix, OBS): hazlo ahí, aparece en la lista; tócalo y el botón lo toma</td>
 </tr>
 <tr>
 <td><strong>SNIFF</strong></td>

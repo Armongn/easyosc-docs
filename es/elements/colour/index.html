@@ -1148,6 +1148,8 @@
       
         
       
+        
+      
     
     
     
@@ -1498,6 +1500,17 @@
     <span class="md-ellipsis">
       
         Lo que envía
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#its-colour-section-in-edit" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Su sección COLOR en EDIT
       
     </span>
   </a>
@@ -1900,6 +1913,33 @@
     
   
     SENSORS
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../navigation/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    NAVIGATION
   
 
     
@@ -4685,6 +4725,17 @@
 </li>
       
         <li class="md-nav__item">
+  <a href="#its-colour-section-in-edit" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Su sección COLOR en EDIT
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#sus-ajustes-en-edit" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -4738,17 +4789,47 @@
 <a href="../../../images/es/elements/colour-misc.webp"><img alt="Its EDIT window: MISC SETTINGS" class="window-part" src="../../../images/es/elements/colour-misc.webp" /></a></p>
 </div>
 <p>Un <a href="../../layouts/colour-picker/">selector de color</a> para una luz o un programa: un cuadro para el matiz y una franja para
-el tono. Tú eliges un color; envía rojo, verde y azul.</p>
+el tono. Tú eliges un color; envía rojo, verde y azul, y blanco en RGBW.</p>
 <h2 id="tocarlo">Tocarlo<a class="headerlink" href="#tocarlo" title="Permanent link">&para;</a></h2>
 <ul>
-<li>la <strong>franja</strong> a su derecha: el tono, del rojo dando la vuelta hasta el rojo otra vez;</li>
-<li>el <strong>cuadro</strong>: qué tan intenso es el color (a lo ancho) y qué tan brillante (de arriba abajo).</li>
+<li><strong>CUADRADO</strong>: la <strong>franja</strong> a su derecha, el tono, del rojo dando la vuelta hasta el rojo otra vez; el <strong>cuadro</strong>, qué tan
+  intenso es el color (a lo ancho) y qué tan brillante (de arriba abajo);</li>
+<li><strong>TONOS</strong>: el tono de izquierda a derecha, el blanco abajo; el brillo en la barra de arriba;</li>
+<li><strong>FADERS</strong>: un fader por canal.</li>
 </ul>
 <p>Un dedo conserva la parte en la que empezó: salirse del cuadro hacia la franja no cambia el tono.</p>
 <h2 id="lo-que-envia">Lo que envía<a class="headerlink" href="#lo-que-envia" title="Permanent link">&para;</a></h2>
 <p>Rojo, verde y azul en <strong>un solo mensaje</strong>, tres floats de 0 a 1 de forma predeterminada: <code>/easyOSC/COLOUR 1.0 0.5 0.0</code>.
 Cada canal tiene su propio VALOR: un float de 0 a 1, un nivel DMX (0 - 255) o un porcentaje. También se puede un mensaje
 por canal: consulta <a href="../../osc/messages/#the-values-form">Los mensajes OSC</a>.</p>
+<h2 id="its-colour-section-in-edit">Su sección COLOR en EDIT<a class="headerlink" href="#its-colour-section-in-edit" title="Permanent link">&para;</a></h2>
+<p>Encima de OSC:</p>
+<table>
+<thead>
+<tr>
+<th>Ajuste</th>
+<th>Lo que hace</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>SUPERFICIE</strong></td>
+<td><strong>CUADRADO</strong>, <strong>TONOS</strong> o <strong>FADERS</strong></td>
+</tr>
+<tr>
+<td><strong>CANALES</strong></td>
+<td><strong>RGB</strong>, o <strong>RGBW</strong>: el blanco es el cuarto valor del mensaje</td>
+</tr>
+<tr>
+<td><strong>BLANCO</strong> (RGBW)</td>
+<td><strong>PURO</strong>: el blanco ocupa el lugar del rojo, el verde y el azul de los que está hecho. <strong>RAW</strong>: se les suma cerca del blanco. <strong>APARTE</strong>: un deslizador propio ajusta solo el blanco</td>
+</tr>
+<tr>
+<td><strong>ORDEN</strong></td>
+<td>RGB, RBG, GRB, GBR, BRG o BGR, W antes o después: para OSC y DMX, como los lee el foco</td>
+</tr>
+</tbody>
+</table>
 <h2 id="sus-ajustes-en-edit">Sus ajustes en EDIT<a class="headerlink" href="#sus-ajustes-en-edit" title="Permanent link">&para;</a></h2>
 <table>
 <thead>
@@ -4779,7 +4860,7 @@ por canal: consulta <a href="../../osc/messages/#the-values-form">Los mensajes O
 <tbody>
 <tr>
 <td><strong>DMX</strong></td>
-<td>tres canales desde su CANAL. <strong>ORDEN</strong> debe coincidir con el aparato (RGB, GRB, BGR), o el rojo y el azul se intercambian. Consulta <a href="../../settings/dmx/">⚙️ DMX</a>.</td>
+<td>tres canales desde su CANAL (cuatro en RGBW), en su <strong>ORDEN</strong> (su sección COLOR): debe coincidir con el aparato, o el rojo y el azul se intercambian. Consulta <a href="../../settings/dmx/">⚙️ DMX</a>.</td>
 </tr>
 <tr>
 <td><strong>SENSORES</strong></td>

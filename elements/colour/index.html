@@ -1148,6 +1148,8 @@
       
         
       
+        
+      
     
     
     
@@ -1498,6 +1500,17 @@
     <span class="md-ellipsis">
       
         What it sends
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#its-colour-section-in-edit" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Its COLOUR section in EDIT
       
     </span>
   </a>
@@ -1900,6 +1913,33 @@
     
   
     SENSORS
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../navigation/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    NAVIGATION
   
 
     
@@ -4685,6 +4725,17 @@
 </li>
       
         <li class="md-nav__item">
+  <a href="#its-colour-section-in-edit" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Its COLOUR section in EDIT
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#its-settings-in-edit" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -4738,17 +4789,47 @@
 <a href="../../images/en/elements/colour-misc.webp"><img alt="Its EDIT window: MISC SETTINGS" class="window-part" src="../../images/en/elements/colour-misc.webp" /></a></p>
 </div>
 <p>A <a href="../../layouts/colour-picker/">colour picker</a> for a light or a program: a square for the shade and a strip for the hue. You choose a colour; it sends
-red, green and blue.</p>
+red, green and blue, and white in RGBW.</p>
 <h2 id="play-it">Play it<a class="headerlink" href="#play-it" title="Permanent link">&para;</a></h2>
 <ul>
-<li>the <strong>strip</strong> on its right: the hue, from red round to red again;</li>
-<li>the <strong>square</strong>: how strong the colour is (across) and how bright (up and down).</li>
+<li><strong>SQUARE</strong>: the <strong>strip</strong> on its right, the hue, from red round to red again; the <strong>square</strong>, how strong the colour is
+  (across) and how bright (up and down);</li>
+<li><strong>HUES</strong>: the hue from left to right, the white at the foot; the brightness on the bar above;</li>
+<li><strong>FADERS</strong>: one fader a channel.</li>
 </ul>
 <p>A finger keeps the part it started on: sliding off the square into the strip does not change the hue.</p>
 <h2 id="what-it-sends">What it sends<a class="headerlink" href="#what-it-sends" title="Permanent link">&para;</a></h2>
 <p>Red, green and blue in <strong>one message</strong>, three floats from 0 to 1 by default: <code>/easyOSC/COLOUR 1.0 0.5 0.0</code>. Each channel
 has its own VALUE: a float from 0 to 1, a DMX level (0 - 255) or a percentage. One message per channel is possible too:
 see <a href="../../osc/messages/#the-values-form">OSC messages</a>.</p>
+<h2 id="its-colour-section-in-edit">Its COLOUR section in EDIT<a class="headerlink" href="#its-colour-section-in-edit" title="Permanent link">&para;</a></h2>
+<p>Above OSC:</p>
+<table>
+<thead>
+<tr>
+<th>Setting</th>
+<th>What it does</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>SURFACE</strong></td>
+<td><strong>SQUARE</strong>, <strong>HUES</strong> or <strong>FADERS</strong></td>
+</tr>
+<tr>
+<td><strong>CHANNELS</strong></td>
+<td><strong>RGB</strong>, or <strong>RGBW</strong>: the white is the fourth value of the message</td>
+</tr>
+<tr>
+<td><strong>WHITE</strong> (RGBW)</td>
+<td><strong>PURE</strong>: the white takes the place of the red, green and blue it is made of. <strong>RAW</strong>: it is added to them near the white. <strong>APART</strong>: a slider of its own sets the white alone</td>
+</tr>
+<tr>
+<td><strong>ORDER</strong></td>
+<td>RGB, RBG, GRB, GBR, BRG or BGR, W before or after: for OSC and DMX, as the fixture reads them</td>
+</tr>
+</tbody>
+</table>
 <h2 id="its-settings-in-edit">Its settings in EDIT<a class="headerlink" href="#its-settings-in-edit" title="Permanent link">&para;</a></h2>
 <table>
 <thead>
@@ -4779,7 +4860,7 @@ see <a href="../../osc/messages/#the-values-form">OSC messages</a>.</p>
 <tbody>
 <tr>
 <td><strong>DMX</strong></td>
-<td>three channels from its CHANNEL. <strong>ORDER</strong> must match the fixture (RGB, GRB, BGR), or red and blue swap. See <a href="../../settings/dmx/">⚙️ DMX</a>.</td>
+<td>three channels from its CHANNEL (four in RGBW), in its <strong>ORDER</strong> (its COLOUR section): it must match the fixture, or red and blue swap. See <a href="../../settings/dmx/">⚙️ DMX</a>.</td>
 </tr>
 <tr>
 <td><strong>SENSORS</strong></td>

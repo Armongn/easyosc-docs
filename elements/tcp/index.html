@@ -1148,6 +1148,8 @@
       
         
       
+        
+      
     
     
     
@@ -1900,6 +1902,33 @@
     
   
     SENSORS
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../navigation/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    NAVIGATION
   
 
     
@@ -4737,7 +4766,7 @@
 <a href="../../images/en/elements/tcp-misc.webp"><img alt="Its EDIT window: MISC SETTINGS" class="window-part" src="../../images/en/elements/tcp-misc.webp" /></a></p>
 </div>
 <p>A button that talks to a device in its own language: a projector's shutter, a video matrix's input, a recording in a
-streaming program. It sends no OSC: its name is only its label. In BETA.</p>
+streaming program. It sends no OSC: its name is only its label.</p>
 <h2 id="play-it">Play it<a class="headerlink" href="#play-it" title="Permanent link">&para;</a></h2>
 <p>Tap it: it sends its command. The button then says what the device answered: <strong>SENT</strong>, <strong>NO ANSWER</strong>, <strong>WRONG
 PASSWORD</strong>, <strong>UNREACHABLE</strong>...</p>
@@ -4776,6 +4805,36 @@ PASSWORD</strong>, <strong>UNREACHABLE</strong>...</p>
 <td><strong>Lightware MX2</strong></td>
 <td>to the matrix: an input to one output or several, a preset, a lock, a mute</td>
 <td>6107</td>
+</tr>
+<tr>
+<td><strong>Blackmagic Videohub</strong> (BETA)</td>
+<td>to the router: an input to one output or several, an output locked</td>
+<td>9990</td>
+</tr>
+<tr>
+<td><strong>Blackmagic HyperDeck</strong> (BETA)</td>
+<td>to the recorder: play, record, stop, a clip, loop</td>
+<td>9993</td>
+</tr>
+<tr>
+<td><strong>vMix</strong> (BETA)</td>
+<td>cut, fade, an input to preview or program, overlays, recording, streaming, a title's text, volume</td>
+<td>8099</td>
+</tr>
+<tr>
+<td><strong>Bitfocus Companion</strong> (BETA)</td>
+<td>a button of its grid pressed, held or turned, a text, a variable</td>
+<td>8000</td>
+</tr>
+<tr>
+<td><strong>Resolume Arena / Avenue</strong> (BETA)</td>
+<td>a clip, a column, a layer cleared, bypassed or solo, the levels, the tempo</td>
+<td>8080</td>
+</tr>
+<tr>
+<td><strong>PIXERA</strong> (BETA)</td>
+<td>to the media server through its API</td>
+<td>1400</td>
 </tr>
 <tr>
 <td><strong>Datapath Fx4</strong></td>
@@ -4839,6 +4898,10 @@ PASSWORD</strong>, <strong>UNREACHABLE</strong>...</p>
 <tr>
 <td><strong>STATE · ASK THE DEVICE EVERY</strong></td>
 <td>how often it asks the device its state, in seconds; 0 is never</td>
+</tr>
+<tr>
+<td><strong>LEARN</strong></td>
+<td>for a device that says what changes on it (Lightware MX2, Videohub, HyperDeck, vMix, OBS): do it there, it is listed; tap it and the button takes it</td>
 </tr>
 <tr>
 <td><strong>SNIFF</strong></td>
