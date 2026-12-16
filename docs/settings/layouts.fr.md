@@ -2,7 +2,7 @@
 sources:
   - easyOSC/Views/SettingsPage.Layouts.cs
   - easyOSC/Lang/windows/settings.txt
-checked: 966406cc
+checked: 87affaa8
 ---
 
 # LAYOUTS
@@ -21,11 +21,14 @@ tous les layouts. Voir aussi [Les layouts et EDIT](../layouts/edit.md) et l'[org
 | **IMPORTER UN FICHIER DE LAYOUT…** | un layout easyOSC, `.json` ou `.zip`. Un nom déjà pris : **REMPLACER PAR LE NOUVEAU** ou **GARDER LES DEUX**. |
 | **RÉTABLIR LES LAYOUTS D'ORIGINE** | remet STAGE, SHOW CONTROL et GAMEPAD sur l'ONGLET 01, 02 et 03, avec leurs noms, plages et couleurs d'origine. Vos propres layouts sont gardés, simplement retirés des onglets. |
 
-Les **PARAMÈTRES** d'un layout : son **NOM** ; son **HABILLAGE**, quatre carrés - **ÉCRAN**, **ONGLET** et **CONTRÔLES** ouvrent chacun
-ses [MÉDIAS](../layouts/media.md) sur cette partie, **COULEUR DE L'ONGLET** la couleur de l'onglet (une roue de couleurs tant qu'aucune
-n'est choisie) ; son **ORIENTATION** (LIBRE, PAYSAGE ou PORTRAIT tant qu'il est à l'écran) ; sa **GRILLE** (X en largeur, Y en
-hauteur : les éléments restent où ils sont, calés sur les nouvelles cases) ; puis **DUPLIQUER**, **EXPORTER…**, **PLACER SUR UN
-ONGLET…** et **SUPPRIMER**. Son ↶ annule un changement de grille.
+## Les PARAMÈTRES d'un layout { #parameters }
+
+Son **NOM**, la couleur de l'onglet dans une case à son bout (une roue de couleurs tant qu'aucune n'est choisie) ; sous
+**HABILLAGE**, les quatre carrés de [MÉDIAS](../layouts/media.md) (**VOS MÉDIAS**, **ONGLET**, **ÉCRAN**, **CONTRÔLES**), chacun
+avec son ON / OFF et l'image utilisée : un toucher ouvre MÉDIAS sur cette partie ; son **ORIENTATION** (LIBRE, PAYSAGE ou
+PORTRAIT tant qu'il est à l'écran) ; sa **GRILLE** sur une ligne (X en largeur, Y en hauteur : les éléments restent où ils
+sont, calés sur les nouvelles cases) ; puis **DUPLIQUER**, **EXPORTER…** et **SUPPRIMER** sur une ligne, et **PLACER SUR UN
+ONGLET…**. **ANNULER**, **↶** (un changement de la fenêtre, MÉDIAS compris) et **VALIDER** ; **✕** ferme comme ANNULER.
 
 Les mots de passe (ceux d'un bouton [TCP](../elements/tcp.md)) ne sont pas dans un fichier exporté : ils se retapent après
 l'import.

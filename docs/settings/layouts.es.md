@@ -2,7 +2,7 @@
 sources:
   - easyOSC/Views/SettingsPage.Layouts.cs
   - easyOSC/Lang/windows/settings.txt
-checked: 966406cc
+checked: 87affaa8
 ---
 
 # LAYOUTS
@@ -22,11 +22,14 @@ y todos los layouts. Consulta también [Los layouts y EDIT](../layouts/edit.md) 
 | **IMPORTAR ARCHIVO DE LAYOUT…** | un layout de easyOSC, `.json` o `.zip`. Un nombre que ya está en uso: **REEMPLAZAR POR EL NUEVO** o **CONSERVAR AMBOS**. |
 | **RESTABLECER LOS LAYOUTS ORIGINALES** | vuelve a poner STAGE, SHOW CONTROL y GAMEPAD en TAB 01, 02 y 03, con sus nombres, rangos y colores de fábrica. Tus propios layouts se conservan, solo se quitan de las pestañas. |
 
-Los **PARÁMETROS** de un layout: su **NOMBRE**; su **ESTILO**, cuatro cuadros - **PANTALLA**, **PESTAÑA** y **CONTROLES** abren cada uno
-su [MULTIMEDIA](../layouts/media.md) en esa parte, **COLOR DE LA PESTAÑA** el color de la pestaña (una rueda de colores mientras no se
-elija ninguno); su **ORIENTACIÓN** (LIBRE, HORIZONTAL o VERTICAL mientras está en pantalla); su **CUADRÍCULA** (X a lo ancho, Y a lo
-alto: los elementos se quedan donde están, ajustados a las nuevas celdas); luego **DUPLICAR**, **EXPORTAR…**, **ASIGNAR A UNA
-PESTAÑA…** y **ELIMINAR**. Su ↶ deshace un cambio de cuadrícula.
+## Los PARÁMETROS de un layout { #parameters }
+
+Su **NOMBRE**, el color de la pestaña en un recuadro a su final (una rueda de colores mientras no se elija ninguno); bajo
+**ESTILO**, los cuatro cuadros de [MULTIMEDIA](../layouts/media.md) (**TU MULTIMEDIA**, **PESTAÑA**, **PANTALLA**, **CONTROLES**),
+cada uno con su ON / OFF y la imagen en uso: un toque abre MULTIMEDIA en esa parte; su **ORIENTACIÓN** (LIBRE, HORIZONTAL o
+VERTICAL mientras está en pantalla); su **CUADRÍCULA** en una línea (X a lo ancho, Y a lo alto: los elementos se quedan donde
+están, ajustados a las nuevas celdas); luego **DUPLICAR**, **EXPORTAR…** y **ELIMINAR** en una línea, y **ASIGNAR A UNA
+PESTAÑA…**. **CANCELAR**, **↶** (un cambio de la ventana, MULTIMEDIA incluido) y **ACTUALIZAR**; **✕** cierra como CANCELAR.
 
 Las contraseñas (las de un botón [TCP](../elements/tcp.md)) no van en un archivo exportado: se vuelven a escribir después
 de importar.

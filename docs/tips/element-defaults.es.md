@@ -2,7 +2,7 @@
 sources:
   - easyOSC/MainPage.Add.cs
   - easyOSC/Lang/windows/add.txt
-checked: c8d15ec5
+checked: 87affaa8
 ---
 
 # Los valores predeterminados de un elemento
@@ -17,12 +17,14 @@ mensajes, en lugar de los de easyOSC.
 
 1. Abre un [layout](../layouts/edit.md) propio y toca **EDIT**.
 2. Toca **+ AGREGAR…**.
-3. ![](../images/es/tips/element-defaults-1.webp){ .phone-shot } Toca el **⋯** a la derecha de la fila **FADER** y luego **AJUSTES PREDETERMINADOS**.
+3. ![](../images/es/tips/element-defaults-1.webp){ .phone-shot } **Mantén presionada** la fila **FADER** y luego toca **CONFIGURAR LOS PREDETERMINADOS…**.
 4. ![](../images/es/tips/element-defaults-2.webp){ .phone-shot } Se abre la ventana **PREDETERMINADOS · FADER**: *Cada nuevo empieza así.* Configúrala como cualquier [ventana EDIT](../layouts/edit-window.md):
    su nombre, sus colores, MIN y MAX, lo que envía.
 5. Toca **ACTUALIZAR**.
 
 Agrega un FADER: empieza con lo que configuraste. Los faders que ya están en tus layouts no cambian.
+
+Para volver a los de easyOSC: mantén presionada la fila otra vez, **RESTABLECER LOS AJUSTES DE FÁBRICA** (aparece cuando un tipo tiene predeterminados tuyos).
 
 Cada elemento de la lista de + AGREGAR tiene sus propios valores predeterminados, excepto CUADRÍCULA, TOGGLES
 EXCLUSIVOS, [RESET](../elements/reset.md) y SENSORES.

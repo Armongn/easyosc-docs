@@ -2,7 +2,7 @@
 sources:
   - easyOSC/MainPage.TabImage.cs
   - easyOSC/Lang/windows/pictures.txt
-checked: cfbaaec6
+checked: 87affaa8
 ---
 
 # ![](../images/en/icons/picture.svg){ .add-icon } Your own background image
@@ -15,20 +15,21 @@ template, your artwork drawn over it, then put back behind the elements, exactly
 
 ## 1. The template
 
-1. In [⚙️ **LAYOUTS**](../settings/layouts.md), tap the square at the left of your layout's row: its [**MEDIA**](../layouts/media.md) window opens.
+1. In [⚙️ **LAYOUTS**](../settings/layouts.md), tap the square at the left of your layout's row: its [**PARAMETERS**](../settings/layouts.md#parameters) open, [**MEDIA**](../layouts/media.md)'s four squares under STYLING.
 
     ![](../images/en/tutorials/background-image-1.webp){ .phone-shot .below }
-2. Tap **EXPORT TAB'S LAYOUT SCREENSHOT…**, under the tiles.
+2. Tap **SCREEN**, then **EXPORT SCREENSHOT** beside the **STANDARD** image.
 
     ![](../images/en/editors/media.webp){ .phone-shot .below }
-3. Choose **WITHOUT BACKGROUND** (the elements alone, on transparency), **WITHOUT TABS** (the screen under the tabs), and
+3. Choose **WITHOUT BACKGROUND** (the elements alone, on transparency) and
 
     ![](../images/en/tutorials/background-image-3.webp){ .phone-shot .below }
    the **ORIENTATION**: **PORTRAIT**, **LANDSCAPE** or **BOTH** - the phone turns a moment for the other.
 4. Share the picture to your computer.
 
 !!! note "Full screen"
-    The picture is made for the standard screen: the full screen shows it pulled to its shape.
+    For a layout shown full screen (a [PRESENTATION](../settings/lock.md#presentation)), the **EXPORT SCREENSHOT** beside the
+    **FULL SCREEN** image: the picture at that size.
 
 ## 2. Your artwork
 
@@ -37,12 +38,11 @@ where it will sit. Export the background alone, without the template.
 
 ## 3. Back on the phone
 
-1. In the same **MEDIA** window, open **YOUR MEDIA**, tap **IMPORT** and choose your image: it joins your media, shared
+1. Back in the layout's **PARAMETERS**, open **YOUR MEDIA**, tap **IMPORT** and choose your image: it joins your media, shared
    by every layout.
 2. Put it on the screen: its **⋯**, then **PUT ON THE SCREEN** - or hold it and drag it onto **SCREEN** in the band. The
    screen switches on.
-3. In **SCREEN**, **FRAMING**: choose **STRETCH TO FIT**: the image covers the screen under the tabs exactly, as the
-   template did.
+3. In **SCREEN**, **FRAMING**: choose **STRETCH TO FIT**: the image covers the screen exactly, as the template did.
 
 The elements now sit on your artwork, like the GAMEPAD's on its picture.
 

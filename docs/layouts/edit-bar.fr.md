@@ -2,7 +2,7 @@
 sources:
   - easyOSC/MainPage.xaml
   - easyOSC/Lang/windows/main.txt
-checked: 966406cc
+checked: 87affaa8
 ---
 
 # La barre d'édition
@@ -27,8 +27,8 @@ Toujours à l'écran en EDIT.
 ## Le menu + AJOUTER { #the-add-menu }
 
 **+ AJOUTER…** ouvre **AJOUTER UN CONTRÔLE** sur tout l'écran : chaque élément, en **tuiles** (la première fois) ou en **liste**,
-les deux icônes en haut à droite ; il reste comme vous l'avez laissé. Touchez un élément : il va sur le layout. Son **⋯** rond -
-ou **en gardant le doigt dessus** - règle les valeurs par défaut de son type ([les valeurs par défaut d'un élément](../tips/element-defaults.md)).
+les deux icônes en haut à droite ; il reste comme vous l'avez laissé. Touchez un élément : il va sur le layout. **Gardez le doigt
+dessus** : un menu règle les valeurs par défaut de son type ([les valeurs par défaut d'un élément](../tips/element-defaults.md)).
 Chacun a sa page dans [les éléments](../elements/index.md).
 
 ![+ AJOUTER, en liste](../images/fr/editors/add-list.webp){ .phone-shot .pair } ![+ AJOUTER, en tuiles](../images/fr/editors/add-tiles.webp){ .phone-shot .pair }

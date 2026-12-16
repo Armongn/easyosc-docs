@@ -3,7 +3,7 @@ sources:
   - easyOSC/Views/LogoPage.cs
   - easyOSC/Views/LogoPage.Tiles.cs
   - easyOSC/Lang/windows/pictures.txt
-checked: cfbaaec6
+checked: 87affaa8
 ---
 
 # MÉDIAS
@@ -11,31 +11,29 @@ checked: cfbaaec6
 ![La fenêtre MÉDIAS d'un layout](../images/fr/editors/media.webp){ .phone-shot }
 
 Les images et les vidéos d'un [layout](edit.md) : son fond, l'image de son onglet, les images sur ses éléments. Ouvrez-la
-depuis ⚙️ [LAYOUTS](../settings/layouts.md) : le carré à gauche de la ligne du layout, ou son menu ⋯.
+depuis les [PARAMÈTRES](../settings/layouts.md#parameters) du layout : l'un de ses quatre carrés.
 
 !!! tip "Votre propre image de fond"
     Une image dessinée pour votre layout, derrière ses contrôles, pas à pas :
     [Votre propre image de fond](../tutorials/background-image.md).
 
-## Ses tuiles { #its-tiles }
+## Ses quatre carrés { #its-tiles }
 
-La fenêtre s'ouvre sur quatre tuiles, comme ⚙️ :
+Dans les PARAMÈTRES du layout, sous **HABILLAGE**, quatre carrés, chacun avec l'image utilisée sous son titre :
 
-| Tuile | Sa pastille | Un toucher sur la tuile |
+| Carré | Sa pastille, et ON / OFF dessous | Un toucher sur le carré |
 | --- | --- | --- |
 | **VOS MÉDIAS** | - | vos images et vidéos |
-| **ONGLET** | l'image sur l'onglet du layout, **On** ou **Off** | ses réglages |
-| **ÉCRAN** | l'image sur l'écran du layout, **On** ou **Off** | ses réglages |
-| **CONTRÔLES** | vos propres images sur les éléments, **On** ou **Off** | ses réglages |
+| **ONGLET** | l'image sur l'onglet du layout | ses réglages |
+| **ÉCRAN** | l'image sur l'écran du layout | ses réglages |
+| **CONTRÔLES** | vos propres images sur les éléments | ses réglages |
 
-Le bandeau d'une section montre **‹ RETOUR** à gauche et **ON** (vert) ou **OFF** (rouge) à droite : un toucher dessus
-l'allume ou l'éteint, comme sa pastille. Une section éteinte montre ses réglages grisés. Un média posé sur une place
-l'allume.
+Le bandeau d'une section montre **‹ RETOUR** à gauche (retour aux PARAMÈTRES, comme vous les avez laissés) et **ON** (vert)
+ou **OFF** (rouge) à droite : un toucher dessus l'allume ou l'éteint, comme sa pastille. Une section éteinte montre ses
+réglages grisés. Un média posé sur une place l'allume.
 
-**APERÇU**, la carte au-dessus des tuiles : un toucher ouvre le layout tel qu'il sera, en grand, avec ses vrais éléments.
-**AFFICHER LES CONTRÔLES** les montre ou les cache ; **‹ RETOUR** revient.
-
-**↶** annule la dernière modification. **VALIDER** garde tout, **ANNULER** (ou **✕**) laisse tout comme avant.
+Au pied d'une section : **ANNULER** oublie, **↶** annule la dernière modification, **VALIDER** la garde. Le VALIDER des
+PARAMÈTRES écrit le tout, leur ANNULER oublie le tout.
 
 ## VOS MÉDIAS { #your-media }
 
@@ -58,7 +56,7 @@ téléphone : une vidéo est d'abord convertie par le téléphone. **MINIATURES*
 
 L'image sur l'onglet du layout, dans l'en-tête.
 
-1. **L'IMAGE** : son image et son nom, **CHANGER L'IMAGE**, **RECADRER**, **RETIRER L'IMAGE**. Retirée, l'onglet n'en montre
+1. **L'IMAGE** : son image et son nom, **CHANGER**, **RECADRER**, **RETIRER**. Retirée, l'onglet n'en montre
    plus - jamais celle de l'écran - jusqu'à ce que vous lui en mettiez une.
 2. **PLACEMENT** : **AVANT LE TITRE** (l'image avant le nom de l'onglet) ou **ENTIER** (l'image remplit l'onglet). **TITRE** :
    le nom de l'onglet par-dessus une image entière, à cette opacité (0 % au départ).
@@ -70,8 +68,11 @@ L'image sur l'onglet du layout, dans l'en-tête.
 
 L'image, ou une vidéo, sur l'écran du layout.
 
-1. **L'IMAGE** : son image et son nom, **CHANGER L'IMAGE**, **RECADRER**, **RETIRER L'IMAGE** (la bibliothèque la garde ;
-   l'écran montre alors sa COULEUR DE FOND seule, jamais l'image de l'onglet).
+1. **L'IMAGE** : une pour **STANDARD** (sous les onglets) et une pour **PLEIN ÉCRAN** (sans onglets : une
+   [PRÉSENTATION](../settings/lock.md#presentation), ou [ENLARGE](../elements/enlarge.md)). À côté de chacune : **CHANGER**,
+   **RECADRER**, **RETIRER** (la bibliothèque la garde ; l'écran montre alors sa COULEUR DE FOND seule) et **EXPORTER LA
+   CAPTURE** ([plus bas](#export)). Un toucher sur une image montre l'aperçu dans son mode ; deux touchers la montrent seule,
+   en plein écran : deux doigts zooment. Téléphone en largeur, les deux côte à côte.
 2. **CADRAGE** :
 
     | Ajustement | Fait |
@@ -79,10 +80,13 @@ L'image, ou une vidéo, sur l'écran du layout.
     | **PIXEL PARFAIT** | l'image à sa propre taille |
     | **AJUSTER DEDANS** | toute l'image, dans l'écran |
     | **AJUSTER DEHORS** | l'écran couvert, l'image coupée à ses bords |
-    | **ÉTIRER POUR REMPLIR** | l'image couvre exactement l'écran sous les onglets : pour une image dessinée sur la capture du layout |
+    | **ÉTIRER POUR REMPLIR** | l'image couvre exactement l'écran, droite : pour une image dessinée sur la capture du layout |
 
-3. **APERÇU** : le résultat. Glissez le cadre pour placer l'image ; ses coins la redimensionnent. **IMAGE FAITE POUR** :
-   PORTRAIT ou PAYSAGE.
+3. **APERÇU**, avec **STANDARD** et **PLEIN ÉCRAN** sur sa ligne : le résultat. Glissez le cadre pour placer l'image ; ses
+   coins la redimensionnent, ses côtés l'étirent. La **poignée ronde** en haut à droite la tourne : elle marque l'arrêt à 0,
+   90, 180 et 270°, l'angle affiché pendant qu'elle tourne. Au-delà du bord de l'écran, les poignées restent à portée.
+   **IMAGE FAITE POUR** : PORTRAIT ou PAYSAGE. **APERÇU COMPLET**, à côté d'**AFFICHER LES CONTRÔLES** : le layout tel qu'il
+   sera, en grand, avec ses vrais éléments.
 4. **MÉLANGE AVEC LES CONTRÔLES** :
 
     | Réglage | Fait |
@@ -93,7 +97,7 @@ L'image, ou une vidéo, sur l'écran du layout.
     | **FUSION** | **NORMAL**, **ADDITIVE (LINEAR DODGE)**, **MULTIPLY** ou **OVERLAY** |
     | **OPACITÉ DES CONTRÔLES** | l'image derrière : combien des contrôles se voit |
 
-L'image est faite pour l'écran standard ; le plein écran montre la même image, étirée à sa forme.
+Un écran avec une seule image la montre aussi dans l'autre mode, étirée à sa forme.
 
 ## CONTRÔLES { #controls }
 
@@ -119,13 +123,12 @@ Sous les lignes, pour toutes les images :
 | **AU-DELÀ DES BORDS** | les images peuvent dépasser les bords de leur élément.<br>Décoché : gardées dedans |
 | **OMBRE PORTÉE** | une ombre sous chaque image : sa couleur, son opacité, son angle (0 en haut, 90 à droite), sa distance et sa taille |
 
-## EXPORTER LA CAPTURE DU LAYOUT DE L'ONGLET… { #export }
+## EXPORTER LA CAPTURE { #export }
 
-Sous les tuiles : une image du layout, pour dessiner votre propre fond dessus. Importez ensuite votre visuel avec **ÉTIRER
-POUR REMPLIR**.
+À côté de chaque image de l'écran : une image du layout à la taille de cet écran, jamais avec les onglets, pour dessiner
+votre propre fond dessus. Importez ensuite votre visuel avec **ÉTIRER POUR REMPLIR**.
 
 | Choix | Fait |
 | --- | --- |
 | **FOND** | **SANS FOND** : les contrôles seuls.<br>**AVEC FOND** : par-dessus l'image du layout |
 | **ORIENTATION** | **PORTRAIT**, **PAYSAGE** ou **LES DEUX** - depuis IMAGE FAITE POUR ; le téléphone tourne un instant pour l'autre |
-| **BARRE D'ONGLETS** | **SANS ONGLETS** ou **AVEC ONGLETS** |

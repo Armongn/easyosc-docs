@@ -2,7 +2,7 @@
 sources:
   - easyOSC/MainPage.xaml
   - easyOSC/Lang/windows/main.txt
-checked: 966406cc
+checked: 87affaa8
 ---
 
 # The edit bar
@@ -27,8 +27,8 @@ Always on screen in EDIT.
 ## The + ADD menu { #the-add-menu }
 
 **+ ADD…** opens **ADD A CONTROL** over the whole screen: every element, in **tiles** (the first time) or as a **list**, the two
-icons at its top right; it stays as you left it. Tap an element: it goes on the layout. Its round **⋯** - or **holding** it -
-sets the defaults of its kind ([an element's defaults](../tips/element-defaults.md)). Each one has its page in
+icons at its top right; it stays as you left it. Tap an element: it goes on the layout. **Hold** it: a menu sets the defaults
+of its kind ([an element's defaults](../tips/element-defaults.md)). Each one has its page in
 [the elements](../elements/index.md).
 
 ![+ ADD, as a list](../images/en/editors/add-list.webp){ .phone-shot .pair } ![+ ADD, in tiles](../images/en/editors/add-tiles.webp){ .phone-shot .pair }

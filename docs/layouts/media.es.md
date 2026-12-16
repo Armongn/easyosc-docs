@@ -3,7 +3,7 @@ sources:
   - easyOSC/Views/LogoPage.cs
   - easyOSC/Views/LogoPage.Tiles.cs
   - easyOSC/Lang/windows/pictures.txt
-checked: cfbaaec6
+checked: 87affaa8
 ---
 
 # MULTIMEDIA
@@ -11,31 +11,29 @@ checked: cfbaaec6
 ![A layout's MEDIA window](../images/es/editors/media.webp){ .phone-shot }
 
 Las imágenes y los videos de un [layout](edit.md): su fondo, la imagen de su pestaña, las imágenes de sus elementos.
-Ábrelo desde ⚙️ [LAYOUTS](../settings/layouts.md): el cuadro a la izquierda de la fila del layout, o su menú ⋯.
+Ábrelo desde los [PARÁMETROS](../settings/layouts.md#parameters) del layout: uno de sus cuatro cuadros.
 
 !!! tip "Tu propia imagen de fondo"
     Una imagen dibujada para tu layout, detrás de sus controles, paso a paso:
     [Tu propia imagen de fondo](../tutorials/background-image.md).
 
-## Sus mosaicos { #its-tiles }
+## Sus cuatro cuadros { #its-tiles }
 
-La ventana se abre en cuatro mosaicos, como ⚙️:
+En los PARÁMETROS del layout, bajo **ESTILO**, cuatro cuadros, cada uno con la imagen en uso bajo su título:
 
-| Mosaico | Su botón redondo | Un toque en el mosaico |
+| Cuadro | Su botón redondo, y ON / OFF debajo | Un toque en el cuadro |
 | --- | --- | --- |
-| **TU MULTIMEDIA** | - | tus imágenes y tus videos |
-| **PESTAÑA** | la imagen en la pestaña del layout, **Activado** o **Desactivado** | sus ajustes |
-| **PANTALLA** | la imagen en la pantalla del layout, **Activado** o **Desactivado** | sus ajustes |
-| **CONTROLES** | tus propias imágenes en los elementos, **Activado** o **Desactivado** | sus ajustes |
+| **TU MULTIMEDIA** | - | tus imágenes y videos |
+| **PESTAÑA** | la imagen en la pestaña del layout | sus ajustes |
+| **PANTALLA** | la imagen en la pantalla del layout | sus ajustes |
+| **CONTROLES** | tus propias imágenes en los elementos | sus ajustes |
 
-La banda de una sección dice **‹ VOLVER** a su izquierda y **ON** (verde) u **OFF** (rojo) a su derecha: un toque en ella
-cambia la sección como lo hace su botón redondo. Una sección desactivada muestra sus ajustes en gris. Un medio puesto en
-un lugar activa ese lugar.
+La banda de una sección muestra **‹ VOLVER** a la izquierda (vuelve a los PARÁMETROS, como los dejaste) y **ON** (verde) u
+**OFF** (rojo) a la derecha: un toque la enciende o la apaga, como su botón redondo. Una sección apagada muestra sus
+ajustes en gris. Un medio puesto en un lugar lo enciende.
 
-**PREVISUALIZAR**, la tarjeta encima de los mosaicos: un toque abre el layout tal como se verá, en grande, con sus
-elementos reales. **MOSTRAR LOS CONTROLES** los muestra u oculta; **‹ VOLVER** regresa.
-
-**↶** deshace el último cambio. **ACTUALIZAR** lo conserva todo, **CANCELAR** (o **✕**) deja todo como estaba.
+Al pie de una sección: **CANCELAR** olvida, **↶** deshace el último cambio, **ACTUALIZAR** lo guarda. El ACTUALIZAR de los
+PARÁMETROS lo escribe todo, su CANCELAR lo olvida todo.
 
 ## TU MULTIMEDIA { #your-media }
 
@@ -58,7 +56,7 @@ teléfono: un video lo convierte primero el teléfono. **MINIATURAS** o **LISTA*
 
 La imagen en la pestaña del layout, en el encabezado.
 
-1. **LA IMAGEN**: su imagen y su nombre, **CAMBIAR IMAGEN**, **RECORTAR**, **QUITAR LA IMAGEN**. Sin imagen, la pestaña no
+1. **LA IMAGEN**: su imagen y su nombre, **CAMBIAR**, **RECORTAR**, **QUITAR**. Sin imagen, la pestaña no
    muestra ninguna (nunca la de la pantalla) hasta que le pongas una.
 2. **COLOCACIÓN**: **ANTES DEL TÍTULO** (la imagen antes del nombre de la pestaña) o **COMPLETO** (la imagen llena la
    pestaña). **TÍTULO**: el nombre de la pestaña sobre una imagen completa, con esta opacidad (0 % al principio).
@@ -66,12 +64,15 @@ La imagen en la pestaña del layout, en el encabezado.
 
 ## PANTALLA { #screen }
 
-![SCREEN](../images/es/editors/media-on-the-screen.webp){ .phone-shot }
+![PANTALLA](../images/es/editors/media-on-the-screen.webp){ .phone-shot }
 
 La imagen, o un video, en la pantalla del layout.
 
-1. **LA IMAGEN**: su imagen y su nombre, **CAMBIAR IMAGEN**, **RECORTAR**, **QUITAR LA IMAGEN** (la biblioteca la
-   conserva; la pantalla muestra entonces solo su COLOR DE FONDO, nunca la imagen de la pestaña).
+1. **LA IMAGEN**: una para **ESTÁNDAR** (bajo las pestañas) y una para **PANTALLA COMPLETA** (sin pestañas: una
+   [PRESENTACIÓN](../settings/lock.md#presentation), o [ENLARGE](../elements/enlarge.md)). Al lado de cada una: **CAMBIAR**,
+   **RECORTAR**, **QUITAR** (la biblioteca la conserva; la pantalla muestra entonces solo su COLOR DE FONDO) y **EXPORTAR
+   CAPTURA** ([más abajo](#export)). Un toque en una imagen muestra la vista previa en su modo; dos toques la muestran sola,
+   a pantalla completa: dos dedos hacen zoom. Con el teléfono en horizontal, las dos lado a lado.
 2. **ENCUADRE**:
 
     | Ajuste | Hace |
@@ -79,10 +80,13 @@ La imagen, o un video, en la pantalla del layout.
     | **PÍXEL PERFECTO** | la imagen en su propio tamaño |
     | **AJUSTAR DENTRO** | la imagen completa, dentro de la pantalla |
     | **AJUSTAR FUERA** | la pantalla cubierta, la imagen cortada en sus bordes |
-    | **ESTIRAR PARA AJUSTAR** | la imagen cubre exactamente la pantalla bajo las pestañas: para una imagen dibujada sobre la captura del layout |
+    | **ESTIRAR PARA AJUSTAR** | la imagen cubre exactamente la pantalla, derecha: para una imagen dibujada sobre la captura del layout |
 
-3. **PREVISUALIZAR**: el resultado. Arrastra el marco para colocar la imagen; sus esquinas cambian su tamaño.
-   **IMAGEN HECHA PARA**: VERTICAL u HORIZONTAL.
+3. **PREVISUALIZAR**, con **ESTÁNDAR** y **PANTALLA COMPLETA** en su línea: el resultado. Arrastra el marco para colocar la
+   imagen; sus esquinas cambian su tamaño, sus lados la estiran. El **asa redonda** arriba a la derecha la gira: se detiene en
+   0, 90, 180 y 270°, con el ángulo a la vista mientras gira. Más allá del borde de la pantalla, las asas siguen a tu alcance.
+   **IMAGEN HECHA PARA**: VERTICAL u HORIZONTAL. **VISTA PREVIA COMPLETA**, junto a **MOSTRAR LOS CONTROLES**: el layout tal como
+   se verá, en grande, con sus elementos reales.
 4. **MEZCLA CON LOS CONTROLES**:
 
     | Ajuste | Hace |
@@ -93,7 +97,7 @@ La imagen, o un video, en la pantalla del layout.
     | **FUSIÓN** | **NORMAL**, **ADDITIVE (LINEAR DODGE)**, **MULTIPLY** u **OVERLAY** |
     | **OPACIDAD DE LOS CONTROLES** | con la imagen detrás: cuánto se ven los controles |
 
-La imagen se hace para la pantalla estándar; la pantalla completa muestra la misma imagen, estirada a su forma.
+Una pantalla con una sola imagen la muestra también en el otro modo, estirada a su forma.
 
 ## CONTROLES { #controls }
 
@@ -119,13 +123,12 @@ Debajo de las líneas, para todas las imágenes:
 | **MÁS ALLÁ DE LOS BORDES** | las imágenes pueden salirse de los bordes de su elemento.<br>Sin marcar: se quedan dentro |
 | **SOMBRA PROYECTADA** | una sombra bajo cada imagen: su color, su opacidad, su ángulo (0 arriba, 90 a la derecha), su distancia y su tamaño |
 
-## EXPORTAR LA CAPTURA DEL LAYOUT DE LA PESTAÑA… { #export }
+## EXPORTAR CAPTURA { #export }
 
-Debajo de los mosaicos: una imagen del layout, para dibujar encima tu propio fondo. Luego importa tu diseño con
-**ESTIRAR PARA AJUSTAR**.
+Al lado de cada imagen de la pantalla: una imagen del layout al tamaño de esa pantalla, nunca con las pestañas, para dibujar
+encima tu propio fondo. Luego importa tu diseño con **ESTIRAR PARA AJUSTAR**.
 
 | Opción | Hace |
 | --- | --- |
 | **FONDO** | **SIN FONDO**: solo los controles.<br>**CON FONDO**: sobre la imagen del layout |
 | **ORIENTACIÓN** | **VERTICAL**, **HORIZONTAL** o **AMBOS**, según IMAGEN HECHA PARA; el teléfono gira un momento para la otra |
-| **BARRA DE PESTAÑAS** | **SIN PESTAÑAS** o **CON PESTAÑAS** |

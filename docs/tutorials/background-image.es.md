@@ -2,7 +2,7 @@
 sources:
   - easyOSC/MainPage.TabImage.cs
   - easyOSC/Lang/windows/pictures.txt
-checked: cfbaaec6
+checked: 87affaa8
 ---
 
 # ![](../images/en/icons/picture.svg){ .add-icon } Tu propia imagen de fondo
@@ -16,21 +16,22 @@ exactamente en su lugar.
 
 ## 1. La plantilla
 
-1. En [⚙️ **LAYOUTS**](../settings/layouts.md), toca el cuadro a la izquierda de la fila de tu layout: se abre su ventana
-   [**MULTIMEDIA**](../layouts/media.md).
+1. En [⚙️ **LAYOUTS**](../settings/layouts.md), toca el cuadro a la izquierda de la fila de tu layout: se abren sus
+   [**PARÁMETROS**](../settings/layouts.md#parameters), los cuatro cuadros de [**MULTIMEDIA**](../layouts/media.md) bajo ESTILO.
 
     ![](../images/es/tutorials/background-image-1.webp){ .phone-shot .below }
-2. Toca **EXPORTAR LA CAPTURA DEL LAYOUT DE LA PESTAÑA…**, debajo de los mosaicos.
+2. Toca **PANTALLA** y luego **EXPORTAR CAPTURA** junto a la imagen **ESTÁNDAR**.
 
     ![](../images/es/editors/media.webp){ .phone-shot .below }
-3. Elige **SIN FONDO** (solo los elementos, sobre transparencia), **SIN PESTAÑAS** (la pantalla bajo las pestañas), y
+3. Elige **SIN FONDO** (solo los elementos, sobre transparencia) y
 
     ![](../images/es/tutorials/background-image-3.webp){ .phone-shot .below }
    la **ORIENTACIÓN**: **VERTICAL**, **HORIZONTAL** o **AMBOS**; el teléfono gira un momento para la otra.
 4. Comparte la imagen a tu computadora.
 
 !!! note "Pantalla completa"
-    La imagen se hace para la pantalla estándar: la pantalla completa la muestra estirada a su forma.
+    Para un layout que se ve a pantalla completa (una [PRESENTACIÓN](../settings/lock.md#presentation)), el **EXPORTAR CAPTURA**
+    junto a la imagen **PANTALLA COMPLETA**: la imagen a ese tamaño.
 
 ## 2. Tu diseño
 
@@ -39,12 +40,12 @@ muestra dónde va a quedar. Exporta solo el fondo, sin la plantilla.
 
 ## 3. De vuelta en el teléfono
 
-1. En la misma ventana **MULTIMEDIA**, abre **TU MULTIMEDIA**, toca **+ IMPORTAR** y elige tu imagen: se une a tus
+1. De vuelta en los **PARÁMETROS** del layout, abre **TU MULTIMEDIA**, toca **+ IMPORTAR** y elige tu imagen: se une a tus
    medios, compartidos por todos los layouts.
 2. Ponla en la pantalla: su **⋯** y luego **PONER EN LA PANTALLA**, o mantenla presionada y arrástrala a **PANTALLA** en
    la banda. La pantalla se activa.
-3. En **PANTALLA**, **ENCUADRE**: elige **ESTIRAR PARA AJUSTAR**: la imagen cubre exactamente la pantalla bajo las
-   pestañas, como lo hacía la plantilla.
+3. En **PANTALLA**, **ENCUADRE**: elige **ESTIRAR PARA AJUSTAR**: la imagen cubre exactamente la pantalla, como lo hacía la
+   plantilla.
 
 Los elementos quedan ahora sobre tu diseño, como los del GAMEPAD sobre su imagen.
 

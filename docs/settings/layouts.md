@@ -2,7 +2,7 @@
 sources:
   - easyOSC/Views/SettingsPage.Layouts.cs
   - easyOSC/Lang/windows/settings.txt
-checked: 966406cc
+checked: 87affaa8
 ---
 
 # LAYOUTS
@@ -21,10 +21,13 @@ also [Layouts and EDIT](../layouts/edit.md) and the [layout organiser](../layout
 | **IMPORT LAYOUT FILE…** | an easyOSC layout, `.json` or `.zip`. A name already taken: **REPLACE BY NEW** or **KEEP BOTH**. |
 | **RESET DEFAULT TAB LAYOUTS** | puts STAGE, SHOW CONTROL and GAMEPAD back on TAB 01, 02 and 03, with their factory names, ranges and colours. Your own layouts are kept, just taken off the tabs. |
 
-A layout's **PARAMETERS**: its **NAME**; its **STYLING**, four squares - **SCREEN**, **TAB** and **CONTROLS** each open its
-[MEDIA](../layouts/media.md) on that part, **TAB COLOUR** the tab's colour (a colour wheel while none is chosen); its **ORIENTATION**
-(FREE, LANDSCAPE or PORTRAIT while it is on screen); its **GRID** (X across, Y down: the elements stay where they are, snapped to the
-new cells); then **DUPLICATE**, **EXPORT…**, **ASSIGN TO TAB…** and **DELETE**. Its ↶ takes back a grid change.
+## A layout's PARAMETERS { #parameters }
+
+Its **NAME**, the tab's colour in a box at its end (a colour wheel while none is chosen); under **STYLING**, [MEDIA](../layouts/media.md)'s
+four squares (**YOUR MEDIA**, **TAB**, **SCREEN**, **CONTROLS**), each with its ON / OFF and the image in use: a tap opens MEDIA
+on that part; its **ORIENTATION** (FREE, LANDSCAPE or PORTRAIT while it is on screen); its **GRID** on one line (X across, Y down:
+the elements stay where they are, snapped to the new cells); then **DUPLICATE**, **EXPORT…** and **DELETE** on one line, and
+**ASSIGN TO TAB…**. **CANCEL**, **↶** (a change of the window, MEDIA's included) and **UPDATE**; **✕** closes as CANCEL.
 
 Passwords (a [TCP](../elements/tcp.md) button's) are not in an exported file: they are typed again after the import.
 
