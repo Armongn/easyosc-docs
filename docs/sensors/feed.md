@@ -24,7 +24,5 @@ In the element's [EDIT window](../layouts/edit-window.md), **SENSORS**, once FEE
 | --- | --- |
 | **LINKED TO** | the FEED of the tab it follows |
 
-In BETA, as the FEED.
-
 !!! note "In the basic edition"
     The basic edition's sensors drive the built-in tabs only. A sensor on any element of your own is easyOSC Pro.

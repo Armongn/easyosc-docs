@@ -15,7 +15,7 @@ checked: c8d15ec5
 </div>
 
 Reads a page on the internet and shows it, or sends what it reads: the news, the weather, a score, a calendar, a value
-from a JSON. In BETA.
+from a JSON.
 
 ## Play it
 

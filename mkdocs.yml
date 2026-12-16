@@ -294,6 +294,7 @@ nav:
           - "IP": elements/ip.md
           - "INFRARED": elements/infrared.md
           - "SENSORS": elements/sensors.md
+          - "NAVIGATION": elements/navigation.md
           - "RESET": elements/reset.md
           - "ENLARGE": elements/enlarge.md
           - "STACK": elements/stack.md

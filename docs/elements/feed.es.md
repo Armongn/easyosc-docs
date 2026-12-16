@@ -15,7 +15,7 @@ checked: c8d15ec5
 </div>
 
 Lee una página de internet y la muestra, o envía lo que lee: las noticias, el clima, un marcador, un calendario, un valor
-de un JSON. En BETA.
+de un JSON.
 
 ## Tocarlo
 

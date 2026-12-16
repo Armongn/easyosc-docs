@@ -15,7 +15,7 @@ checked: c8d15ec5
 
 A television or projector remote, through the phone's own infrared emitter: the screens and projectors of a venue, without
 their remotes. Its
-default name is **REMOTE**; the name is only its label. In BETA.
+default name is **REMOTE**; the name is only its label.
 
 Only on a phone with an **infrared emitter**: + ADD offers it there only.
 

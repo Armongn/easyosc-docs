@@ -1,7 +1,7 @@
 ---
 sources:
   - easyOSC/Lang/windows/main.txt
-checked: c8d15ec5
+checked: e8f25a49
 ---
 
 !!! tip "Astuce"
@@ -14,12 +14,14 @@ checked: c8d15ec5
 - en EDIT, sur la [barre d'édition](../layouts/edit-bar.md) : un élément ajouté, déplacé, redimensionné, supprimé, réglé ;
 - dans une [fenêtre EDIT](../layouts/edit-window.md), à côté de VALIDER : le dernier changement dans la fenêtre ;
 - dans l'[organiseur de layouts](../layouts/layout-organiser.md) - et une fois fermé, le ↶ de la barre d'édition reprend ce qu'il a
-  mis sur les onglets, quand c'est la dernière chose faite.
+  mis sur les onglets, quand c'est la dernière chose faite ;
+- dans les PARAMÈTRES d'un layout, dans [MÉDIAS](../layouts/media.md) et dans l'[ÉDITEUR DE THÈME](../editors/theme-editor.md), entre
+  ANNULER et le bouton qui garde : le dernier changement de la fenêtre.
 
 ## Rétablir
 
 Pareil sur chaque ↶ : celui de la barre d'édition, d'une fenêtre EDIT, de l'organiseur de layouts, des PARAMÈTRES d'un layout, de
-MÉDIAS.
+MÉDIAS, de l'ÉDITEUR DE THÈME.
 
 1. **Gardez le doigt sur ↶** : un **↷** apparaît au-dessus.
 2. Glissez le doigt sur le **↷** : il s'allume.

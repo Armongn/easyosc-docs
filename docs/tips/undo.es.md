@@ -1,7 +1,7 @@
 ---
 sources:
   - easyOSC/Lang/windows/main.txt
-checked: c8d15ec5
+checked: e8f25a49
 ---
 
 !!! tip "Consejo"
@@ -15,12 +15,14 @@ checked: c8d15ec5
   configurado;
 - en una [ventana EDIT](../layouts/edit-window.md), junto a ACTUALIZAR: el último cambio en la ventana;
 - en el [organizador de layouts](../layouts/layout-organiser.md) - y una vez cerrado, el ↶ de la barra de edición deshace lo que
-  puso en las pestañas, cuando es lo último que se hizo.
+  puso en las pestañas, cuando es lo último que se hizo;
+- en los PARÁMETROS de un layout, en [MULTIMEDIA](../layouts/media.md) y en el [EDITOR DE TEMAS](../editors/theme-editor.md), entre
+  CANCELAR y el botón que guarda: el último cambio de la ventana.
 
 ## Rehacer
 
 Igual en cada ↶: el de la barra de edición, de una ventana EDIT, del organizador de layouts, de los PARÁMETROS de un layout, de
-MULTIMEDIA.
+MULTIMEDIA, del EDITOR DE TEMAS.
 
 1. **Mantén presionado ↶**: aparece un **↷** encima.
 2. Desliza el dedo hasta el **↷**: se ilumina.

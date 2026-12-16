@@ -3,7 +3,7 @@ sources:
   - easyOSC/Services/TcpControl.cs
   - easyOSC/Views/EditControlPopup.Tcp.cs
   - easyOSC/Lang/elements/tcp.txt
-checked: 966406cc
+checked: e8f25a49
 ---
 
 # ![](../images/en/add/tcp.png){ .add-icon } TCP
@@ -14,7 +14,7 @@ checked: 966406cc
 </div>
 
 Un bouton qui parle à un appareil dans sa propre langue : l'obturateur d'un vidéoprojecteur, l'entrée d'une matrice
-vidéo, un enregistrement dans un logiciel de streaming. Il n'envoie pas d'OSC : son nom n'est que son étiquette. En BETA.
+vidéo, un enregistrement dans un logiciel de streaming. Il n'envoie pas d'OSC : son nom n'est que son étiquette.
 
 ## En jouer
 
@@ -32,6 +32,12 @@ Cliquez dessus : il envoie sa commande. Le bouton dit ensuite ce que l'appareil 
 | **Barco (Pulse)** | aux vidéoprojecteurs Barco qui parlent Pulse | 9090 |
 | **Barco (ancien, binaire)** | aux anciens vidéoprojecteurs Barco : ses commandes partent à l'aveugle, il ne répond rien | 43680 |
 | **Lightware MX2** | à la matrice : une entrée vers une sortie ou plusieurs, un preset, un verrouillage, une coupure | 6107 |
+| **Blackmagic Videohub** (BETA) | à la grille : une entrée vers une ou plusieurs sorties, une sortie verrouillée | 9990 |
+| **Blackmagic HyperDeck** (BETA) | à l'enregistreur : lecture, enregistrement, stop, un clip, boucle | 9993 |
+| **vMix** (BETA) | cut, fondu, une entrée en preview ou en programme, overlays, enregistrement, streaming, le texte d'un titre, volume | 8099 |
+| **Bitfocus Companion** (BETA) | un bouton de sa grille appuyé, maintenu ou tourné, un texte, une variable | 8000 |
+| **Resolume Arena / Avenue** (BETA) | un clip, une colonne, une couche vidée, en bypass ou en solo, les niveaux, le tempo | 8080 |
+| **PIXERA** (BETA) | au serveur média par son API | 1400 |
 | **Datapath Fx4** | au contrôleur de mur d'écrans | 80 |
 | **OBS** (BETA) | à OBS par son serveur WebSocket : scènes, enregistrement, streaming, médias... | 4455 |
 | **Commande HTTP (générique)** | n'importe quel GET, POST ou PUT, avec un corps si besoin | 80 |
@@ -53,6 +59,7 @@ Ici un bouton réglé sur OBS (couper une source audio), son adresse fixée par 
 | **ACTION** | ce que fait le bouton : alimentation, obturateur, entrée, une scène... et ses valeurs |
 | **ON SEUL** / **OFF SEUL** | un bouton qui ne fait qu'allumer, ou qu'éteindre |
 | **ÉTAT · INTERROGER L'APPAREIL TOUTES LES** | à quelle fréquence il demande son état à l'appareil, en secondes ; 0 = jamais |
+| **LEARN** | pour un appareil qui dit ce qui change sur lui (Lightware MX2, Videohub, HyperDeck, vMix, OBS) : faites-le là-bas, il s'affiche ; touchez-le et le bouton le prend |
 | **SNIFF** | demande à l'appareil ce qu'il a : les entrées d'un vidéoprojecteur, les entrées, sorties et presets d'une matrice, par leur nom |
 | **SUR LE RÉSEAU** | la commande elle-même. Tapée à la main, elle part exactement telle quelle ; [RESET](reset.md) remet la commande propre à l'appareil. |
 | **INTERROGER** | interroge l'appareil tout de suite, et affiche sa réponse |

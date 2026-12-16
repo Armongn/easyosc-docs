@@ -24,7 +24,7 @@ Al final de la lista de + AGREGAR:
 
 El [CODIFICADOR](encoder.md), la [SPHERE](sphere.md), el [LFO](lfo.md), el [TECLADO](keyboard.md), el
 [RECEIVER](receiver.md), el [FEED](feed.md), el [TCP](tcp.md), el [INFRARROJO](infrared.md), el
-[FIXTURE TEST](fixture-test.md), el [STACK](stack.md), SENSORES, el [RESET](reset.md) y el [ENLARGE](enlarge.md) se
+[FIXTURE TEST](fixture-test.md), el [STACK](stack.md), SENSORES, la [NAVEGACIÓN](navigation.md), el [RESET](reset.md) y el [ENLARGE](enlarge.md) se
 agregan de uno en uno.
 
 !!! note "En la edición básica"

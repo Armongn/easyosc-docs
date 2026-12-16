@@ -14,7 +14,7 @@ checked: c8d15ec5
 </div>
 
 Une télécommande de télévision ou de projecteur, par l'émetteur infrarouge du téléphone lui-même : les écrans et les
-projecteurs d'un lieu, sans leurs télécommandes. Son nom par défaut est **INFRAROUGE** ; le nom n'est que son étiquette. En BETA.
+projecteurs d'un lieu, sans leurs télécommandes. Son nom par défaut est **INFRAROUGE** ; le nom n'est que son étiquette.
 
 Seulement sur un téléphone qui a un **émetteur infrarouge** : + AJOUTER ne le propose que là.
 

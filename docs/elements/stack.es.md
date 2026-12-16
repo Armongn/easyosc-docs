@@ -14,7 +14,7 @@ checked: c8d15ec5
 
 Una cue list en un botón: cada presión reproduce la línea siguiente. Una línea ajusta un elemento: un fader hace un fade
 hasta un nivel, un toggle se enciende, la cara de un [FIXTURE TEST](fixture-test.md) vuelve. Su cara muestra cuántas
-líneas tiene. En BETA.
+líneas tiene.
 
 ## Tocarlo
 

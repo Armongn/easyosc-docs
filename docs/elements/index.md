@@ -22,7 +22,7 @@ At the end of the + ADD list:
 | **GRID OF CONTROLS…** | a grid of one element, up to 12 columns and 12 rows: how many of each is asked first |
 | **EXCLUSIVE TOGGLES (one at a time)** | a grid of toggles where only one is lit: see [TOGGLE](toggle.md#exclusive-toggles) |
 
-The [ENCODER](encoder.md), [SPHERE](sphere.md), [LFO](lfo.md), [KEYBOARD](keyboard.md), [RECEIVER](receiver.md), [FEED](feed.md), [TCP](tcp.md), [INFRARED](infrared.md), [FIXTURE TEST](fixture-test.md), [STACK](stack.md), SENSORS, [RESET](reset.md) and [ENLARGE](enlarge.md) are added
+The [ENCODER](encoder.md), [SPHERE](sphere.md), [LFO](lfo.md), [KEYBOARD](keyboard.md), [RECEIVER](receiver.md), [FEED](feed.md), [TCP](tcp.md), [INFRARED](infrared.md), [FIXTURE TEST](fixture-test.md), [STACK](stack.md), SENSORS, [NAVIGATION](navigation.md), [RESET](reset.md) and [ENLARGE](enlarge.md) are added
 one at a time.
 
 !!! note "In the basic edition"

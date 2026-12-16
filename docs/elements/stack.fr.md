@@ -14,7 +14,7 @@ checked: c8d15ec5
 
 Une cue list sur un seul bouton : chaque appui joue la ligne suivante. Une ligne règle un élément : un fader monte ou
 descend jusqu'à un niveau, un toggle s'allume, la face d'un [FIXTURE TEST](fixture-test.md) revient. Sa face montre combien
-de lignes il contient. En BETA.
+de lignes il contient.
 
 ## En jouer
 

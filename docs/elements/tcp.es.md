@@ -3,7 +3,7 @@ sources:
   - easyOSC/Services/TcpControl.cs
   - easyOSC/Views/EditControlPopup.Tcp.cs
   - easyOSC/Lang/elements/tcp.txt
-checked: 966406cc
+checked: e8f25a49
 ---
 
 # ![](../images/en/add/tcp.png){ .add-icon } TCP
@@ -14,7 +14,7 @@ checked: 966406cc
 </div>
 
 Un botón que le habla a un dispositivo en su propio idioma: el shutter de un proyector, la entrada de una matriz de video,
-una grabación en un programa de streaming. No envía OSC: su nombre es solo su etiqueta. En BETA.
+una grabación en un programa de streaming. No envía OSC: su nombre es solo su etiqueta.
 
 ## Tocarlo
 
@@ -32,6 +32,12 @@ Primero el **DISPOSITIVO**: no aparece nada más hasta que elijas uno.
 | **Barco (Pulse)** | a los proyectores Barco que hablan Pulse | 9090 |
 | **Barco (antiguo, binario)** | a los proyectores Barco más antiguos: sus comandos salen a ciegas, no responde nada | 43680 |
 | **Lightware MX2** | a la matriz: una entrada a una salida o a varias, un preset, un bloqueo, un mute | 6107 |
+| **Blackmagic Videohub** (BETA) | al router: una entrada a una o varias salidas, una salida bloqueada | 9990 |
+| **Blackmagic HyperDeck** (BETA) | al grabador: reproducir, grabar, parar, un clip, bucle | 9993 |
+| **vMix** (BETA) | corte, fundido, una entrada a preview o a programa, overlays, grabación, transmisión, el texto de un título, volumen | 8099 |
+| **Bitfocus Companion** (BETA) | un botón de su cuadrícula pulsado, mantenido o girado, un texto, una variable | 8000 |
+| **Resolume Arena / Avenue** (BETA) | un clip, una columna, una capa vaciada, en bypass o en solo, los niveles, el tempo | 8080 |
+| **PIXERA** (BETA) | al servidor de medios a través de su API | 1400 |
 | **Datapath Fx4** | al controlador de video wall | 80 |
 | **OBS** (BETA) | a OBS a través de su servidor WebSocket: escenas, grabación, transmisión, multimedia... | 4455 |
 | **Comando HTTP (genérico)** | cualquier GET, POST o PUT, con un cuerpo si hace falta | 80 |
@@ -49,6 +55,7 @@ Primero el **DISPOSITIVO**: no aparece nada más hasta que elijas uno.
 | **ACCIÓN** | lo que hace el botón: encendido, shutter, entrada, una escena... y sus valores |
 | **SOLO ON** / **SOLO OFF** | un botón que solo enciende, o solo apaga |
 | **ESTADO · CONSULTAR AL DISPOSITIVO CADA** | cada cuánto le pregunta al dispositivo su estado, en segundos; 0 es nunca |
+| **APRENDER** | para un dispositivo que dice lo que cambia en él (Lightware MX2, Videohub, HyperDeck, vMix, OBS): hazlo ahí, aparece en la lista; tócalo y el botón lo toma |
 | **SNIFF** | le pregunta al dispositivo lo que tiene: las entradas de un proyector, las entradas, salidas y presets de una matriz por su nombre |
 | **EN LA RED** | el propio comando. Escrito a mano, se envía exactamente como está; [RESET](reset.md) vuelve a poner el comando propio del dispositivo. |
 | **CONSULTAR AHORA** | le pregunta al dispositivo al instante, y muestra su respuesta |

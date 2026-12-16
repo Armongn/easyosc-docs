@@ -3,7 +3,7 @@ sources:
   - easyOSC/Views/ThemeEditorPage.cs
   - easyOSC/Views/SettingsPage.Theme.cs
   - easyOSC/Lang/windows/theme.txt
-checked: 8ab79c34
+checked: e8f25a49
 ---
 
 # El EDITOR DE TEMAS
@@ -11,7 +11,7 @@ checked: 8ab79c34
 ![The THEME EDITOR](../images/es/editors/theme-editor.webp){ .phone-shot }
 
 Tu propio tema: cómo se dibujan los elementos, y los colores de ⚙️ y de sus ventanas. En ⚙️ [TEMA](../settings/theme.md),
-toca **EDITOR DE TEMAS…**. Todavía está en **ALPHA**: lo que contiene puede cambiar.
+toca **EDITOR DE TEMAS…**. Todavía está en **BETA**: lo que contiene puede cambiar. Se vuelve a abrir como lo dejaste: sus partes abiertas o plegadas, su desplazamiento, su luz.
 
 La ventana se queda en blanco y negro: solo la vista previa lleva el tema que estás haciendo.
 
@@ -30,12 +30,15 @@ La ventana se queda en blanco y negro: solo la vista previa lleva el tema que es
 | --- | --- |
 | **NOMBRE** | el nombre del tema, **MI TEMA** al principio |
 | **BASE** | el tema del que parte y como el que dibuja: **OSCURO**, **CLARO**, **ESTUDIO** o **ACUARELA**. Lo que cambias se pone encima. |
-| **ASPECTO** | para **ALL** los elementos o un solo tipo: **FUENTE**, **ESQUINAS**, **RELIEVE**, **NITIDEZ**, **MARCAS**. **COMO SE DIBUJA**: como lo dibuja su tema. |
+| **ASPECTO** | para **ALL** los elementos o un solo tipo: **FUENTE**, **ESQUINAS**, **RELIEVE** (bajo 0 hundido, sobre 0 en relieve; se detiene en 0 al pasar), **NITIDEZ**, **MARCAS**. **COMO SE DIBUJA**: como lo dibuja su tema. |
 | **CONTORNOS** | la línea alrededor de los elementos: su **GROSOR**, **DISTANCIA**, **DESENFOQUE** y **RESPLANDOR**, igual en todo el contorno o cambiando a lo largo de él |
-| **LUZ** | hasta tres luces para el RELIEVE: arrastra la marca de una luz en la vista previa; su **ALTURA**, **POTENCIA**, **TAMAÑO**, **COLOR**, las sombras |
+| **LUZ** | **LUZ 1**, **2**, **3**: cada una con su interruptor, su icono (puntual o direccional) y su cuadrado de color: tócalo para elegir el color, en gris mientras la luz está apagada |
+| **ILUMINA** | lo que iluminan las luces: **SUPERFICIE** (la parte de arriba de los elementos), **LADOS**, **FONDO** |
+| Una luz | **PUNTUAL**: arrastra su marca en la vista previa, o su X y su Y en el cuadrado; **ALTURA** y **TAMAÑO** al lado. **DIRECCIONAL**: **ÁNGULO** e **INCLINACIÓN**, o gira su flecha en la vista previa. Las dos: **POTENCIA** |
+| **SOMBRAS** | posadas al pie de los elementos, en el lado opuesto a LUZ 1: **TAMAÑO DE LA SOMBRA**, **OPACIDAD DE LA SOMBRA**. Luego **RUGOSIDAD** |
 | **⚙️ Y VENTANAS** | sus colores: toca una parte del dibujo, o su fila; **↺** regresa a los del tema BASE |
 | **IMPORTAR…**, **EXPORTAR…** | un tema como archivo (`.json`), para compartirlo o traer uno |
-| **CANCELAR**, **GUARDAR** | **GUARDAR** aplica el tema |
+| **CANCELAR**, **↶**, **GUARDAR** | **↶** deshace el último cambio (mantenido y deslizado sobre ↷: rehace); **GUARDAR** aplica el tema |
 
 ## Tus temas { #your-themes }
 

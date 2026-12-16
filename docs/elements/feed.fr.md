@@ -15,7 +15,7 @@ checked: c8d15ec5
 </div>
 
 Lit une page sur internet et l'affiche, ou envoie ce qu'il lit : les infos, la météo, un score, un agenda, une valeur
-d'un JSON. En BETA.
+d'un JSON.
 
 ## En jouer
 

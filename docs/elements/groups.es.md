@@ -12,9 +12,6 @@ checked: cfbaaec6
 ![The GROUPS](../images/es/elements/groups.webp){ .element-shot }
 </div>
 
-!!! note "BETA"
-    GROUPS es nuevo: cuéntanos cómo se comporta en tu show.
-
 Una zona de tu [layout](../layouts/edit.md) que contiene varios grupos de elementos, y un banco de botones que muestra un
 grupo a la vez: página 1, página 2, página 3... en el mismo lugar de la pantalla. Todas las ediciones lo tienen.
 

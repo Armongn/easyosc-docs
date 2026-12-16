@@ -13,7 +13,7 @@ checked: c8d15ec5
 </div>
 
 A cue list on one button: each press plays the next line. A line sets an element: a fader fades to a level, a toggle
-lights, a [FIXTURE TEST](fixture-test.md)'s face comes back. Its face shows how many lines it holds. In BETA.
+lights, a [FIXTURE TEST](fixture-test.md)'s face comes back. Its face shows how many lines it holds.
 
 ## Play it
 

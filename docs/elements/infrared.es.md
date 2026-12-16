@@ -15,7 +15,7 @@ checked: c8d15ec5
 
 Un control remoto de televisor o de proyector, a través del propio emisor infrarrojo del teléfono: las pantallas y los
 proyectores de un recinto, sin sus controles remotos. Su nombre predeterminado es **INFRARROJO**; el nombre es solo su
-etiqueta. En BETA.
+etiqueta.
 
 Solo en un teléfono con **emisor infrarrojo**: + AGREGAR solo lo ofrece ahí.
 
