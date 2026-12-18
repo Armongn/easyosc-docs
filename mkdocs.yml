@@ -222,6 +222,8 @@ hooks:
   - hooks/language_redirects.py
   # The search in the page's language alone, its answers short.
   - hooks/search_by_language.py
+  # The French tutorials' videos in the side menu (70): « Vidéos » under TUTORIELS, French alone.
+  - hooks/videos_fr.py
 
 # The pieces tools/docs.py writes from the app's own words: included in the pages (--8<--), never pages of their own.
 exclude_docs: |
@@ -337,7 +339,7 @@ nav:
       - Glossary: glossary.md
       # THE CHANGELOGS (his words 2026-12-12: « Ajoute une page "changelogs" dans la doc, une page changelogs pour l'app dans la doc
       # principale, une page changelogs dans la secion node »): the app's written by tools/docs.py gen, the node's by hand.
-      - Changelogs: changelogs.md
+      - Changelogs easyOSC: changelogs.md
       - Licence: licence.md
       - Privacy policy: privacy.md
   - Tutorials:
@@ -397,7 +399,7 @@ nav:
       - GAMEPAD: node/gamepad.md
       - SETTINGS: node/settings.md
       - ABOUT: node/about.md
-      - Changelogs: node/changelogs.md
+      - Changelogs Node: node/changelogs.md
   - About: about.md
 
 # A LANGUAGE OF THE APP THE SITE DOES NOT HAVE YET, LED TO ANOTHER (his « sauf le breton qui renverra sur le français pour le

@@ -4,7 +4,7 @@ sources:
 checked: 78cd3c28
 ---
 
-# Changelogs
+# Changelogs easyOSC
 
 Ce que chaque version d'easyOSC a apporté, la plus récente en premier. Le NODE a [les siens](node/changelogs.md).
 

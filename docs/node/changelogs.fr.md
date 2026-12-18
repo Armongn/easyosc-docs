@@ -4,7 +4,7 @@ sources:
 checked: 7c660eec
 ---
 
-# Changelogs
+# Changelogs Node
 
 Ce que chaque version d'easyOSCNode a apporté, la plus récente en premier. Télécharger la dernière :
 [easyOSCNode](index.md). L'app a [les siens](../changelogs.md).

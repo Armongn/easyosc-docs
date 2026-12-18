@@ -48,7 +48,7 @@ Au-dessus de la [barre d'édition](edit-bar.md) tant que quelque chose est séle
 | Bouton | Fait |
 | --- | --- |
 | le nom | l'élément sélectionné, ou combien il y en a |
-| **▢** | carré ou rond ; gardez le doigt dessus pour l'arrondi des coins |
+| **▢** | carré ou rond ; gardez le doigt dessus pour [l'arrondi des coins](../tips/rounded-corners.md) |
 | **⊙** | allumé (par défaut) : l'élément garde un doigt qui a commencé sur lui. Éteint : ce qui est sous le doigt répond, et un pouce qui balaie une rangée de faders règle chacun d'eux. C'est le **GARDER LE FOCUS** de l'élément ([fenêtre EDIT](edit-window.md)) |
 | **V\|H** | couche un fader sur le côté, ou le redresse |
 | **⧉** | duplique la sélection |

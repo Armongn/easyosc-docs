@@ -48,7 +48,7 @@ Encima de la [barra de edición](edit-bar.md) mientras hay algo seleccionado.
 | Botón | Hace |
 | --- | --- |
 | el nombre | el elemento seleccionado, o cuántos hay |
-| **▢** | cuadrado o redondo; mantenlo presionado para lo redondeado de las esquinas |
+| **▢** | cuadrado o redondo; mantenlo presionado para [lo redondeado de las esquinas](../tips/rounded-corners.md) |
 | **⊙** | encendido (lo predeterminado): el elemento conserva un dedo que empezó sobre él. Apagado: responde lo que esté bajo el dedo, así un pulgar que barre una fila de faders ajusta cada uno. Es el **TOMAR EL FOCO** del elemento ([ventana EDIT](edit-window.md)) |
 | **V\|H** | acuesta un fader, o lo vuelve a poner de pie |
 | **⧉** | duplica la selección |

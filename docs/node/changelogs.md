@@ -4,7 +4,7 @@ sources:
 checked: 7c660eec
 ---
 
-# Changelogs
+# Changelogs Node
 
 What each version of easyOSCNode brought, the newest first. Download the last one: [easyOSCNode](index.md). The app has
 [its own](../changelogs.md).
