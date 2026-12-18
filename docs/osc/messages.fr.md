@@ -168,6 +168,14 @@ de l'élément : tapez `/level` et ce message part à `/easyOSC/FADER/level`. Le
 Le nouveau message d'un COLOUR prend tout seul le canal suivant et son suffixe (`/r`, `/g`, `/b`), celui d'une [SPHERE](../elements/sphere.md)
 la partie suivante (`/w`, `/x`, `/y`, `/z`) : un message avec toutes les valeurs, ou un message par valeur.
 
+La partie OSC d'une SPHERE : ses quatre valeurs dans un message (à gauche) ; **+ MESSAGE** pour chaque valeur, puis le premier
+message retiré par son **✕** - un message par valeur, chacun avec son suffixe (à droite : X et Y).
+
+<div class="element-top" markdown>
+[![Un message, les quatre valeurs](../images/fr/elements/sphere-osc.webp){ .window-part }](../images/fr/elements/sphere-osc.webp)
+[![Un message par valeur](../images/fr/elements/sphere-osc-messages.webp){ .window-part }](../images/fr/elements/sphere-osc-messages.webp)
+</div>
+
 ## Exemples
 
 | Vous voulez | Réglez |

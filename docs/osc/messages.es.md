@@ -172,6 +172,14 @@ El nuevo mensaje de un COLOUR toma solo el canal siguiente y su sufijo (`/r`, `/
 [SPHERE](../elements/sphere.md) la parte siguiente (`/w`, `/x`, `/y`, `/z`): un mensaje con todos los valores, o un
 mensaje por valor.
 
+La parte OSC de una SPHERE: sus cuatro valores en un mensaje (a la izquierda); **+ MENSAJE** por cada valor y luego el primer mensaje
+quitado con su **✕**: un mensaje por valor, cada uno con su sufijo (a la derecha: X e Y).
+
+<div class="element-top" markdown>
+[![Un mensaje, los cuatro valores](../images/es/elements/sphere-osc.webp){ .window-part }](../images/es/elements/sphere-osc.webp)
+[![Un mensaje por valor](../images/es/elements/sphere-osc-messages.webp){ .window-part }](../images/es/elements/sphere-osc-messages.webp)
+</div>
+
 ## Ejemplos
 
 | Quieres | Configura |
