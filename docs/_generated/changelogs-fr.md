@@ -2,6 +2,13 @@
 
 *décembre 2026*
 
+- Partage d'image, import de config et mots de passe des appareils plus sûrs
+- Le VERROUILLAGE reste actif si le téléphone ne lit pas son PIN
+- OBS : une commande n'est jamais envoyée deux fois
+- PRÉSENTATION : avertit d'un bouton vers un layout exclu
+- GROUPE : des éléments lâchés ensemble ne se superposent plus
+- Éditeur de thème : annuler ne saute plus d'étape
+- LEARN et les réponses des appareils prennent moins de mémoire
 - Verrouillage PRÉSENTATION : layout HOME, boutons NAVIGATION, sans onglets
 - Élément NAVIGATION, nommé par AUTO
 - Élément COULEUR : RGBW et surfaces

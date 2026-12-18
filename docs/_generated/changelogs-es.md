@@ -2,6 +2,13 @@
 
 *diciembre de 2026*
 
+- Compartir imágenes, importar la configuración y las contraseñas de dispositivos, más seguros
+- El BLOQUEO sigue activo si el teléfono no puede leer su PIN
+- OBS: un comando nunca se envía dos veces
+- PRESENTACIÓN: avisa de un botón hacia un layout excluido
+- GROUPS: elementos soltados juntos ya no se superponen
+- Editor de temas: deshacer ya no salta un paso
+- LEARN y las respuestas de los dispositivos usan menos memoria
 - Bloqueo PRESENTACIÓN: un layout HOME, botones NAVEGACIÓN, sin pestañas
 - Elemento NAVEGACIÓN, nombrado por AUTO
 - Elemento COLOR: RGBW, sus superficies

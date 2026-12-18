@@ -2,6 +2,13 @@
 
 *December 2026*
 
+- Safer image sharing, config import and device passwords
+- LOCK stays on if the phone cannot read its PIN
+- OBS: a command is never sent twice
+- PRESENTATION warns of a button to a layout left out
+- GROUPS: elements dropped together no longer overlap
+- Theme editor: undo no longer skips a step
+- LEARN and device answers use less memory
 - PRESENTATION lock: a HOME layout, NAVIGATION buttons, no tabs
 - NAVIGATION element, named by AUTO
 - COLOUR element: RGBW, its surfaces
