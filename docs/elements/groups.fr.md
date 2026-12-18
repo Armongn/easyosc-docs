@@ -9,7 +9,7 @@ checked: 87affaa8
 # ![](../images/en/add/groups.png){ .add-icon } GROUPE
 
 <div class="element-top" markdown>
-![Le GROUPE](../images/fr/elements/groups.webp){ .element-shot }
+![Le GROUPE en EDIT : ses quatre boutons, le groupe du premier montré](../images/en/elements/groups-zone.webp){ .element-shot }
 </div>
 
 Une zone de votre [layout](../layouts/edit.md) qui contient plusieurs groupes d'éléments, et une banque de boutons qui en
@@ -24,15 +24,28 @@ montre un à la fois : page 1, page 2, page 3... au même endroit de l'écran. T
 
 ## Remplir les groupes
 
-En EDIT, une barre **1 2 3...** se place au-dessus de la zone : cliquez sur un numéro, puis mettez des éléments dans la zone -
-ils appartiennent à ce groupe. Un élément lâché dans la zone rejoint le groupe montré ; sorti, il le quitte. Chaque bouton porte
-le petit carré de son groupe dans son coin.
+En EDIT, chaque bouton porte un petit carré dans son coin. Cliquez sur le carré d'un bouton : la zone montre le groupe de ce
+bouton, le carré se remplit, et les éléments des autres groupes deviennent très pâles - on ne peut alors pas les toucher. Ce
+que vous mettez dans la zone appartient maintenant à ce groupe :
+
+- **+ AJOUTER…** avec la zone ou un de ses éléments sélectionné : le nouvel élément va dans le groupe montré, à sa première
+  place libre.
+- Un élément lâché dans la zone rejoint le groupe montré ; sorti de la zone, il quitte son groupe.
+- **Dans un autre groupe, sans l'ouvrir** : portez un élément ou une sélection au-dessus d'un bouton de GROUPE. Le bouton
+  s'entoure tout de suite, puis s'allume au bout d'une demi-seconde : lâchez, ils vont dans ce groupe, là où ils ont été pris,
+  ou aux premières places libres de la zone, l'un après l'autre, quand ils venaient de l'extérieur. Un élément plus grand que
+  la zone reste dehors, à côté.
+
+## Déplacer les boutons et la zone
+
+- Un clic sur un bouton de GROUPE sélectionne toute sa banque : ils bougent ensemble.
+- Son carré prend ce bouton seul, avec sa zone : touchez à nouveau le bouton et glissez, lui seul bouge. Les poignées de la
+  zone s'affichent à côté : la ronde, au milieu de son bord haut, déplace la zone avec les éléments de tous les groupes ; les
+  autres la redimensionnent - seule, la zone garde ses éléments tels quels (sélectionnez-les aussi pour tout redimensionner).
+- Un appui long lance le lasso, comme partout : sur un bouton de GROUPE, il garde ce seul bouton.
 
 **DUPLIQUER** sur des boutons de groupes demande d'abord : **DANS LE MÊME GROUPE** (un groupe de plus dans ce GROUPE pour
 chacun, ses éléments copiés) ou **DANS UN NOUVEAU GROUPE** (un nouveau GROUPE à côté, avec ses propres boutons).
-
-Redimensionnez la zone par ses poignées : seule, elle garde ses éléments tels quels (sélectionnez-les aussi pour tout
-redimensionner).
 
 ## Sa fenêtre EDIT
 

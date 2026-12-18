@@ -9,7 +9,7 @@ checked: 87affaa8
 # ![](../images/en/add/groups.png){ .add-icon } GROUPS
 
 <div class="element-top" markdown>
-![The GROUPS](../images/en/elements/groups.webp){ .element-shot }
+![The GROUPS in EDIT: its four buttons, the first one's group shown](../images/en/elements/groups-zone.webp){ .element-shot }
 </div>
 
 A zone of your [layout](../layouts/edit.md) that holds several groups of elements, and a bank of buttons that shows one group
@@ -24,14 +24,28 @@ at a time: page 1, page 2, page 3... in the same place on the screen. Every edit
 
 ## Fill the groups
 
-In EDIT, a bar **1 2 3...** sits above the zone: tap a number, then put elements in the zone - they belong to that group.
-An element dropped inside the zone joins the group shown; dragged out, it leaves it. Each button carries its group's small
-square at its corner.
+In EDIT, each button carries a small square at its corner. Tap a button's square: the zone shows that button's group, the
+square fills, and the other groups' elements turn very pale - they cannot be touched then. What you put in the zone now
+belongs to that group:
+
+- **+ ADD…** with the zone or one of its elements selected: the new element goes into the group shown, at its first free
+  place.
+- An element dropped inside the zone joins the group shown; dragged out of the zone, it leaves its group.
+- **Into another group, without opening it**: carry one element or a selection over a GROUPS button. The button is outlined
+  at once, then lights after half a second: let go, and they go into that group, where they were taken from - or at the
+  first free places of the zone, one after the other, when they came from outside it. An element bigger than the zone stays
+  out, beside it.
+
+## Move the buttons and the zone
+
+- A tap on a GROUPS button selects its whole bank: they move together.
+- Its square takes that button alone, with its zone: touch the button again and drag it, only it moves. The zone's handles
+  show beside it: the round one, on the middle of its top edge, moves the zone with every group's elements; the others
+  resize it - alone, the zone keeps its elements as they are (select them too to resize everything).
+- A long press starts the lasso, as everywhere: on a GROUPS button it keeps that one button alone.
 
 **DUPLICATE** on GROUPS buttons asks first: **IN THE SAME GROUPS** (one group more in this GROUPS for each, its
 elements copied) or **IN A NEW GROUPS** (a new GROUPS beside, with buttons of its own).
-
-Resize the zone with its handles: alone, it keeps its elements as they are (select them too to resize everything).
 
 ## Its EDIT window
 
