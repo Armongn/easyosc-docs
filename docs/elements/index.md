@@ -19,10 +19,10 @@ At the end of the + ADD list:
 
 | Row | Puts on the tab |
 | --- | --- |
-| **GRID OF CONTROLS…** | a grid of one element, up to 12 columns and 12 rows: how many of each is asked first |
+| [**GRID OF CONTROLS…**](grid.md) | a grid of one element, up to 12 columns and 12 rows: how many of each is asked first |
 | **EXCLUSIVE TOGGLES (one at a time)** | a grid of toggles where only one is lit: see [TOGGLE](toggle.md#exclusive-toggles) |
 
-The [ENCODER](encoder.md), [SPHERE](sphere.md), [LFO](lfo.md), [KEYBOARD](keyboard.md), [RECEIVER](receiver.md), [FEED](feed.md), [TCP](tcp.md), [INFRARED](infrared.md), [FIXTURE TEST](fixture-test.md), [STACK](stack.md), SENSORS, [NAVIGATION](navigation.md), [RESET](reset.md) and [ENLARGE](enlarge.md) are added
+The [ENCODER](encoder.md), [SPHERE](sphere.md), [LFO](lfo.md), [KEYBOARD](keyboard.md), [TRACKPAD](trackpad.md), [RECEIVER](receiver.md), [FEED](feed.md), [TCP](tcp.md), [IP](ip.md), [INFRARED](infrared.md), [FIXTURE TEST](fixture-test.md), [STACK](stack.md), [GROUPS](groups.md), [SENSORS](sensors.md), [NAVIGATION](navigation.md), [RESET](reset.md) and [ENLARGE](enlarge.md) are added
 one at a time.
 
 !!! note "In the basic edition"

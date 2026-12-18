@@ -1,3 +1,17 @@
+## 2.0.1 { #v2-0-1 }
+
+*December 2026*
+
+- PRESENTATION lock: a HOME layout, NAVIGATION buttons, no tabs
+- NAVIGATION element, named by AUTO
+- COLOUR element: RGBW, its surfaces
+- GROUPS: duplicate into the same or a new one, move a whole zone
+- Lasso selection
+- Theme editor: point or directional lights, shadows set down, hollow relief (BETA)
+- MEDIA: images rotated and stretched from their handles
+- TCP: Videohub, HyperDeck, vMix, Companion, Resolume, PIXERA (BETA)
+- TV remote over Bluetooth
+
 ## 2.0.0 { #v2-0-0 }
 
 *December 2026*

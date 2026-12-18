@@ -1,5 +1,5 @@
 <div class="node-dl" data-play markdown>
-[:fontawesome-brands-google-play: TÉLÉCHARGER L'APP POUR ANDROID · PRO <span class="node-dl-version">V2.0.0</span>](https://play.google.com/store/apps/details?id=com.vincentlemoigne.easyosc.pro){ .md-button .md-button--primary .node-dl-win }
+[:fontawesome-brands-google-play: TÉLÉCHARGER L'APP POUR ANDROID · PRO <span class="node-dl-version">V2.0.1</span>](https://play.google.com/store/apps/details?id=com.vincentlemoigne.easyosc.pro){ .md-button .md-button--primary .node-dl-win }
 
 [:fontawesome-brands-google-play: ÉDITION DE BASE · GRATUITE](https://play.google.com/store/apps/details?id=com.vincentlemoigne.easyosc){ .md-button }
 

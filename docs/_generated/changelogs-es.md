@@ -1,3 +1,17 @@
+## 2.0.1 { #v2-0-1 }
+
+*diciembre de 2026*
+
+- Bloqueo PRESENTACIÓN: un layout HOME, botones NAVEGACIÓN, sin pestañas
+- Elemento NAVEGACIÓN, nombrado por AUTO
+- Elemento COLOR: RGBW, sus superficies
+- GROUPS: duplicar en el mismo o en uno nuevo, mover toda la zona
+- Selección con lazo
+- Temas: luces puntuales o direccionales, sombras apoyadas, relieve hundido (BETA)
+- MULTIMEDIA: imágenes giradas y estiradas por sus asas
+- TCP: Videohub, HyperDeck, vMix, Companion, Resolume, PIXERA (BETA)
+- Control de TV por Bluetooth
+
 ## 2.0.0 { #v2-0-0 }
 
 *diciembre de 2026*

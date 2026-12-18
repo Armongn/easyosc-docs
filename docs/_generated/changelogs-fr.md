@@ -1,3 +1,17 @@
+## 2.0.1 { #v2-0-1 }
+
+*décembre 2026*
+
+- Verrouillage PRÉSENTATION : layout HOME, boutons NAVIGATION, sans onglets
+- Élément NAVIGATION, nommé par AUTO
+- Élément COULEUR : RGBW et surfaces
+- GROUPE : dupliquer dans le même ou un nouveau, déplacer la zone
+- Sélection au lasso
+- Thème : lumières ponctuelles ou directionnelles, ombres posées, relief creux (BETA)
+- MÉDIAS : images tournées et étirées aux poignées
+- TCP : Videohub, HyperDeck, vMix, Companion, Resolume, PIXERA (BETA)
+- Télécommande TV en Bluetooth
+
 ## 2.0.0 { #v2-0-0 }
 
 *décembre 2026*
