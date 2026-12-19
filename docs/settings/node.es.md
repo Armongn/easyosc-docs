@@ -19,7 +19,7 @@ Paso a paso: [Conectar el NODE](../tutorials/connect-node.md).
 
 | Ajuste | Lo que hace |
 | --- | --- |
-| el botón redondo | encendido, se enlaza con las computadoras conocidas (buscando) o reanuda; tocado otra vez, las pone en pausa, o deja de buscar. El mosaico dice *CONECTADO*, o *EN PAUSA*. |
+| el botón redondo | encendido, se enlaza con las computadoras conocidas (buscando) o reanuda; tocado otra vez, las pone en pausa, o deja de buscar. El mosaico dice *CONECTADO*, o *EN PAUSA*. Una computadora en pausa sigue en la lista, *EN PAUSA* en amarillo delante de su nombre. |
 | **DESCARGAR EL NODE PARA WINDOWS** | descarga easyOSCNode; **COMPARTIR** envía su enlace, **ABRIR SU PÁGINA** la abre |
 | **VINCULACIÓN CON EL NODE** · **ESCANEAR UN QR** | escanea el QR que muestra el NODE (**AGREGAR UN TELÉFONO** en la computadora) |
 | **VINCULACIÓN CON EL NODE** · **ESCRIBIR EL CÓDIGO DE UNA COMPUTADORA** | escribe el código que muestra el NODE, para una vinculación por Wi-Fi |
