@@ -1,0 +1,60 @@
+---
+sources:
+  - easyOSC/Controls/PianoView.cs
+  - easyOSC/Controls/PianoSectionView.cs
+  - easyOSC/Models/Piano.cs
+  - easyOSC/Lang/elements/piano.txt
+checked: efdc3d87
+---
+
+# ![](../images/en/add/piano.png){ .add-icon } PIANO
+
+Un teclado de piano en el [layout](../layouts/edit.md), de una octava a cuatro: cada tecla toca su nota en MIDI, y envía su nota y su
+fuerza en OSC y en DMX.
+
+## Tocarlo
+
+- Varios dedos a la vez: un acorde.
+- Más abajo en la tecla, más fuerte.
+- Desliza un dedo por las teclas: cada una suena.
+- **−** y **+** mueven el teclado una octava.
+
+Ancho, sus teclas van de izquierda a derecha. En una casilla alta suben, la más grave abajo: **V|H** en la barra de edición lo gira,
+como un [FADER](fader.md).
+
+Deja la pestaña mientras mantienes una tecla: su nota se detiene al instante.
+
+## Lo que envía
+
+=== "MIDI"
+
+    Activado al crearlo. Un **note on** cuando una tecla baja, su fuerza como velocidad; un **note off** al soltar. Por
+    [easyOSCNode](../node/index.md), en el **CANAL** que elijas.
+
+=== "OSC"
+
+    Activado al crearlo. **DIRECCIÓN OSC** elige cómo se dice la nota:
+
+    | DIRECCIÓN OSC | El do central envía |
+    | --- | --- |
+    | **UNA PARA TODAS** | `/easyOSC/PIANO 60 0.75`: la nota y luego su fuerza; `60 0` al soltar |
+    | **UNA POR TECLA** | `/easyOSC/PIANO/60 0.75`: la nota al final de la dirección, la fuerza sola |
+
+    Los argumentos de los mensajes se cambian, como en cada elemento: **NOTA** y **FUERZA**.
+
+=== "DMX"
+
+    Apagado hasta que le das un canal. Un canal por tecla, desde el que elijas: su fuerza, de 0 a 255, y luego 0. Una octava ocupa 12
+    canales.
+
+## Sus ajustes en EDIT
+
+| Ajuste | Lo que hace |
+| --- | --- |
+| **OCTAVAS** | de 1 a 4 |
+| **PRIMERA NOTA** | el do donde empieza. do4 es el do central, la nota MIDI 60. |
+| **NOMBRES EN LAS TECLAS** | ninguno, cada do, o todas |
+| **FUERZA DE LA NOTA** | **LUGAR DEL DEDO**: más abajo en la tecla, más fuerte. **FIJA**: siempre la misma. |
+| **UN DEDO DESLIZADO TOCA CADA TECLA** | apagado: la primera tecla se mantiene hasta que levantas el dedo |
+| **− Y + EN EL ELEMENTO** | muestra los dos botones de octava |
+| **LIBERACIÓN** | el tiempo, hasta 10 s, y la curva que sigue una tecla para bajar a 0 en OSC y en DMX. En MIDI, la nota se detiene al soltar: el instrumento tiene su propia liberación. |

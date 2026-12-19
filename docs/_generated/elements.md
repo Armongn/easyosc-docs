@@ -10,6 +10,7 @@
 | ![](../images/en/add/polar-pad.png){ .add-icon } [**POLAR PAD**](polar-pad.md) | distance + orientation | A round pad with two values: an **angle** around its centre and a **distance** from it. |
 | ![](../images/en/add/colour.png){ .add-icon } [**COLOUR**](colour.md) | r g b | A [colour picker](../layouts/colour-picker.md) for a light or a program: a square for the shade and a strip for the hue. |
 | ![](../images/en/add/sphere.png){ .add-icon } [**SPHERE**](sphere.md) | 3d orientation | A ball you turn in 3D: an object's orientation in a 3D program, a moving light, a camera. |
+| ![](../images/en/add/piano.png){ .add-icon } [**PIANO**](piano.md) | keys that play notes | A piano keyboard on the [layout](../layouts/edit.md), one octave or up to four: each key plays its note on MIDI, and sends its note and its force on OSC and DMX. |
 | ![](../images/en/add/timecode.png){ .add-icon } [**TIMECODE**](timecode.md) | 24/25/30 fps clock | A clock in hours, minutes, seconds and frames, at 24, 25 or 30 frames a second: a show's timeline, a video's position. |
 | ![](../images/en/add/raw-text.png){ .add-icon } [**RAW TEXT**](raw-text.md) | text and UDP packets | A button that sends a text you typed once: a command line, a cue name. |
 | ![](../images/en/add/lfo.png){ .add-icon } [**LFO**](lfo.md) | tempo, a curve per beat | A button that keeps a tempo and sends a curve on each beat: a pulse, a chase, a slow breathing of a light, in time with the music. |

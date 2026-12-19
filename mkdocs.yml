@@ -290,6 +290,7 @@ nav:
           - "POLAR PAD": elements/polar-pad.md
           - "COLOUR": elements/colour.md
           - "SPHERE": elements/sphere.md
+          - "PIANO": elements/piano.md
           - "TIMECODE": elements/timecode.md
           - "RAW TEXT": elements/raw-text.md
           - "LFO": elements/lfo.md

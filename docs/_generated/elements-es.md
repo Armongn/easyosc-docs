@@ -10,6 +10,7 @@
 | ![](../images/en/add/polar-pad.png){ .add-icon } [**POLAR PAD**](polar-pad.md) | distancia + orientación | Un pad redondo con dos valores: un **ángulo** alrededor de su centro y una **distancia** desde él. |
 | ![](../images/en/add/colour.png){ .add-icon } [**COLOUR**](colour.md) | r g b | Un [selector de color](../layouts/colour-picker.md) para una luz o un programa: un cuadro para el matiz y una franja para el tono. |
 | ![](../images/en/add/sphere.png){ .add-icon } [**SPHERE**](sphere.md) | orientación 3d | Una bola que giras en 3D: la orientación de un objeto en un programa 3D, una luz robótica, una cámara. |
+| ![](../images/en/add/piano.png){ .add-icon } [**PIANO**](piano.md) | teclas que tocan notas | Un teclado de piano en el [layout](../layouts/edit.md), de una octava a cuatro: cada tecla toca su nota en MIDI, y envía su nota y su fuerza en OSC y en DMX. |
 | ![](../images/en/add/timecode.png){ .add-icon } [**TIMECODE**](timecode.md) | reloj 24/25/30 fps | Un reloj en horas, minutos, segundos y cuadros, a 24, 25 o 30 cuadros por segundo: la línea de tiempo de un show, la posición de un video. |
 | ![](../images/en/add/raw-text.png){ .add-icon } [**TEXTO**](raw-text.md) | texto y paquetes UDP | Un botón que envía un texto que escribiste una vez: una línea de comando, el nombre de una cue. |
 | ![](../images/en/add/lfo.png){ .add-icon } [**LFO**](lfo.md) | tempo, una curva por pulso | Un botón que lleva un tempo y envía una curva en cada pulso: un pulso, una persecución, la respiración lenta de una luz, a tiempo con la música. |

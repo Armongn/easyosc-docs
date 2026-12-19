@@ -22,7 +22,7 @@ Al final de la lista de + AGREGAR:
 | [**CUADRÍCULA DE CONTROLES…**](grid.md) | una cuadrícula de un mismo elemento, hasta 12 columnas y 12 filas: primero se pregunta cuántos de cada uno |
 | **TOGGLES EXCLUSIVOS (uno a la vez)** | una cuadrícula de toggles donde solo uno está encendido: consulta [TOGGLE](toggle.md#exclusive-toggles) |
 
-El [CODIFICADOR](encoder.md), la [SPHERE](sphere.md), el [LFO](lfo.md), el [TECLADO](keyboard.md), el [TRACKPAD](trackpad.md), el
+El [CODIFICADOR](encoder.md), la [SPHERE](sphere.md), el [PIANO](piano.md), el [LFO](lfo.md), el [TECLADO](keyboard.md), el [TRACKPAD](trackpad.md), el
 [RECEIVER](receiver.md), el [FEED](feed.md), el [TCP](tcp.md), la [IP](ip.md), el [INFRARROJO](infrared.md), el
 [FIXTURE TEST](fixture-test.md), el [STACK](stack.md), los [GROUPS](groups.md), [SENSORES](sensors.md), la [NAVEGACIÓN](navigation.md), el [RESET](reset.md) y el [ENLARGE](enlarge.md) se
 agregan de uno en uno.
