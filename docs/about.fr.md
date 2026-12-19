@@ -14,7 +14,7 @@ des installations interactives. Puis, projet après projet, j'ai ajouté les fon
   pour cela développé le [NODE](node/index.md) afin de relayer les messages ;
 - [monitorer](node/monitor.md) les flux DMX, [MIDI](glossary.md#midi), OSC et [GAMEPAD](node/gamepad.md) qui entrent et qui sortent de la
   machine, afin de réunir [Protokol](https://hexler.net/protokol), [ArtNetominator](https://www.lightjams.com/artnetominator/), [rtpMIDI](https://www.tobias-erichsen.de/software/rtpmidi.html), [loopMIDI](https://www.tobias-erichsen.de/software/loopmidi.html) et d'autres outils que j'utilise souvent
-  dans une seule application : le NODE, libre au [téléchargement](downloads/index.md), qui permet surtout de monitorer [tous les univers](node/monitor.md#everything)
+  dans une seule application : le NODE, libre au [téléchargement](downloads/software.md#easyoscnode), qui permet surtout de monitorer [tous les univers](node/monitor.md#everything)
   en [Art-Net](glossary.md#art-net) ou en [sACN](glossary.md#sacn) d'un seul coup d'œil ;
 - utiliser mon téléphone comme clavier et souris [Bluetooth](tutorials/bluetooth.md) et simuler des combinaisons de touches pour lancer mon OBS ou
   piloter mon ordinateur à distance ;

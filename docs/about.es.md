@@ -15,7 +15,7 @@ que necesitaba:
   servers a la vez, para lo cual desarrollé el [NODE](node/index.md), que retransmite los mensajes;
 - [monitorear](node/monitor.md) los flujos DMX, [MIDI](glossary.md#midi), OSC y [GAMEPAD](node/gamepad.md) que entran y salen de la
   computadora, para reunir [Protokol](https://hexler.net/protokol), [ArtNetominator](https://www.lightjams.com/artnetominator/), [rtpMIDI](https://www.tobias-erichsen.de/software/rtpmidi.html), [loopMIDI](https://www.tobias-erichsen.de/software/loopmidi.html) y otras herramientas que uso a menudo
-  en una sola aplicación: el NODE, de [descarga](downloads/index.md) libre, que sobre todo permite ver [todos los universos](node/monitor.md#everything)
+  en una sola aplicación: el NODE, de [descarga](downloads/software.md#easyoscnode) libre, que sobre todo permite ver [todos los universos](node/monitor.md#everything)
   en [Art-Net](glossary.md#art-net) o [sACN](glossary.md#sacn) de un vistazo;
 - usar mi teléfono como teclado y mouse [Bluetooth](tutorials/bluetooth.md) y simular combinaciones de teclas para lanzar mi OBS o controlar mi
   computadora a distancia;

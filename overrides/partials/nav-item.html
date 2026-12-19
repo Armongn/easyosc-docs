@@ -52,6 +52,33 @@
     </a>
   {% endif %}
 {% endmacro %}
+{#- A CATEGORY OF DOWNLOADS (his words 2026-12-19: « mettre deux categories bien disctinctes : Softwares et Layouts »): a page with
+    `toc_left: true` under a section - its name as a heading with its icon, its own headings listed under it whether it is the page
+    shown or not (MkDocs has read every page before it draws one). The page shown keeps Material's `toc`: the heading read is lit. -#}
+{% macro render_category(nav_item, here) %}
+  {% set toc = nav_item.toc %}
+  {% set first = toc | first %}
+  {% if first and first.level == 1 %}
+    {% set toc = first.children %}
+  {% endif %}
+  <li class="md-nav__item md-nav__item--category">
+    <a href="{{ nav_item.url | url }}" class="md-nav__link{{ ' md-nav__link--active' if here }}">
+      {% if nav_item.meta.category_icon %}{% include ".icons/" ~ nav_item.meta.category_icon ~ ".svg" %}{% endif %}
+      {{ render_content(nav_item) }}
+    </a>
+    <nav class="md-nav md-nav--category" aria-label="{{ nav_item.title | striptags | e }}">
+      <ul class="md-nav__list"{% if here %} data-md-component="toc"{% endif %}>
+        {% for toc_item in toc %}
+          <li class="md-nav__item">
+            <a href="{{ toc_item.url if here else (nav_item.url | url) ~ toc_item.url }}" class="md-nav__link">
+              <span class="md-ellipsis">{{ toc_item.title }}</span>
+            </a>
+          </li>
+        {% endfor %}
+      </ul>
+    </nav>
+  </li>
+{% endmacro %}
 {% macro render(nav_item, path, level, parent) %}
   {% set class = "md-nav__item" %}
   {% if nav_item.active %}
@@ -143,6 +170,8 @@
         {{ render_pruned(nav_item) }}
       {% endif %}
     </li>
+  {% elif level > 1 and nav_item.meta and nav_item.meta.toc_left and nav_item.toc %}
+    {{ render_category(nav_item, nav_item == page) }}
   {% elif nav_item == page %}
     <li class="{{ class }}">
       {% set toc = page.toc %}

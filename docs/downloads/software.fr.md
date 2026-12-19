@@ -1,0 +1,40 @@
+---
+sources:
+  - easyOSC/Lang/windows/settings.txt
+checked: a95411be
+toc_left: true
+category_icon: material/download-box-outline
+hide:
+  - toc
+---
+
+# Logiciels
+
+Les programmes à installer. Vous cherchez des pages de contrôles prêtes à jouer ? Elles sont dans [Layouts](layouts.md).
+
+## ![](../images/en/icons/app-windows.svg){ .add-icon .app-icon } easyOSC pour Android
+
+easyOSC sur le téléphone ou la tablette : le contrôleur complet. Vous débutez ? [Installer easyOSC](../getting-started/install.md).
+
+--8<-- "_includes/app-downloads.fr.md"
+
+## ![](../images/en/icons/app-windows.svg){ .add-icon .app-icon } easyOSC pour Windows
+
+easyOSC lui-même sur un ordinateur : les mêmes éléments et les mêmes layouts que sur le téléphone, à la souris et à la molette.
+Ce que seul le téléphone possède (ses capteurs, l'infrarouge, le Bluetooth) reste sur le téléphone.
+
+--8<-- "_includes/windows-downloads.fr.md"
+
+**Pour l'ouvrir**, une fois par ordinateur, avec [easyOSC Pro](https://play.google.com/store/apps/details?id=com.vincentlemoigne.easyosc.pro) :
+
+1. Lancez easyOSC sur l'ordinateur : il affiche un QR code.
+2. Sur le téléphone, dans easyOSC Pro : **⚙️** > **APPAIRAGE NODE** > **SCANNER UN QR**, et scannez-le.
+3. Tapez sur l'ordinateur le code affiché par le téléphone, puis **DÉVERROUILLER**.
+
+Windows affiche « Windows a protégé votre ordinateur » ? L'installateur n'est pas signé : cliquez sur **Informations complémentaires**, puis sur **Exécuter quand même**.
+
+## ![](../images/en/icons/node.png){ .add-icon .app-icon } easyOSCNode
+
+Le programme gratuit par lequel le téléphone envoie, depuis un ordinateur : [easyOSCNode](../node/index.md).
+
+--8<-- "_includes/node-downloads.fr.md"

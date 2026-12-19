@@ -14,7 +14,7 @@ interactive installations. Then, project after project, I added the features I n
   for which I developed the [NODE](node/index.md) to relay the messages;
 - [monitoring](node/monitor.md) the DMX, [MIDI](glossary.md#midi), OSC and [GAMEPAD](node/gamepad.md) flows that come into and go out of the
   computer, to bring [Protokol](https://hexler.net/protokol), [ArtNetominator](https://www.lightjams.com/artnetominator/), [rtpMIDI](https://www.tobias-erichsen.de/software/rtpmidi.html), [loopMIDI](https://www.tobias-erichsen.de/software/loopmidi.html) and other tools I often use into a
-  single application: the NODE, free to [download](downloads/index.md), which above all lets you watch [every universe](node/monitor.md#everything)
+  single application: the NODE, free to [download](downloads/software.md#easyoscnode), which above all lets you watch [every universe](node/monitor.md#everything)
   in [Art-Net](glossary.md#art-net) or [sACN](glossary.md#sacn) at a glance;
 - using my phone as a [Bluetooth](tutorials/bluetooth.md) keyboard and mouse, and simulating key combinations to launch my OBS or control my computer
   remotely;

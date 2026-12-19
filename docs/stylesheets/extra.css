@@ -277,3 +277,32 @@
 @media screen and (min-width: 76.25em) {
   .md-nav--integrated .md-nav__item--section > .md-nav > .md-nav__list > .md-nav__item--active > .md-nav__link { display: none; }
 }
+
+/* DOWNLOADS' TWO CATEGORIES (79, his words 2026-12-19: « deux categories bien disctinctes : Softwares et Layouts »). In the menu: each
+   its name in the titles' amber on a ground of its own, its icon before it, what it holds under it, room between the two. On
+   DOWNLOADS' home: a card each, side by side, one under the other on a phone. */
+.md-nav--primary .md-nav__item--category { margin-top: 0.9em; }
+.md-nav--primary .md-nav__item--category + .md-nav__item--category { margin-top: 1.5em; }
+.md-nav--primary .md-nav .md-nav__list > .md-nav__item--category > .md-nav__link {
+  display: flex; align-items: center; justify-content: flex-start; gap: 0.5em;
+  padding: 0.35em 0.5em; margin-top: 0; border-radius: 4px; border-left: 3px solid #FFB020;
+  background: rgba(255, 176, 32, 0.10); color: var(--md-default-fg-color);
+  font-weight: 700; text-transform: uppercase; letter-spacing: 0.05em;
+}
+.md-nav--primary .md-nav__item--category > .md-nav__link svg { width: 1.35em; height: 1.35em; flex: 0 0 auto; fill: #FFB020; }
+.md-nav--primary .md-nav--category { margin-top: 0.2em; }
+@media screen and (max-width: 76.1875em) {
+  .md-nav--primary .md-nav--category { position: static; height: auto; background: none; }
+  .md-nav--primary .md-nav--category > .md-nav__list { padding-left: 1.2rem; }
+}
+
+.md-typeset .dl-parts { display: flex; gap: 1.2rem; align-items: stretch; margin: 1.4em 0; }
+.md-typeset .dl-part { flex: 1 1 0; min-width: 0; display: flex; flex-direction: column; padding: 0 1.1rem 0.4rem;
+  border: 1px solid var(--md-default-fg-color--lightest); border-top: 4px solid #FFB020; border-radius: 8px;
+  background: rgba(255, 176, 32, 0.04); }
+.md-typeset .dl-part h2 { margin: 0.7em 0 0.4em; }
+.md-typeset .dl-part h2 .twemoji { color: #FFB020; margin-right: 0.25em; }
+.md-typeset .dl-part > p:last-child { margin-top: auto; padding-top: 0.4em; }
+@media screen and (max-width: 44.9375em) {
+  .md-typeset .dl-parts { flex-direction: column; }
+}

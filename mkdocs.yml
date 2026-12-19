@@ -125,6 +125,7 @@ plugins:
             "Check before the show": "Vérifier avant le spectacle"
             "Keyboard shortcuts": "Raccourcis clavier"
             "Downloads": "Téléchargements"
+            "Software": "Logiciels"
             "⚙️ Settings": "⚙️ Réglages"
             "About": "À propos"
             "MIDI ROUTING": "ROUTAGE MIDI"
@@ -192,6 +193,7 @@ plugins:
             "Check before the show": "Verificar antes del show"
             "Keyboard shortcuts": "Atajos de teclado"
             "Downloads": "Descargas"
+            "Software": "Programas"
             "⚙️ Settings": "⚙️ Ajustes"
             "About": "Acerca de"
             "MIDI ROUTING": "ENRUTAMIENTO MIDI"
@@ -381,8 +383,12 @@ nav:
   # DOWNLOADS (1.9.1 (99), his words 2026-12-04: « Ajouter des layouts au téléchargement dans une page Downloads de la doc, avec
   # un Screenshot de chaque patch, une présentation et le .zip dans l'entete de la page, mettre un petit tuto qui explique comment
   # importer un patch »; his answers « Onglet en haut, 1 page (Recommandé) », « La page DOWNLOADS »): online just after 1.9.1.
+  # TWO PARTS (79, his words 2026-12-19: « Essaie dans downloads de mettre deux categories bien disctinctes : Softwares et Layouts. et dans
+  # l'accueil de download une page qui explique les deux »): each a page whose headings the menu always lists (toc_left, nav-item.html).
   - Downloads:
       - downloads/index.md
+      - Software: downloads/software.md
+      - Layouts: downloads/layouts.md
   - "⚙️ Settings":
       - settings/index.md
       - OSC: settings/osc.md
