@@ -3,7 +3,7 @@ sources:
   - easyOSCNode/RoutingPage.cs
   - easyOSCNode/CrosspointMatrix.cs
   - easyOSC/Lang/windows/node.txt
-checked: 7c660eec
+checked: c7549849
 ---
 
 # ENRUTAMIENTO MIDI
@@ -36,6 +36,6 @@ a una salida MIDI que elijas. Elige ese puerto en tus programas.
 
 | Ajuste | Lo que hace |
 | --- | --- |
-| **+ DIRECCIÓN** | la dirección IP de una computadora que corre easyOSCNode y que no se encuentra sola |
+| **+ DIRECCIÓN** | la dirección IP de una computadora que corre easyOSCNode y que no se encuentra sola.<br>La **lupa** del campo lista las máquinas que encontró [ESCANEO DE RED](scan.md): elige una y luego **+ DIRECCIÓN**. |
 | **OCULTAR LOS EQUIPOS NO CONECTADOS** | salen de las listas; sus rutas se conservan para cuando vuelvan |
 | **OLVIDAR** | suelta las rutas de un dispositivo: como un dispositivo nunca visto |
