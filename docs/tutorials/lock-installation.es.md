@@ -1,8 +1,9 @@
 ---
 sources:
+  - easyOSC/Views/LockChoicesView.cs
   - easyOSC/Views/LockDevicePage.cs
   - easyOSC/Lang/windows/lock.txt
-checked: 87affaa8
+checked: 7158d788
 ---
 
 !!! abstract "Tutorial"
@@ -21,10 +22,9 @@ Su [layout](../layouts/edit.md), con su propio fondo y sus propios elementos: co
 
 ## Bloquearlo
 
-1. Abre ⚙️, luego el mosaico **BLOQUEO** y luego
+1. Abre ⚙️ y luego el mosaico **BLOQUEO**.
 
-    ![LOCK THIS DEVICE…](../images/es/tutorials/lock-installation-1.webp){ .phone-shot .below }
-   **BLOQUEAR ESTE DISPOSITIVO…**.
+    ![Lo que muestra el mosaico BLOQUEO](../images/es/tutorials/lock-installation-1.webp){ .phone-shot .below }
 2. **PESTAÑAS** y luego **LAS PESTAÑAS QUE CONSERVA**: marca las pestañas que ven los visitantes. O **PRESENTACIÓN**: sin
    pestañas, easyOSC se abre en su layout **HOME** y tus botones [NAVEGACIÓN](../elements/navigation.md) llevan de un
    layout a otro ([PRESENTACIÓN](../settings/lock.md#presentation)).
@@ -34,7 +34,7 @@ Su [layout](../layouts/edit.md), con su propio fondo y sus propios elementos: co
 6. **PIN** y **CONFIRMAR PIN**: de 4 a 8 dígitos.
 
     ![The PIN](../images/es/tutorials/lock-installation-2.webp){ .phone-shot .below }
-7. Toca **BLOQUEAR**.
+7. Toca **BLOQUEAR**, al final.
 
 ## Desbloquearlo
 

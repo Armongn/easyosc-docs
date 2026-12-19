@@ -1,9 +1,10 @@
 ---
 sources:
+  - easyOSC/Views/LockChoicesView.cs
   - easyOSC/Views/LockDevicePage.cs
   - easyOSC/Lang/windows/lock.txt
   - easyOSC/Lang/windows/settings.txt
-checked: e8f25a49
+checked: 7158d788
 ---
 
 # VERROUILLAGE
@@ -15,15 +16,9 @@ ce qu'un PIN le déverrouille.
 
 Pas à pas : [Verrouiller l'app pour une installation](../tutorials/lock-installation.md).
 
-| Réglage | Ce qu'il fait |
-| --- | --- |
-| **VERROUILLER CET APPAREIL…** | la fenêtre du verrouillage : les onglets qu'il garde ou une PRÉSENTATION, ⚙️ affiché ou non, ce qu'il envoie, l'écran, le PIN |
-| **EXPORTER EN APK…** | easyOSC Client, l'app propre à un client avec les onglets que vous choisissez : verrouillée pour de bon (sans PIN), en plein écran, ⚙️ avec seulement ADRESSE IP et PORT |
-| **EXPORTER L'INSTALLATION…** | les onglets, leurs [layouts](../layouts/edit.md) et logos, et les réglages, dans un seul fichier : ce à partir de quoi l'app verrouillée d'un client est construite |
+La tuile s'ouvre sur tout ce que le verrouillage garde ; **VERROUILLER**, en bas, verrouille. **‹ RETOUR** quitte sans verrouiller, vos choix gardés pour la prochaine fois.
 
-## La fenêtre du verrouillage { #the-locks-window }
-
-![La fenêtre du verrouillage](../images/fr/tutorials/lock-installation-1.webp){ .phone-shot }
+## Ce qu'il garde { #the-locks-window }
 
 En haut, un avertissement : **TOUJOURS, PENDANT LE VERROUILLAGE** : pas d'EDIT, pas de menu d'onglet, pas de + AJOUTER ; plein écran.
 
@@ -59,4 +54,4 @@ changé. Un bouton qui ne mène nulle part est nommé aussi : allumez **VERROUIL
 seul retour possible est d'effacer les données d'easyOSC, ce qui supprime ses layouts : exportez-les d'abord.
 
 !!! note "Dans l'édition de base"
-    Verrouiller l'appareil demande easyOSC Pro.
+    Verrouiller l'appareil demande easyOSC Pro : la tuile montre **VERROUILLER CET APPAREIL…**, grisé.

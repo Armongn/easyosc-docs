@@ -1,8 +1,9 @@
 ---
 sources:
+  - easyOSC/Views/LockChoicesView.cs
   - easyOSC/Views/LockDevicePage.cs
   - easyOSC/Lang/windows/lock.txt
-checked: 87affaa8
+checked: 7158d788
 ---
 
 !!! abstract "Tutoriel"
@@ -20,10 +21,9 @@ Son [layout](../layouts/edit.md), avec son propre fond et ses propres éléments
 
 ## Le verrouiller { #lock-it }
 
-1. Ouvrez ⚙️, puis la tuile **VERROUILLAGE**, puis
+1. Ouvrez ⚙️, puis la tuile **VERROUILLAGE**.
 
-    ![LOCK THIS DEVICE…](../images/fr/tutorials/lock-installation-1.webp){ .phone-shot .below }
-   **VERROUILLER CET APPAREIL…**.
+    ![Les choix de la tuile VERROUILLAGE](../images/fr/tutorials/lock-installation-1.webp){ .phone-shot .below }
 2. **ONGLETS**, puis **LES ONGLETS QU'IL GARDE** : cochez les onglets que voient les visiteurs. Ou **PRÉSENTATION** : sans
    onglets, easyOSC s'ouvre sur son layout **HOME** et vos boutons [NAVIGATION](../elements/navigation.md) mènent d'un
    layout à l'autre ([PRÉSENTATION](../settings/lock.md#presentation)).
@@ -34,7 +34,7 @@ Son [layout](../layouts/edit.md), avec son propre fond et ses propres éléments
 6. **PIN** et **CONFIRMATION** : de 4 à 8 chiffres.
 
     ![The PIN](../images/fr/tutorials/lock-installation-2.webp){ .phone-shot .below }
-7. Cliquez sur **VERROUILLER**.
+7. Cliquez sur **VERROUILLER**, en bas.
 
 ## Le déverrouiller { #unlock-it }
 

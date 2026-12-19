@@ -1,9 +1,10 @@
 ---
 sources:
+  - easyOSC/Views/LockChoicesView.cs
   - easyOSC/Views/LockDevicePage.cs
   - easyOSC/Lang/windows/lock.txt
   - easyOSC/Lang/windows/settings.txt
-checked: e8f25a49
+checked: 7158d788
 ---
 
 # BLOQUEO
@@ -15,15 +16,9 @@ PIN lo desbloquea.
 
 Paso a paso: [Bloquear la app para una instalación](../tutorials/lock-installation.md).
 
-| Ajuste | Lo que hace |
-| --- | --- |
-| **BLOQUEAR ESTE DISPOSITIVO…** | la ventana del bloqueo: las pestañas que conserva o una PRESENTACIÓN, ⚙️ visible o no, lo que envía, la pantalla, el PIN |
-| **EXPORTAR COMO APK…** | easyOSC Client, la propia app de un cliente con las pestañas que elijas: bloqueada para siempre (sin PIN), en pantalla completa, ⚙️ solo con DIRECCIÓN IP y PUERTO |
-| **EXPORTAR LA INSTALACIÓN…** | las pestañas, sus [layouts](../layouts/edit.md) y sus logos, y los ajustes, en un solo archivo: con lo que se construye la app bloqueada de un cliente |
+El mosaico se abre con todo lo que conserva el bloqueo; **BLOQUEAR**, al final, bloquea. **‹ VOLVER** sale sin bloquear, con tus elecciones guardadas para la próxima vez.
 
-## La ventana del bloqueo
-
-![The lock's window](../images/es/tutorials/lock-installation-1.webp){ .phone-shot }
+## Lo que conserva { #the-locks-window }
 
 Arriba, un aviso: **SIEMPRE, MIENTRAS ESTÁ BLOQUEADO**: sin EDIT, sin menú de pestaña, sin + AGREGAR; pantalla completa.
 
@@ -60,4 +55,4 @@ rescate; cada uno funciona una sola vez. Si no, la única forma de volver es bor
 sus layouts: expórtalos primero.
 
 !!! note "En la edición básica"
-    Bloquear el dispositivo necesita easyOSC Pro.
+    Bloquear el dispositivo necesita easyOSC Pro: el mosaico muestra **BLOQUEAR ESTE DISPOSITIVO…**, en gris.

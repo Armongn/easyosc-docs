@@ -1,9 +1,10 @@
 ---
 sources:
+  - easyOSC/Views/LockChoicesView.cs
   - easyOSC/Views/LockDevicePage.cs
   - easyOSC/Lang/windows/lock.txt
   - easyOSC/Lang/windows/settings.txt
-checked: e8f25a49
+checked: 7158d788
 ---
 
 # LOCK
@@ -14,15 +15,9 @@ For a **permanent installation**: locked, easyOSC shows only the tabs you keep, 
 
 Step by step: [Lock the app for an installation](../tutorials/lock-installation.md).
 
-| Setting | What it does |
-| --- | --- |
-| **LOCK THIS DEVICE…** | the lock's window: the tabs it keeps or a PRESENTATION, ⚙️ shown or not, what it sends, the screen, the PIN |
-| **EXPORT AS APK…** | easyOSC Client, a client's own app with the tabs you choose: locked for good (no PIN), full screen, ⚙️ with IP ADDRESS and PORT only |
-| **EXPORT INSTALLATION…** | the tabs, their [layouts](../layouts/edit.md) and logos, and the settings, in one file: what a client's locked app is built from |
+The tile opens on everything the lock keeps; **LOCK**, at the foot, locks. **‹ BACK** leaves without locking, your choices kept for the next time.
 
-## The lock's window
-
-![The lock's window](../images/en/tutorials/lock-installation-1.webp){ .phone-shot }
+## What it keeps { #the-locks-window }
 
 At the top, a warning: **ALWAYS, WHILE LOCKED**: no EDIT, no tab menu, no + ADD; full screen.
 
@@ -58,4 +53,4 @@ send to easyOSC's support, who send back a rescue code; each works once. Otherwi
 data, which deletes its layouts: export them first.
 
 !!! note "In the basic edition"
-    Locking the device needs easyOSC Pro.
+    Locking the device needs easyOSC Pro: the tile shows **LOCK THIS DEVICE…**, greyed.

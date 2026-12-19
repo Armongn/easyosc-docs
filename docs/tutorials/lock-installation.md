@@ -1,8 +1,9 @@
 ---
 sources:
+  - easyOSC/Views/LockChoicesView.cs
   - easyOSC/Views/LockDevicePage.cs
   - easyOSC/Lang/windows/lock.txt
-checked: 87affaa8
+checked: 7158d788
 ---
 
 !!! abstract "Tutorial"
@@ -20,10 +21,9 @@ Its [layout](../layouts/edit.md), with its own background and its own elements: 
 
 ## Lock it
 
-1. Open ⚙️, then the **LOCK** tile, then
+1. Open ⚙️, then the **LOCK** tile.
 
-    ![LOCK THIS DEVICE…](../images/en/tutorials/lock-installation-1.webp){ .phone-shot .below }
-   **LOCK THIS DEVICE…**.
+    ![The LOCK tile's choices](../images/en/tutorials/lock-installation-1.webp){ .phone-shot .below }
 2. **TABS**, then **THE TABS IT KEEPS**: tick the tabs the visitors see. Or **PRESENTATION**: no tabs, easyOSC opens on
    its **HOME** layout and your [NAVIGATION](../elements/navigation.md) buttons lead from one layout to the next
    ([PRESENTATION](../settings/lock.md#presentation)).
@@ -33,7 +33,7 @@ Its [layout](../layouts/edit.md), with its own background and its own elements: 
 6. **PIN** and **CONFIRM PIN**: 4 to 8 digits.
 
     ![The PIN](../images/en/tutorials/lock-installation-2.webp){ .phone-shot .below }
-7. Tap **LOCK**.
+7. Tap **LOCK**, at the foot.
 
 ## Unlock it
 
