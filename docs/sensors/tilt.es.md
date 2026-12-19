@@ -30,4 +30,4 @@ Sus lecturas se suavizan con ⚙️ **SUAVIZAR EL ACELERÓMETRO**: 0 = lecturas 
 que elimina el temblor de la mano.
 
 !!! note "En la edición básica"
-    Los sensores de la edición básica solo mueven las pestañas integradas. Un sensor en cualquier elemento propio es de easyOSC Pro.
+    Este sensor funciona también en cualquier elemento propio en la edición básica.

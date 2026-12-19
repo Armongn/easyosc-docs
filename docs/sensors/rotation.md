@@ -26,4 +26,4 @@ In the element's [EDIT window](../layouts/edit-window.md), **SENSORS**, once ROT
 | **INVERT** | turns an axis the other way: what the sphere shows and sends |
 
 !!! note "In the basic edition"
-    The basic edition's sensors drive the built-in tabs only. A sensor on any element of your own is easyOSC Pro.
+    This sensor works on any element of your own in the basic edition too.

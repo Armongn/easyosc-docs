@@ -29,4 +29,4 @@ Dans la [fenêtre EDIT](../layouts/edit-window.md) de l'élément, **CAPTEURS**,
 Pas à pas : [Associer un capteur à un élément (une boussole sur la roue)](../tutorials/wheel-on-compass.md).
 
 !!! note "Dans l'édition de base"
-    Les capteurs de l'édition de base ne pilotent que les onglets intégrés. Un capteur sur n'importe quel élément à vous demande easyOSC Pro.
+    Ce capteur marche aussi sur n'importe quel élément à vous dans l'édition de base.

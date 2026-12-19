@@ -21,6 +21,7 @@ Dans la [fenêtre EDIT](edit-window.md) d'un élément, **COULEUR** règle sa co
    **lumin.**osité et **sat.**uration, ou tapez son `#RRGGBB`. Les couleurs d'un élément ont aussi un curseur **A**, sa
    transparence : opaque au départ, `#AARRGGBB` dès qu'elle ne l'est plus, la couleur montrée sur un damier. Un doigt posé sur le carré reste sur le carré jusqu'à ce qu'il se
    lève, un doigt posé sur la bande reste sur la bande : glisser hors de l'un ne touche jamais l'autre.
+   **TEXTE** entièrement transparent : le nom ne s'affiche jamais, ni pressé ni allumé. **BORDURE** entièrement transparente : pas de bordure.
 3. **RÉCENTES** garde les dernières couleurs utilisées : cliquez sur l'une d'elles pour la reprendre.
 4. Cliquez sur **UTILISER CETTE COULEUR**.
 

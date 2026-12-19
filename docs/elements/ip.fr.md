@@ -2,7 +2,7 @@
 sources:
   - easyOSC/Views/EditControlPopup.Ip.cs
   - easyOSC/Lang/elements/ip.txt
-checked: 966406cc
+checked: 2f9df336
 ---
 
 # ![](../images/en/add/ip.png){ .add-icon } IP
@@ -17,14 +17,13 @@ projecteur remplacé, une matrice sur un autre réseau : un seul changement au l
 
 ## Sur le layout
 
-Il affiche son adresse, et son **INDEX** dans une petite pastille. En jeu, le toucher ne fait rien : l'adresse se change en EDIT.
+Il affiche son adresse. En jeu, le toucher ne fait rien : l'adresse se change en EDIT.
 
 ## Ses réglages en EDIT
 
 | Réglage | Ce qu'il fait |
 | --- | --- |
 | **ADRESSE** | l'adresse que prennent les boutons TCP. **SCAN RÉSEAU** cherche une machine sur les réseaux du téléphone ; **GET** prend l'une des adresses de ⚙️ OSC et DMX. |
-| **INDEX** | son numéro, de 0 à 999 : les boutons TCP réglés sur cet index prennent cette adresse. Un nouvel IP prend le plus petit index libre. Deux avec le même : en rouge, *⚠️ Conflit d'index : choisissez-en un autre* ; **AUTO** donne le plus petit libre. |
 | **CHANGE AUSSI LE PORT** | le port qu'ils prennent aussi |
 | **BOUTONS TCP DU LAYOUT** | chaque bouton TCP du layout, décochés au départ. Coché : il prend cette adresse. **TOUS** les coche tous. |
 
@@ -33,11 +32,11 @@ Il affiche son adresse, et son **INDEX** dans une petite pastille. En jeu, le to
 ![Sa fenêtre EDIT : les boutons TCP du layout, tous cochés](../images/fr/elements/ip-edit.webp){ .phone-shot }
 
 - cochez-les dans **BOUTONS TCP DU LAYOUT** ;
-- ou, dans la fenêtre du bouton TCP, **RÉGLAGES DIVERS** : **L'ÉLÉMENT IP CHANGE SON ADRESSE**, avec son **INDEX** ;
+- ou, dans la fenêtre du bouton TCP, **RÉGLAGES DIVERS** : **L'ÉLÉMENT IP CHANGE SON ADRESSE**. Avec plusieurs IP dans le layout, choisissez-en un par son nom ;
 - ou, en EDIT, faites glisser le bouton TCP sur l'IP ([l'astuce](../tips/drop-onto.md)).
 
-Un bouton qui le suit montre l'index dans une petite pastille et l'adresse à son pied ; sa propre adresse est grisée, *Fixée par
-IP 0*. Aucun IP de son index dans le layout : *Aucun élément IP 0 dans ce layout : il garde sa propre adresse.*
+Un bouton qui le suit montre l'adresse à son pied ; sa propre adresse est grisée, *Fixée par PROJECTEURS* pour un IP nommé PROJECTEURS.
+Cet IP retiré du layout : *Son élément IP n'est pas dans ce layout : il garde sa propre adresse.*
 
 L'adresse est écrite dans chaque bouton : le layout marche encore sur un easyOSC plus ancien, et un IP supprimé laisse ses
 boutons sur sa dernière adresse.

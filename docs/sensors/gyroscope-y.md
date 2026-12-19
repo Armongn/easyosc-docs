@@ -27,4 +27,4 @@ In the element's [EDIT window](../layouts/edit-window.md), **SENSORS**, once GYR
 Its readings are smoothed by ⚙️ **SMOOTH GYROSCOPE**: 0 = raw readings, 100 = a slow, heavy average that irons out hand jitter.
 
 !!! note "In the basic edition"
-    The basic edition's sensors drive the built-in tabs only. A sensor on any element of your own is easyOSC Pro.
+    The basic edition has it on its built-in tabs. On an element of your own, it needs easyOSC Pro.

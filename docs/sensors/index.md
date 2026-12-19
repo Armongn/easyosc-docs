@@ -39,5 +39,5 @@ one switch for the whole tab, the [SENSORS](../elements/sensors.md) element.
 Step by step: [Rig a sensor to an element (a compass on the wheel)](../tutorials/wheel-on-compass.md).
 
 !!! note "In the basic edition"
-    The basic edition's sensors drive the built-in tabs (their GYROSCOPE and ACCELEROMETER). A sensor on any element of your own is
-    easyOSC Pro.
+    On any element of your own: the ACCELEROMETER (X, Y, Z and TILT), the COMPASS, AIM and ROTATION. The built-in tabs have their GYROSCOPE
+    too. The other sensors on an element of your own need easyOSC Pro.

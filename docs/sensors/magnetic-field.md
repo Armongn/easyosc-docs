@@ -30,4 +30,4 @@ In the element's [EDIT window](../layouts/edit-window.md), **SENSORS**, once MAG
 In BETA.
 
 !!! note "In the basic edition"
-    The basic edition's sensors drive the built-in tabs only. A sensor on any element of your own is easyOSC Pro.
+    On an element of your own, this sensor needs easyOSC Pro.

@@ -28,3 +28,6 @@ Verrouillé en PRÉSENTATION, **gardez le doigt 3 s sur un bouton NAVIGATION** p
 | **ENVOYER L'OSC** | éteint au départ : il ne fait que changer d'écran. Allumé : il envoie comme un TRIGGER |
 
 Un layout renommé : chaque bouton qui y menait suit, et HOME aussi.
+
+!!! note "Dans l'édition de base"
+    + AJOUTER n'a pas NAVIGATION : il demande easyOSC Pro. Celui qui est déjà dans un layout marche.

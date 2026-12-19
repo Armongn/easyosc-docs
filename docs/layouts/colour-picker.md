@@ -21,6 +21,7 @@ COLOUR again resets all four.
    and **sat**uration sliders, or type its `#RRGGBB`. An element's colours have an **A** slider too, its transparency: opaque
    at first, `#AARRGGBB` once it is not, the colour shown on a checkerboard. A finger that lands on the square stays on the square until it lifts,
    one that lands on the strip stays on the strip: sliding off one never moves the other.
+   **TEXT** fully transparent: the name is never shown, pressed or lit. **BORDER** fully transparent: no border.
 3. **RECENT** keeps the colours you used last: tap one to take it again.
 4. Tap **USE THIS COLOUR**.
 

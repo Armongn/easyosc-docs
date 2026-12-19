@@ -38,4 +38,4 @@ The tone plays at the media volume: at 0, nothing comes out and the element does
 In BETA.
 
 !!! note "In the basic edition"
-    The basic edition's sensors drive the built-in tabs only. A sensor on any element of your own is easyOSC Pro.
+    On an element of your own, this sensor needs easyOSC Pro.

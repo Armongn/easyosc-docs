@@ -27,4 +27,4 @@ In the element's [EDIT window](../layouts/edit-window.md), **SENSORS**, once LFO
 | **OFFSET** | where it runs in its beat against the LFO: 25 % more is a quarter of a cycle behind. Four elements a quarter apart make a chase. |
 
 !!! note "In the basic edition"
-    The basic edition's sensors drive the built-in tabs only. A sensor on any element of your own is easyOSC Pro.
+    On an element of your own, this sensor needs easyOSC Pro.

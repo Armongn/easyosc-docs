@@ -38,4 +38,4 @@ Le son joue au volume multimédia : à 0, rien ne sort et l'élément ne bouge p
 En BETA.
 
 !!! note "Dans l'édition de base"
-    Les capteurs de l'édition de base ne pilotent que les onglets intégrés. Un capteur sur n'importe quel élément à vous demande easyOSC Pro.
+    Sur un élément à vous, ce capteur demande easyOSC Pro.

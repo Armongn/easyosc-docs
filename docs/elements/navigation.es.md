@@ -27,3 +27,6 @@ Bloqueado en PRESENTACIÓN, **mantén presionado un botón NAVEGACIÓN 3 s** par
 | **ENVIAR OSC** | apagado al principio: solo cambia de pantalla. Encendido: envía como un TRIGGER |
 
 Un layout renombrado: cada botón que llevaba a él lo sigue, y HOME también.
+
+!!! note "En la edición básica"
+    + AGREGAR no tiene NAVEGACIÓN: necesita easyOSC Pro. El que ya está en un layout funciona.

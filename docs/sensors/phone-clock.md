@@ -25,4 +25,4 @@ In the element's [EDIT window](../layouts/edit-window.md), **SENSORS**, once PHO
 | **OFFSET** | added to the phone's time: `-01:00:00:00` is an hour back. Blank: the phone's time itself. |
 
 !!! note "In the basic edition"
-    The basic edition's sensors drive the built-in tabs only. A sensor on any element of your own is easyOSC Pro.
+    On an element of your own, this sensor needs easyOSC Pro.

@@ -25,4 +25,4 @@ Dans la [fenêtre EDIT](../layouts/edit-window.md) de l'élément, **CAPTEURS**,
 | **OFFSET** | ajouté à l'heure du téléphone : `-01:00:00:00` recule d'une heure. Vide : l'heure du téléphone elle-même. |
 
 !!! note "Dans l'édition de base"
-    Les capteurs de l'édition de base ne pilotent que les onglets intégrés. Un capteur sur n'importe quel élément à vous demande easyOSC Pro.
+    Sur un élément à vous, ce capteur demande easyOSC Pro.

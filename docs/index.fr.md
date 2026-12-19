@@ -19,8 +19,8 @@ suit, pointez-le et une roue tourne. Pour associer un élément à un capteur :
    MOUVEMENTS DU TÉLÉPHONE** (un pad, une SPHERE) ou **ASSOCIER À UN CAPTEUR** (un bouton), et choisissez le capteur.
 3. Cliquez sur **VALIDER**, puis sur **EDIT** pour jouer : bougez le téléphone.
 
-Pas à pas : [une boussole sur une roue](tutorials/wheel-on-compass.md). Dans l'édition de base, les capteurs pilotent les
-onglets intégrés.
+Pas à pas : [une boussole sur une roue](tutorials/wheel-on-compass.md). L'édition de base a l'accéléromètre, la
+boussole et la rotation sur n'importe quel élément.
 
 ## Pour aller plus loin
 

@@ -35,4 +35,4 @@ In the element's [EDIT window](../layouts/edit-window.md), **SENSORS**, once SOU
 | **HOLD-OFF** | on a button: after each change the sound is ignored this long, so a level hovering at THRESHOLD does not make it flicker |
 
 !!! note "In the basic edition"
-    The basic edition's sensors drive the built-in tabs only. A sensor on any element of your own is easyOSC Pro.
+    On an element of your own, this sensor needs easyOSC Pro.

@@ -26,4 +26,4 @@ Dans la [fenêtre EDIT](../layouts/edit-window.md) de l'élément, **CAPTEURS**,
 | **INVERSER** | fait tourner un axe dans l'autre sens : ce que la sphère montre et envoie |
 
 !!! note "Dans l'édition de base"
-    Les capteurs de l'édition de base ne pilotent que les onglets intégrés. Un capteur sur n'importe quel élément à vous demande easyOSC Pro.
+    Ce capteur marche aussi sur n'importe quel élément à vous dans l'édition de base.

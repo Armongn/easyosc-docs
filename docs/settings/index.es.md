@@ -37,7 +37,7 @@ Encima de los mosaicos, en una línea:
   indicador queda gris hasta una prueba, luego pasa a rojo, naranja o verde.
 - Al lado, **Sigue conectado en segundo plano**: toca el recuadro, su interruptor o sus palabras. Encendido, el OSC, el DMX, el
   NODE y el Bluetooth siguen con la app minimizada, con una notificación. Una línea naranja debajo: *Consume batería mientras la
-  conexión esté activa*.
+  conexión esté activa*. Mientras está encendido, una pequeña barra verde se ve entre las dos luces de arriba de la pestaña ⚙️.
 
 ## Los mosaicos
 

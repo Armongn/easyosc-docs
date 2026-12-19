@@ -32,4 +32,4 @@ En la [ventana EDIT](../layouts/edit-window.md) del elemento, **SENSORES**, una 
 Paso a paso: [Asignar un sensor a un elemento (una brújula en la rueda)](../tutorials/wheel-on-compass.md).
 
 !!! note "En la edición básica"
-    Los sensores de la edición básica solo mueven las pestañas integradas. Un sensor en cualquier elemento propio es de easyOSC Pro.
+    Este sensor funciona también en cualquier elemento propio en la edición básica.

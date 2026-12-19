@@ -22,6 +22,7 @@ se puede cambiar. COLOR otra vez restablece los cuatro.
    transparencia: opaco al principio, `#AARRGGBB` en cuanto deja de serlo, con el color mostrado sobre un tablero de
    ajedrez. Un dedo que cae en el cuadro se queda en el cuadro hasta que se levanta, uno que cae en la franja se queda en
    la franja: salirse de uno nunca mueve el otro.
+   **TEXTO** totalmente transparente: el nombre no se muestra nunca, ni pulsado ni encendido. **BORDE** totalmente transparente: sin borde.
 3. **RECIENTES** guarda los últimos colores que usaste: toca uno para volver a tomarlo.
 4. Toca **USAR ESTE COLOR**.
 

@@ -30,4 +30,4 @@ Sus lecturas se suavizan con ⚙️ **SUAVIZAR EL GIROSCOPIO**: 0 = lecturas en 
 elimina el temblor de la mano.
 
 !!! note "En la edición básica"
-    Los sensores de la edición básica solo mueven las pestañas integradas. Un sensor en cualquier elemento propio es de easyOSC Pro.
+    La edición básica lo tiene en sus pestañas integradas. En un elemento propio, necesita easyOSC Pro.

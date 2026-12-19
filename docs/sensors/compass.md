@@ -29,4 +29,4 @@ In the element's [EDIT window](../layouts/edit-window.md), **SENSORS**, once COM
 Step by step: [Rig a sensor to an element (a compass on the wheel)](../tutorials/wheel-on-compass.md).
 
 !!! note "In the basic edition"
-    The basic edition's sensors drive the built-in tabs only. A sensor on any element of your own is easyOSC Pro.
+    This sensor works on any element of your own in the basic edition too.

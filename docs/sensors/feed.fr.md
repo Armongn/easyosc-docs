@@ -25,4 +25,4 @@ Dans la [fenêtre EDIT](../layouts/edit-window.md) de l'élément, **CAPTEURS**,
 | **LIÉ À** | le FEED de l'onglet qu'il suit |
 
 !!! note "Dans l'édition de base"
-    Les capteurs de l'édition de base ne pilotent que les onglets intégrés. Un capteur sur n'importe quel élément à vous demande easyOSC Pro.
+    Sur un élément à vous, ce capteur demande easyOSC Pro.

@@ -19,7 +19,7 @@ turns. To rig an element on a sensor:
    SPHERE) or **ASSIGN TO A SENSOR** (a button), and choose the sensor.
 3. Tap **UPDATE**, then **EDIT** to play: move the phone.
 
-Step by step: [a compass on a wheel](tutorials/wheel-on-compass.md). In the basic edition, the sensors drive the built-in tabs.
+Step by step: [a compass on a wheel](tutorials/wheel-on-compass.md). The basic edition has the accelerometer, the compass and the rotation on any element.
 
 ## Find out more
 

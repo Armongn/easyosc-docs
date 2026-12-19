@@ -59,7 +59,7 @@ PASSWORD**, **UNREACHABLE**...
 | **SNIFF** | asks the device what it has: a projector's inputs, a matrix's inputs, outputs and presets by name |
 | **ON THE WIRE** | the command itself. Typed by hand, it is sent exactly as it stands; [RESET](reset.md) puts the device's own command back. |
 | **QUERY NOW** | asks the device at once, and shows its answer |
-| **THE IP ELEMENT SETS ITS ADDRESS** (MISC SETTINGS) | on, with its **INDEX**: the button takes the address of the [IP](ip.md) with that index; its own address is greyed, *Set by IP 0*, and the button shows the index in a small pill, the address at its foot. Off: it keeps its own address. |
+| **THE IP ELEMENT SETS ITS ADDRESS** (MISC SETTINGS) | on: the button takes the address of the layout's [IP](ip.md), chosen by its name when there are several; its own address is greyed, *Set by* that IP, and the button shows the address at its foot. Off: it keeps its own address. |
 
 ## One shot, or a toggle
 

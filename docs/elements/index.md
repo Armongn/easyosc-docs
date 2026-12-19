@@ -26,6 +26,6 @@ The [ENCODER](encoder.md), [SPHERE](sphere.md), [LFO](lfo.md), [KEYBOARD](keyboa
 one at a time.
 
 !!! note "In the basic edition"
-    The basic edition has every element but SENSORS. These need easyOSC Pro:
+    The basic edition has every element but SENSORS and NAVIGATION. These need easyOSC Pro:
 
     --8<-- "_generated/elements-demo.md"

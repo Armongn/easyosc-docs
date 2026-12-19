@@ -29,4 +29,4 @@ En la [ventana EDIT](../layouts/edit-window.md) del elemento, **SENSORES**, una 
 | **OFFSET** | dónde corre en su pulso respecto al LFO: 25 % más es un cuarto de ciclo de retraso. Cuatro elementos separados por un cuarto hacen una persecución. |
 
 !!! note "En la edición básica"
-    Los sensores de la edición básica solo mueven las pestañas integradas. Un sensor en cualquier elemento propio es de easyOSC Pro.
+    En un elemento propio, este sensor necesita easyOSC Pro.

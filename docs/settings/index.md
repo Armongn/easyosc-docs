@@ -34,7 +34,7 @@ Above the tiles, on one line:
   stays grey until a test, then turns red, orange or green.
 - Beside it, **Stays connected in the background**: tap the box, its switch or its words. On, OSC, DMX, the NODE and Bluetooth keep
   running while the app is minimised, with a notification. An orange line under it: *Uses battery for as long as the connection is
-  active*.
+  active*. While it is on, a small green bar shows between the two upper lamps of the ⚙️ tab.
 
 ## The tiles
 

@@ -19,8 +19,8 @@ apúntalo y una rueda gira. Para asignar un elemento a un sensor:
    TELÉFONO** (un pad, una SPHERE) o **ASIGNAR A UN SENSOR** (un botón), y elige el sensor.
 3. Toca **ACTUALIZAR** y luego **EDIT** para tocar: mueve el teléfono.
 
-Paso a paso: [una brújula en una rueda](tutorials/wheel-on-compass.md). En la edición básica, los sensores mueven las pestañas
-integradas.
+Paso a paso: [una brújula en una rueda](tutorials/wheel-on-compass.md). La edición básica tiene el acelerómetro, la
+brújula y la rotación en cualquier elemento.
 
 ## Para saber más
 

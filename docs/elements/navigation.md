@@ -27,3 +27,6 @@ Locked as a PRESENTATION, **hold a NAVIGATION button for 3 s** to open UNLOCK.
 | **SEND OSC** | off at first: it only changes screens. On: it sends as a TRIGGER |
 
 A layout renamed: every button that led to it follows, and HOME too.
+
+!!! note "In the basic edition"
+    + ADD has no NAVIGATION: it needs easyOSC Pro. One already in a layout works.

@@ -47,7 +47,7 @@ Cliquez dessus : il envoie sa commande. Le bouton dit ensuite ce que l'appareil 
 
 ![Sa fenêtre EDIT : OBS, l'adresse fixée par l'IP 0](../images/fr/elements/tcp-edit.webp){ .phone-shot }
 
-Ici un bouton réglé sur OBS (couper une source audio), son adresse fixée par un [IP](ip.md) d'index 0.
+Ici un bouton réglé sur OBS (couper une source audio), son adresse fixée par un [IP](ip.md).
 
 | Réglage | Ce qu'il fait |
 | --- | --- |
@@ -63,7 +63,7 @@ Ici un bouton réglé sur OBS (couper une source audio), son adresse fixée par 
 | **SNIFF** | demande à l'appareil ce qu'il a : les entrées d'un vidéoprojecteur, les entrées, sorties et presets d'une matrice, par leur nom |
 | **SUR LE RÉSEAU** | la commande elle-même. Tapée à la main, elle part exactement telle quelle ; [RESET](reset.md) remet la commande propre à l'appareil. |
 | **INTERROGER** | interroge l'appareil tout de suite, et affiche sa réponse |
-| **L'ÉLÉMENT IP CHANGE SON ADRESSE** (RÉGLAGES DIVERS) | activé, avec son **INDEX** : le bouton prend l'adresse de l'[IP](ip.md) de cet index ; sa propre adresse est grisée, *Fixée par IP 0*, et le bouton montre l'index dans une petite pastille, l'adresse à son pied. Désactivé : il garde sa propre adresse. |
+| **L'ÉLÉMENT IP CHANGE SON ADRESSE** (RÉGLAGES DIVERS) | activé : le bouton prend l'adresse de l'[IP](ip.md) du layout, choisi par son nom s'il y en a plusieurs ; sa propre adresse est grisée, *Fixée par* cet IP, et le bouton montre l'adresse à son pied. Désactivé : il garde sa propre adresse. |
 
 ## Un coup, ou une bascule
 

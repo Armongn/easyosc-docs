@@ -28,6 +28,6 @@ El [CODIFICADOR](encoder.md), la [SPHERE](sphere.md), el [LFO](lfo.md), el [TECL
 agregan de uno en uno.
 
 !!! note "En la edición básica"
-    La edición básica tiene todos los elementos excepto SENSORES. Estos necesitan easyOSC Pro:
+    La edición básica tiene todos los elementos excepto SENSORES y NAVEGACIÓN. Estos necesitan easyOSC Pro:
 
     --8<-- "_generated/elements-demo-es.md"

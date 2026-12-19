@@ -26,6 +26,6 @@ L'[ENCODEUR](encoder.md), la [SPHERE](sphere.md), le [LFO](lfo.md), le [CLAVIER]
 un à la fois.
 
 !!! note "Dans l'édition de base"
-    L'édition de base a tous les éléments sauf CAPTEURS. Ceux-ci demandent easyOSC Pro :
+    L'édition de base a tous les éléments sauf CAPTEURS et NAVIGATION. Ceux-ci demandent easyOSC Pro :
 
     --8<-- "_generated/elements-demo-fr.md"

@@ -41,4 +41,4 @@ El tono suena al volumen multimedia: en 0, no sale nada y el elemento no se muev
 En BETA.
 
 !!! note "En la edición básica"
-    Los sensores de la edición básica solo mueven las pestañas integradas. Un sensor en cualquier elemento propio es de easyOSC Pro.
+    En un elemento propio, este sensor necesita easyOSC Pro.

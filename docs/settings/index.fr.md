@@ -35,7 +35,7 @@ Au-dessus des tuiles, sur une ligne :
   lampe reste grise jusqu'à un test, puis passe au rouge, à l'orange ou au vert.
 - À côté, **Reste connecté en arrière-plan** : touchez la box, son interrupteur ou ses mots. Allumé, l'OSC, le DMX, le NODE et le
   Bluetooth continuent quand l'app est réduite, avec une notification. Une ligne orange dessous : *Consomme de la batterie tant que
-  la connexion est active*.
+  la connexion est active*. Tant qu'il est allumé, une petite barre verte se voit entre les deux lampes du haut de l'onglet ⚙️.
 
 ## Les tuiles { #the-tiles }
 

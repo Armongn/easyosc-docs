@@ -39,5 +39,5 @@ CAPTEUR À CE CONTRÔLE**), ou un seul interrupteur pour tout l'onglet, l'élém
 Pas à pas : [Associer un capteur à un élément (une boussole sur la roue)](../tutorials/wheel-on-compass.md).
 
 !!! note "Dans l'édition de base"
-    Les capteurs de l'édition de base pilotent les onglets intégrés (leurs GYROSCOPE et ACCÉLÉROMÈTRE). Un capteur sur
-    n'importe quel élément à vous demande easyOSC Pro.
+    Sur n'importe quel élément à vous : l'ACCÉLÉROMÈTRE (X, Y, Z et INCLINAISON), la BOUSSOLE, la VISÉE et la ROTATION. Les onglets intégrés ont
+    aussi leur GYROSCOPE. Les autres capteurs, sur un élément à vous, demandent easyOSC Pro.

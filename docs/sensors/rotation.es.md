@@ -29,4 +29,4 @@ En la [ventana EDIT](../layouts/edit-window.md) del elemento, **SENSORES**, una 
 | **INVERTIR** | gira un eje en el otro sentido: lo que muestra y envía la esfera |
 
 !!! note "En la edición básica"
-    Los sensores de la edición básica solo mueven las pestañas integradas. Un sensor en cualquier elemento propio es de easyOSC Pro.
+    Este sensor funciona también en cualquier elemento propio en la edición básica.
