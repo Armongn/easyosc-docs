@@ -22,7 +22,7 @@ ce que montre chaque onglet, et range les layouts.
 | les layouts | en tuiles (la première fois) ou en liste, chacun avec son image ou un petit dessin de ses éléments : cliquez sur l'un d'eux, il va sur l'onglet. En A-Z, les layouts déjà sur un onglet viennent en premier, teintés. L'organiseur s'ouvre sur le layout de l'onglet, et y va quand vous choisissez un autre onglet. |
 | **gardez le doigt** sur un layout | un anneau se remplit autour, puis son menu s'ouvre, comme son **⋯** |
 | son **⋯** rond | le menu du layout |
-| la **poignée ⋮⋮** de chaque layout (votre ordre) | en liste ou en tuiles : fait glisser le layout à une autre place - une ligne jaune montre où il va ; ⚙️ [LAYOUTS](../settings/layouts.md) suit le même ordre |
+| la **poignée ⋮⋮** de chaque layout (votre ordre) | en liste ou en tuiles : tenez-la un instant, jusqu'à ce qu'elle s'allume, puis faites glisser le layout à une autre place (un doigt qui glisse aussitôt fait défiler la liste) - une ligne jaune montre où il va ; ⚙️ [LAYOUTS](../settings/layouts.md) suit le même ordre |
 | **+ NOUVEAU LAYOUT** | un layout vide à vous |
 | **IMPORTER UN LAYOUT** | un fichier de layout, `.json` ou `.zip` |
 | **ANNULER** (ou **✕**), **↶**, **VALIDER** | laisse tout comme c'était, annule le dernier changement, garde tout. ↶ reprend encore ce que VALIDER a appliqué à la prochaine ouverture de l'organiseur - et depuis le ↶ de la [barre d'édition](edit-bar.md) |

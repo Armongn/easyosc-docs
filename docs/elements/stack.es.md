@@ -34,7 +34,7 @@ una línea: un elemento nuevo, o **UN ELEMENTO DE ESTA PESTAÑA…** como refere
 | **está dentro del stack** (en rojo) | el elemento solo está en el stack: no está en la pestaña |
 
 El **⋯** de una línea mueve su elemento: **A LA PESTAÑA, CONSERVAR UNA REFERENCIA**, **A LA PESTAÑA, FUERA DEL STACK**,
-**DESVINCULAR (se queda en la pestaña)**, **MOVER AL STACK (sale de la pestaña)**. Arrastra una línea por su manija para
+**DESVINCULAR (se queda en la pestaña)**, **MOVER AL STACK (sale de la pestaña)**. Mantén un instante la manija de una línea y arrástrala para
 cambiar su lugar.
 
 ## Una línea

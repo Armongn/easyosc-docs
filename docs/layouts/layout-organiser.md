@@ -21,7 +21,7 @@ the layouts.
 | the layouts | in tiles (the first time) or as a list, each with its image or a small drawing of its elements: tap one, it goes on the tab. In A-Z the layouts already on a tab come first, tinted. The organiser opens on the tab's layout, and goes to it when you choose another tab. |
 | **hold** a layout | a ring fills round it, then its menu opens, as its **⋯** |
 | its round **⋯** | the layout's menu |
-| the **⋮⋮ handle** of each layout (your order) | as a list or in tiles: drag the layout to another place - a yellow line shows where it will land; ⚙️ [LAYOUTS](../settings/layouts.md) follows the same order |
+| the **⋮⋮ handle** of each layout (your order) | as a list or in tiles: hold it a moment, until it lights, then drag the layout to another place (a finger that slides at once scrolls the list) - a yellow line shows where it will land; ⚙️ [LAYOUTS](../settings/layouts.md) follows the same order |
 | **+ NEW LAYOUT** | an empty layout of your own |
 | **IMPORT LAYOUT** | a layout file, `.json` or `.zip` |
 | **CANCEL** (or **✕**), **↶**, **UPDATE** | leaves everything as it was, undoes the last change, keeps it all. ↶ still takes back what UPDATE applied the next time the organiser opens - and from the [edit bar](edit-bar.md)'s ↶ |

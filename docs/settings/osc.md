@@ -36,7 +36,7 @@ and **ROOT PATH** have their own **▾** too.
 Do not know the computer's address? The **magnifier** beside the [IP address](../glossary.md#ip-address) scans the network:
 
 1. Tap the magnifier: **NETWORK SCAN** lists the machines it finds, with their name, address and maker - a computer whose
-   firewall answers nothing too (a few seconds).
+   firewall answers nothing too (a few seconds). While the circle turns, it goes on looking and adds what it finds.
 2. Tap a machine.
 3. **USE THIS ADDRESS?**: tap **OK**. Its address fills IP ADDRESS.
 

@@ -37,7 +37,7 @@ Vous ne connaissez pas l'adresse de l'ordinateur ? La **loupe** à côté de l'[
 le réseau :
 
 1. Cliquez sur la loupe : **SCAN RÉSEAU** liste les machines trouvées, avec leur nom, leur adresse et leur fabricant - même un
-   ordinateur dont le pare-feu ne répond à rien (quelques secondes).
+   ordinateur dont le pare-feu ne répond à rien (quelques secondes). Tant que le cercle tourne, il cherche encore et ajoute ce qu'il trouve.
 2. Cliquez sur une machine.
 3. **CHOISIR CETTE ADRESSE ?** : cliquez sur **OK**. Son adresse remplit ADRESSE IP.
 

@@ -34,7 +34,7 @@ ligne : un nouvel élément, ou **UN ÉLÉMENT DE CET ONGLET…** comme référe
 | **rangé dans le stack** (en rouge) | l'élément n'est que dans le stack : il n'est pas sur l'onglet |
 
 Le **⋯** d'une ligne déplace son élément : **VERS L'ONGLET, GARDER UNE RÉFÉRENCE**, **VERS L'ONGLET, HORS DU STACK**,
-**DISSOCIER (il reste sur l'onglet)**, **DÉPLACER DANS LE STACK (il quitte l'onglet)**. Glissez une ligne par sa poignée pour
+**DISSOCIER (il reste sur l'onglet)**, **DÉPLACER DANS LE STACK (il quitte l'onglet)**. Tenez un instant la poignée d'une ligne, puis glissez-la pour
 changer sa place.
 
 ## Une ligne

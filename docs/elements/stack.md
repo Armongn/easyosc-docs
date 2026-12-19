@@ -33,7 +33,7 @@ element, or **AN ELEMENT OF THIS TAB…** as a reference.
 | **lives in the stack** (in red) | the element is only in the stack: it is not on the tab |
 
 A line's **⋯** moves its element: **TO THE TAB, KEEP A REFERENCE**, **TO THE TAB, OUT OF THE STACK**, **UNLINK (it stays
-on the tab)**, **MOVE INTO THE STACK (it leaves the tab)**. Drag a line by its handle to change its place.
+on the tab)**, **MOVE INTO THE STACK (it leaves the tab)**. Hold a line's handle a moment, then drag it to change its place.
 
 ## A line
 

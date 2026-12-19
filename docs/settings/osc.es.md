@@ -37,7 +37,7 @@ computadora deben estar en la misma red: el mismo Wi-Fi, o un cable.
 red:
 
 1. Toca la lupa: **ESCANEO DE RED** lista las máquinas que encuentra, con su nombre, su dirección y su fabricante,
-   también una computadora cuyo firewall no responde nada (unos segundos).
+   también una computadora cuyo firewall no responde nada (unos segundos). Mientras el círculo gira, sigue buscando y agrega lo que encuentra.
 2. Toca una máquina.
 3. **¿USAR ESTA DIRECCIÓN?**: toca **OK**. Su dirección llena DIRECCIÓN IP.
 
