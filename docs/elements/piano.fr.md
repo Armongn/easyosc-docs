@@ -4,7 +4,7 @@ sources:
   - easyOSC/Controls/PianoSectionView.cs
   - easyOSC/Models/Piano.cs
   - easyOSC/Lang/elements/piano.txt
-checked: efdc3d87
+checked: bd68b8ad
 ---
 
 # ![](../images/en/add/piano.png){ .add-icon } PIANO
@@ -52,9 +52,10 @@ Quittez l'onglet en tenant une touche : sa note s'arrête aussitôt.
 | Réglage | Ce qu'il fait |
 | --- | --- |
 | **OCTAVES** | de 1 à 4 |
-| **PREMIÈRE NOTE** | le do où il commence. do4 est le do du milieu, la note MIDI 60. |
+| **PREMIÈRE NOTE** | la note où il commence, l'une des douze, puis son octave avec **−** et **+**. do4 est le do du milieu, la note MIDI 60. |
+| **ÉCRITURE DES NOTES** | do ré mi, ou A B C |
 | **NOMS SUR LES TOUCHES** | aucun, les do, ou toutes |
 | **FORCE DE LA NOTE** | **PLACE DU DOIGT** : plus bas sur la touche, plus fort. **FIXE** : toujours la même. |
 | **UN DOIGT GLISSÉ JOUE CHAQUE TOUCHE** | éteint : la première touche tient jusqu'à ce que vous leviez le doigt |
 | **− ET + SUR L'ÉLÉMENT** | montre les deux boutons d'octave |
-| **RELÂCHÉ** | le temps, jusqu'à 10 s, et la courbe que suit une touche pour redescendre à 0 en OSC et en DMX. En MIDI, la note s'arrête dès que vous lâchez : l'instrument a son propre relâché. |
+| **RELÂCHÉ** | le temps, jusqu'à 10 s, et la courbe que suit une touche pour redescendre à 0 en OSC et en DMX, dessinée en descendant. En MIDI, la note s'arrête dès que vous lâchez : l'instrument a son propre relâché. |

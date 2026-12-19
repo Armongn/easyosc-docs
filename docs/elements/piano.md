@@ -4,7 +4,7 @@ sources:
   - easyOSC/Controls/PianoSectionView.cs
   - easyOSC/Models/Piano.cs
   - easyOSC/Lang/elements/piano.txt
-checked: efdc3d87
+checked: bd68b8ad
 ---
 
 # ![](../images/en/add/piano.png){ .add-icon } PIANO
@@ -51,9 +51,10 @@ Leave the tab while you hold a key: its note stops at once.
 | Setting | What it does |
 | --- | --- |
 | **OCTAVES** | 1 to 4 |
-| **FIRST NOTE** | the C it starts on. C4 is middle C, MIDI note 60. |
+| **FIRST NOTE** | the note it starts on, any of the twelve, then its octave with **−** and **+**. C4 is middle C, MIDI note 60. |
+| **NOTES WRITTEN AS** | do re mi, or A B C |
 | **NAMES ON THE KEYS** | none, each C, or all |
 | **FORCE OF THE NOTE** | **FINGER'S PLACE**: lower on the key is louder. **FIXED**: always the same. |
 | **A FINGER SLID PLAYS EACH KEY** | off: the first key holds until you lift the finger |
 | **− AND + ON THE ELEMENT** | shows the two octave buttons |
-| **RELEASE** | the time, up to 10 s, and the curve a key follows down to 0 on OSC and DMX. On MIDI the note stops as you let go: the instrument has its own release. |
+| **RELEASE** | the time, up to 10 s, and the curve a key follows down to 0 on OSC and DMX, drawn as it goes down. On MIDI the note stops as you let go: the instrument has its own release. |

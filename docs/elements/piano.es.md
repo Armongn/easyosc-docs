@@ -4,7 +4,7 @@ sources:
   - easyOSC/Controls/PianoSectionView.cs
   - easyOSC/Models/Piano.cs
   - easyOSC/Lang/elements/piano.txt
-checked: efdc3d87
+checked: bd68b8ad
 ---
 
 # ![](../images/en/add/piano.png){ .add-icon } PIANO
@@ -52,9 +52,10 @@ Deja la pestaña mientras mantienes una tecla: su nota se detiene al instante.
 | Ajuste | Lo que hace |
 | --- | --- |
 | **OCTAVAS** | de 1 a 4 |
-| **PRIMERA NOTA** | el do donde empieza. do4 es el do central, la nota MIDI 60. |
+| **PRIMERA NOTA** | la nota donde empieza, una de las doce, luego su octava con **−** y **+**. do4 es el do central, la nota MIDI 60. |
+| **ESCRITURA DE LAS NOTAS** | do re mi, o A B C |
 | **NOMBRES EN LAS TECLAS** | ninguno, cada do, o todas |
 | **FUERZA DE LA NOTA** | **LUGAR DEL DEDO**: más abajo en la tecla, más fuerte. **FIJA**: siempre la misma. |
 | **UN DEDO DESLIZADO TOCA CADA TECLA** | apagado: la primera tecla se mantiene hasta que levantas el dedo |
 | **− Y + EN EL ELEMENTO** | muestra los dos botones de octava |
-| **LIBERACIÓN** | el tiempo, hasta 10 s, y la curva que sigue una tecla para bajar a 0 en OSC y en DMX. En MIDI, la nota se detiene al soltar: el instrumento tiene su propia liberación. |
+| **LIBERACIÓN** | el tiempo, hasta 10 s, y la curva que sigue una tecla para bajar a 0 en OSC y en DMX, dibujada bajando. En MIDI, la nota se detiene al soltar: el instrumento tiene su propia liberación. |
