@@ -25,7 +25,7 @@ phone alone has (its sensors, infrared, Bluetooth) stays on the phone.
 
 --8<-- "_includes/windows-downloads.md"
 
-**To open it**, once for each computer, with [easyOSC Pro](https://play.google.com/store/apps/details?id=com.vincentlemoigne.easyosc.pro):
+**To open it**, once for each computer, with [easyOSC Pro](https://play.google.com/store/apps/details?id=com.vincentlemoigne.easyosc.pro) 2.0.1 or later:
 
 1. Run easyOSC on the computer: it shows a QR code.
 2. On the phone, in easyOSC Pro: **⚙️** > **NODE PAIRING** > **SCAN A QR**, and scan it.

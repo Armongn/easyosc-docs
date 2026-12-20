@@ -25,7 +25,7 @@ Ce que seul le téléphone possède (ses capteurs, l'infrarouge, le Bluetooth) r
 
 --8<-- "_includes/windows-downloads.fr.md"
 
-**Pour l'ouvrir**, une fois par ordinateur, avec [easyOSC Pro](https://play.google.com/store/apps/details?id=com.vincentlemoigne.easyosc.pro) :
+**Pour l'ouvrir**, une fois par ordinateur, avec [easyOSC Pro](https://play.google.com/store/apps/details?id=com.vincentlemoigne.easyosc.pro) 2.0.1 ou plus récent :
 
 1. Lancez easyOSC sur l'ordinateur : il affiche un QR code.
 2. Sur le téléphone, dans easyOSC Pro : **⚙️** > **APPAIRAGE NODE** > **SCANNER UN QR**, et scannez-le.

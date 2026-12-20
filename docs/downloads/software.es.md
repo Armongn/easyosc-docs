@@ -25,7 +25,7 @@ solo tiene el teléfono (sus sensores, el infrarrojo, el Bluetooth) se queda en 
 
 --8<-- "_includes/windows-downloads.es.md"
 
-**Para abrirlo**, una vez por computadora, con [easyOSC Pro](https://play.google.com/store/apps/details?id=com.vincentlemoigne.easyosc.pro):
+**Para abrirlo**, una vez por computadora, con [easyOSC Pro](https://play.google.com/store/apps/details?id=com.vincentlemoigne.easyosc.pro) 2.0.1 o más reciente:
 
 1. Abre easyOSC en la computadora: muestra un código QR.
 2. En el teléfono, en easyOSC Pro: **⚙️** > **VINCULACIÓN CON EL NODE** > **ESCANEAR UN QR**, y escanéalo.
