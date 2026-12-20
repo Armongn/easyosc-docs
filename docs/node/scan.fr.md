@@ -3,7 +3,7 @@ sources:
   - easyOSCNode/ScanPage.cs
   - easyOSC/Services/NetworkScan.cs
   - easyOSC/Lang/windows/node.txt
-checked: 7c660eec
+checked: 6424e671
 ---
 
 # SCAN RÉSEAU
@@ -30,7 +30,7 @@ réseau de cet ordinateur, quelques secondes), **/22**, **/16**, **/8**. Au-del�
 | **NODE** | ✓ : easyOSCNode tourne dessus |
 | **VU PAR** | le node qui l'a trouvée |
 | **MAC**, **FABRICANT** | sa carte réseau, et qui l'a faite |
-| **ART-NET** | ce qui répond en Art-Net (un node DMX, une console lumière, un serveur média...) : les [univers](../glossary.md#universe) qu'il reçoit et envoie, puis son nom. Coupé ? Laissez le pointeur sur la ligne pour tout lire. |
+| **ART-NET** | ce qui répond en Art-Net (un node DMX, une console lumière, un serveur média...) : les [univers](../glossary.md#universe) qu'il reçoit et envoie, puis son nom. Un téléphone relié à ce node : les univers qu'il envoie par lui. Coupé ? Laissez le pointeur sur la ligne pour tout lire. |
 
 Cliquez sur l'en-tête d'une colonne pour trier par elle, encore une fois pour l'autre sens. Clic droit sur une machine :
 **Ajouter au ROUTAGE MIDI**, **Renommer…** (un nom à vous, gardé par sa MAC), **APPAIRER CE NODE** (un node trouvé mais pas

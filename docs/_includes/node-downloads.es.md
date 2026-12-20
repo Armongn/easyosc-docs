@@ -1,8 +1,8 @@
 <div class="node-dl" markdown>
-[:fontawesome-brands-windows: DESCARGAR EL NODE PARA WINDOWS <span class="node-dl-version"></span>](https://github.com/Armongn/easyOSCNode/releases/download/V2.0.0.19/easyOSCNode-2.0.0.exe){ .md-button .md-button--primary .node-dl-win }
+[:fontawesome-brands-windows: DESCARGAR EL NODE PARA WINDOWS <span class="node-dl-version"></span>](https://github.com/Armongn/easyOSCNode/releases/download/V2.0.2.6/easyOSCNode-2.0.2.exe){ .md-button .md-button--primary .node-dl-win }
 
-[:fontawesome-brands-linux: LINUX · PC x64 <span class="node-dl-beta">BETA</span>](https://github.com/Armongn/easyOSCNode/releases/download/V2.0.0.19/easyOSCNode-2.0.0-linux-x64){ .md-button .node-dl-linux-x64 }
-[:fontawesome-brands-raspberry-pi: LINUX · RASPBERRY PI <span class="node-dl-beta">BETA</span>](https://github.com/Armongn/easyOSCNode/releases/download/V2.0.0.19/easyOSCNode-2.0.0-linux-arm64){ .md-button .node-dl-linux-arm64 }
+[:fontawesome-brands-linux: LINUX · PC x64 <span class="node-dl-beta">BETA</span>](https://github.com/Armongn/easyOSCNode/releases/download/V2.0.2.6/easyOSCNode-2.0.2-linux-x64){ .md-button .node-dl-linux-x64 }
+[:fontawesome-brands-raspberry-pi: LINUX · RASPBERRY PI <span class="node-dl-beta">BETA</span>](https://github.com/Armongn/easyOSCNode/releases/download/V2.0.2.6/easyOSCNode-2.0.2-linux-arm64){ .md-button .node-dl-linux-arm64 }
 
 Gratuito. Windows 10 / 11: abre el `.exe`. Linux (beta, una Raspberry Pi 3 / 4 / 5 con un sistema de 64 bits para el
 segundo): `chmod +x` al archivo, luego `sudo ./<file> install`.
