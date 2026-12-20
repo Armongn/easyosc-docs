@@ -9,6 +9,19 @@ checked: 7c660eec
 What each version of easyOSCNode brought, the newest first. Download the last one: [easyOSCNode](index.md). The app has
 [its own](../changelogs.md).
 
+## 2.0.2 { #v2-0-2 }
+
+*December 2026*
+
+- [MIDI ROUTING](routing.md) in two panes: what arrives on the left, what leaves on the right, each device's route written in words
+- Its addresses picked from the [NETWORK SCAN](scan.md) with the magnifier, a yellow dot where a node runs
+- NETWORK SCAN: the universes each Art-Net device receives and sends
+- Messages a second: everything the phone sends is counted
+- A phone you forget stays forgotten; if the list cannot be saved, the node says so and tries again
+- Heavy traffic over a long show no longer fills its memory
+- A gamepad let go and taken again at once goes on answering
+- **?**: a button opens this documentation
+
 ## 2.0.0 { #v2-0-0 }
 
 *December 2026*

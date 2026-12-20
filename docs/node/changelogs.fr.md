@@ -9,6 +9,19 @@ checked: 7c660eec
 Ce que chaque version d'easyOSCNode a apporté, la plus récente en premier. Télécharger la dernière :
 [easyOSCNode](index.md). L'app a [les siens](../changelogs.md).
 
+## 2.0.2 { #v2-0-2 }
+
+*décembre 2026*
+
+- [ROUTAGE MIDI](routing.md) en deux volets : ce qui arrive à gauche, ce qui part à droite, la liaison de chaque appareil écrite en toutes lettres
+- Ses adresses choisies dans le [SCAN RÉSEAU](scan.md) avec la loupe, une pastille jaune là où tourne un node
+- SCAN RÉSEAU : les univers que chaque appareil Art-Net reçoit et envoie
+- Messages par seconde : tout ce que le téléphone envoie est compté
+- Un téléphone oublié le reste ; si la liste ne s'enregistre pas, le node le dit et réessaye
+- Un gros trafic pendant un long spectacle ne remplit plus sa mémoire
+- Une manette lâchée puis reprise aussitôt continue de répondre
+- **?** : un bouton ouvre cette documentation
+
 ## 2.0.0 { #v2-0-0 }
 
 *décembre 2026*
