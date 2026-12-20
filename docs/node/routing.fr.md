@@ -3,7 +3,7 @@ sources:
   - easyOSCNode/RoutingPage.cs
   - easyOSCNode/CrosspointMatrix.cs
   - easyOSC/Lang/windows/node.txt
-checked: c7549849
+checked: 7c660eec
 ---
 
 # ROUTAGE MIDI
@@ -36,6 +36,6 @@ sortie MIDI que vous choisissez. Choisissez ce port dans vos programmes.
 
 | Réglage | Ce qu'il fait |
 | --- | --- |
-| **+ ADRESSE** | l'adresse IP d'un ordinateur où tourne easyOSCNode et qui n'est pas trouvé tout seul.<br>La **loupe** dans le champ liste les machines trouvées par [SCAN RÉSEAU](scan.md) : choisissez-en une, puis **+ ADRESSE**. |
+| **+ ADRESSE** | l'adresse IP d'un ordinateur où tourne easyOSCNode et qui n'est pas trouvé tout seul |
 | **MASQUER LES APPAREILS NON BRANCHÉS** | ils quittent les listes ; leurs routes sont gardées pour leur retour |
 | **OUBLIER** | abandonne les routes d'un appareil : comme un appareil jamais rencontré |
