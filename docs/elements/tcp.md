@@ -30,6 +30,8 @@ The devices the button knows, in the order of its **DEVICE** menu. Choose one fi
 Every ready-made device also has **Send a custom message** (OBS: **Send a custom request**), last in its **ACTION** list: your own text, sent
 as you type it.
 
+On Windows, [a device's functions are dragged onto the buttons](../getting-started/windows.md#functions) from a list.
+
 ## Its settings in EDIT
 
 ![Its EDIT window: OBS, its address set by an IP](../images/en/elements/tcp-edit.webp){ .phone-shot }

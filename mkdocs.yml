@@ -84,6 +84,7 @@ plugins:
             "Install easyOSC": "Installer easyOSC"
             "Send OSC to a program": "Envoyer de l'OSC à un programme"
             "Your first layout": "Votre premier layout"
+            "easyOSC for Windows": "easyOSC pour Windows"
             "OSC messages": "Les messages OSC"
             "Layouts and EDIT": "Les layouts et EDIT"
             "Editors": "Éditeurs"
@@ -154,6 +155,7 @@ plugins:
             "Install easyOSC": "Instalar easyOSC"
             "Send OSC to a program": "Enviar OSC a un programa"
             "Your first layout": "Tu primer layout"
+            "easyOSC for Windows": "easyOSC para Windows"
             "OSC messages": "Los mensajes OSC"
             "Layouts and EDIT": "Los layouts y EDIT"
             "Editors": "Editores"
@@ -265,6 +267,7 @@ nav:
           - Install easyOSC: getting-started/install.md
           - Send OSC to a program: getting-started/connect.md
           - Your first layout: getting-started/first-layout.md
+          - easyOSC for Windows: getting-started/windows.md
       # ⚙️ ALSO HERE (his words 2026-12-06: « Mets les settings dans la documentation (en plus de la partie à part). C'est exactement la
       # même chose juste donne aux settigns deux points d'entrée tu vois ? »): the same pages, reached from both.
       - "⚙️ Settings":

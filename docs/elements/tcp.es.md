@@ -30,6 +30,8 @@ Los dispositivos que el botón conoce, en el orden de su menú **DISPOSITIVO**. 
 Cada dispositivo ya preparado tiene también **Enviar un mensaje personalizado** (OBS: **Enviar una solicitud personalizada**), al final de su
 lista **ACCIÓN**: tu propio texto, enviado como lo escribes.
 
+En Windows, [las funciones de un dispositivo se arrastran a los botones](../getting-started/windows.md#functions) desde una lista.
+
 ## Sus ajustes en EDIT
 
 ![Su ventana EDIT: OBS, su dirección fijada por un IP](../images/es/elements/tcp-edit.webp){ .phone-shot }

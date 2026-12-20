@@ -30,6 +30,8 @@ Les appareils que le bouton connaît, dans l'ordre de son menu **APPAREIL**. Cho
 Chaque appareil tout prêt a aussi **Envoyer un message personnalisé** (OBS : **Envoyer une requête personnalisée**), en dernier dans sa liste
 **ACTION** : votre propre texte, envoyé tel que tapé.
 
+Sous Windows, [les fonctions d'un appareil se glissent sur les boutons](../getting-started/windows.md#functions) depuis une liste.
+
 ## Ses réglages en EDIT
 
 ![Sa fenêtre EDIT : OBS, l'adresse fixée par un IP](../images/fr/elements/tcp-edit.webp){ .phone-shot }
