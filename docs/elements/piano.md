@@ -4,10 +4,14 @@ sources:
   - easyOSC/Controls/PianoSectionView.cs
   - easyOSC/Models/Piano.cs
   - easyOSC/Lang/elements/piano.txt
-checked: bd68b8ad
+checked: 589f3750
 ---
 
 # ![](../images/en/add/piano.png){ .add-icon } PIANO
+
+<div class="element-top" markdown>
+![The PIANO](../images/en/elements/piano-keyboard.webp){ .element-shot }
+</div>
 
 A piano keyboard on the [layout](../layouts/edit.md), one octave or up to four: each key plays its note on MIDI, and sends its note and
 its force on OSC and DMX.
@@ -48,6 +52,12 @@ Leave the tab while you hold a key: its note stops at once.
 
 ## Its settings in EDIT
 
+![Its EDIT window: the octaves, the first note, how the notes are written](../images/en/elements/piano-edit.webp){ .phone-shot }
+
+Here two octaves from an F, the notes in letters.
+
+<div class="clear"></div>
+
 | Setting | What it does |
 | --- | --- |
 | **OCTAVES** | 1 to 4 |
@@ -58,3 +68,5 @@ Leave the tab while you hold a key: its note stops at once.
 | **A FINGER SLID PLAYS EACH KEY** | off: the first key holds until you lift the finger |
 | **− AND + ON THE ELEMENT** | shows the two octave buttons |
 | **RELEASE** | the time, up to 10 s, and the curve a key follows down to 0 on OSC and DMX, drawn as it goes down. On MIDI the note stops as you let go: the instrument has its own release. |
+
+![The RELEASE and its curve, drawn going down](../images/en/elements/piano-release.webp){ .phone-shot .below }

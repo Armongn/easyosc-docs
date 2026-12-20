@@ -4,10 +4,14 @@ sources:
   - easyOSC/Controls/PianoSectionView.cs
   - easyOSC/Models/Piano.cs
   - easyOSC/Lang/elements/piano.txt
-checked: bd68b8ad
+checked: 589f3750
 ---
 
 # ![](../images/en/add/piano.png){ .add-icon } PIANO
+
+<div class="element-top" markdown>
+![El PIANO](../images/en/elements/piano-keyboard.webp){ .element-shot }
+</div>
 
 Un teclado de piano en el [layout](../layouts/edit.md), de una octava a cuatro: cada tecla toca su nota en MIDI, y envía su nota y su
 fuerza en OSC y en DMX.
@@ -49,6 +53,12 @@ Deja la pestaña mientras mantienes una tecla: su nota se detiene al instante.
 
 ## Sus ajustes en EDIT
 
+![Su ventana EDIT: las octavas, la primera nota, la escritura de las notas](../images/es/elements/piano-edit.webp){ .phone-shot }
+
+Aquí dos octavas desde un fa.
+
+<div class="clear"></div>
+
 | Ajuste | Lo que hace |
 | --- | --- |
 | **OCTAVAS** | de 1 a 4 |
@@ -59,3 +69,5 @@ Deja la pestaña mientras mantienes una tecla: su nota se detiene al instante.
 | **UN DEDO DESLIZADO TOCA CADA TECLA** | apagado: la primera tecla se mantiene hasta que levantas el dedo |
 | **− Y + EN EL ELEMENTO** | muestra los dos botones de octava |
 | **LIBERACIÓN** | el tiempo, hasta 10 s, y la curva que sigue una tecla para bajar a 0 en OSC y en DMX, dibujada bajando. En MIDI, la nota se detiene al soltar: el instrumento tiene su propia liberación. |
+
+![La LIBERACIÓN y su curva, dibujada bajando](../images/es/elements/piano-release.webp){ .phone-shot .below }

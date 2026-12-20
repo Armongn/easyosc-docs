@@ -1,3 +1,16 @@
+## 2.0.2 { #v2-0-2 }
+
+*December 2026*
+
+- New PIANO element: chords, force and release, in MIDI, OSC and DMX
+- Turning the phone is much faster, shadows included
+- TV remote: every brand is tried at each press
+- LOCK: its settings open straight from its tile
+- The network scan finds more machines
+- A new layout sends no DMX until you ask it to
+- Lists: hold a handle for a moment to move a row
+- Colour picker and windows: better on small screens
+
 ## 2.0.1 { #v2-0-1 }
 
 *December 2026*

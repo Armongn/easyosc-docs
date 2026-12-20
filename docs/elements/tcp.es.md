@@ -3,7 +3,7 @@ sources:
   - easyOSC/Services/TcpControl.cs
   - easyOSC/Views/EditControlPopup.Tcp.cs
   - easyOSC/Lang/elements/tcp.txt
-checked: e8f25a49
+checked: 589f3750
 ---
 
 # ![](../images/en/add/tcp.png){ .add-icon } TCP
@@ -23,25 +23,12 @@ Tócalo: envía su comando. El botón dice entonces lo que respondió el disposi
 
 ## Sus dispositivos
 
-Primero el **DISPOSITIVO**: no aparece nada más hasta que elijas uno.
+Los dispositivos que el botón conoce, en el orden de su menú **DISPOSITIVO**. Elige uno primero: no aparece nada más hasta entonces.
 
-| DISPOSITIVO | Le habla | Puerto predeterminado |
-| --- | --- | --- |
-| **PJLink** | a los proyectores que hablan PJLink: encendido, shutter, entrada, congelar... | 4352 |
-| **Panasonic** | a los proyectores Panasonic | 1024 |
-| **Barco (Pulse)** | a los proyectores Barco que hablan Pulse | 9090 |
-| **Barco (antiguo, binario)** | a los proyectores Barco más antiguos: sus comandos salen a ciegas, no responde nada | 43680 |
-| **Lightware MX2** | a la matriz: una entrada a una salida o a varias, un preset, un bloqueo, un mute | 6107 |
-| **Blackmagic Videohub** (BETA) | al router: una entrada a una o varias salidas, una salida bloqueada | 9990 |
-| **Blackmagic HyperDeck** (BETA) | al grabador: reproducir, grabar, parar, un clip, bucle | 9993 |
-| **vMix** (BETA) | corte, fundido, una entrada a preview o a programa, overlays, grabación, transmisión, el texto de un título, volumen | 8099 |
-| **Bitfocus Companion** (BETA) | un botón de su cuadrícula pulsado, mantenido o girado, un texto, una variable | 8000 |
-| **Resolume Arena / Avenue** (BETA) | un clip, una columna, una capa vaciada, en bypass o en solo, los niveles, el tempo | 8080 |
-| **PIXERA** (BETA) | al servidor de medios a través de su API | 1400 |
-| **Datapath Fx4** | al controlador de video wall | 80 |
-| **OBS** (BETA) | a OBS a través de su servidor WebSocket: escenas, grabación, transmisión, multimedia... Ver [el tutorial](../tutorials/obs.md). | 4455 |
-| **Comando HTTP (genérico)** | cualquier GET, POST o PUT, con un cuerpo si hace falta | 80 |
-| **Personalizado (sin perfil)** | cualquier texto, enviado exactamente como se escribió | 23 |
+--8<-- "_generated/tcp-devices-es.md"
+
+Cada dispositivo ya preparado tiene también **Enviar un mensaje personalizado** (OBS: **Enviar una solicitud personalizada**), al final de su
+lista **ACCIÓN**: tu propio texto, enviado como lo escribes.
 
 ## Sus ajustes en EDIT
 

@@ -3,7 +3,7 @@ sources:
   - easyOSC/Services/TcpControl.cs
   - easyOSC/Views/EditControlPopup.Tcp.cs
   - easyOSC/Lang/elements/tcp.txt
-checked: e8f25a49
+checked: 589f3750
 ---
 
 # ![](../images/en/add/tcp.png){ .add-icon } TCP
@@ -23,25 +23,12 @@ Cliquez dessus : il envoie sa commande. Le bouton dit ensuite ce que l'appareil 
 
 ## Ses appareils
 
-**APPAREIL** d'abord : rien d'autre n'apparaît tant qu'il n'est pas choisi.
+Les appareils que le bouton connaît, dans l'ordre de son menu **APPAREIL**. Choisissez-en un d'abord : rien d'autre n'apparaît avant.
 
-| APPAREIL | Parle | Port par défaut |
-| --- | --- | --- |
-| **PJLink** | aux vidéoprojecteurs qui parlent PJLink : alimentation, obturateur, entrée, gel de l'image... | 4352 |
-| **Panasonic** | aux vidéoprojecteurs Panasonic | 1024 |
-| **Barco (Pulse)** | aux vidéoprojecteurs Barco qui parlent Pulse | 9090 |
-| **Barco (ancien, binaire)** | aux anciens vidéoprojecteurs Barco : ses commandes partent à l'aveugle, il ne répond rien | 43680 |
-| **Lightware MX2** | à la matrice : une entrée vers une sortie ou plusieurs, un preset, un verrouillage, une coupure | 6107 |
-| **Blackmagic Videohub** (BETA) | à la grille : une entrée vers une ou plusieurs sorties, une sortie verrouillée | 9990 |
-| **Blackmagic HyperDeck** (BETA) | à l'enregistreur : lecture, enregistrement, stop, un clip, boucle | 9993 |
-| **vMix** (BETA) | cut, fondu, une entrée en preview ou en programme, overlays, enregistrement, streaming, le texte d'un titre, volume | 8099 |
-| **Bitfocus Companion** (BETA) | un bouton de sa grille appuyé, maintenu ou tourné, un texte, une variable | 8000 |
-| **Resolume Arena / Avenue** (BETA) | un clip, une colonne, une couche vidée, en bypass ou en solo, les niveaux, le tempo | 8080 |
-| **PIXERA** (BETA) | au serveur média par son API | 1400 |
-| **Datapath Fx4** | au contrôleur de mur d'écrans | 80 |
-| **OBS** (BETA) | à OBS par son serveur WebSocket : scènes, enregistrement, streaming, médias... Voir [le tutoriel](../tutorials/obs.md). | 4455 |
-| **Commande HTTP (générique)** | n'importe quel GET, POST ou PUT, avec un corps si besoin | 80 |
-| **Personnalisé (sans profil)** | n'importe quel texte, envoyé exactement tel que tapé | 23 |
+--8<-- "_generated/tcp-devices-fr.md"
+
+Chaque appareil tout prêt a aussi **Envoyer un message personnalisé** (OBS : **Envoyer une requête personnalisée**), en dernier dans sa liste
+**ACTION** : votre propre texte, envoyé tel que tapé.
 
 ## Ses réglages en EDIT
 

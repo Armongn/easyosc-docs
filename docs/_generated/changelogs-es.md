@@ -1,3 +1,16 @@
+## 2.0.2 { #v2-0-2 }
+
+*diciembre de 2026*
+
+- Nuevo elemento PIANO: acordes, fuerza y liberación, en MIDI, OSC y DMX
+- Girar el teléfono es mucho más rápido, sombras incluidas
+- Control de TV: todas las marcas probadas en cada toque
+- BLOQUEO: sus ajustes se abren directamente desde su ficha
+- El escaneo de red encuentra más equipos
+- Un layout nuevo no envía DMX hasta que lo pidas
+- Listas: mantén el asa un momento para mover una fila
+- Selector de color y ventanas: mejor en pantallas pequeñas
+
 ## 2.0.1 { #v2-0-1 }
 
 *diciembre de 2026*

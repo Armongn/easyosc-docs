@@ -3,7 +3,7 @@ sources:
   - easyOSC/Services/TcpControl.cs
   - easyOSC/Views/EditControlPopup.Tcp.cs
   - easyOSC/Lang/elements/tcp.txt
-checked: e8f25a49
+checked: 589f3750
 ---
 
 # ![](../images/en/add/tcp.png){ .add-icon } TCP
@@ -23,25 +23,12 @@ PASSWORD**, **UNREACHABLE**...
 
 ## Its devices
 
-**DEVICE** first: nothing else appears until one is chosen.
+The devices the button knows, in the order of its **DEVICE** menu. Choose one first: nothing else appears until then.
 
-| DEVICE | Talks | Port by default |
-| --- | --- | --- |
-| **PJLink** | to projectors that speak PJLink: power, shutter, input, freeze... | 4352 |
-| **Panasonic** | to Panasonic projectors | 1024 |
-| **Barco (Pulse)** | to Barco projectors that speak Pulse | 9090 |
-| **Barco (older, binary)** | to older Barco projectors: its commands go out blind, it answers nothing | 43680 |
-| **Lightware MX2** | to the matrix: an input to one output or several, a preset, a lock, a mute | 6107 |
-| **Blackmagic Videohub** (BETA) | to the router: an input to one output or several, an output locked | 9990 |
-| **Blackmagic HyperDeck** (BETA) | to the recorder: play, record, stop, a clip, loop | 9993 |
-| **vMix** (BETA) | cut, fade, an input to preview or program, overlays, recording, streaming, a title's text, volume | 8099 |
-| **Bitfocus Companion** (BETA) | a button of its grid pressed, held or turned, a text, a variable | 8000 |
-| **Resolume Arena / Avenue** (BETA) | a clip, a column, a layer cleared, bypassed or solo, the levels, the tempo | 8080 |
-| **PIXERA** (BETA) | to the media server through its API | 1400 |
-| **Datapath Fx4** | to the wall controller | 80 |
-| **OBS** (BETA) | to OBS through its WebSocket server: scenes, recording, streaming, media... See [the tutorial](../tutorials/obs.md). | 4455 |
-| **HTTP command (generic)** | any GET, POST or PUT, with a body if needed | 80 |
-| **Custom (no profile)** | any text, sent exactly as typed | 23 |
+--8<-- "_generated/tcp-devices.md"
+
+Every ready-made device also has **Send a custom message** (OBS: **Send a custom request**), last in its **ACTION** list: your own text, sent
+as you type it.
 
 ## Its settings in EDIT
 
