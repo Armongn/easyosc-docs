@@ -28,7 +28,7 @@
       // ELEMENTS' own: GROUPS' icon (his words the same day: « a coté de "elements", met l'icone des GROUPS qui est assez parlante »).
       if (!found && /\/elements\/(index\.html)?$/.test(path)) found = [path, "elements", "groups", "heading"];
       // THE APP'S CHANGELOGS: the node's own icon (his words 2026-12-20: « add the same icon for the changelogs of easyOSC in its column »).
-      if (!found && /\/changelogs\/(index\.html)?$/.test(path)) found = [path, "node", "changelogs"];
+      if (!found && /\/changelogs(-windows)?\/(index\.html)?$/.test(path)) found = [path, "node", "changelogs"];
       if (!found) return;
       var icon = document.createElement("img");
       icon.className = "tile-icon" + (found[3] === "heading" ? " of-heading" : "");

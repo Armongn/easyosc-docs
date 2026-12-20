@@ -12,7 +12,8 @@ checked: 2d755c65
 ![Un layout en EDIT, les fonctions d'un appareil à sa gauche](../images/fr/windows/functions.webp){ .pc-shot }
 
 La même app que sur le téléphone, dans une fenêtre : les mêmes [layouts](../layouts/edit.md), les mêmes éléments, les mêmes réglages. Voici ce
-qu'une souris et un clavier ajoutent. Téléchargez-la dans [Logiciels](../downloads/software.md).
+qu'une souris et un clavier ajoutent. Téléchargez-la dans [Logiciels](../downloads/software.md) ; ce que chaque version a
+apporté : [Changelogs](../changelogs-windows.md).
 
 <div class="clear"></div>
 

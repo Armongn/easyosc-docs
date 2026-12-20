@@ -12,7 +12,8 @@ checked: 2d755c65
 ![A layout in EDIT, a device's functions at its left](../images/en/windows/functions.webp){ .pc-shot }
 
 The same app as on the phone, in a window: the same [layouts](../layouts/edit.md), the same elements, the same settings. What follows is what a
-mouse and a keyboard add. Get it in [Software](../downloads/software.md).
+mouse and a keyboard add. Get it in [Software](../downloads/software.md); what each version
+brought: [Changelogs](../changelogs-windows.md).
 
 <div class="clear"></div>
 

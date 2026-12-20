@@ -356,6 +356,7 @@ nav:
       # THE CHANGELOGS (his words 2026-12-12: « Ajoute une page "changelogs" dans la doc, une page changelogs pour l'app dans la doc
       # principale, une page changelogs dans la secion node »): the app's written by tools/docs.py gen, the node's by hand.
       - Changelogs easyOSC: changelogs.md
+      - Changelogs Windows: changelogs-windows.md
       - Licence: licence.md
       - Privacy policy: privacy.md
   - Tutorials:

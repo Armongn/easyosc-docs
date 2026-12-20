@@ -12,7 +12,8 @@ checked: 2d755c65
 ![Un layout en EDIT, las funciones de un dispositivo a su izquierda](../images/es/windows/functions.webp){ .pc-shot }
 
 La misma app que en el teléfono, en una ventana: los mismos [layouts](../layouts/edit.md), los mismos elementos, los mismos ajustes. Esto es lo que
-agregan un ratón y un teclado. Descárgala en [Software](../downloads/software.md).
+agregan un ratón y un teclado. Descárgala en [Software](../downloads/software.md); lo que trajo cada
+versión: [Changelogs](../changelogs-windows.md).
 
 <div class="clear"></div>
 
