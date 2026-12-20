@@ -17,6 +17,14 @@
         <xhtml:link rel="alternate" hreflang="fr" href="https://armongn.github.io/easyosc-docs/fr/about/"/>
     </url>
     <url>
+        <loc>https://armongn.github.io/easyosc-docs/changelogs-windows/</loc>
+        <lastmod>2026-12-20</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://armongn.github.io/easyosc-docs/changelogs-windows/"/>
+        <xhtml:link rel="alternate" hreflang="es" href="https://armongn.github.io/easyosc-docs/es/changelogs-windows/"/>
+        <xhtml:link rel="alternate" hreflang="fr" href="https://armongn.github.io/easyosc-docs/fr/changelogs-windows/"/>
+    </url>
+    <url>
         <loc>https://armongn.github.io/easyosc-docs/changelogs/</loc>
         <lastmod>2026-12-20</lastmod>
         <changefreq>daily</changefreq>
@@ -375,6 +383,14 @@
         <xhtml:link rel="alternate" hreflang="en" href="https://armongn.github.io/easyosc-docs/getting-started/install/"/>
         <xhtml:link rel="alternate" hreflang="es" href="https://armongn.github.io/easyosc-docs/es/getting-started/install/"/>
         <xhtml:link rel="alternate" hreflang="fr" href="https://armongn.github.io/easyosc-docs/fr/getting-started/install/"/>
+    </url>
+    <url>
+        <loc>https://armongn.github.io/easyosc-docs/getting-started/windows/</loc>
+        <lastmod>2026-12-20</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://armongn.github.io/easyosc-docs/getting-started/windows/"/>
+        <xhtml:link rel="alternate" hreflang="es" href="https://armongn.github.io/easyosc-docs/es/getting-started/windows/"/>
+        <xhtml:link rel="alternate" hreflang="fr" href="https://armongn.github.io/easyosc-docs/fr/getting-started/windows/"/>
     </url>
     <url>
         <loc>https://armongn.github.io/easyosc-docs/layouts/colour-picker/</loc>
@@ -977,6 +993,14 @@
         <xhtml:link rel="alternate" hreflang="es" href="https://armongn.github.io/easyosc-docs/es/about/"/>
     </url>
     <url>
+        <loc>https://armongn.github.io/easyosc-docs/fr/changelogs-windows/</loc>
+        <lastmod>2026-12-20</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="fr" href="https://armongn.github.io/easyosc-docs/fr/changelogs-windows/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://armongn.github.io/easyosc-docs/changelogs-windows/"/>
+        <xhtml:link rel="alternate" hreflang="es" href="https://armongn.github.io/easyosc-docs/es/changelogs-windows/"/>
+    </url>
+    <url>
         <loc>https://armongn.github.io/easyosc-docs/fr/changelogs/</loc>
         <lastmod>2026-12-20</lastmod>
         <changefreq>daily</changefreq>
@@ -1335,6 +1359,14 @@
         <xhtml:link rel="alternate" hreflang="fr" href="https://armongn.github.io/easyosc-docs/fr/getting-started/install/"/>
         <xhtml:link rel="alternate" hreflang="en" href="https://armongn.github.io/easyosc-docs/getting-started/install/"/>
         <xhtml:link rel="alternate" hreflang="es" href="https://armongn.github.io/easyosc-docs/es/getting-started/install/"/>
+    </url>
+    <url>
+        <loc>https://armongn.github.io/easyosc-docs/fr/getting-started/windows/</loc>
+        <lastmod>2026-12-20</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="fr" href="https://armongn.github.io/easyosc-docs/fr/getting-started/windows/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://armongn.github.io/easyosc-docs/getting-started/windows/"/>
+        <xhtml:link rel="alternate" hreflang="es" href="https://armongn.github.io/easyosc-docs/es/getting-started/windows/"/>
     </url>
     <url>
         <loc>https://armongn.github.io/easyosc-docs/fr/layouts/colour-picker/</loc>
@@ -1937,6 +1969,14 @@
         <xhtml:link rel="alternate" hreflang="fr" href="https://armongn.github.io/easyosc-docs/fr/about/"/>
     </url>
     <url>
+        <loc>https://armongn.github.io/easyosc-docs/es/changelogs-windows/</loc>
+        <lastmod>2026-12-20</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="es" href="https://armongn.github.io/easyosc-docs/es/changelogs-windows/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://armongn.github.io/easyosc-docs/changelogs-windows/"/>
+        <xhtml:link rel="alternate" hreflang="fr" href="https://armongn.github.io/easyosc-docs/fr/changelogs-windows/"/>
+    </url>
+    <url>
         <loc>https://armongn.github.io/easyosc-docs/es/changelogs/</loc>
         <lastmod>2026-12-20</lastmod>
         <changefreq>daily</changefreq>
@@ -2295,6 +2335,14 @@
         <xhtml:link rel="alternate" hreflang="es" href="https://armongn.github.io/easyosc-docs/es/getting-started/install/"/>
         <xhtml:link rel="alternate" hreflang="en" href="https://armongn.github.io/easyosc-docs/getting-started/install/"/>
         <xhtml:link rel="alternate" hreflang="fr" href="https://armongn.github.io/easyosc-docs/fr/getting-started/install/"/>
+    </url>
+    <url>
+        <loc>https://armongn.github.io/easyosc-docs/es/getting-started/windows/</loc>
+        <lastmod>2026-12-20</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="es" href="https://armongn.github.io/easyosc-docs/es/getting-started/windows/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://armongn.github.io/easyosc-docs/getting-started/windows/"/>
+        <xhtml:link rel="alternate" hreflang="fr" href="https://armongn.github.io/easyosc-docs/fr/getting-started/windows/"/>
     </url>
     <url>
         <loc>https://armongn.github.io/easyosc-docs/es/layouts/colour-picker/</loc>
