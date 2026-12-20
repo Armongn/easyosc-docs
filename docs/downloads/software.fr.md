@@ -38,3 +38,5 @@ Windows affiche « Windows a protégé votre ordinateur » ? L'installateur n'es
 Le programme gratuit par lequel le téléphone envoie, depuis un ordinateur : [easyOSCNode](../node/index.md).
 
 --8<-- "_includes/node-downloads.fr.md"
+
+Une nouvelle version pose problème ? La précédente est dans [Anciennes versions](older-versions.md).

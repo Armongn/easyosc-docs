@@ -38,3 +38,5 @@ Windows says “Windows protected your PC”? The installer is not signed: click
 The free program the phone sends through, from a computer: [easyOSCNode](../node/index.md).
 
 --8<-- "_includes/node-downloads.md"
+
+A new version causes trouble? The one before it is in [Older versions](older-versions.md).

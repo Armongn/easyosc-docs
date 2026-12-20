@@ -39,3 +39,5 @@ solo tiene el teléfono (sus sensores, el infrarrojo, el Bluetooth) se queda en 
 El programa gratuito a través del cual envía el teléfono, desde una computadora: [easyOSCNode](../node/index.md).
 
 --8<-- "_includes/node-downloads.es.md"
+
+¿Una versión nueva da problemas? La anterior está en [Versiones anteriores](older-versions.md).

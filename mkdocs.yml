@@ -127,6 +127,7 @@ plugins:
             "Keyboard shortcuts": "Raccourcis clavier"
             "Downloads": "Téléchargements"
             "Software": "Logiciels"
+            "Older versions": "Anciennes versions"
             "⚙️ Settings": "⚙️ Réglages"
             "About": "À propos"
             "MIDI ROUTING": "ROUTAGE MIDI"
@@ -196,6 +197,7 @@ plugins:
             "Keyboard shortcuts": "Atajos de teclado"
             "Downloads": "Descargas"
             "Software": "Programas"
+            "Older versions": "Versiones anteriores"
             "⚙️ Settings": "⚙️ Ajustes"
             "About": "Acerca de"
             "MIDI ROUTING": "ENRUTAMIENTO MIDI"
@@ -393,6 +395,8 @@ nav:
       - downloads/index.md
       - Software: downloads/software.md
       - Layouts: downloads/layouts.md
+      # HIS WORDS 2026-12-20: « ajoute une page "legacy versions" ou "older versions" pour laisser le node actuel dedans, juste au cas où ».
+      - Older versions: downloads/older-versions.md
   - "⚙️ Settings":
       - settings/index.md
       - OSC: settings/osc.md
