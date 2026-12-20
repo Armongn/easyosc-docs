@@ -29,7 +29,7 @@ network, a few seconds), **/22**, **/16**, **/8**. Wider than /24, a bar shows t
 | **NODE** | ✓: easyOSCNode runs on it |
 | **SEEN BY** | the node that found it |
 | **MAC**, **MAKER** | its network card, and who made it |
-| **ART-NET** | what answers Art-Net there: a DMX node, a lighting console, a media server... |
+| **ART-NET** | what answers Art-Net there (a DMX node, a lighting console, a media server...): the [universes](../glossary.md#universe) it receives and sends, then its name. Cut? Leave the pointer on the row to read it whole. |
 
 Click a column's head to sort by it, again the other way. Right-click a machine: **Add to MIDI ROUTING**, **Rename…** (a
 name of your own, kept by its MAC), **PAIR THIS NODE** (a node found but not paired with this one). A computer running

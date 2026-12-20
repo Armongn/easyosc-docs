@@ -30,7 +30,7 @@ réseau de cet ordinateur, quelques secondes), **/22**, **/16**, **/8**. Au-del�
 | **NODE** | ✓ : easyOSCNode tourne dessus |
 | **VU PAR** | le node qui l'a trouvée |
 | **MAC**, **FABRICANT** | sa carte réseau, et qui l'a faite |
-| **ART-NET** | ce qui répond en Art-Net : un node DMX, une console lumière, un serveur média... |
+| **ART-NET** | ce qui répond en Art-Net (un node DMX, une console lumière, un serveur média...) : les [univers](../glossary.md#universe) qu'il reçoit et envoie, puis son nom. Coupé ? Laissez le pointeur sur la ligne pour tout lire. |
 
 Cliquez sur l'en-tête d'une colonne pour trier par elle, encore une fois pour l'autre sens. Clic droit sur une machine :
 **Ajouter au ROUTAGE MIDI**, **Renommer…** (un nom à vous, gardé par sa MAC), **APPAIRER CE NODE** (un node trouvé mais pas

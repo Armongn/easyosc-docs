@@ -30,7 +30,7 @@ barra muestra el avance, con **CANCELAR**.
 | **NODE** | ✓: easyOSCNode corre en ella |
 | **VISTO POR** | el node que la encontró |
 | **MAC**, **FABRICANTE** | su tarjeta de red, y quién la fabricó |
-| **ART-NET** | lo que responde a Art-Net ahí: un node DMX, una consola de iluminación, un media server... |
+| **ART-NET** | lo que responde a Art-Net ahí (un node DMX, una consola de iluminación, un media server...): los [universos](../glossary.md#universe) que recibe y envía, y luego su nombre. ¿Cortado? Deja el puntero sobre la fila para leerlo entero. |
 
 Haz clic en el encabezado de una columna para ordenar por ella, otra vez para el orden inverso. Clic derecho en una
 máquina: **Agregar al ENRUTAMIENTO MIDI**, **Cambiar nombre…** (un nombre propio, guardado por su MAC), **EMPAREJAR ESTE
