@@ -1,3 +1,16 @@
+## 2.0.2 { #v2-0-2 }
+
+*décembre 2026*
+
+- Nouvel élément PIANO : accords, force et relâché, en MIDI, OSC et DMX
+- Tourner le téléphone est bien plus rapide, ombres comprises
+- Télécommande TV : toutes les marques essayées à chaque appui
+- VERROUILLAGE : ses réglages directement dans sa tuile
+- Le scan réseau trouve plus de machines
+- Nouveau layout : pas de DMX sans votre demande
+- Listes : tenez la poignée un instant pour déplacer une ligne
+- Palette de couleurs et fenêtres : mieux sur les petits écrans
+
 ## 2.0.1 { #v2-0-1 }
 
 *décembre 2026*
