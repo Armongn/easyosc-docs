@@ -45,6 +45,10 @@ PASSWORD**, **UNREACHABLE**...
 
 ## Its settings in EDIT
 
+![Its EDIT window: OBS, its address set by an IP](../images/en/elements/tcp-edit.webp){ .phone-shot }
+
+Here a button set on OBS (mute an audio source), its address set by an [IP](ip.md).
+
 | Setting | What it does |
 | --- | --- |
 | **FIND ON THE NETWORK** | looks for the device on the phone's networks and fills its address |

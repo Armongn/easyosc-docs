@@ -45,7 +45,7 @@ Cliquez dessus : il envoie sa commande. Le bouton dit ensuite ce que l'appareil 
 
 ## Ses réglages en EDIT
 
-![Sa fenêtre EDIT : OBS, l'adresse fixée par l'IP 0](../images/fr/elements/tcp-edit.webp){ .phone-shot }
+![Sa fenêtre EDIT : OBS, l'adresse fixée par un IP](../images/fr/elements/tcp-edit.webp){ .phone-shot }
 
 Ici un bouton réglé sur OBS (couper une source audio), son adresse fixée par un [IP](ip.md).
 

@@ -45,6 +45,10 @@ Primero el **DISPOSITIVO**: no aparece nada más hasta que elijas uno.
 
 ## Sus ajustes en EDIT
 
+![Su ventana EDIT: OBS, su dirección fijada por un IP](../images/es/elements/tcp-edit.webp){ .phone-shot }
+
+Aquí un botón puesto en OBS (silenciar una fuente de audio), su dirección fijada por un [IP](ip.md).
+
 | Ajuste | Lo que hace |
 | --- | --- |
 | **BUSCAR EN LA RED** | busca el dispositivo en las redes del teléfono y llena su dirección |

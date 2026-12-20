@@ -29,6 +29,8 @@ It shows its address. In play a touch does nothing: the address changes in EDIT.
 
 ## Which buttons follow it
 
+![Its EDIT window: the layout's TCP buttons](../images/en/elements/ip-edit.webp){ .phone-shot }
+
 - tick them in **TCP BUTTONS OF THE LAYOUT**;
 - or, in the TCP button's own window, **MISC SETTINGS**: **THE IP ELEMENT SETS ITS ADDRESS**. With several IPs on the layout, choose one by its name;
 - or, in EDIT, drag the TCP button onto the IP ([the tip](../tips/drop-onto.md)).

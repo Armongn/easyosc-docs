@@ -29,7 +29,7 @@ Il affiche son adresse. En jeu, le toucher ne fait rien : l'adresse se change en
 
 ## Quels boutons le suivent
 
-![Sa fenêtre EDIT : les boutons TCP du layout, tous cochés](../images/fr/elements/ip-edit.webp){ .phone-shot }
+![Sa fenêtre EDIT : les boutons TCP du layout](../images/fr/elements/ip-edit.webp){ .phone-shot }
 
 - cochez-les dans **BOUTONS TCP DU LAYOUT** ;
 - ou, dans la fenêtre du bouton TCP, **RÉGLAGES DIVERS** : **L'ÉLÉMENT IP CHANGE SON ADRESSE**. Avec plusieurs IP dans le layout, choisissez-en un par son nom ;

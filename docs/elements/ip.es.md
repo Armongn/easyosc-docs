@@ -29,6 +29,8 @@ Muestra su dirección. En juego, tocarlo no hace nada: la dirección se cambia e
 
 ## Qué botones lo siguen
 
+![Su ventana EDIT: los botones TCP del layout](../images/es/elements/ip-edit.webp){ .phone-shot }
+
 - márcalos en **BOTONES TCP DEL LAYOUT**;
 - o, en la ventana del botón TCP, **AJUSTES VARIOS**: **EL ELEMENTO IP CAMBIA SU DIRECCIÓN**. Con varios IP en el layout, elige uno por su nombre;
 - o, en EDIT, arrastra el botón TCP sobre el IP ([el consejo](../tips/drop-onto.md)).
