@@ -49,6 +49,12 @@ Quittez l'onglet en tenant une touche : sa note s'arrête aussitôt.
 
 ## Ses réglages en EDIT
 
+![Sa fenêtre EDIT : les octaves, la première note, l'écriture des notes](../images/fr/elements/piano-edit.webp){ .phone-shot }
+
+Ici deux octaves à partir d'un fa.
+
+<div class="clear"></div>
+
 | Réglage | Ce qu'il fait |
 | --- | --- |
 | **OCTAVES** | de 1 à 4 |
@@ -59,3 +65,5 @@ Quittez l'onglet en tenant une touche : sa note s'arrête aussitôt.
 | **UN DOIGT GLISSÉ JOUE CHAQUE TOUCHE** | éteint : la première touche tient jusqu'à ce que vous leviez le doigt |
 | **− ET + SUR L'ÉLÉMENT** | montre les deux boutons d'octave |
 | **RELÂCHÉ** | le temps, jusqu'à 10 s, et la courbe que suit une touche pour redescendre à 0 en OSC et en DMX, dessinée en descendant. En MIDI, la note s'arrête dès que vous lâchez : l'instrument a son propre relâché. |
+
+![Le RELÂCHÉ et sa courbe, dessinée en descendant](../images/fr/elements/piano-release.webp){ .phone-shot .below }
