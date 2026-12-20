@@ -4995,93 +4995,111 @@ streaming program. It sends no OSC: its name is only its label.</p>
 <p>Tap it: it sends its command. The button then says what the device answered: <strong>SENT</strong>, <strong>NO ANSWER</strong>, <strong>WRONG
 PASSWORD</strong>, <strong>UNREACHABLE</strong>...</p>
 <h2 id="its-devices">Its devices<a class="headerlink" href="#its-devices" title="Permanent link">&para;</a></h2>
-<p><strong>DEVICE</strong> first: nothing else appears until one is chosen.</p>
+<p>The devices the button knows, in the order of its <strong>DEVICE</strong> menu. Choose one first: nothing else appears until then.</p>
 <table>
 <thead>
 <tr>
-<th>DEVICE</th>
-<th>Talks</th>
+<th>Device</th>
+<th>What it is</th>
+<th>What the button does</th>
 <th>Port by default</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td><strong>PJLink</strong></td>
-<td>to projectors that speak PJLink: power, shutter, input, freeze...</td>
+<td><img alt="" class="add-icon" src="../../images/en/tcp/custom.png" /> <strong>Custom (no profile)</strong></td>
+<td>any machine that takes text on TCP: your text is sent exactly as you type it</td>
+<td>Send a custom message</td>
+<td>23</td>
+</tr>
+<tr>
+<td><img alt="" class="add-icon" src="../../images/en/tcp/pjlink.png" /> <strong>PJLink</strong></td>
+<td>projectors of every make that speak PJLink</td>
+<td>Shutter (AV mute) · Power · Input</td>
 <td>4352</td>
 </tr>
 <tr>
-<td><strong>Panasonic</strong></td>
-<td>to Panasonic projectors</td>
-<td>1024</td>
+<td><img alt="" class="add-icon" src="../../images/en/tcp/httpcommand.png" /> <strong>HTTP command (generic)</strong></td>
+<td>anything that takes a request on HTTP: a GET, a POST or a PUT, with a body if needed</td>
+<td>GET · POST · PUT</td>
+<td>80</td>
 </tr>
 <tr>
-<td><strong>Barco (Pulse)</strong></td>
-<td>to Barco projectors that speak Pulse</td>
-<td>9090</td>
-</tr>
-<tr>
-<td><strong>Barco (older, binary)</strong></td>
-<td>to older Barco projectors: its commands go out blind, it answers nothing</td>
-<td>43680</td>
-</tr>
-<tr>
-<td><strong>Lightware MX2</strong></td>
-<td>to the matrix: an input to one output or several, a preset, a lock, a mute</td>
+<td><img alt="" class="add-icon" src="../../images/en/tcp/lightwaremx2.png" /> <strong>Lightware MX2</strong></td>
+<td>video matrix</td>
+<td>Switch input to output · Switch input to several outputs · Recall a preset · Lock an output · Mute an output</td>
 <td>6107</td>
 </tr>
 <tr>
-<td><strong>Blackmagic Videohub</strong> (BETA)</td>
-<td>to the router: an input to one output or several, an output locked</td>
+<td><img alt="" class="add-icon" src="../../images/en/tcp/videohub.png" /> <strong>Blackmagic Videohub</strong> (BETA)</td>
+<td>video router</td>
+<td>Switch input to output · Switch input to several outputs · Lock an output</td>
 <td>9990</td>
 </tr>
 <tr>
-<td><strong>Blackmagic HyperDeck</strong> (BETA)</td>
-<td>to the recorder: play, record, stop, a clip, loop</td>
+<td><img alt="" class="add-icon" src="../../images/en/tcp/hyperdeck.png" /> <strong>Blackmagic HyperDeck</strong> (BETA)</td>
+<td>video recorder and player</td>
+<td>Play / stop · Record / stop · Stop · Next clip · Previous clip · Go to a clip · Play in a loop · Preview: show the input</td>
 <td>9993</td>
 </tr>
 <tr>
-<td><strong>vMix</strong> (BETA)</td>
-<td>cut, fade, an input to preview or program, overlays, recording, streaming, a title's text, volume</td>
+<td><img alt="" class="add-icon" src="../../images/en/tcp/vmix.png" /> <strong>vMix</strong> (BETA)</td>
+<td>live video mixing software</td>
+<td>Cut · Fade · Preview an input · An input to the programme · Overlay on / off · Record / stop · Stream / stop · Fade to black · A title's text · An input's volume · An input's sound on / off · Play / pause an input</td>
 <td>8099</td>
 </tr>
 <tr>
-<td><strong>Bitfocus Companion</strong> (BETA)</td>
-<td>a button of its grid pressed, held or turned, a text, a variable</td>
+<td><img alt="" class="add-icon" src="../../images/en/tcp/companion.png" /> <strong>Bitfocus Companion</strong> (BETA)</td>
+<td>software that runs a grid of buttons</td>
+<td>Press a button · Hold a button (down / up) · Turn left · Turn right · A button's text · A custom variable</td>
 <td>8000</td>
 </tr>
 <tr>
-<td><strong>Resolume Arena / Avenue</strong> (BETA)</td>
-<td>a clip, a column, a layer cleared, bypassed or solo, the levels, the tempo</td>
+<td><img alt="" class="add-icon" src="../../images/en/tcp/resolume.png" /> <strong>Resolume Arena / Avenue</strong> (BETA)</td>
+<td>video mapping and VJ software</td>
+<td>Launch a clip · Launch a column · Clear a layer · Clear everything · Bypass a layer · Solo a layer · A layer's master · The composition's master · Tempo</td>
 <td>8080</td>
 </tr>
 <tr>
-<td><strong>PIXERA</strong> (BETA)</td>
-<td>to the media server through its API</td>
+<td><img alt="" class="add-icon" src="../../images/en/tcp/pixera.png" /> <strong>PIXERA</strong> (BETA)</td>
+<td>media server</td>
+<td>Play / pause a timeline · Stop a timeline · Go to a cue · Start the first timeline</td>
 <td>1400</td>
 </tr>
 <tr>
-<td><strong>Datapath Fx4</strong></td>
-<td>to the wall controller</td>
+<td><img alt="" class="add-icon" src="../../images/en/tcp/panasonic.png" /> <strong>Panasonic</strong></td>
+<td>Panasonic projectors</td>
+<td>Power · Shutter · Input · Freeze the picture</td>
+<td>1024</td>
+</tr>
+<tr>
+<td><img alt="" class="add-icon" src="../../images/en/tcp/barcopulse.png" /> <strong>Barco (Pulse)</strong></td>
+<td>Barco projectors that speak Pulse</td>
+<td>Power · Shutter · Input</td>
+<td>9090</td>
+</tr>
+<tr>
+<td><img alt="" class="add-icon" src="../../images/en/tcp/barcolegacy.png" /> <strong>Barco (older, binary)</strong></td>
+<td>older Barco projectors: the commands go out blind, they answer nothing</td>
+<td>Shutter · Lamp</td>
+<td>43680</td>
+</tr>
+<tr>
+<td><img alt="" class="add-icon" src="../../images/en/tcp/datapathfx4.png" /> <strong>Datapath Fx4</strong></td>
+<td>video wall controller</td>
+<td>Preferred input · Recall a configuration · Reboot the device</td>
 <td>80</td>
 </tr>
 <tr>
-<td><strong>OBS</strong> (BETA)</td>
-<td>to OBS through its WebSocket server: scenes, recording, streaming, media... See <a href="../../tutorials/obs/">the tutorial</a>.</td>
+<td><img alt="" class="add-icon" src="../../images/en/tcp/obs.png" /> <strong>OBS</strong> (BETA)</td>
+<td>streaming and recording software, through its WebSocket server: <a href="../../tutorials/obs/">the tutorial</a></td>
+<td>Recording · Pause the recording · Streaming · Virtual camera · Scene to programme · Scene to preview (studio mode) · Transition (studio mode) · Mute an audio source · Show a source in a scene · Media: play · Media: pause · Media: restart · Media: stop · Save the replay buffer · Show the recording folder · An OBS hotkey</td>
 <td>4455</td>
-</tr>
-<tr>
-<td><strong>HTTP command (generic)</strong></td>
-<td>any GET, POST or PUT, with a body if needed</td>
-<td>80</td>
-</tr>
-<tr>
-<td><strong>Custom (no profile)</strong></td>
-<td>any text, sent exactly as typed</td>
-<td>23</td>
 </tr>
 </tbody>
 </table>
+<p>Every ready-made device also has <strong>Send a custom message</strong> (OBS: <strong>Send a custom request</strong>), last in its <strong>ACTION</strong> list: your own text, sent
+as you type it.</p>
 <h2 id="its-settings-in-edit">Its settings in EDIT<a class="headerlink" href="#its-settings-in-edit" title="Permanent link">&para;</a></h2>
 <p><img alt="Its EDIT window: OBS, its address set by an IP" class="phone-shot" src="../../images/en/elements/tcp-edit.webp" /></p>
 <p>Here a button set on OBS (mute an audio source), its address set by an <a href="../ip/">IP</a>.</p>

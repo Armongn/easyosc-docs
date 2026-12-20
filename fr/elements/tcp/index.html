@@ -5201,93 +5201,111 @@ vidéo, un enregistrement dans un logiciel de streaming. Il n'envoie pas d'OSC :
 <p>Cliquez dessus : il envoie sa commande. Le bouton dit ensuite ce que l'appareil a répondu : <strong>ENVOYÉ</strong>, <strong>PAS DE RÉPONSE</strong>,
 <strong>MOT DE PASSE INCORRECT</strong>, <strong>INJOIGNABLE</strong>...</p>
 <h2 id="ses-appareils">Ses appareils<a class="headerlink" href="#ses-appareils" title="Permanent link">&para;</a></h2>
-<p><strong>APPAREIL</strong> d'abord : rien d'autre n'apparaît tant qu'il n'est pas choisi.</p>
+<p>Les appareils que le bouton connaît, dans l'ordre de son menu <strong>APPAREIL</strong>. Choisissez-en un d'abord : rien d'autre n'apparaît avant.</p>
 <table>
 <thead>
 <tr>
-<th>APPAREIL</th>
-<th>Parle</th>
+<th>Appareil</th>
+<th>Ce que c'est</th>
+<th>Ce que fait le bouton</th>
 <th>Port par défaut</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td><strong>PJLink</strong></td>
-<td>aux vidéoprojecteurs qui parlent PJLink : alimentation, obturateur, entrée, gel de l'image...</td>
+<td><img alt="" class="add-icon" src="../../../images/en/tcp/custom.png" /> <strong>Personnalisé (sans profil)</strong></td>
+<td>n'importe quelle machine qui reçoit du texte en TCP : votre texte part exactement tel que tapé</td>
+<td>Envoyer un message personnalisé</td>
+<td>23</td>
+</tr>
+<tr>
+<td><img alt="" class="add-icon" src="../../../images/en/tcp/pjlink.png" /> <strong>PJLink</strong></td>
+<td>les vidéoprojecteurs de toutes marques qui parlent PJLink</td>
+<td>Shutter (AV mute) · Alimentation · Entrée</td>
 <td>4352</td>
 </tr>
 <tr>
-<td><strong>Panasonic</strong></td>
-<td>aux vidéoprojecteurs Panasonic</td>
-<td>1024</td>
+<td><img alt="" class="add-icon" src="../../../images/en/tcp/httpcommand.png" /> <strong>Commande HTTP (générique)</strong></td>
+<td>tout ce qui reçoit une requête HTTP : un GET, un POST ou un PUT, avec un corps si besoin</td>
+<td>GET · POST · PUT</td>
+<td>80</td>
 </tr>
 <tr>
-<td><strong>Barco (Pulse)</strong></td>
-<td>aux vidéoprojecteurs Barco qui parlent Pulse</td>
-<td>9090</td>
-</tr>
-<tr>
-<td><strong>Barco (ancien, binaire)</strong></td>
-<td>aux anciens vidéoprojecteurs Barco : ses commandes partent à l'aveugle, il ne répond rien</td>
-<td>43680</td>
-</tr>
-<tr>
-<td><strong>Lightware MX2</strong></td>
-<td>à la matrice : une entrée vers une sortie ou plusieurs, un preset, un verrouillage, une coupure</td>
+<td><img alt="" class="add-icon" src="../../../images/en/tcp/lightwaremx2.png" /> <strong>Lightware MX2</strong></td>
+<td>matrice vidéo</td>
+<td>Commuter une entrée vers une sortie · Commuter une entrée vers plusieurs sorties · Rappeler un preset · Verrouiller une sortie · Couper une sortie</td>
 <td>6107</td>
 </tr>
 <tr>
-<td><strong>Blackmagic Videohub</strong> (BETA)</td>
-<td>à la grille : une entrée vers une ou plusieurs sorties, une sortie verrouillée</td>
+<td><img alt="" class="add-icon" src="../../../images/en/tcp/videohub.png" /> <strong>Blackmagic Videohub</strong> (BETA)</td>
+<td>grille vidéo</td>
+<td>Commuter une entrée vers une sortie · Commuter une entrée vers plusieurs sorties · Verrouiller une sortie</td>
 <td>9990</td>
 </tr>
 <tr>
-<td><strong>Blackmagic HyperDeck</strong> (BETA)</td>
-<td>à l'enregistreur : lecture, enregistrement, stop, un clip, boucle</td>
+<td><img alt="" class="add-icon" src="../../../images/en/tcp/hyperdeck.png" /> <strong>Blackmagic HyperDeck</strong> (BETA)</td>
+<td>enregistreur et lecteur vidéo</td>
+<td>Lecture / stop · Enregistrer / stop · Stop · Clip suivant · Clip précédent · Aller à un clip · Lecture en boucle · Preview : montrer l'entrée</td>
 <td>9993</td>
 </tr>
 <tr>
-<td><strong>vMix</strong> (BETA)</td>
-<td>cut, fondu, une entrée en preview ou en programme, overlays, enregistrement, streaming, le texte d'un titre, volume</td>
+<td><img alt="" class="add-icon" src="../../../images/en/tcp/vmix.png" /> <strong>vMix</strong> (BETA)</td>
+<td>logiciel de mélange vidéo en direct</td>
+<td>Cut · Fondu · Une entrée en preview · Une entrée au programme · Overlay on / off · Enregistrer / stop · Diffuser / stop · Fondu au noir · Le texte d'un titre · Le volume d'une entrée · Le son d'une entrée on / off · Lecture / pause d'une entrée</td>
 <td>8099</td>
 </tr>
 <tr>
-<td><strong>Bitfocus Companion</strong> (BETA)</td>
-<td>un bouton de sa grille appuyé, maintenu ou tourné, un texte, une variable</td>
+<td><img alt="" class="add-icon" src="../../../images/en/tcp/companion.png" /> <strong>Bitfocus Companion</strong> (BETA)</td>
+<td>logiciel qui pilote une grille de boutons</td>
+<td>Appuyer sur un bouton · Maintenir un bouton (down / up) · Tourner à gauche · Tourner à droite · Le texte d'un bouton · Une variable personnalisée</td>
 <td>8000</td>
 </tr>
 <tr>
-<td><strong>Resolume Arena / Avenue</strong> (BETA)</td>
-<td>un clip, une colonne, une couche vidée, en bypass ou en solo, les niveaux, le tempo</td>
+<td><img alt="" class="add-icon" src="../../../images/en/tcp/resolume.png" /> <strong>Resolume Arena / Avenue</strong> (BETA)</td>
+<td>logiciel de VJ et de mapping vidéo</td>
+<td>Lancer un clip · Lancer une colonne · Vider un calque · Tout vider · Bypass d'un calque · Solo d'un calque · Le master d'un calque · Le master de la composition · Tempo</td>
 <td>8080</td>
 </tr>
 <tr>
-<td><strong>PIXERA</strong> (BETA)</td>
-<td>au serveur média par son API</td>
+<td><img alt="" class="add-icon" src="../../../images/en/tcp/pixera.png" /> <strong>PIXERA</strong> (BETA)</td>
+<td>serveur média</td>
+<td>Lecture / pause d'une timeline · Arrêter une timeline · Aller à une cue · Lancer la première timeline</td>
 <td>1400</td>
 </tr>
 <tr>
-<td><strong>Datapath Fx4</strong></td>
-<td>au contrôleur de mur d'écrans</td>
+<td><img alt="" class="add-icon" src="../../../images/en/tcp/panasonic.png" /> <strong>Panasonic</strong></td>
+<td>les vidéoprojecteurs Panasonic</td>
+<td>Alimentation · Shutter · Entrée · Figer l'image</td>
+<td>1024</td>
+</tr>
+<tr>
+<td><img alt="" class="add-icon" src="../../../images/en/tcp/barcopulse.png" /> <strong>Barco (Pulse)</strong></td>
+<td>les vidéoprojecteurs Barco qui parlent Pulse</td>
+<td>Alimentation · Shutter · Entrée</td>
+<td>9090</td>
+</tr>
+<tr>
+<td><img alt="" class="add-icon" src="../../../images/en/tcp/barcolegacy.png" /> <strong>Barco (ancien, binaire)</strong></td>
+<td>les anciens vidéoprojecteurs Barco : les commandes partent à l'aveugle, ils ne répondent rien</td>
+<td>Shutter · Lampe</td>
+<td>43680</td>
+</tr>
+<tr>
+<td><img alt="" class="add-icon" src="../../../images/en/tcp/datapathfx4.png" /> <strong>Datapath Fx4</strong></td>
+<td>contrôleur de mur d'images</td>
+<td>Entrée préférée · Rappeler une configuration · Redémarrer l'appareil</td>
 <td>80</td>
 </tr>
 <tr>
-<td><strong>OBS</strong> (BETA)</td>
-<td>à OBS par son serveur WebSocket : scènes, enregistrement, streaming, médias... Voir <a href="../../tutorials/obs/">le tutoriel</a>.</td>
+<td><img alt="" class="add-icon" src="../../../images/en/tcp/obs.png" /> <strong>OBS</strong> (BETA)</td>
+<td>logiciel de streaming et d'enregistrement, par son serveur WebSocket : <a href="../../tutorials/obs/">le tutoriel</a></td>
+<td>Enregistrement · Mettre l'enregistrement en pause · Streaming · Caméra virtuelle · Scène au programme · Scène en aperçu (mode studio) · Transition (mode studio) · Couper une source audio · Afficher une source dans une scène · Média : lecture · Média : pause · Média : redémarrer · Média : stop · Enregistrer le tampon de relecture · Afficher le dossier d'enregistrement · Un raccourci OBS</td>
 <td>4455</td>
-</tr>
-<tr>
-<td><strong>Commande HTTP (générique)</strong></td>
-<td>n'importe quel GET, POST ou PUT, avec un corps si besoin</td>
-<td>80</td>
-</tr>
-<tr>
-<td><strong>Personnalisé (sans profil)</strong></td>
-<td>n'importe quel texte, envoyé exactement tel que tapé</td>
-<td>23</td>
 </tr>
 </tbody>
 </table>
+<p>Chaque appareil tout prêt a aussi <strong>Envoyer un message personnalisé</strong> (OBS : <strong>Envoyer une requête personnalisée</strong>), en dernier dans sa liste
+<strong>ACTION</strong> : votre propre texte, envoyé tel que tapé.</p>
 <h2 id="ses-reglages-en-edit">Ses réglages en EDIT<a class="headerlink" href="#ses-reglages-en-edit" title="Permanent link">&para;</a></h2>
 <p><img alt="Sa fenêtre EDIT : OBS, l'adresse fixée par un IP" class="phone-shot" src="../../../images/fr/elements/tcp-edit.webp" /></p>
 <p>Ici un bouton réglé sur OBS (couper une source audio), son adresse fixée par un <a href="../ip/">IP</a>.</p>

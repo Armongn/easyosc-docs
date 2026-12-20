@@ -4995,93 +4995,111 @@ una grabación en un programa de streaming. No envía OSC: su nombre es solo su 
 <p>Tócalo: envía su comando. El botón dice entonces lo que respondió el dispositivo: <strong>ENVIADO</strong>, <strong>SIN RESPUESTA</strong>,
 <strong>CONTRASEÑA INCORRECTA</strong>, <strong>INALCANZABLE</strong>...</p>
 <h2 id="sus-dispositivos">Sus dispositivos<a class="headerlink" href="#sus-dispositivos" title="Permanent link">&para;</a></h2>
-<p>Primero el <strong>DISPOSITIVO</strong>: no aparece nada más hasta que elijas uno.</p>
+<p>Los dispositivos que el botón conoce, en el orden de su menú <strong>DISPOSITIVO</strong>. Elige uno primero: no aparece nada más hasta entonces.</p>
 <table>
 <thead>
 <tr>
-<th>DISPOSITIVO</th>
-<th>Le habla</th>
+<th>Dispositivo</th>
+<th>Qué es</th>
+<th>Qué hace el botón</th>
 <th>Puerto predeterminado</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td><strong>PJLink</strong></td>
-<td>a los proyectores que hablan PJLink: encendido, shutter, entrada, congelar...</td>
+<td><img alt="" class="add-icon" src="../../../images/en/tcp/custom.png" /> <strong>Personalizado (sin perfil)</strong></td>
+<td>cualquier máquina que reciba texto por TCP: tu texto se envía exactamente como lo escribes</td>
+<td>Enviar un mensaje personalizado</td>
+<td>23</td>
+</tr>
+<tr>
+<td><img alt="" class="add-icon" src="../../../images/en/tcp/pjlink.png" /> <strong>PJLink</strong></td>
+<td>los proyectores de cualquier marca que hablan PJLink</td>
+<td>Shutter (AV mute) · Encendido · Entrada</td>
 <td>4352</td>
 </tr>
 <tr>
-<td><strong>Panasonic</strong></td>
-<td>a los proyectores Panasonic</td>
-<td>1024</td>
+<td><img alt="" class="add-icon" src="../../../images/en/tcp/httpcommand.png" /> <strong>Comando HTTP (genérico)</strong></td>
+<td>todo lo que recibe una solicitud HTTP: un GET, un POST o un PUT, con un cuerpo si hace falta</td>
+<td>GET · POST · PUT</td>
+<td>80</td>
 </tr>
 <tr>
-<td><strong>Barco (Pulse)</strong></td>
-<td>a los proyectores Barco que hablan Pulse</td>
-<td>9090</td>
-</tr>
-<tr>
-<td><strong>Barco (antiguo, binario)</strong></td>
-<td>a los proyectores Barco más antiguos: sus comandos salen a ciegas, no responde nada</td>
-<td>43680</td>
-</tr>
-<tr>
-<td><strong>Lightware MX2</strong></td>
-<td>a la matriz: una entrada a una salida o a varias, un preset, un bloqueo, un mute</td>
+<td><img alt="" class="add-icon" src="../../../images/en/tcp/lightwaremx2.png" /> <strong>Lightware MX2</strong></td>
+<td>matriz de video</td>
+<td>Conmutar una entrada a una salida · Conmutar una entrada a varias salidas · Recuperar un preset · Bloquear una salida · Silenciar una salida</td>
 <td>6107</td>
 </tr>
 <tr>
-<td><strong>Blackmagic Videohub</strong> (BETA)</td>
-<td>al router: una entrada a una o varias salidas, una salida bloqueada</td>
+<td><img alt="" class="add-icon" src="../../../images/en/tcp/videohub.png" /> <strong>Blackmagic Videohub</strong> (BETA)</td>
+<td>router de video</td>
+<td>Conmutar una entrada a una salida · Conmutar una entrada a varias salidas · Bloquear una salida</td>
 <td>9990</td>
 </tr>
 <tr>
-<td><strong>Blackmagic HyperDeck</strong> (BETA)</td>
-<td>al grabador: reproducir, grabar, parar, un clip, bucle</td>
+<td><img alt="" class="add-icon" src="../../../images/en/tcp/hyperdeck.png" /> <strong>Blackmagic HyperDeck</strong> (BETA)</td>
+<td>grabador y reproductor de video</td>
+<td>Reproducir / parar · Grabar / parar · Parar · Clip siguiente · Clip anterior · Ir a un clip · Reproducir en bucle · Preview: mostrar la entrada</td>
 <td>9993</td>
 </tr>
 <tr>
-<td><strong>vMix</strong> (BETA)</td>
-<td>corte, fundido, una entrada a preview o a programa, overlays, grabación, transmisión, el texto de un título, volumen</td>
+<td><img alt="" class="add-icon" src="../../../images/en/tcp/vmix.png" /> <strong>vMix</strong> (BETA)</td>
+<td>programa de mezcla de video en vivo</td>
+<td>Corte · Fundido · Una entrada al preview · Una entrada al programa · Overlay on / off · Grabar / parar · Emitir / parar · Fundido a negro · El texto de un título · El volumen de una entrada · El sonido de una entrada on / off · Reproducir / pausar una entrada</td>
 <td>8099</td>
 </tr>
 <tr>
-<td><strong>Bitfocus Companion</strong> (BETA)</td>
-<td>un botón de su cuadrícula pulsado, mantenido o girado, un texto, una variable</td>
+<td><img alt="" class="add-icon" src="../../../images/en/tcp/companion.png" /> <strong>Bitfocus Companion</strong> (BETA)</td>
+<td>programa que maneja una cuadrícula de botones</td>
+<td>Pulsar un botón · Mantener un botón (down / up) · Girar a la izquierda · Girar a la derecha · El texto de un botón · Una variable personalizada</td>
 <td>8000</td>
 </tr>
 <tr>
-<td><strong>Resolume Arena / Avenue</strong> (BETA)</td>
-<td>un clip, una columna, una capa vaciada, en bypass o en solo, los niveles, el tempo</td>
+<td><img alt="" class="add-icon" src="../../../images/en/tcp/resolume.png" /> <strong>Resolume Arena / Avenue</strong> (BETA)</td>
+<td>programa de VJ y de mapping de video</td>
+<td>Lanzar un clip · Lanzar una columna · Vaciar una capa · Vaciar todo · Bypass de una capa · Solo de una capa · El master de una capa · El master de la composición · Tempo</td>
 <td>8080</td>
 </tr>
 <tr>
-<td><strong>PIXERA</strong> (BETA)</td>
-<td>al servidor de medios a través de su API</td>
+<td><img alt="" class="add-icon" src="../../../images/en/tcp/pixera.png" /> <strong>PIXERA</strong> (BETA)</td>
+<td>servidor de medios</td>
+<td>Reproducir / pausar una timeline · Parar una timeline · Ir a un cue · Iniciar la primera timeline</td>
 <td>1400</td>
 </tr>
 <tr>
-<td><strong>Datapath Fx4</strong></td>
-<td>al controlador de video wall</td>
+<td><img alt="" class="add-icon" src="../../../images/en/tcp/panasonic.png" /> <strong>Panasonic</strong></td>
+<td>los proyectores Panasonic</td>
+<td>Encendido · Shutter · Entrada · Congelar la imagen</td>
+<td>1024</td>
+</tr>
+<tr>
+<td><img alt="" class="add-icon" src="../../../images/en/tcp/barcopulse.png" /> <strong>Barco (Pulse)</strong></td>
+<td>los proyectores Barco que hablan Pulse</td>
+<td>Encendido · Shutter · Entrada</td>
+<td>9090</td>
+</tr>
+<tr>
+<td><img alt="" class="add-icon" src="../../../images/en/tcp/barcolegacy.png" /> <strong>Barco (antiguo, binario)</strong></td>
+<td>los proyectores Barco más antiguos: los comandos salen a ciegas, no responden nada</td>
+<td>Shutter · Lámpara</td>
+<td>43680</td>
+</tr>
+<tr>
+<td><img alt="" class="add-icon" src="../../../images/en/tcp/datapathfx4.png" /> <strong>Datapath Fx4</strong></td>
+<td>controlador de video wall</td>
+<td>Entrada preferida · Recuperar una configuración · Reiniciar el dispositivo</td>
 <td>80</td>
 </tr>
 <tr>
-<td><strong>OBS</strong> (BETA)</td>
-<td>a OBS a través de su servidor WebSocket: escenas, grabación, transmisión, multimedia... Ver <a href="../../tutorials/obs/">el tutorial</a>.</td>
+<td><img alt="" class="add-icon" src="../../../images/en/tcp/obs.png" /> <strong>OBS</strong> (BETA)</td>
+<td>programa de transmisión y grabación, a través de su servidor WebSocket: <a href="../../tutorials/obs/">el tutorial</a></td>
+<td>Grabación · Pausar la grabación · Transmisión · Cámara virtual · Escena a programa · Escena a vista previa (modo estudio) · Transición (modo estudio) · Silenciar una fuente de audio · Mostrar una fuente en una escena · Multimedia: reproducir · Multimedia: pausa · Multimedia: reiniciar · Multimedia: detener · Guardar el búfer de repetición · Mostrar la carpeta de grabación · Un atajo de OBS</td>
 <td>4455</td>
-</tr>
-<tr>
-<td><strong>Comando HTTP (genérico)</strong></td>
-<td>cualquier GET, POST o PUT, con un cuerpo si hace falta</td>
-<td>80</td>
-</tr>
-<tr>
-<td><strong>Personalizado (sin perfil)</strong></td>
-<td>cualquier texto, enviado exactamente como se escribió</td>
-<td>23</td>
 </tr>
 </tbody>
 </table>
+<p>Cada dispositivo ya preparado tiene también <strong>Enviar un mensaje personalizado</strong> (OBS: <strong>Enviar una solicitud personalizada</strong>), al final de su
+lista <strong>ACCIÓN</strong>: tu propio texto, enviado como lo escribes.</p>
 <h2 id="sus-ajustes-en-edit">Sus ajustes en EDIT<a class="headerlink" href="#sus-ajustes-en-edit" title="Permanent link">&para;</a></h2>
 <p>Aquí un botón puesto en OBS (silenciar una fuente de audio), su dirección fijada por un <a href="../ip/">IP</a>.</p>
 <table>
