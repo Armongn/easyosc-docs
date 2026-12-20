@@ -65,6 +65,14 @@
         <xhtml:link rel="alternate" hreflang="fr" href="https://armongn.github.io/easyosc-docs/fr/downloads/layouts/"/>
     </url>
     <url>
+        <loc>https://armongn.github.io/easyosc-docs/downloads/older-versions/</loc>
+        <lastmod>2026-12-20</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://armongn.github.io/easyosc-docs/downloads/older-versions/"/>
+        <xhtml:link rel="alternate" hreflang="es" href="https://armongn.github.io/easyosc-docs/es/downloads/older-versions/"/>
+        <xhtml:link rel="alternate" hreflang="fr" href="https://armongn.github.io/easyosc-docs/fr/downloads/older-versions/"/>
+    </url>
+    <url>
         <loc>https://armongn.github.io/easyosc-docs/downloads/software/</loc>
         <lastmod>2026-12-20</lastmod>
         <changefreq>daily</changefreq>
@@ -1017,6 +1025,14 @@
         <xhtml:link rel="alternate" hreflang="es" href="https://armongn.github.io/easyosc-docs/es/downloads/layouts/"/>
     </url>
     <url>
+        <loc>https://armongn.github.io/easyosc-docs/fr/downloads/older-versions/</loc>
+        <lastmod>2026-12-20</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="fr" href="https://armongn.github.io/easyosc-docs/fr/downloads/older-versions/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://armongn.github.io/easyosc-docs/downloads/older-versions/"/>
+        <xhtml:link rel="alternate" hreflang="es" href="https://armongn.github.io/easyosc-docs/es/downloads/older-versions/"/>
+    </url>
+    <url>
         <loc>https://armongn.github.io/easyosc-docs/fr/downloads/software/</loc>
         <lastmod>2026-12-20</lastmod>
         <changefreq>daily</changefreq>
@@ -1967,6 +1983,14 @@
         <xhtml:link rel="alternate" hreflang="es" href="https://armongn.github.io/easyosc-docs/es/downloads/layouts/"/>
         <xhtml:link rel="alternate" hreflang="en" href="https://armongn.github.io/easyosc-docs/downloads/layouts/"/>
         <xhtml:link rel="alternate" hreflang="fr" href="https://armongn.github.io/easyosc-docs/fr/downloads/layouts/"/>
+    </url>
+    <url>
+        <loc>https://armongn.github.io/easyosc-docs/es/downloads/older-versions/</loc>
+        <lastmod>2026-12-20</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="es" href="https://armongn.github.io/easyosc-docs/es/downloads/older-versions/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://armongn.github.io/easyosc-docs/downloads/older-versions/"/>
+        <xhtml:link rel="alternate" hreflang="fr" href="https://armongn.github.io/easyosc-docs/fr/downloads/older-versions/"/>
     </url>
     <url>
         <loc>https://armongn.github.io/easyosc-docs/es/downloads/software/</loc>

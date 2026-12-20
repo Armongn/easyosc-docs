@@ -3940,6 +3940,8 @@
       
         
       
+        
+      
     
     
     
@@ -4110,6 +4112,52 @@
           <li class="md-nav__item">
             <a href="../../downloads/layouts/#band-filter" class="md-nav__link">
               <span class="md-ellipsis">BAND FILTER</span>
+            </a>
+          </li>
+        
+      </ul>
+    </nav>
+  </li>
+
+  
+
+            
+              
+                
+  
+  
+  
+  
+    
+  
+  
+  
+    
+  
+  <li class="md-nav__item md-nav__item--category">
+    <a href="../../downloads/older-versions/" class="md-nav__link">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13.5 8H12v5l4.28 2.54.72-1.21-3.5-2.08zM13 3a9 9 0 0 0-9 9H1l3.96 4.03L9 12H6a7 7 0 0 1 7-7 7 7 0 0 1 7 7 7 7 0 0 1-7 7c-1.93 0-3.68-.79-4.94-2.06l-1.42 1.42A8.9 8.9 0 0 0 13 21a9 9 0 0 0 9-9 9 9 0 0 0-9-9"/></svg>
+      
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Versiones anteriores
+  
+
+    
+  </span>
+  
+  
+
+    </a>
+    <nav class="md-nav md-nav--category" aria-label="Versiones anteriores">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+            <a href="../../downloads/older-versions/#easyoscnode-200" class="md-nav__link">
+              <span class="md-ellipsis">easyOSCNode 2.0.0</span>
             </a>
           </li>
         
@@ -4640,6 +4688,17 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
+  <a href="#recepcion" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        RECEPCIÓN
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#envio" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -4651,10 +4710,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#recepcion" class="md-nav__link">
+  <a href="#the-addresses-and-the-lists" class="md-nav__link">
     <span class="md-ellipsis">
       
-        RECEPCIÓN
+        Las direcciones y las listas
       
     </span>
   </a>
@@ -4892,6 +4951,17 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
+  <a href="#recepcion" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        RECEPCIÓN
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#envio" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -4903,10 +4973,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#recepcion" class="md-nav__link">
+  <a href="#the-addresses-and-the-lists" class="md-nav__link">
     <span class="md-ellipsis">
       
-        RECEPCIÓN
+        Las direcciones y las listas
       
     </span>
   </a>
@@ -4944,12 +5014,17 @@
 vuelta: un controlador conectado a una computadora toca en otra. Recuerda abrir un node en las computadoras de destino.</p>
 <p>La primera vez, las dos computadoras muestran el mismo código: <strong>ACEPTAR</strong> en las dos. Una vez enlazada, la otra
 computadora también puede enviar OSC, DMX y TCP a través de esta, y escanear su red.</p>
+<p>Lo que llega está a la izquierda, lo que sale a la derecha; en una ventana estrecha, uno encima del otro.</p>
+<h2 id="recepcion">RECEPCIÓN<a class="headerlink" href="#recepcion" title="Permanent link">&para;</a></h2>
+<p>Cada dispositivo que llega desde otra computadora (<strong>DE</strong>), y dónde llega: a <strong>su propio puerto</strong>, creado por el node, o
+a una salida MIDI que elijas. Elige ese puerto en tus programas.</p>
+<div class="clear"></div>
+
 <h2 id="envio">ENVÍO<a class="headerlink" href="#envio" title="Permanent link">&para;</a></h2>
 <p>Una fila por cada dispositivo MIDI de esta computadora, una columna por cada computadora: marca una casilla para enviar
 ese dispositivo ahí. Naranja: no se llega a la computadora. Los teléfonos enlazados con este node, y los mandos de
-<a href="../gamepad/">GAMEPAD</a> que envían, también tienen su fila. El punto verde de la pestaña: hay un dispositivo enrutado.</p>
-<div class="clear"></div>
-
+<a href="../gamepad/">GAMEPAD</a> que envían, también tienen su fila. El punto verde de la pestaña: hay un dispositivo enrutado.
+Debajo de las casillas, la ruta del dispositivo bajo el ratón está escrita en palabras: adónde va, y qué respuesta le regresa.</p>
 <table>
 <thead>
 <tr>
@@ -4968,9 +5043,7 @@ ese dispositivo ahí. Naranja: no se llega a la computadora. Los teléfonos enla
 </tr>
 </tbody>
 </table>
-<h2 id="recepcion">RECEPCIÓN<a class="headerlink" href="#recepcion" title="Permanent link">&para;</a></h2>
-<p>Cada dispositivo que llega desde otra computadora (<strong>DE</strong>), y dónde llega: a <strong>su propio puerto</strong>, creado por el node, o
-a una salida MIDI que elijas. Elige ese puerto en tus programas.</p>
+<h2 id="the-addresses-and-the-lists">Las direcciones y las listas<a class="headerlink" href="#the-addresses-and-the-lists" title="Permanent link">&para;</a></h2>
 <table>
 <thead>
 <tr>
@@ -4981,7 +5054,7 @@ a una salida MIDI que elijas. Elige ese puerto en tus programas.</p>
 <tbody>
 <tr>
 <td><strong>+ DIRECCIÓN</strong></td>
-<td>la dirección IP de una computadora que corre easyOSCNode y que no se encuentra sola</td>
+<td>la dirección IP de una computadora que corre easyOSCNode y que no se encuentra sola.<br>La <strong>lupa</strong> del campo lista las máquinas que encontró <a href="../scan/">ESCANEO DE RED</a>: elige una y luego <strong>+ DIRECCIÓN</strong>. Un punto amarillo: hay un node en esa máquina.</td>
 </tr>
 <tr>
 <td><strong>OCULTAR LOS EQUIPOS NO CONECTADOS</strong></td>

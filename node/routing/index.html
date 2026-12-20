@@ -3940,6 +3940,8 @@
       
         
       
+        
+      
     
     
     
@@ -4110,6 +4112,52 @@
           <li class="md-nav__item">
             <a href="../../downloads/layouts/#band-filter" class="md-nav__link">
               <span class="md-ellipsis">BAND FILTER</span>
+            </a>
+          </li>
+        
+      </ul>
+    </nav>
+  </li>
+
+  
+
+            
+              
+                
+  
+  
+  
+  
+    
+  
+  
+  
+    
+  
+  <li class="md-nav__item md-nav__item--category">
+    <a href="../../downloads/older-versions/" class="md-nav__link">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13.5 8H12v5l4.28 2.54.72-1.21-3.5-2.08zM13 3a9 9 0 0 0-9 9H1l3.96 4.03L9 12H6a7 7 0 0 1 7-7 7 7 0 0 1 7 7 7 7 0 0 1-7 7c-1.93 0-3.68-.79-4.94-2.06l-1.42 1.42A8.9 8.9 0 0 0 13 21a9 9 0 0 0 9-9 9 9 0 0 0-9-9"/></svg>
+      
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Older versions
+  
+
+    
+  </span>
+  
+  
+
+    </a>
+    <nav class="md-nav md-nav--category" aria-label="Older versions">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+            <a href="../../downloads/older-versions/#easyoscnode-200" class="md-nav__link">
+              <span class="md-ellipsis">easyOSCNode 2.0.0</span>
             </a>
           </li>
         
@@ -4640,6 +4688,17 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
+  <a href="#receiving" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        RECEIVING
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#sending" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -4651,10 +4710,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#receiving" class="md-nav__link">
+  <a href="#the-addresses-and-the-lists" class="md-nav__link">
     <span class="md-ellipsis">
       
-        RECEIVING
+        The addresses and the lists
       
     </span>
   </a>
@@ -4892,6 +4951,17 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
+  <a href="#receiving" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        RECEIVING
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#sending" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -4903,10 +4973,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#receiving" class="md-nav__link">
+  <a href="#the-addresses-and-the-lists" class="md-nav__link">
     <span class="md-ellipsis">
       
-        RECEIVING
+        The addresses and the lists
       
     </span>
   </a>
@@ -4944,12 +5014,17 @@
 plugged into one computer plays on another. Remember to run a node on the target computers.</p>
 <p>The first time, both computers show the same code: <strong>ACCEPT</strong> on both. Once linked, the other computer can also send OSC,
 DMX and TCP through this one, and scan its network.</p>
+<p>What arrives is on the left, what leaves on the right; in a narrow window, one above the other.</p>
+<h2 id="receiving">RECEIVING<a class="headerlink" href="#receiving" title="Permanent link">&para;</a></h2>
+<p>Each device that arrives from another computer (<strong>FROM</strong>), and where it arrives: <strong>its own port</strong>, made by the node, or a
+MIDI output you choose. Pick that port in your programs.</p>
+<div class="clear"></div>
+
 <h2 id="sending">SENDING<a class="headerlink" href="#sending" title="Permanent link">&para;</a></h2>
 <p>A row for each MIDI device of this computer, a column for each computer: tick a box to send that device there. Orange: the
 computer is not reached. The phones linked to this node, and the pads of <a href="../gamepad/">GAMEPAD</a> that send, are rows too.
-The tab's green dot: a device is routed.</p>
-<div class="clear"></div>
-
+The tab's green dot: a device is routed.
+Under the boxes, the route of the device under the mouse is written in words: where it goes, and whose answer comes back.</p>
 <table>
 <thead>
 <tr>
@@ -4968,9 +5043,7 @@ The tab's green dot: a device is routed.</p>
 </tr>
 </tbody>
 </table>
-<h2 id="receiving">RECEIVING<a class="headerlink" href="#receiving" title="Permanent link">&para;</a></h2>
-<p>Each device that arrives from another computer (<strong>FROM</strong>), and where it arrives: <strong>its own port</strong>, made by the node, or a
-MIDI output you choose. Pick that port in your programs.</p>
+<h2 id="the-addresses-and-the-lists">The addresses and the lists<a class="headerlink" href="#the-addresses-and-the-lists" title="Permanent link">&para;</a></h2>
 <table>
 <thead>
 <tr>
@@ -4981,7 +5054,7 @@ MIDI output you choose. Pick that port in your programs.</p>
 <tbody>
 <tr>
 <td><strong>+ ADDRESS</strong></td>
-<td>the IP address of a computer running easyOSCNode that is not found by itself</td>
+<td>the IP address of a computer running easyOSCNode that is not found by itself.<br>The <strong>magnifier</strong> in the field lists the machines <a href="../scan/">NETWORK SCAN</a> found: pick one, then <strong>+ ADDRESS</strong>. A yellow dot: a node runs on that machine.</td>
 </tr>
 <tr>
 <td><strong>HIDE THE DEVICES NOT PLUGGED IN</strong></td>
