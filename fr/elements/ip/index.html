@@ -1152,6 +1152,8 @@
       
         
       
+        
+      
     
     
     
@@ -1462,6 +1464,33 @@
     
   
     SPHERE
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../piano/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    PIANO
   
 
     
@@ -3124,6 +3153,8 @@
       
         
       
+        
+      
     
     
     
@@ -3480,6 +3511,33 @@
   
   
     <li class="md-nav__item">
+      <a href="../../tutorials/obs/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Piloter OBS depuis le téléphone
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
       <a href="../../tutorials/mx2-preset/" class="md-nav__link">
         
   
@@ -3557,10 +3615,10 @@
       
         
         
-        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2_15" >
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2_16" >
         
           
-          <label class="md-nav__link" for="__nav_2_15" id="__nav_2_15_label" tabindex="0">
+          <label class="md-nav__link" for="__nav_2_16" id="__nav_2_16_label" tabindex="0">
             
   
   
@@ -3578,8 +3636,8 @@
             <span class="md-nav__icon md-icon"></span>
           </label>
         
-        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_2_15_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_2_15">
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_2_16_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_2_16">
             <span class="md-nav__icon md-icon"></span>
             
   
@@ -5118,7 +5176,7 @@
 <p>Une adresse pour plusieurs boutons <a href="../tcp/">TCP</a> : changez-la ici et chaque bouton qui la suit va à la nouvelle adresse. Un
 projecteur remplacé, une matrice sur un autre réseau : un seul changement au lieu d'un par bouton. Il n'envoie rien.</p>
 <h2 id="sur-le-layout">Sur le layout<a class="headerlink" href="#sur-le-layout" title="Permanent link">&para;</a></h2>
-<p>Il affiche son adresse, et son <strong>INDEX</strong> dans une petite pastille. En jeu, le toucher ne fait rien : l'adresse se change en EDIT.</p>
+<p>Il affiche son adresse. En jeu, le toucher ne fait rien : l'adresse se change en EDIT.</p>
 <h2 id="ses-reglages-en-edit">Ses réglages en EDIT<a class="headerlink" href="#ses-reglages-en-edit" title="Permanent link">&para;</a></h2>
 <table>
 <thead>
@@ -5133,10 +5191,6 @@ projecteur remplacé, une matrice sur un autre réseau : un seul changement au l
 <td>l'adresse que prennent les boutons TCP. <strong>SCAN RÉSEAU</strong> cherche une machine sur les réseaux du téléphone ; <strong>GET</strong> prend l'une des adresses de ⚙️ OSC et DMX.</td>
 </tr>
 <tr>
-<td><strong>INDEX</strong></td>
-<td>son numéro, de 0 à 999 : les boutons TCP réglés sur cet index prennent cette adresse. Un nouvel IP prend le plus petit index libre. Deux avec le même : en rouge, <em>⚠️ Conflit d'index : choisissez-en un autre</em> ; <strong>AUTO</strong> donne le plus petit libre.</td>
-</tr>
-<tr>
 <td><strong>CHANGE AUSSI LE PORT</strong></td>
 <td>le port qu'ils prennent aussi</td>
 </tr>
@@ -5147,14 +5201,14 @@ projecteur remplacé, une matrice sur un autre réseau : un seul changement au l
 </tbody>
 </table>
 <h2 id="quels-boutons-le-suivent">Quels boutons le suivent<a class="headerlink" href="#quels-boutons-le-suivent" title="Permanent link">&para;</a></h2>
-<p><img alt="Sa fenêtre EDIT : les boutons TCP du layout, tous cochés" class="phone-shot" src="../../../images/fr/elements/ip-edit.webp" /></p>
+<p><img alt="Sa fenêtre EDIT : les boutons TCP du layout" class="phone-shot" src="../../../images/fr/elements/ip-edit.webp" /></p>
 <ul>
 <li>cochez-les dans <strong>BOUTONS TCP DU LAYOUT</strong> ;</li>
-<li>ou, dans la fenêtre du bouton TCP, <strong>RÉGLAGES DIVERS</strong> : <strong>L'ÉLÉMENT IP CHANGE SON ADRESSE</strong>, avec son <strong>INDEX</strong> ;</li>
+<li>ou, dans la fenêtre du bouton TCP, <strong>RÉGLAGES DIVERS</strong> : <strong>L'ÉLÉMENT IP CHANGE SON ADRESSE</strong>. Avec plusieurs IP dans le layout, choisissez-en un par son nom ;</li>
 <li>ou, en EDIT, faites glisser le bouton TCP sur l'IP (<a href="../../tips/drop-onto/">l'astuce</a>).</li>
 </ul>
-<p>Un bouton qui le suit montre l'index dans une petite pastille et l'adresse à son pied ; sa propre adresse est grisée, <em>Fixée par
-IP 0</em>. Aucun IP de son index dans le layout : <em>Aucun élément IP 0 dans ce layout : il garde sa propre adresse.</em></p>
+<p>Un bouton qui le suit montre l'adresse à son pied ; sa propre adresse est grisée, <em>Fixée par PROJECTEURS</em> pour un IP nommé PROJECTEURS.
+Cet IP retiré du layout : <em>Son élément IP n'est pas dans ce layout : il garde sa propre adresse.</em></p>
 <p>L'adresse est écrite dans chaque bouton : le layout marche encore sur un easyOSC plus ancien, et un IP supprimé laisse ses
 boutons sur sa dernière adresse.</p>
 

@@ -1152,6 +1152,8 @@
       
         
       
+        
+      
     
     
     
@@ -1462,6 +1464,33 @@
     
   
     SPHERE
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../piano/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    PIANO
   
 
     
@@ -3122,6 +3151,8 @@
       
         
       
+        
+      
     
     
     
@@ -3459,6 +3490,33 @@
     
   
     A Bluetooth keyboard and gamepad
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../tutorials/obs/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Control OBS from the phone
   
 
     
@@ -4912,7 +4970,7 @@
 <p>One address for several <a href="../tcp/">TCP</a> buttons: change it here and every button that follows it goes to the new address. A
 projector replaced, a matrix on another network: one change instead of one per button. It sends nothing.</p>
 <h2 id="on-the-layout">On the layout<a class="headerlink" href="#on-the-layout" title="Permanent link">&para;</a></h2>
-<p>It shows its address, and its <strong>INDEX</strong> in a small pill. In play a touch does nothing: the address changes in EDIT.</p>
+<p>It shows its address. In play a touch does nothing: the address changes in EDIT.</p>
 <h2 id="its-settings-in-edit">Its settings in EDIT<a class="headerlink" href="#its-settings-in-edit" title="Permanent link">&para;</a></h2>
 <table>
 <thead>
@@ -4927,10 +4985,6 @@ projector replaced, a matrix on another network: one change instead of one per b
 <td>the address the TCP buttons take. <strong>NETWORK SCAN</strong> looks for a machine on the phone's networks; <strong>GET</strong> takes one of the addresses of ⚙️ OSC and DMX.</td>
 </tr>
 <tr>
-<td><strong>INDEX</strong></td>
-<td>its number, 0 to 999: the TCP buttons set to this index take this address. A new IP takes the lowest free index. Two with the same: in red, <em>⚠️ Index conflict: choose another one</em>; <strong>AUTO</strong> gives the lowest free one.</td>
-</tr>
-<tr>
 <td><strong>CHANGE THE PORT TOO</strong></td>
 <td>the port they take as well</td>
 </tr>
@@ -4941,13 +4995,14 @@ projector replaced, a matrix on another network: one change instead of one per b
 </tbody>
 </table>
 <h2 id="which-buttons-follow-it">Which buttons follow it<a class="headerlink" href="#which-buttons-follow-it" title="Permanent link">&para;</a></h2>
+<p><img alt="Its EDIT window: the layout's TCP buttons" class="phone-shot" src="../../images/en/elements/ip-edit.webp" /></p>
 <ul>
 <li>tick them in <strong>TCP BUTTONS OF THE LAYOUT</strong>;</li>
-<li>or, in the TCP button's own window, <strong>MISC SETTINGS</strong>: <strong>THE IP ELEMENT SETS ITS ADDRESS</strong>, with its <strong>INDEX</strong>;</li>
+<li>or, in the TCP button's own window, <strong>MISC SETTINGS</strong>: <strong>THE IP ELEMENT SETS ITS ADDRESS</strong>. With several IPs on the layout, choose one by its name;</li>
 <li>or, in EDIT, drag the TCP button onto the IP (<a href="../../tips/drop-onto/">the tip</a>).</li>
 </ul>
-<p>A following button shows the index in a small pill and the address at its foot; its own address is greyed, <em>Set by IP 0</em>. No IP of
-its index on the layout: <em>No IP 0 element in this layout: it keeps its own address.</em></p>
+<p>A following button shows the address at its foot; its own address is greyed, <em>Set by PROJECTORS</em> for an IP named PROJECTORS. That IP gone
+from the layout: <em>Its IP element is not in this layout: it keeps its own address.</em></p>
 <p>The address is written into each button: the layout still works on an older easyOSC, and an IP deleted leaves its buttons on
 its last address.</p>
 

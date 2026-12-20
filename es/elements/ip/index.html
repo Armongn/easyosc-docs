@@ -1152,6 +1152,8 @@
       
         
       
+        
+      
     
     
     
@@ -1462,6 +1464,33 @@
     
   
     SPHERE
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../piano/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    PIANO
   
 
     
@@ -3122,6 +3151,8 @@
       
         
       
+        
+      
     
     
     
@@ -3459,6 +3490,33 @@
     
   
     Un teclado y un gamepad Bluetooth
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../tutorials/obs/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Controlar OBS desde el teléfono
   
 
     
@@ -4912,7 +4970,7 @@
 <p>Una dirección para varios botones <a href="../tcp/">TCP</a>: cámbiala aquí y cada botón que la sigue va a la nueva dirección. Un proyector
 reemplazado, una matriz en otra red: un solo cambio en lugar de uno por botón. No envía nada.</p>
 <h2 id="en-el-layout">En el layout<a class="headerlink" href="#en-el-layout" title="Permanent link">&para;</a></h2>
-<p>Muestra su dirección, y su <strong>ÍNDICE</strong> en una pequeña pastilla. En juego, tocarlo no hace nada: la dirección se cambia en EDIT.</p>
+<p>Muestra su dirección. En juego, tocarlo no hace nada: la dirección se cambia en EDIT.</p>
 <h2 id="sus-ajustes-en-edit">Sus ajustes en EDIT<a class="headerlink" href="#sus-ajustes-en-edit" title="Permanent link">&para;</a></h2>
 <table>
 <thead>
@@ -4927,10 +4985,6 @@ reemplazado, una matriz en otra red: un solo cambio en lugar de uno por botón. 
 <td>la dirección que toman los botones TCP. <strong>ESCANEO DE RED</strong> busca una máquina en las redes del teléfono; <strong>GET</strong> toma una de las direcciones de ⚙️ OSC y DMX.</td>
 </tr>
 <tr>
-<td><strong>ÍNDICE</strong></td>
-<td>su número, de 0 a 999: los botones TCP con este índice toman esta dirección. Un IP nuevo toma el índice libre más bajo. Dos con el mismo: en rojo, <em>⚠️ Conflicto de índice: elija otro</em>; <strong>AUTO</strong> da el libre más bajo.</td>
-</tr>
-<tr>
 <td><strong>CAMBIA TAMBIÉN EL PUERTO</strong></td>
 <td>el puerto que toman también</td>
 </tr>
@@ -4943,11 +4997,11 @@ reemplazado, una matriz en otra red: un solo cambio en lugar de uno por botón. 
 <h2 id="que-botones-lo-siguen">Qué botones lo siguen<a class="headerlink" href="#que-botones-lo-siguen" title="Permanent link">&para;</a></h2>
 <ul>
 <li>márcalos en <strong>BOTONES TCP DEL LAYOUT</strong>;</li>
-<li>o, en la ventana del botón TCP, <strong>AJUSTES VARIOS</strong>: <strong>EL ELEMENTO IP CAMBIA SU DIRECCIÓN</strong>, con su <strong>ÍNDICE</strong>;</li>
+<li>o, en la ventana del botón TCP, <strong>AJUSTES VARIOS</strong>: <strong>EL ELEMENTO IP CAMBIA SU DIRECCIÓN</strong>. Con varios IP en el layout, elige uno por su nombre;</li>
 <li>o, en EDIT, arrastra el botón TCP sobre el IP (<a href="../../tips/drop-onto/">el consejo</a>).</li>
 </ul>
-<p>Un botón que lo sigue muestra el índice en una pequeña pastilla y la dirección al pie; su propia dirección queda en gris, <em>Fijada
-por IP 0</em>. Ningún IP de su índice en el layout: <em>Ningún elemento IP 0 en este layout: conserva su propia dirección.</em></p>
+<p>Un botón que lo sigue muestra la dirección al pie; su propia dirección queda en gris, <em>Fijada por PROYECTORES</em> para un IP llamado
+PROYECTORES. Ese IP quitado del layout: <em>Su elemento IP no está en este layout: conserva su propia dirección.</em></p>
 <p>La dirección se escribe en cada botón: el layout sigue funcionando en un easyOSC más antiguo, y un IP eliminado deja sus botones
 en su última dirección.</p>
 
