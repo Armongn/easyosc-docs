@@ -4,10 +4,14 @@ sources:
   - easyOSC/Controls/PianoSectionView.cs
   - easyOSC/Models/Piano.cs
   - easyOSC/Lang/elements/piano.txt
-checked: bd68b8ad
+checked: 589f3750
 ---
 
 # ![](../images/en/add/piano.png){ .add-icon } PIANO
+
+<div class="element-top" markdown>
+![Le PIANO](../images/en/elements/piano-keyboard.webp){ .element-shot }
+</div>
 
 Un clavier de piano sur le [layout](../layouts/edit.md), d'une octave à quatre : chaque touche joue sa note en MIDI, et envoie sa note et
 sa force en OSC et en DMX.
