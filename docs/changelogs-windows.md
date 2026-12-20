@@ -4,7 +4,7 @@ sources:
 checked: 9c662d9d
 ---
 
-# Changelogs Windows
+# Changelogs Windows app
 
 What each version of easyOSC for Windows brought, the newest first. Download the last one: [Software](downloads/software.md). What the
 mouse and the keyboard do: [easyOSC for Windows](getting-started/windows.md). The app has [its own](changelogs.md).

@@ -4,7 +4,7 @@ sources:
 checked: 9c662d9d
 ---
 
-# Changelogs Windows
+# Changelogs Windows app
 
 Ce que chaque version d'easyOSC pour Windows a apporté, la plus récente en premier. Télécharger la dernière :
 [Logiciels](downloads/software.md). Ce que font la souris et le clavier : [easyOSC pour Windows](getting-started/windows.md). L'app a

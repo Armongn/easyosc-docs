@@ -4,7 +4,7 @@ sources:
 checked: 9c662d9d
 ---
 
-# Changelogs Windows
+# Changelogs Windows app
 
 Lo que trajo cada versión de easyOSC para Windows, la más reciente primero. Descargar la última: [Software](downloads/software.md). Lo que
 hacen el ratón y el teclado: [easyOSC para Windows](getting-started/windows.md). La app tiene [los suyos](changelogs.md).
