@@ -2,7 +2,7 @@
 sources:
   - easyOSC/Lang/windows/sensors.txt
   - easyOSC/Services/SensorService.cs
-checked: 3725c96f
+checked: c0ee6cf3
 translated: b20e4c0
 ---
 
@@ -43,8 +43,7 @@ Sans interrupteur, le capteur est toujours actif. Pour le lancer et l'arrêter s
 - ou ajoutez un élément **CAPTEURS** à l'onglet : un seul interrupteur pour tous les capteurs de l'onglet.
 
 !!! note "Dans l'édition de base"
-    Les capteurs de l'édition de base pilotent les onglets intégrés (leurs GYROSCOPE et ACCÉLÉROMÈTRE). Un capteur sur
-    n'importe quel élément à vous demande easyOSC Pro.
+    La boussole y marche aussi sur n'importe quel élément à vous. Les autres qui le font : [Capteurs](../sensors/index.md).
 
 Ensuite : [l'envoyer en OSC et en DMX](osc-and-dmx.md).
 

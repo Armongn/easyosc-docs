@@ -2,7 +2,7 @@
 sources:
   - easyOSC/Models/ControlCatalog.cs
   - easyOSC/Lang/windows/edit.txt
-checked: c8d15ec5
+checked: c0ee6cf3
 ---
 
 # ![](../images/en/add/sensors.png){ .add-icon } SENSORS
@@ -30,4 +30,5 @@ window). Without one, its sensor is always armed, or armed by the tab's SENSORS 
 How to rig a sensor to an element: [the compass tutorial](../tutorials/wheel-on-compass.md).
 
 !!! note "In the basic edition"
-    Rigging elements to the sensors needs easyOSC Pro: the basic edition's + ADD has no SENSORS switch.
+    This switch needs easyOSC Pro: the basic edition's + ADD does not have it. The sensors it has on your own elements:
+    [Sensors](../sensors/index.md).

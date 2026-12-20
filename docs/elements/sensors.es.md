@@ -2,7 +2,7 @@
 sources:
   - easyOSC/Models/ControlCatalog.cs
   - easyOSC/Lang/windows/edit.txt
-checked: c8d15ec5
+checked: c0ee6cf3
 ---
 
 # ![](../images/en/add/sensors.png){ .add-icon } SENSORES
@@ -33,4 +33,5 @@ pestaña cuando la pestaña tiene uno.
 Cómo asignar un sensor a un elemento: [el tutorial de la brújula](../tutorials/wheel-on-compass.md).
 
 !!! note "En la edición básica"
-    Asignar elementos a los sensores necesita easyOSC Pro: el + AGREGAR de la edición básica no tiene el interruptor SENSORES.
+    Este interruptor necesita easyOSC Pro: el + AGREGAR de la edición básica no lo tiene. Los sensores que tiene en tus elementos:
+    [Sensores](../sensors/index.md).

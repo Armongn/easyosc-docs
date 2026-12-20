@@ -2,7 +2,7 @@
 sources:
   - easyOSC/Models/ControlCatalog.cs
   - easyOSC/Lang/windows/edit.txt
-checked: c8d15ec5
+checked: c0ee6cf3
 ---
 
 # ![](../images/en/add/sensors.png){ .add-icon } CAPTEURS
@@ -33,5 +33,5 @@ de l'onglet quand l'onglet en a un.
 Comment associer un capteur à un élément : [le tutoriel de la boussole](../tutorials/wheel-on-compass.md).
 
 !!! note "Dans l'édition de base"
-    Associer des éléments aux capteurs demande easyOSC Pro : le + AJOUTER de l'édition de base n'a pas d'interrupteur
-    CAPTEURS.
+    Cet interrupteur demande easyOSC Pro : le + AJOUTER de l'édition de base ne l'a pas. Les capteurs qu'elle a sur vos éléments :
+    [Capteurs](../sensors/index.md).

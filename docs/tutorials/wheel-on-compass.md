@@ -2,7 +2,7 @@
 sources:
   - easyOSC/Lang/windows/sensors.txt
   - easyOSC/Services/SensorService.cs
-checked: 3725c96f
+checked: c0ee6cf3
 ---
 
 # ![](../images/en/sensors/icon-compass.png){ .add-icon } Rig a sensor to an element (a compass on the wheel)
@@ -41,8 +41,7 @@ Without a switch, the sensor is always on. To start and stop it on stage, either
 - or add a **SENSORS** element to the tab: one switch for every sensor of the tab.
 
 !!! note "In the basic edition"
-    The basic edition's sensors drive the built-in tabs (their GYROSCOPE and ACCELEROMETER). A sensor on any element of your own is
-    easyOSC Pro.
+    The compass works on any element of your own there too. Which others do: [Sensors](../sensors/index.md).
 
 Next: [send it in OSC and DMX](osc-and-dmx.md).
 

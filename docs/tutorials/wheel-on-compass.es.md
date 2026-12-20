@@ -2,7 +2,7 @@
 sources:
   - easyOSC/Lang/windows/sensors.txt
   - easyOSC/Services/SensorService.cs
-checked: 3725c96f
+checked: c0ee6cf3
 ---
 
 # ![](../images/en/sensors/icon-compass.png){ .add-icon } Asignar un sensor a un elemento (una brújula en la rueda)
@@ -43,8 +43,7 @@ Sin un interruptor, el sensor siempre está activo. Para iniciarlo y detenerlo e
 - o agregar un elemento **SENSORES** a la pestaña: un solo interruptor para todos los sensores de la pestaña.
 
 !!! note "En la edición básica"
-    Los sensores de la edición básica mueven las pestañas integradas (su GIROSCOPIO y su ACELERÓMETRO). Un sensor en cualquier
-    elemento propio es de easyOSC Pro.
+    La brújula también funciona ahí en cualquier elemento propio. Qué otros lo hacen: [Sensores](../sensors/index.md).
 
 Siguiente: [enviarlo en OSC y en DMX](osc-and-dmx.md).
 
