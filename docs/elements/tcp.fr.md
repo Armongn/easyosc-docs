@@ -39,7 +39,7 @@ Cliquez dessus : il envoie sa commande. Le bouton dit ensuite ce que l'appareil 
 | **Resolume Arena / Avenue** (BETA) | un clip, une colonne, une couche vidée, en bypass ou en solo, les niveaux, le tempo | 8080 |
 | **PIXERA** (BETA) | au serveur média par son API | 1400 |
 | **Datapath Fx4** | au contrôleur de mur d'écrans | 80 |
-| **OBS** (BETA) | à OBS par son serveur WebSocket : scènes, enregistrement, streaming, médias... | 4455 |
+| **OBS** (BETA) | à OBS par son serveur WebSocket : scènes, enregistrement, streaming, médias... Voir [le tutoriel](../tutorials/obs.md). | 4455 |
 | **Commande HTTP (générique)** | n'importe quel GET, POST ou PUT, avec un corps si besoin | 80 |
 | **Personnalisé (sans profil)** | n'importe quel texte, envoyé exactement tel que tapé | 23 |
 

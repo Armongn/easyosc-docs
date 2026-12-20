@@ -16,6 +16,7 @@ Each tutorial makes one thing from start to end, step by step. What each setting
 | ![](../images/en/icons/dmx.png){ .add-icon } [Send DMX over sACN](dmx-sacn.md) | the same over [sACN](../glossary.md#sacn), by [multicast](../glossary.md#multicast) |
 | ![](../images/en/icons/node.png){ .add-icon } [Connect the NODE](connect-node.md) | the phone relayed through a computer, over Wi-Fi or a USB cable |
 | ![](../images/en/icons/bluetooth.png){ .add-icon } [A Bluetooth keyboard and gamepad](bluetooth.md) | the phone as the computer's game controller, keyboard and mouse |
+| ![](../images/en/add/tcp.png){ .add-icon } [Control OBS from the phone](obs.md) | a [TCP](../elements/tcp.md) button that starts the recording in OBS and lights with it, another for a scene |
 | ![](../images/en/add/tcp.png){ .add-icon } [Recall a preset of an MX2 matrix](mx2-preset.md) | a [TCP](../elements/tcp.md) button that recalls a video matrix's preset |
 | ![](../images/en/icons/lock.png){ .add-icon } [Lock the app for an installation](lock-installation.md) | a phone on a wall showing only its tabs, a PIN to unlock it |
 

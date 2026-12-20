@@ -25,7 +25,8 @@ Its keys are a remote's: power, input, the number pad, the arrows and OK, volume
 and an arrow repeat while held.
 
 **TRY ALL BRANDS**, for a television whose brand you do not know: a short press sends every brand's code, one after
-another. Held, it tries one brand a second and shows its name: let go when the TV reacts.
+another, and says when the last one is sent; pressed again, it starts over from the first. Held, it tries one brand a second and shows its name:
+let go when the TV reacts, that is its brand.
 
 ## Its settings in EDIT
 

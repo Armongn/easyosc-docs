@@ -24,8 +24,8 @@ Ses touches sont celles d'une télécommande : alimentation, entrée, pavé num�
 sources, lecture. VOL, CH et une flèche se répètent tant qu'on les tient.
 
 **ESSAYER TOUTES LES MARQUES**, pour une télévision dont vous ne connaissez pas la marque : un clic court envoie le code de
-chaque marque, l'une après l'autre. Maintenu, il essaie une marque par seconde et affiche son nom : lâchez quand la TV
-réagit.
+chaque marque, l'une après l'autre, et dit quand la dernière est envoyée ; un nouveau clic repart de la première. Maintenu, il essaie une marque
+par seconde et affiche son nom : lâchez quand la TV réagit, c'est sa marque.
 
 ## Ses réglages en EDIT
 

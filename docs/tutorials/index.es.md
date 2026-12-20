@@ -16,6 +16,7 @@ Cada tutorial hace una cosa de principio a fin, paso a paso. Lo que hace cada aj
 | ![](../images/en/icons/dmx.png){ .add-icon } [Enviar DMX por sACN](dmx-sacn.md) | lo mismo por [sACN](../glossary.md#sacn), en [multicast](../glossary.md#multicast) |
 | ![](../images/en/icons/node.png){ .add-icon } [Conectar el NODE](connect-node.md) | el teléfono transmitido a través de una computadora, por Wi-Fi o por cable USB |
 | ![](../images/en/icons/bluetooth.png){ .add-icon } [Un teclado y un gamepad Bluetooth](bluetooth.md) | el teléfono como control de juego, teclado y mouse de la computadora |
+| ![](../images/en/add/tcp.png){ .add-icon } [Controlar OBS desde el teléfono](obs.md) | un botón [TCP](../elements/tcp.md) que inicia la grabación en OBS y se enciende con ella, otro para una escena |
 | ![](../images/en/add/tcp.png){ .add-icon } [Recuperar un preset de una matriz MX2](mx2-preset.md) | un botón [TCP](../elements/tcp.md) que recupera el preset de una matriz de video |
 | ![](../images/en/icons/lock.png){ .add-icon } [Bloquear la app para una instalación](lock-installation.md) | un teléfono en una pared que solo muestra sus pestañas, con un PIN para desbloquearlo |
 

@@ -39,7 +39,7 @@ PASSWORD**, **UNREACHABLE**...
 | **Resolume Arena / Avenue** (BETA) | a clip, a column, a layer cleared, bypassed or solo, the levels, the tempo | 8080 |
 | **PIXERA** (BETA) | to the media server through its API | 1400 |
 | **Datapath Fx4** | to the wall controller | 80 |
-| **OBS** (BETA) | to OBS through its WebSocket server: scenes, recording, streaming, media... | 4455 |
+| **OBS** (BETA) | to OBS through its WebSocket server: scenes, recording, streaming, media... See [the tutorial](../tutorials/obs.md). | 4455 |
 | **HTTP command (generic)** | any GET, POST or PUT, with a body if needed | 80 |
 | **Custom (no profile)** | any text, sent exactly as typed | 23 |
 

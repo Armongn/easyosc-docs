@@ -39,7 +39,7 @@ Primero el **DISPOSITIVO**: no aparece nada más hasta que elijas uno.
 | **Resolume Arena / Avenue** (BETA) | un clip, una columna, una capa vaciada, en bypass o en solo, los niveles, el tempo | 8080 |
 | **PIXERA** (BETA) | al servidor de medios a través de su API | 1400 |
 | **Datapath Fx4** | al controlador de video wall | 80 |
-| **OBS** (BETA) | a OBS a través de su servidor WebSocket: escenas, grabación, transmisión, multimedia... | 4455 |
+| **OBS** (BETA) | a OBS a través de su servidor WebSocket: escenas, grabación, transmisión, multimedia... Ver [el tutorial](../tutorials/obs.md). | 4455 |
 | **Comando HTTP (genérico)** | cualquier GET, POST o PUT, con un cuerpo si hace falta | 80 |
 | **Personalizado (sin perfil)** | cualquier texto, enviado exactamente como se escribió | 23 |
 

@@ -25,8 +25,8 @@ Sus teclas son las de un control remoto: encendido, entrada, el teclado numéric
 fuentes, reproducción. VOL, CH y una flecha se repiten mientras se mantienen presionadas.
 
 **PROBAR TODAS LAS MARCAS**, para un televisor del que no conoces la marca: una presión corta envía el código de cada
-marca, una tras otra. Manteniéndolo presionado, prueba una marca por segundo y muestra su nombre: suelta cuando el
-televisor reaccione.
+marca, una tras otra, y dice cuándo se envió la última; si presionas de nuevo, vuelve a empezar por la primera. Manteniéndolo presionado, prueba
+una marca por segundo y muestra su nombre: suelta cuando el televisor reaccione, esa es su marca.
 
 ## Sus ajustes en EDIT
 

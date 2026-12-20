@@ -111,6 +111,7 @@ plugins:
             "Send DMX over sACN": "Envoyer du DMX en sACN"
             "Connect the NODE": "Connecter le NODE"
             "A Bluetooth keyboard and gamepad": "Un clavier et une manette Bluetooth"
+            "Control OBS from the phone": "Piloter OBS depuis le téléphone"
             "Recall a preset of an MX2 matrix": "Rappeler un preset d'une grille MX2"
             "Lock the app for an installation": "Verrouiller l'app pour une installation"
             "Tips": "Astuces"
@@ -179,6 +180,7 @@ plugins:
             "Send DMX over sACN": "Enviar DMX por sACN"
             "Connect the NODE": "Conectar el NODE"
             "A Bluetooth keyboard and gamepad": "Un teclado y un gamepad Bluetooth"
+            "Control OBS from the phone": "Controlar OBS desde el teléfono"
             "Recall a preset of an MX2 matrix": "Recuperar un preset de una matriz MX2"
             "Lock the app for an installation": "Bloquear la app para una instalación"
             "Tips": "Consejos"
@@ -364,6 +366,7 @@ nav:
       - Send DMX over sACN: tutorials/dmx-sacn.md
       - Connect the NODE: tutorials/connect-node.md
       - A Bluetooth keyboard and gamepad: tutorials/bluetooth.md
+      - Control OBS from the phone: tutorials/obs.md
       - Recall a preset of an MX2 matrix: tutorials/mx2-preset.md
       - Lock the app for an installation: tutorials/lock-installation.md
   # TIPS (his words 2026-12-01: « Ajout aussi une section tips »; his answers « Un onglet TIPS en haut », « Une page par astuce »).

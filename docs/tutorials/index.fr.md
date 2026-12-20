@@ -16,6 +16,7 @@ Chaque tutoriel fait une chose du début à la fin, pas à pas. Ce que fait chaq
 | ![](../images/en/icons/dmx.png){ .add-icon } [Envoyer du DMX en sACN](dmx-sacn.md) | la même chose en [sACN](../glossary.md#sacn), en [multicast](../glossary.md#multicast) |
 | ![](../images/en/icons/node.png){ .add-icon } [Connecter le NODE](connect-node.md) | le téléphone relayé par un ordinateur, en Wi-Fi ou par un câble USB |
 | ![](../images/en/icons/bluetooth.png){ .add-icon } [Un clavier et une manette Bluetooth](bluetooth.md) | le téléphone comme manette de jeu, clavier et souris de l'ordinateur |
+| ![](../images/en/add/tcp.png){ .add-icon } [Piloter OBS depuis le téléphone](obs.md) | un bouton [TCP](../elements/tcp.md) qui lance l'enregistrement dans OBS et s'allume avec lui, un autre pour une scène |
 | ![](../images/en/add/tcp.png){ .add-icon } [Rappeler un preset d'une matrice MX2](mx2-preset.md) | un bouton [TCP](../elements/tcp.md) qui rappelle un preset d'une matrice vidéo |
 | ![](../images/en/icons/lock.png){ .add-icon } [Verrouiller l'app pour une installation](lock-installation.md) | un téléphone au mur qui ne montre que ses onglets, un code PIN pour le déverrouiller |
 
