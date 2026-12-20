@@ -23,6 +23,8 @@ easyOSC on the phone or the tablet: the whole controller. New here? [Install eas
 easyOSC itself on a computer: the same elements and the same layouts as on the phone, with the mouse and its wheel. What the
 phone alone has (its sensors, infrared, Bluetooth) stays on the phone.
 
+What the mouse and the keyboard add: [easyOSC for Windows](../getting-started/windows.md).
+
 --8<-- "_includes/windows-downloads.md"
 
 **To open it**, once for each computer, with [easyOSC Pro](https://play.google.com/store/apps/details?id=com.vincentlemoigne.easyosc.pro) 2.0.1 or later:

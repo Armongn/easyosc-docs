@@ -23,6 +23,8 @@ easyOSC en el teléfono o la tableta: el controlador completo. ¿Estás empezand
 easyOSC mismo en una computadora: los mismos elementos y los mismos layouts que en el teléfono, con el mouse y su rueda. Lo que
 solo tiene el teléfono (sus sensores, el infrarrojo, el Bluetooth) se queda en el teléfono.
 
+Lo que añaden el ratón y el teclado: [easyOSC para Windows](../getting-started/windows.md).
+
 --8<-- "_includes/windows-downloads.es.md"
 
 **Para abrirlo**, una vez por computadora, con [easyOSC Pro](https://play.google.com/store/apps/details?id=com.vincentlemoigne.easyosc.pro) 2.0.1 o más reciente:

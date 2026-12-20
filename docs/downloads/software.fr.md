@@ -23,6 +23,8 @@ easyOSC sur le téléphone ou la tablette : le contrôleur complet. Vous débute
 easyOSC lui-même sur un ordinateur : les mêmes éléments et les mêmes layouts que sur le téléphone, à la souris et à la molette.
 Ce que seul le téléphone possède (ses capteurs, l'infrarouge, le Bluetooth) reste sur le téléphone.
 
+Ce que la souris et le clavier ajoutent : [easyOSC pour Windows](../getting-started/windows.md).
+
 --8<-- "_includes/windows-downloads.fr.md"
 
 **Pour l'ouvrir**, une fois par ordinateur, avec [easyOSC Pro](https://play.google.com/store/apps/details?id=com.vincentlemoigne.easyosc.pro) 2.0.1 ou plus récent :
