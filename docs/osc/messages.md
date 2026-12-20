@@ -45,7 +45,7 @@ Tap **+ ARGUMENT** to add one:
 | **FALSE (F)** | The OSC false type: no value, only the tag. | `F` |
 
 Tap an argument to change it. To move it, tap its handle, then the handle of the place it goes to, in another message
-too; the same handle again puts it back. **NO ARGUMENT**: the message is the address alone.
+too; the same handle again puts it back. Or hold the handle a moment, then drag it. **NO ARGUMENT**: the message is the address alone.
 
 ## The VALUE's form
 

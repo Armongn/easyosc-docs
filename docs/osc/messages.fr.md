@@ -45,7 +45,7 @@ Cliquez sur **+ ARGUMENT** pour en ajouter un :
 | **FALSE (F)** | Le type OSC false : pas de valeur, seulement le tag. | `F` |
 
 Cliquez sur un argument pour le changer. Pour le déplacer, cliquez sur sa poignée, puis sur la poignée de l'endroit où il va,
-dans un autre message aussi ; la même poignée à nouveau le remet en place. **AUCUN ARGUMENT** : le message est l'adresse seule.
+dans un autre message aussi ; la même poignée à nouveau le remet en place. Ou tenez la poignée un instant, puis glissez-la. **AUCUN ARGUMENT** : le message est l'adresse seule.
 
 ## La forme de la VALEUR { #the-values-form }
 

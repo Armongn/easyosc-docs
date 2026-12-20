@@ -46,7 +46,7 @@ Toca **+ ARGUMENTO** para agregar uno:
 | **FALSE (F)** | El tipo OSC false: sin valor, solo el tag. | `F` |
 
 Toca un argumento para cambiarlo. Para moverlo, toca su manija y luego la manija del lugar adonde va, también en otro
-mensaje; la misma manija otra vez lo devuelve. **SIN ARGUMENTOS**: el mensaje es solo la dirección.
+mensaje; la misma manija otra vez lo devuelve. O mantén la manija un momento y arrástrala. **SIN ARGUMENTOS**: el mensaje es solo la dirección.
 
 ## La forma del VALOR { #the-values-form }
 
