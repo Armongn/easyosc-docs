@@ -72,5 +72,6 @@ montrée ni comptée ; le node l'envoie toujours.
 | **RÉDUIRE** | cache la fenêtre : le node continue de tourner, son icône près de l'horloge |
 | **QUITTER** | arrête le node : les téléphones perdent leur liaison avec cet ordinateur |
 
-Une ligne orange, *Wi-Fi saturé* : un logiciel de cet ordinateur inonde le Wi-Fi en broadcast, et ce que le téléphone envoie
-arrive en retard. Utilisez un câble, ou réglez ce logiciel sur une adresse précise.
+Une ligne orange, *Cet ordinateur sature le Wi-Fi* : un logiciel de cet ordinateur envoie à tout le réseau (broadcast) si
+souvent que ce que les téléphones envoient arrive en retard, et ils peuvent décrocher. Dans ce logiciel, réglez une adresse
+précise plutôt que tout le réseau, ou utilisez un câble.

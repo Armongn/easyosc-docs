@@ -69,5 +69,6 @@ sends it.
 | **REDUCE** | hides the window: the node keeps running, its icon by the clock |
 | **QUIT** | stops the node: the phones lose their link to this computer |
 
-An orange line, *Wi-Fi saturated*: a program of this computer floods the Wi-Fi with broadcast, and what the phone sends
-comes late. Use a cable, or set that program to one precise address.
+An orange line, *This computer floods the Wi-Fi*: a program of this computer sends to the whole network (broadcast) so
+often that what the phones send comes late, and they may drop. In that program, set one precise address rather than the
+whole network, or use a cable.

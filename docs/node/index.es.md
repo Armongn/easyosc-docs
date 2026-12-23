@@ -72,5 +72,6 @@ marcar, un tipo no se muestra ni se cuenta; el node lo sigue enviando.
 | **MINIMIZAR** | oculta la ventana: el node sigue funcionando, con su ícono junto al reloj |
 | **SALIR** | detiene el node: los teléfonos pierden su enlace con esta computadora |
 
-Una línea naranja, *Wi-Fi saturado*: un programa de esta computadora inunda el Wi-Fi con broadcast, y lo que envía el teléfono
-llega tarde. Usa un cable, o pon ese programa en una dirección precisa.
+Una línea naranja, *Esta computadora satura el Wi-Fi*: un programa de esta computadora envía a toda la red (broadcast) tan
+a menudo que lo que envían los teléfonos llega tarde, y pueden desconectarse. En ese programa, pon una dirección precisa
+en lugar de toda la red, o usa un cable.
