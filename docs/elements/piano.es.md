@@ -21,7 +21,7 @@ fuerza en OSC y en DMX.
 - Varios dedos a la vez: un acorde.
 - Más abajo en la tecla, más fuerte.
 - Desliza un dedo por las teclas: cada una suena.
-- **−** y **+** mueven el teclado una octava.
+- **−** y **+** mueven el teclado una octava; entre los dos, la octava donde empieza (*OCTAVA 3*).
 
 Ancho, sus teclas van de izquierda a derecha. En una casilla alta suben, la más grave abajo: **V|H** en la barra de edición lo gira,
 como un [FADER](fader.md).
@@ -53,16 +53,16 @@ Deja la pestaña mientras mantienes una tecla: su nota se detiene al instante.
 
 ## Sus ajustes en EDIT
 
-![Su ventana EDIT: las octavas, la primera nota, la escritura de las notas](../images/es/elements/piano-edit.webp){ .phone-shot }
+![Su ventana EDIT: las octavas, la octava de inicio, la escritura de las notas](../images/es/elements/piano-edit.webp){ .phone-shot }
 
-Aquí dos octavas desde un fa.
+Aquí dos octavas desde la octava 3.
 
 <div class="clear"></div>
 
 | Ajuste | Lo que hace |
 | --- | --- |
 | **OCTAVAS** | de 1 a 4 |
-| **PRIMERA NOTA** | la nota donde empieza, una de las doce, luego su octava con **−** y **+**. do4 es el do central, la nota MIDI 60. |
+| **OCTAVA DE INICIO** | la octava donde empieza, con **−** y **+**: un PIANO nuevo empieza en un do. La OCTAVA 4 empieza en el do central, la nota MIDI 60. Un PIANO hecho sobre otra nota la conserva. |
 | **ESCRITURA DE LAS NOTAS** | do re mi, o A B C |
 | **NOMBRES EN LAS TECLAS** | ninguno, cada do, o todas |
 | **FUERZA DE LA NOTA** | **LUGAR DEL DEDO**: más abajo en la tecla, más fuerte. **FIJA**: siempre la misma. |

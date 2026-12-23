@@ -63,6 +63,13 @@ Le téléphone écoute sur son PORT DE RÉCEPTION tant qu'ENVOYER L'OSC est acti
 élément où RECEVOIR LE RETOUR OSC est coché. Réglez votre programme pour qu'il envoie son OSC à l'adresse du téléphone sur
 ce port.
 
+## Relayer ce qui arrive { #relay }
+
+Cochez **RELAYER CE QUI ARRIVE**, à la fin des réglages OSC : chaque message OSC reçu repart tel quel vers les adresses
+ci-dessus, jamais vers son expéditeur. Un téléphone peut ainsi transmettre ce qu'un autre lui envoie. Activez d'abord le
+**PORT DE RÉCEPTION** : il peut avoir le même numéro que le PORT D'ENVOI. Il relaie tant qu'ENVOYER L'OSC est activé ; sa
+ligne dit `de → vers · messages relayés : n`.
+
 ## Le vérifier { #check-it }
 
 **VÉRIFIER LES CONNEXIONS**, en haut de ⚙️, dit en une ligne si easyOSC envoie et si une machine se trouve à l'adresse que

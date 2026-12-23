@@ -24,6 +24,12 @@ mismo orden, así que un ajuste siempre está en el mismo lugar. Una parte que u
 | **SENSORES** | el sensor del teléfono que lo mueve, elegido en **ASIGNAR A UN EJE DE SENSOR** (**AL MOVIMIENTO DEL TELÉFONO** para un pad o una SPHERE, **A UN SENSOR** para un TIMECODE) - consulta [el tutorial de la brújula](../tutorials/wheel-on-compass.md) |
 | **AJUSTES VARIOS** | lo demás: un interruptor de sensor en el elemento, lo que le hace [**RESET**](../elements/reset.md), **REGRESO AL SOLTAR**, **TOMAR EL FOCO**, **RECIBIR FEEDBACK OSC** |
 
+Su primera línea dice el tipo del elemento, con su icono. Para un elemento de una familia, **⇄ CAMBIAR A** a su lado lo
+convierte en otro de esa familia: [TRIGGER](../elements/trigger.md) y [TOGGLE](../elements/toggle.md); [FADER](../elements/fader.md),
+[PERILLA](../elements/knob.md) y [RUEDA](../elements/wheel.md); [X/Y PAD](../elements/xy-pad.md) y
+[POLAR PAD](../elements/polar-pad.md). Conserva su nombre, sus mensajes, su patch, su MIDI, sus colores y su lugar;
+**↶** lo deshace, **CANCELAR** no guarda nada. Ver [Cambiar un elemento por otro](../tips/change-to.md).
+
 **AJUSTE**, arriba a la derecha, en la mayoría de los elementos: marcado, el elemento se dibuja solo sobre la ventana y sigue cada
 cambio.
 

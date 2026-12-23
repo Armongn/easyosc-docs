@@ -63,6 +63,13 @@ El teléfono escucha en su PUERTO DE RECEPCIÓN mientras ENVIAR OSC está activa
 elemento con RECIBIR FEEDBACK OSC marcado. Configura tu programa para que envíe su OSC a la dirección del teléfono en ese
 puerto.
 
+## Reenviar lo que llega { #relay }
+
+Marca **REENVIAR LO QUE LLEGA**, al final de los ajustes OSC: cada mensaje OSC recibido sigue tal cual hacia las
+direcciones de arriba, nunca hacia quien lo envió. Así un teléfono puede pasar lo que otro le envía. Activa primero el
+**PUERTO DE RECEPCIÓN**: puede tener el mismo número que el PUERTO DE ENVÍO. Reenvía mientras ENVIAR OSC está activado; su
+línea dice `de → a · mensajes reenviados: n`.
+
 ## Verificarlo
 
 **VERIFICAR LAS CONEXIONES**, arriba en ⚙️, dice en una línea si easyOSC envía y si hay una máquina en la dirección que

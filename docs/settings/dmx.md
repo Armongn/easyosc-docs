@@ -37,6 +37,12 @@ As for OSC, tick **MULTICAST** to send the same DMX to several addresses at once
 
 The **UNIVERSE** set here is the one every element uses when its own DMX patch leaves it blank.
 
+## Who sends on this channel? { #who-sends }
+
+A light moves and you do not know why: **WHO SENDS ON THIS CHANNEL?** Type a **UNIVERSE** and a **CHANNEL**: every
+element of your tabs that writes there, by tab, with its channels; **MOVES BY ITSELF** marks an [LFO](../elements/lfo.md)
+or an element a sensor drives. Touch a line to see it in EDIT; nothing is sent. None: if it moves, another console sends on it.
+
 ## When it stops
 
 **Send a blackout when DMX is switched off or the app closes**: ticked, the lights go dark when DMX stops; unticked, they

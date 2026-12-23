@@ -22,15 +22,23 @@ El mosaico se abre con todo lo que conserva el bloqueo; **BLOQUEAR**, al final, 
 
 Arriba, un aviso: **SIEMPRE, MIENTRAS ESTÁ BLOQUEADO**: sin EDIT, sin menú de pestaña, sin + AGREGAR; pantalla completa.
 
+Debajo, un grupo sobre un fondo propio. Arriba **PESTAÑAS** o **PRESENTACIÓN**, un icono cada uno: la elección solo cambia
+lo que contiene el grupo.
+
+- **PESTAÑAS**: **LAS PESTAÑAS QUE CONSERVA**, al menos una; se quedan en su orden, con sus colores, y las demás salen del
+  encabezado mientras está bloqueado. Luego **MOSTRAR ⚙️**: sin marcar, nada de ⚙️; marcado, solo lo que marques
+  (BLUETOOTH, SENSORES, AJUSTES VARIOS: cada uno con toda su sección).
+- **PRESENTACIÓN**: tus layouts sin ninguna pestaña, de uno a otro con botones [NAVEGACIÓN](../elements/navigation.md)
+  ([más abajo](#presentation)).
+
+Después del grupo, para los dos:
+
 | Ajuste | Lo que hace |
 | --- | --- |
-| **PESTAÑAS** o **PRESENTACIÓN** | lo que muestra: las pestañas que conservas, o tus layouts sin ninguna pestaña, de uno a otro con botones [NAVEGACIÓN](../elements/navigation.md) ([más abajo](#presentation)) |
-| **LAS PESTAÑAS QUE CONSERVA** (PESTAÑAS) | al menos una; se quedan en su orden, con sus colores. Las demás salen del encabezado mientras está bloqueado. |
 | **LO QUE ENVÍA** | OSC, DMX, Bluetooth, seguir conectado, el NODE.<br>Marcado: se activa al bloquear y cada vez que la app se inicia.<br>Sin marcar: se desactiva.<br>Desbloquear lo regresa todo. |
 | **CONECTAR BLUETOOTH AUTOMÁTICAMENTE** | el Bluetooth se conecta al iniciar |
 | **SEGUIR CONECTADO EN SEGUNDO PLANO** | *Sigue conectado en segundo plano* encendido mientras está bloqueado: la app sigue enviando minimizada |
 | **CONECTAR AL NODE AUTOMÁTICAMENTE** | el NODE se enciende al iniciar, vinculado a las computadoras ya emparejadas, y se reintenta cada 15 s |
-| **MOSTRAR ⚙️** (PESTAÑAS) | Sin marcar: nada de ⚙️.<br>Marcado: solo lo que marques (BLUETOOTH, SENSORES, AJUSTES VARIOS: cada uno con toda su sección). |
 | **AL INICIAR EL TELÉFONO** · **EASYOSC COMO APP DE INICIO** | mientras está bloqueado, el teléfono arranca en easyOSC y el botón de inicio te regresa a él |
 | **EN LA PANTALLA** · **FIJAR LA APP** | mientras está bloqueado, Android fija easyOSC: inicio y apps recientes no hacen nada, no se abre ninguna otra app. Marca las dos para un bloqueo completo. |
 | **PIN**, **CONFIRMAR PIN** | de 4 a 8 dígitos. Tras 5 errores seguidos, espera 30 s. |

@@ -13,6 +13,7 @@ Gestures and shortcuts that save time. A page each:
 | [Change a value by sliding](change-a-value.md) | hold a number in an [EDIT window](../layouts/edit-window.md), then slide |
 | [Choose and order the tabs](organise-tabs.md) | hold a tab: every [layout](../layouts/edit.md), the tabs, their order |
 | [Copy a colour](copy-colour.md) | hold a colour square: COPY, then PASTE on another |
+| [Change an element into another](change-to.md) | ⇄ CHANGE TO: a FADER becomes a KNOB, a TRIGGER a TOGGLE |
 | [Edit several elements at once](multiple-selection.md) | draw a box, one window for all |
 | [An element's defaults](element-defaults.md) | every new [FADER](../elements/fader.md) starts as you want |
 | [Rounded corners](rounded-corners.md) | hold ▢ in the [selection bar](../layouts/edit-bar.md#the-selection-bar) |

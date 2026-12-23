@@ -61,6 +61,12 @@ and warns when the computer's address is not in the cable's range.
 The phone listens on its RECEIVE PORT while SEND OSC is on and a tab has a RECEIVER, or an element with GET OSC FEEDBACK
 ticked. Set your program to send its OSC to the phone's address on that port.
 
+## Relay what comes in { #relay }
+
+Tick **RELAY WHAT COMES IN**, at the end of the OSC settings: each OSC message that comes in goes on, as it is, to the
+addresses above - never to its sender. One phone can so pass on what another sends it. Turn **RECEIVE PORT** on first: it
+can have the same number as SENDING PORT. It relays while SEND OSC is on; its line says `from → to · messages relayed: n`.
+
 ## Check it
 
 **CHECK THE CONNECTIONS**, at the top of ⚙️, says in one line whether easyOSC sends and whether a machine is at the address

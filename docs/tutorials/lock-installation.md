@@ -24,10 +24,10 @@ Its [layout](../layouts/edit.md), with its own background and its own elements: 
 1. Open ⚙️, then the **LOCK** tile.
 
     ![The LOCK tile's choices](../images/en/tutorials/lock-installation-1.webp){ .phone-shot .below }
-2. **TABS**, then **THE TABS IT KEEPS**: tick the tabs the visitors see. Or **PRESENTATION**: no tabs, easyOSC opens on
+2. At the top of the group, **TABS**, then **THE TABS IT KEEPS**: tick the tabs the visitors see. Or **PRESENTATION**: no tabs, easyOSC opens on
    its **HOME** layout and your [NAVIGATION](../elements/navigation.md) buttons lead from one layout to the next
    ([PRESENTATION](../settings/lock.md#presentation)).
-3. **SHOW ⚙️**: unticked, no settings at all.
+3. With TABS, **SHOW ⚙️**: unticked, no settings at all (a PRESENTATION never shows them).
 4. **WHAT IT SENDS**: tick OSC, DMX, Bluetooth: switched on when it locks, and every time the app starts.
 5. **EASYOSC AS THE HOME APP** and **PIN THE APP** for a full lock (home and recent apps do nothing).
 6. **PIN** and **CONFIRM PIN**: 4 to 8 digits.

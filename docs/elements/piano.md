@@ -21,7 +21,7 @@ its force on OSC and DMX.
 - Several fingers at once: a chord.
 - Lower on a key is louder.
 - Slide a finger along the keys: each one plays.
-- **−** and **+** move the keyboard one octave down or up.
+- **−** and **+** move the keyboard one octave down or up; between them, the octave it starts on (*OCTAVE 3*).
 
 Wide, its keys run from left to right. In a tall box they run up, the lowest at the bottom: **V|H** in the edit bar turns it, as a
 [FADER](fader.md).
@@ -52,16 +52,16 @@ Leave the tab while you hold a key: its note stops at once.
 
 ## Its settings in EDIT
 
-![Its EDIT window: the octaves, the first note, how the notes are written](../images/en/elements/piano-edit.webp){ .phone-shot }
+![Its EDIT window: the octaves, the start octave, how the notes are written](../images/en/elements/piano-edit.webp){ .phone-shot }
 
-Here two octaves from an F, the notes in letters.
+Here two octaves from octave 3, the notes in letters.
 
 <div class="clear"></div>
 
 | Setting | What it does |
 | --- | --- |
 | **OCTAVES** | 1 to 4 |
-| **FIRST NOTE** | the note it starts on, any of the twelve, then its octave with **−** and **+**. C4 is middle C, MIDI note 60. |
+| **START OCTAVE** | the octave it starts on, with **−** and **+**: a new PIANO starts on a C. OCTAVE 4 starts on middle C, MIDI note 60. A PIANO made on another note keeps it. |
 | **NOTES WRITTEN AS** | do re mi, or A B C |
 | **NAMES ON THE KEYS** | none, each C, or all |
 | **FORCE OF THE NOTE** | **FINGER'S PLACE**: lower on the key is louder. **FIXED**: always the same. |

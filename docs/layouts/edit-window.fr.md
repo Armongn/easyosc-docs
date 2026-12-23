@@ -24,6 +24,12 @@ ordre, si bien qu'un réglage est toujours au même endroit. Une partie qu'un é
 | **CAPTEURS** | le capteur du téléphone qui le pilote, choisi sous **ASSOCIER À UN AXE DE CAPTEUR** (**AUX MOUVEMENTS DU TÉLÉPHONE** pour un pad ou une SPHERE, **À UN CAPTEUR** pour un TIMECODE) - voir [le tutoriel de la boussole](../tutorials/wheel-on-compass.md) |
 | **DIVERS** | le reste : un interrupteur de capteur sur l'élément, ce que [**RESET**](../elements/reset.md) lui fait, **RETOUR AU RELÂCHEMENT**, **GARDER LE FOCUS**, **RECEVOIR LE RETOUR OSC** |
 
+Sa première ligne dit le type de l'élément, avec son icône. Pour un élément d'une famille, **⇄ CHANGER EN** à côté en fait
+un autre de cette famille : [TRIGGER](../elements/trigger.md) et [TOGGLE](../elements/toggle.md) ; [FADER](../elements/fader.md),
+[POTARD](../elements/knob.md) et [ROUE](../elements/wheel.md) ; [X/Y PAD](../elements/xy-pad.md) et
+[POLAR PAD](../elements/polar-pad.md). Il garde son nom, ses messages, son patch, son MIDI, ses couleurs et sa place ;
+**↶** le reprend, **ANNULER** ne garde rien. Voir [Changer un élément en un autre](../tips/change-to.md).
+
 **RÉGLAGE**, en haut à droite, pour la plupart des éléments : coché, l'élément est dessiné seul par-dessus la fenêtre et suit
 chaque changement.
 

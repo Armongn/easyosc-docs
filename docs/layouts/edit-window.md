@@ -24,6 +24,12 @@ setting is always in the same place. A part an element does not use is not shown
 | **SENSORS** | the phone's sensor that drives it, chosen under **ASSIGN TO A SENSOR AXIS** (**TO PHONE MOTION** for a pad or a SPHERE, **TO A SENSOR** for a TIMECODE) - see [the compass tutorial](../tutorials/wheel-on-compass.md) |
 | **MISC SETTINGS** | the rest: a sensor switch on the element, what [**RESET**](../elements/reset.md) does to it, **SPRING BACK ON RELEASE**, **GRAB FOCUS**, **GET OSC FEEDBACK** |
 
+Its first line says the element's kind, with its icon. For an element of a family, **⇄ CHANGE TO** beside it makes it
+another of that family: [TRIGGER](../elements/trigger.md) and [TOGGLE](../elements/toggle.md); [FADER](../elements/fader.md),
+[KNOB](../elements/knob.md) and [WHEEL](../elements/wheel.md); [X/Y PAD](../elements/xy-pad.md) and
+[POLAR PAD](../elements/polar-pad.md). It keeps its name, its messages, its patch, its MIDI, its colours and its place;
+**↶** takes it back, **CANCEL** keeps nothing. See [Change an element into another](../tips/change-to.md).
+
 **SET**, at the top right, for most elements: ticked, the element is drawn alone over the window and follows each change.
 
 At the bottom, **UPDATE** keeps every change and **CANCEL** leaves the element as it was. While the window is open, a

@@ -21,15 +21,23 @@ The tile opens on everything the lock keeps; **LOCK**, at the foot, locks. **‹
 
 At the top, a warning: **ALWAYS, WHILE LOCKED**: no EDIT, no tab menu, no + ADD; full screen.
 
+Under it, one group on a ground of its own. At its top **TABS** or **PRESENTATION**, an icon each: the choice changes only
+what the group holds.
+
+- **TABS**: **THE TABS IT KEEPS**, one at least; they stay in their order, with their colours, and the others leave the
+  header while it is locked. Then **SHOW ⚙️**: unticked, no ⚙️ at all; ticked, only what you tick (BLUETOOTH, SENSORS,
+  MISC SETTINGS: each its whole section).
+- **PRESENTATION**: your layouts with no tabs at all, from one to the next by [NAVIGATION](../elements/navigation.md)
+  buttons ([below](#presentation)).
+
+After the group, for both:
+
 | Setting | What it does |
 | --- | --- |
-| **TABS** or **PRESENTATION** | what it shows: the tabs you keep, or your layouts with no tabs at all, from one to the next by [NAVIGATION](../elements/navigation.md) buttons ([below](#presentation)) |
-| **THE TABS IT KEEPS** (TABS) | one at least; they stay in their order, with their colours. The others leave the header while it is locked. |
 | **WHAT IT SENDS** | OSC, DMX, Bluetooth, staying connected, the NODE.<br>Ticked: switched on when you lock and every time the app starts.<br>Unticked: switched off.<br>Unlocking puts everything back. |
 | **AUTO CONNECT TO BLUETOOTH** | Bluetooth connected as it starts |
 | **STAY CONNECTED IN THE BACKGROUND** | *Stays connected in the background* on while locked: the app keeps sending when minimised |
 | **AUTO CONNECT TO THE NODE** | the NODE switched on as it starts, linked to the computers already paired, and tried again every 15 s |
-| **SHOW ⚙️** (TABS) | Unticked: no ⚙️ at all.<br>Ticked: only what you tick (BLUETOOTH, SENSORS, MISC SETTINGS: each its whole section). |
 | **AT THE PHONE'S START** · **EASYOSC AS THE HOME APP** | while locked, the phone starts on easyOSC and the home button brings you back to it |
 | **ON THE SCREEN** · **PIN THE APP** | while locked, Android pins easyOSC: home and recent apps do nothing, no other app opens. Tick both for a full lock. |
 | **PIN**, **CONFIRM PIN** | 4 to 8 digits. After 5 wrong tries in a row, wait 30 s. |

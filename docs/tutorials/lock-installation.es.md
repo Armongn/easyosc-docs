@@ -25,10 +25,10 @@ Su [layout](../layouts/edit.md), con su propio fondo y sus propios elementos: co
 1. Abre ⚙️ y luego el mosaico **BLOQUEO**.
 
     ![Lo que muestra el mosaico BLOQUEO](../images/es/tutorials/lock-installation-1.webp){ .phone-shot .below }
-2. **PESTAÑAS** y luego **LAS PESTAÑAS QUE CONSERVA**: marca las pestañas que ven los visitantes. O **PRESENTACIÓN**: sin
+2. Arriba del grupo, **PESTAÑAS** y luego **LAS PESTAÑAS QUE CONSERVA**: marca las pestañas que ven los visitantes. O **PRESENTACIÓN**: sin
    pestañas, easyOSC se abre en su layout **HOME** y tus botones [NAVEGACIÓN](../elements/navigation.md) llevan de un
    layout a otro ([PRESENTACIÓN](../settings/lock.md#presentation)).
-3. **MOSTRAR ⚙️**: sin marcar, ningún ajuste.
+3. Con PESTAÑAS, **MOSTRAR ⚙️**: sin marcar, ningún ajuste (una PRESENTACIÓN nunca los muestra).
 4. **LO QUE ENVÍA**: marca OSC, DMX, Bluetooth: se activan al bloquear, y cada vez que la app se inicia.
 5. **EASYOSC COMO APP DE INICIO** y **FIJAR LA APP** para un bloqueo completo (inicio y apps recientes no hacen nada).
 6. **PIN** y **CONFIRMAR PIN**: de 4 a 8 dígitos.

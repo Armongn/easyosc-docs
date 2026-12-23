@@ -42,6 +42,9 @@ PARAMÈTRES écrit le tout, leur ANNULER oublie le tout.
 Toutes les images et vidéos que vous avez importées, partagées par tous les layouts. **IMPORTER** en fait venir une du
 téléphone : une vidéo est d'abord convertie par le téléphone. **MINIATURES** ou **LISTE**.
 
+Une vidéo tourne en boucle : faites glisser **DÉBUT** et **FIN** pour en garder de 1 à 30 s, le **CROSSFADE** cache
+le raccord, puis **CONVERTIR ET IMPORTER** (une barre montre où elle en est).
+
 - **⋯** sur un média ouvre son menu : **METTRE SUR L'ONGLET**, **METTRE SUR L'ÉCRAN**, **RECADRER L'IMAGE…**,
   **PRÉVISUALISER**, **RENOMMER**, **SUPPRIMER**, **RANGER DANS…**.
 - **Maintenez** un média pour le faire glisser : sur un dossier, ou sur **ONGLET** / **ÉCRAN** dans le bandeau.

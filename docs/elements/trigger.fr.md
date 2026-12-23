@@ -42,6 +42,12 @@ dit : *Envoyé à l'appui seulement - rien au relâchement*.
 la fin de l'adresse (`/easyOSC/TRIGGER/led`) ; vide, il part à la même adresse. Un nouveau message commence avec les arguments
 d'un TRIGGER neuf ; ✕ le retire.
 
+## Relâcher en douceur : RELÂCHÉ { #release }
+
+Dans **RÉGLAGES DIVERS**, **RELÂCHÉ** : lâché, sa VALEUR redescend de MAX à MIN en ce temps (jusqu'à 10 s), selon la
+**COURBE**, en OSC et DMX ; 0 = aussitôt. Un nouvel appui remonte aussitôt ; la note MIDI s'arrête au lâcher. Pas sur un
+TRIGGER qui fait une action de l'app (RESET, [NAVIGATION](navigation.md), MEMORY).
+
 ## DMX, MIDI et capteurs
 
 | | |

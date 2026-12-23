@@ -42,6 +42,12 @@ presionar - nada al soltar*.
 **SUFIJO**, agregado al final de la dirección (`/easyOSC/TRIGGER/led`); vacío, sale hacia la misma dirección. Un mensaje
 nuevo empieza con los argumentos de un TRIGGER nuevo; ✕ lo quita.
 
+## Soltar suavemente: LIBERACIÓN { #release }
+
+En **AJUSTES VARIOS**, **LIBERACIÓN**: al soltarlo, su VALOR baja de MAX a MIN en este tiempo (hasta 10 s), según la
+**CURVA**, en OSC y DMX; 0 = al instante. Una nueva pulsación sube al instante; la nota MIDI se detiene al soltar. No en un
+TRIGGER que hace una acción de la app (RESET, [NAVEGACIÓN](navigation.md), MEMORY).
+
 ## DMX, MIDI y sensores
 
 | | |

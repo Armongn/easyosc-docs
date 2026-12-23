@@ -119,6 +119,7 @@ plugins:
             "Change a value by sliding": "Changer une valeur en glissant"
             "Choose and order the tabs": "Choisir et ranger les onglets"
             "Copy a colour": "Copier une couleur"
+            "Change an element into another": "Changer un élément en un autre"
             "Edit several elements at once": "Modifier plusieurs éléments à la fois"
             "An element's defaults": "Les défauts d'un élément"
             "Rounded corners": "Les coins arrondis"
@@ -190,6 +191,7 @@ plugins:
             "Change a value by sliding": "Cambiar un valor deslizando"
             "Choose and order the tabs": "Elegir y ordenar las pestañas"
             "Copy a colour": "Copiar un color"
+            "Change an element into another": "Cambiar un elemento por otro"
             "Edit several elements at once": "Editar varios elementos a la vez"
             "An element's defaults": "Los valores predeterminados de un elemento"
             "Rounded corners": "Las esquinas redondeadas"
@@ -381,6 +383,7 @@ nav:
       - Change a value by sliding: tips/change-a-value.md
       - Choose and order the tabs: tips/organise-tabs.md
       - Copy a colour: tips/copy-colour.md
+      - Change an element into another: tips/change-to.md
       - Edit several elements at once: tips/multiple-selection.md
       - An element's defaults: tips/element-defaults.md
       - Rounded corners: tips/rounded-corners.md

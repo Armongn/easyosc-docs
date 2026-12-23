@@ -21,7 +21,7 @@ sa force en OSC et en DMX.
 - Plusieurs doigts à la fois : un accord.
 - Plus bas sur la touche, c'est plus fort.
 - Glissez un doigt le long des touches : chacune joue.
-- **−** et **+** déplacent le clavier d'une octave.
+- **−** et **+** déplacent le clavier d'une octave ; entre les deux, l'octave où il commence (*OCTAVE 3*).
 
 Large, ses touches vont de gauche à droite. Dans une case haute, elles montent, la plus grave en bas : **V|H** dans la barre d'édition
 le tourne, comme un [FADER](fader.md).
@@ -53,16 +53,16 @@ Quittez l'onglet en tenant une touche : sa note s'arrête aussitôt.
 
 ## Ses réglages en EDIT
 
-![Sa fenêtre EDIT : les octaves, la première note, l'écriture des notes](../images/fr/elements/piano-edit.webp){ .phone-shot }
+![Sa fenêtre EDIT : les octaves, l'octave de départ, l'écriture des notes](../images/fr/elements/piano-edit.webp){ .phone-shot }
 
-Ici deux octaves à partir d'un fa.
+Ici deux octaves à partir de l'octave 3.
 
 <div class="clear"></div>
 
 | Réglage | Ce qu'il fait |
 | --- | --- |
 | **OCTAVES** | de 1 à 4 |
-| **PREMIÈRE NOTE** | la note où il commence, l'une des douze, puis son octave avec **−** et **+**. do4 est le do du milieu, la note MIDI 60. |
+| **OCTAVE DE DÉPART** | l'octave où il commence, avec **−** et **+** : un PIANO neuf commence sur un do. L'OCTAVE 4 commence au do du milieu, la note MIDI 60. Un PIANO fait sur une autre note la garde. |
 | **ÉCRITURE DES NOTES** | do ré mi, ou A B C |
 | **NOMS SUR LES TOUCHES** | aucun, les do, ou toutes |
 | **FORCE DE LA NOTE** | **PLACE DU DOIGT** : plus bas sur la touche, plus fort. **FIXE** : toujours la même. |

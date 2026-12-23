@@ -38,6 +38,13 @@ chacune.
 
 L'**UNIVERS** réglé ici est celui qu'utilise chaque élément quand son propre patch DMX le laisse vide.
 
+## Qui envoie sur ce canal ? { #who-sends }
+
+Une lumière bouge et vous ne savez pas pourquoi : **QUI ENVOIE SUR CE CANAL ?** Tapez un **UNIVERS** et un **CANAL** :
+chaque élément de vos onglets qui y écrit, par onglet, avec ses canaux ; **BOUGE TOUT SEUL** marque un [LFO](../elements/lfo.md)
+ou un élément piloté par un capteur. Touchez une ligne pour le voir dans EDIT ; rien n'est envoyé. Aucun : s'il bouge, une
+autre console envoie dessus.
+
 ## Quand il s'arrête { #when-it-stops }
 
 **Envoyer un blackout à la coupure du DMX ou à la fermeture de l'app** : coché, les lumières s'éteignent quand le DMX

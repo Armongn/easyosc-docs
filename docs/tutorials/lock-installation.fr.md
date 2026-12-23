@@ -24,10 +24,10 @@ Son [layout](../layouts/edit.md), avec son propre fond et ses propres éléments
 1. Ouvrez ⚙️, puis la tuile **VERROUILLAGE**.
 
     ![Les choix de la tuile VERROUILLAGE](../images/fr/tutorials/lock-installation-1.webp){ .phone-shot .below }
-2. **ONGLETS**, puis **LES ONGLETS QU'IL GARDE** : cochez les onglets que voient les visiteurs. Ou **PRÉSENTATION** : sans
+2. En haut du groupe, **ONGLETS**, puis **LES ONGLETS QU'IL GARDE** : cochez les onglets que voient les visiteurs. Ou **PRÉSENTATION** : sans
    onglets, easyOSC s'ouvre sur son layout **HOME** et vos boutons [NAVIGATION](../elements/navigation.md) mènent d'un
    layout à l'autre ([PRÉSENTATION](../settings/lock.md#presentation)).
-3. **AFFICHER ⚙️** : décoché, plus aucun réglage.
+3. Avec ONGLETS, **AFFICHER ⚙️** : décoché, plus aucun réglage (une PRÉSENTATION n'en montre jamais).
 4. **CE QU'IL ENVOIE** : cochez OSC, DMX, Bluetooth : activés au verrouillage, et à chaque démarrage de l'app.
 5. **EASYOSC COMME APP D'ACCUEIL** et **ÉPINGLER L'APP** pour un verrouillage complet (les boutons accueil et apps
    récentes ne font rien).

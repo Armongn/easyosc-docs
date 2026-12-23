@@ -22,15 +22,23 @@ La tuile s'ouvre sur tout ce que le verrouillage garde ; **VERROUILLER**, en bas
 
 En haut, un avertissement : **TOUJOURS, PENDANT LE VERROUILLAGE** : pas d'EDIT, pas de menu d'onglet, pas de + AJOUTER ; plein écran.
 
+Dessous, un groupe sur un fond à lui. En haut **ONGLETS** ou **PRÉSENTATION**, une icône chacun : le choix ne change que
+ce que le groupe contient.
+
+- **ONGLETS** : **LES ONGLETS QU'IL GARDE**, un au moins ; ils restent dans leur ordre, avec leurs couleurs, et les autres
+  quittent l'en-tête tant que c'est verrouillé. Puis **AFFICHER ⚙️** : décoché, pas de ⚙️ du tout ; coché, seulement ce que
+  vous cochez (BLUETOOTH, CAPTEURS, RÉGLAGES DIVERS : chacun sa section entière).
+- **PRÉSENTATION** : vos layouts sans aucun onglet, de l'un à l'autre par des boutons [NAVIGATION](../elements/navigation.md)
+  ([plus bas](#presentation)).
+
+Après le groupe, pour les deux :
+
 | Réglage | Ce qu'il fait |
 | --- | --- |
-| **ONGLETS** ou **PRÉSENTATION** | ce qu'il montre : les onglets que vous gardez, ou vos layouts sans aucun onglet, de l'un à l'autre par des boutons [NAVIGATION](../elements/navigation.md) ([plus bas](#presentation)) |
-| **LES ONGLETS QU'IL GARDE** (ONGLETS) | un au moins ; ils restent dans leur ordre, avec leurs couleurs. Les autres quittent l'en-tête tant que c'est verrouillé. |
 | **CE QU'IL ENVOIE** | OSC, DMX, Bluetooth, rester connecté, le NODE.<br>Cochés : activés au verrouillage et à chaque démarrage de l'app.<br>Décochés : coupés.<br>Le déverrouillage remet tout comme avant. |
 | **CONNEXION BLUETOOTH AUTOMATIQUE** | le Bluetooth connecté dès le démarrage |
 | **RESTER CONNECTÉ EN ARRIÈRE-PLAN** | *Reste connecté en arrière-plan* allumé tant que c'est verrouillé : l'app continue d'envoyer une fois réduite |
 | **CONNEXION AUTOMATIQUE AU NODE** | le NODE allumé dès le démarrage, relié aux ordinateurs déjà appairés, et réessayé toutes les 15 s |
-| **AFFICHER ⚙️** (ONGLETS) | Décoché : pas de ⚙️ du tout.<br>Coché : seulement ce que vous cochez (BLUETOOTH, CAPTEURS, RÉGLAGES DIVERS : chacun sa section entière). |
 | **AU DÉMARRAGE DU TÉLÉPHONE** · **EASYOSC COMME APP D'ACCUEIL** | tant que c'est verrouillé, le téléphone démarre sur easyOSC et le bouton d'accueil y ramène |
 | **SUR L'ÉCRAN** · **ÉPINGLER L'APP** | tant que c'est verrouillé, Android épingle easyOSC : accueil et apps récentes ne font rien, aucune autre app ne s'ouvre. Cochez les deux pour un verrouillage complet. |
 | **PIN**, **CONFIRMATION** | de 4 à 8 chiffres. Après 5 essais faux d'affilée, attendez 30 s. |

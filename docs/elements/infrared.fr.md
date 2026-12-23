@@ -24,7 +24,7 @@ Ses touches sont celles d'une télécommande : alimentation, entrée, pavé num�
 sources, lecture. VOL, CH et une flèche se répètent tant qu'on les tient.
 
 **ESSAYER TOUTES LES MARQUES**, pour une télévision dont vous ne connaissez pas la marque : un clic court envoie le code de
-chaque marque, l'une après l'autre, et dit quand la dernière est envoyée ; un nouveau clic repart de la première. Maintenu, il essaie une marque
+chaque marque, l'une après l'autre, les plus répandues d'abord (environ 20 s pour toutes), et dit quand la dernière est envoyée ; un nouveau clic repart de la première. Maintenu, il essaie une marque
 par seconde et affiche son nom : lâchez quand la TV réagit, c'est sa marque.
 
 ## Ses réglages en EDIT
@@ -37,7 +37,7 @@ Ici une télé Hisense : catégorie TV, la touche maintenue répétée toutes le
 | --- | --- |
 | **INFRAROUGE** / **BLUETOOTH** | comment elle atteint l'écran. **BLUETOOTH** : l'écran s'appaire avec ce téléphone comme avec un clavier ([⚙️ BLUETOOTH](../settings/bluetooth.md)) ; les flèches, OK, EXIT et les chiffres sont des touches de clavier, le reste celles d'un clavier multimédia, et une touche qui n'en a pas (INPUT, les sources) est grisée. Ni marque, ni catégorie, ni répétition alors. Allumer un écran peut ne pas marcher : en veille, beaucoup n'écoutent plus. |
 | **CATÉGORIE** | ce qu'elle pilote : TV, **PROJECTEUR**, VCR, DVD, SAT, AMP, HIFI, DVD-T, AUX (toutes les marques) |
-| **MARQUE** | la marque de l'appareil, dans sa catégorie. Chacune dit si ses codes ont été testés : ceux de Hisense (sur une 65A7HQTUK), de Samsung, de TCL et des téléviseurs Panasonic l'ont été. Les projecteurs (Barco, Panasonic, Epson, Sony, NEC, Optoma, BenQ...) viennent de bases de données publiques et n'ont jamais été testés ; une télécommande par marque et par protocole (« Epson PROJECTOR »), pour chaque touche le code que donnent le plus de tables. |
+| **MARQUE** | la marque de l'appareil, dans sa catégorie : une fenêtre des marques de A à Z, ouverte sur celle choisie ; *Rechercher une marque ou un modèle* cherche dans toutes les catégories. Chacune dit si ses codes ont été testés : ceux de Hisense (sur une 65A7HQTUK), de Samsung, de TCL et des téléviseurs Panasonic l'ont été. Les projecteurs (Barco, Panasonic, Epson, Sony, NEC, Optoma, BenQ...) viennent de bases de données publiques et n'ont jamais été testés ; une télécommande par marque et par protocole (« Epson PROJECTOR »), pour chaque touche le code que donnent le plus de tables. |
 | **TOUCHE MAINTENUE RÉPÉTÉE TOUTES LES** | les millisecondes entre deux répétitions tant que VOL, CH ou une flèche est tenu. 110 : la cadence NEC, comme la télécommande de la TV. 80 est le minimum. |
 | **BLOCS** | les parties de la télécommande affichées : Entrée / Alimentation, Pavé numérique, Navigation, Volume / Chaînes, Sources, Lecture, Projecteur (BLANK, FREEZE, PATTERN, AUTO, ASPECT, ZOOM, FOCUS). Un projecteur affiche ses blocs Sources et Projecteur, pas le pavé numérique. |
 

@@ -13,6 +13,7 @@ Des gestes et des raccourcis qui font gagner du temps. Une page chacun :
 | [Changer une valeur en glissant](change-a-value.md) | gardez le doigt sur un nombre dans une [fenêtre EDIT](../layouts/edit-window.md), puis glissez |
 | [Choisir et ordonner les onglets](organise-tabs.md) | gardez le doigt sur un onglet : chaque [layout](../layouts/edit.md), les onglets, leur ordre |
 | [Copier une couleur](copy-colour.md) | gardez le doigt sur un carré de couleur : COPIER, puis COLLER sur un autre |
+| [Changer un élément en un autre](change-to.md) | ⇄ CHANGER EN : un FADER devient un POTARD, un TRIGGER un TOGGLE |
 | [Éditer plusieurs éléments à la fois](multiple-selection.md) | tracez un cadre, une seule fenêtre pour tous |
 | [Les valeurs par défaut d'un élément](element-defaults.md) | chaque nouveau [FADER](../elements/fader.md) commence comme vous le voulez |
 | [Coins arrondis](rounded-corners.md) | gardez le doigt sur ▢ dans la [barre de sélection](../layouts/edit-bar.md#the-selection-bar) |
