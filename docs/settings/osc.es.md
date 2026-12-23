@@ -68,7 +68,8 @@ puerto.
 Marca **REENVIAR LO QUE LLEGA**, al final de los ajustes OSC: cada mensaje OSC recibido sigue tal cual hacia las
 direcciones de arriba, nunca hacia quien lo envió. Así un teléfono puede pasar lo que otro le envía. Activa primero el
 **PUERTO DE RECEPCIÓN**: puede tener el mismo número que el PUERTO DE ENVÍO. Reenvía mientras ENVIAR OSC está activado; su
-línea dice `de → a · mensajes reenviados: n`.
+línea dice `de → a · mensajes reenviados: n`. Paso a paso:
+[Un teléfono reenvía el OSC de otro](../tutorials/relay.md).
 
 ## Verificarlo
 

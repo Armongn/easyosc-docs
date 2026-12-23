@@ -15,6 +15,7 @@ Each tutorial makes one thing from start to end, step by step. What each setting
 | ![](../images/en/icons/dmx.png){ .add-icon } [Send DMX over Art-Net](dmx-artnet.md) | a fader as a light's dimmer, through an [Art-Net](../glossary.md#art-net) node |
 | ![](../images/en/icons/dmx.png){ .add-icon } [Send DMX over sACN](dmx-sacn.md) | the same over [sACN](../glossary.md#sacn), by [multicast](../glossary.md#multicast) |
 | ![](../images/en/icons/node.png){ .add-icon } [Connect the NODE](connect-node.md) | the phone relayed through a computer, over Wi-Fi or a USB cable |
+| ![](../images/en/icons/osc.png){ .add-icon } [One phone relays another](relay.md) | a phone that passes on what another sends it, to your program |
 | ![](../images/en/icons/bluetooth.png){ .add-icon } [A Bluetooth keyboard and gamepad](bluetooth.md) | the phone as the computer's game controller, keyboard and mouse |
 | ![](../images/en/add/tcp.png){ .add-icon } [Control OBS from the phone](obs.md) | a [TCP](../elements/tcp.md) button that starts the recording in OBS and lights with it, another for a scene |
 | ![](../images/en/add/tcp.png){ .add-icon } [Recall a preset of an MX2 matrix](mx2-preset.md) | a [TCP](../elements/tcp.md) button that recalls a video matrix's preset |

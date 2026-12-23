@@ -68,7 +68,8 @@ ce port.
 Cochez **RELAYER CE QUI ARRIVE**, à la fin des réglages OSC : chaque message OSC reçu repart tel quel vers les adresses
 ci-dessus, jamais vers son expéditeur. Un téléphone peut ainsi transmettre ce qu'un autre lui envoie. Activez d'abord le
 **PORT DE RÉCEPTION** : il peut avoir le même numéro que le PORT D'ENVOI. Il relaie tant qu'ENVOYER L'OSC est activé ; sa
-ligne dit `de → vers · messages relayés : n`.
+ligne dit `de → vers · messages relayés : n`. Pas à pas :
+[Un téléphone en relaie un autre](../tutorials/relay.md).
 
 ## Le vérifier { #check-it }
 
