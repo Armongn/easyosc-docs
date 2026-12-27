@@ -42,3 +42,10 @@ The free program the phone sends through, from a computer: [easyOSCNode](../node
 --8<-- "_includes/node-downloads.md"
 
 A new version causes trouble? The one before it is in [Older versions](older-versions.md).
+
+## ![](../images/en/icons/easysplat.svg){ .add-icon .app-icon } easySplat
+
+Another free program, on its own: it turns a video or photos into a 3D scene you can fly through, a **gaussian splat**. For Windows 11,
+with an NVIDIA graphics card.
+
+[:material-tray-arrow-down: Get easySplat](https://armongn.github.io/gaussian-splatter-docs/downloads/){ .md-button .md-button--primary } [What it does](https://armongn.github.io/gaussian-splatter-docs/){ .md-button }

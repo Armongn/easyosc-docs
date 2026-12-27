@@ -19,6 +19,7 @@ Les programmes. Il vous faut easyOSC, sur un téléphone ou sur un ordinateur.
 - [**easyOSC pour Android**](software.md#easyosc-pour-android) : le contrôleur, sur un téléphone ou une tablette.
 - [**easyOSC pour Windows**](software.md#easyosc-pour-windows) : le même contrôleur, sur un ordinateur.
 - [**easyOSCNode**](software.md#easyoscnode) : le programme gratuit par lequel le téléphone envoie, sur un ordinateur.
+- [**easySplat**](software.md#easysplat) : un autre programme gratuit, qui transforme une vidéo ou des photos en scène 3D.
 
 [Voir les logiciels](software.md){ .md-button .md-button--primary }
 </div>
