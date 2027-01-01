@@ -55,8 +55,10 @@ téléphone que vous tenez, **B** celui qui atteint l'ordinateur.
 
 - Les messages de B passent d'abord : relayer ne les fait jamais attendre.
 - Avec une seule adresse sur B, ce que votre programme renvoie à B n'est pas transmis à A.
-- Le même message envoyé à B par deux machines à moins d'un quart de seconde d'écart : le second est pris pour un écho et
-  n'est pas transmis. Deux relais face à face ne bouclent jamais.
+- Le même message envoyé à B par deux machines à moins d'une seconde d'écart : le second est pris pour un écho et n'est pas
+  transmis. Deux relais face à face ne bouclent pas.
+- Donnez à B l'adresse de l'ordinateur, pas une adresse qui finit par .255 : avec celle-là, A reçoit ses propres messages.
+- Ce qui arrive à B par easyOSCNode n'est pas transmis.
 
 !!! tip "Pas de réseau pour A"
     A peut rejoindre le point d'accès de B quand B atteint l'ordinateur autrement : par un câble (adaptateur USB vers

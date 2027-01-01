@@ -46,7 +46,7 @@ nuevo empieza con los argumentos de un TRIGGER nuevo; ✕ lo quita.
 
 En **AJUSTES VARIOS**, **LIBERACIÓN**: al soltarlo, su VALOR baja de MAX a MIN en este tiempo (hasta 10 s), según la
 **CURVA**, en OSC y DMX; 0 = al instante. Una nueva pulsación sube al instante; la nota MIDI se detiene al soltar. No en un
-TRIGGER que hace una acción de la app (RESET, [NAVEGACIÓN](navigation.md), MEMORY).
+TRIGGER que hace una acción de la app (RESET, [NAVEGACIÓN](navigation.md), [MEMORIA](memory.md)).
 
 ## DMX, MIDI y sensores
 

@@ -24,8 +24,9 @@
 | ![](../images/en/add/feed.png){ .add-icon } [**フィード**](feed.md) | FEED | インターネットからニュース、天気、スコア、予定、JSON の値などを取得して表示・送信します。 |
 | ![](../images/en/add/receiver.png){ .add-icon } [**レシーバー**](receiver.md) | RECEIVER | ソフトから届くキュー名、レベル、時刻などを表示します。 |
 | ![](../images/en/add/navigation.png){ .add-icon } [**ナビゲーション**](navigation.md) | NAVIGATION | 別のレイアウトを開き、[プレゼンテーション](../settings/lock.md#presentation)の画面を切り替えるボタンです。 |
-| ![](../images/en/add/reset.png){ .add-icon } [**リセット**](reset.md) | RESET | タブ上のフェーダー、トグル、時計などをまとめて初期状態に戻します。 |
 | ![](../images/en/add/enlarge.png){ .add-icon } [**拡大**](enlarge.md) | ENLARGE | ヘッダー、タブ、端末のバーを隠し、[レイアウト](../layouts/edit.md)を全画面に広げます。 |
+| ![](../images/en/add/reset.png){ .add-icon } [**リセット**](reset.md) | RESET | タブ上のフェーダー、トグル、時計などをまとめて初期状態に戻します。 |
+| ![](../images/en/add/memory.png){ .add-icon } [**メモリー**](memory.md) | MEMORY | レイアウト上のエレメントの値を記憶し、まとめて呼び戻すボタンです。 |
 | ![](../images/en/add/sensors.png){ .add-icon } [**センサー**](sensors.md) | SENSORS | タブ上でセンサーを割り当てた全エレメントを一括で有効・無効にします。 |
 | ![](../images/en/add/grid.png){ .add-icon } [**コントロールのグリッド**](grid.md) | 複数を一括配置 | 同じ種類のエレメントを最大 12 列 × 12 行にまとめて配置します。 |
 | ![](../images/en/add/groups.png){ .add-icon } [**グループ**](groups.md) | GROUPS | [レイアウト](../layouts/edit.md)上の同じ領域に複数のグループを置き、ボタンでページのように切り替えます。 |

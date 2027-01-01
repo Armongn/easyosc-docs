@@ -46,7 +46,7 @@ arguments of a new TRIGGER; ✕ removes it.
 
 In **MISC SETTINGS**, **RELEASE**: let go, its VALUE goes down from MAX to MIN in this time (up to 10 s), along the
 **CURVE**, on OSC and DMX; 0 = at once. A new press goes back up at once; the MIDI note stops as you let go. Not on a
-TRIGGER that does something of the app's own (RESET, [NAVIGATION](navigation.md), MEMORY).
+TRIGGER that does something of the app's own (RESET, [NAVIGATION](navigation.md), [MEMORY](memory.md)).
 
 ## DMX, MIDI and sensors
 

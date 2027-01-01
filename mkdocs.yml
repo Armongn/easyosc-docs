@@ -406,6 +406,7 @@ nav:
           - "FEED": elements/feed.md
           - "RECEIVER": elements/receiver.md
           - "NAVIGATION": elements/navigation.md
+          - "MEMORY": elements/memory.md
           - "RESET": elements/reset.md
           - "ENLARGE": elements/enlarge.md
           - "SENSORS": elements/sensors.md

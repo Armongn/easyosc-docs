@@ -43,7 +43,7 @@ Toutes les images et vidéos que vous avez importées, partagées par tous les l
 téléphone : une vidéo est d'abord convertie par le téléphone. **MINIATURES** ou **LISTE**.
 
 Une vidéo tourne en boucle : faites glisser **DÉBUT** et **FIN** pour en garder de 1 à 30 s, le **CROSSFADE** cache
-le raccord, puis **CONVERTIR ET IMPORTER** (une barre montre où elle en est).
+le raccord, puis **CONVERTIR ET IMPORTER** (une barre montre où elle en est). Cette fenêtre est en **BETA**.
 
 - **⋯** sur un média ouvre son menu : **METTRE SUR L'ONGLET**, **METTRE SUR L'ÉCRAN**, **RECADRER L'IMAGE…**,
   **PRÉVISUALISER**, **RENOMMER**, **SUPPRIMER**, **RANGER DANS…**.

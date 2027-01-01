@@ -1,1 +1,1 @@
-*Última actualización: 20 de diciembre de 2026.*
+*Última actualización: 1 de enero de 2027.*

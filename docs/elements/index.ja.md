@@ -22,7 +22,7 @@ translated: 3fc3402b
 | [**コントロールのグリッド…**](grid.md) | 最初に列数と行数を指定。同種のエレメントを最大 12 列 × 12 行に配置 |
 | 排他トグル（1 つずつ） | 同時に 1 個だけ点灯するグリッド。[TOGGLE](toggle.md#exclusive-toggles) を参照 |
 
-[ENCODER](encoder.md)、[SPHERE](sphere.md)、[PIANO](piano.md)、[LFO](lfo.md)、[KEYBOARD](keyboard.md)、[TRACKPAD](trackpad.md)、[RECEIVER](receiver.md)、[FEED](feed.md)、[TCP](tcp.md)、[IP](ip.md)、[赤外線](infrared.md)、[FIXTURE TEST](fixture-test.md)、[STACK](stack.md)、[GROUPS](groups.md)、[センサー](sensors.md)、[ナビゲーション](navigation.md)、[RESET](reset.md)、[ENLARGE](enlarge.md) は 1 個ずつ追加します。
+[ENCODER](encoder.md)、[SPHERE](sphere.md)、[PIANO](piano.md)、[LFO](lfo.md)、[KEYBOARD](keyboard.md)、[TRACKPAD](trackpad.md)、[RECEIVER](receiver.md)、[FEED](feed.md)、[TCP](tcp.md)、[IP](ip.md)、[赤外線](infrared.md)、[FIXTURE TEST](fixture-test.md)、[STACK](stack.md)、[GROUPS](groups.md)、[センサー](sensors.md)、[ナビゲーション](navigation.md)、[MEMORY](memory.md)、[RESET](reset.md)、[ENLARGE](enlarge.md) は 1 個ずつ追加します。
 
 !!! note "無料版の制限"
     無料版では SENSORS と NAVIGATION 以外のエレメントが使えます。次の項目には easyOSC Pro が必要です。

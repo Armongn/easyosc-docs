@@ -43,7 +43,7 @@ Todas las imágenes y todos los videos que importaste, compartidos por todos los
 teléfono: un video lo convierte primero el teléfono. **MINIATURAS** o **LISTA**.
 
 Un video se repite en loop: arrastra **INICIO** y **FIN** para quedarte con 1 a 30 s, el **CROSSFADE** oculta el
-corte, y luego **CONVERTIR E IMPORTAR** (una barra muestra cuánto falta).
+corte, y luego **CONVERTIR E IMPORTAR** (una barra muestra cuánto falta). Esta ventana está en **BETA**.
 
 - **⋯** en un medio abre su menú: **PONER EN LA PESTAÑA**, **PONER EN LA PANTALLA**, **RECORTAR IMAGEN…**,
   **PREVISUALIZAR**, **RENOMBRAR**, **ELIMINAR**, **GUARDAR EN…**.

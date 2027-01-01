@@ -46,7 +46,7 @@ d'un TRIGGER neuf ; ✕ le retire.
 
 Dans **RÉGLAGES DIVERS**, **RELÂCHÉ** : lâché, sa VALEUR redescend de MAX à MIN en ce temps (jusqu'à 10 s), selon la
 **COURBE**, en OSC et DMX ; 0 = aussitôt. Un nouvel appui remonte aussitôt ; la note MIDI s'arrête au lâcher. Pas sur un
-TRIGGER qui fait une action de l'app (RESET, [NAVIGATION](navigation.md), MEMORY).
+TRIGGER qui fait une action de l'app (RESET, [NAVIGATION](navigation.md), [MEMORY](memory.md)).
 
 ## DMX, MIDI et capteurs
 

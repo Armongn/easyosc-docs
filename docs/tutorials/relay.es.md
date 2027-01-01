@@ -55,8 +55,10 @@ tienes en la mano, **B** el que llega a la computadora.
 
 - Los mensajes propios de B van primero: reenviar nunca los hace esperar.
 - Con una sola dirección en B, lo que tu programa devuelve a B no se pasa a A.
-- El mismo mensaje enviado a B por dos máquinas con menos de un cuarto de segundo de diferencia: el segundo se toma por
-  un eco y no se reenvía. Dos relés frente a frente nunca hacen un bucle.
+- El mismo mensaje enviado a B por dos máquinas con menos de un segundo de diferencia: el segundo se toma por un eco y no se
+  reenvía. Dos relés frente a frente no hacen un bucle.
+- Dale a B la dirección de la computadora, no una que termine en .255: con esa, A recibe sus propios mensajes.
+- Lo que llega a B por easyOSCNode no se reenvía.
 
 !!! tip "Sin red para A"
     A puede unirse al hotspot de B cuando B llega a la computadora de otra forma: por un cable (adaptador USB a

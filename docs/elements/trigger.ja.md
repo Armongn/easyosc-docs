@@ -39,7 +39,7 @@ translated: 3fc3402b
 
 ## 離した後に徐々に下げる { #release }
 
-「その他の設定」の「離す」で、指を離してからカーブに沿って MAX から MIN へ下げる時間を設定します（OSC と DMX、最長 10 秒、0 で即時）。再度押すとすぐ上がります。MIDI ノートは離した瞬間に止まります。RESET、[ナビゲーション](navigation.md)、MEMORY などの内部操作には適用されません。
+「その他の設定」の「離す」で、指を離してからカーブに沿って MAX から MIN へ下げる時間を設定します（OSC と DMX、最長 10 秒、0 で即時）。再度押すとすぐ上がります。MIDI ノートは離した瞬間に止まります。RESET、[ナビゲーション](navigation.md)、[MEMORY](memory.md) などの内部操作には適用されません。
 
 ## DMX、MIDI、センサー { #dmx-midi-and-sensors }
 

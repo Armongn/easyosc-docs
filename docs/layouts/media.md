@@ -43,7 +43,7 @@ Every image and video you imported, shared by all the layouts. **IMPORT** brings
 by the phone first. **THUMBNAILS** or **LIST**.
 
 A video plays as a loop: drag **START** and **END** to keep 1 to 30 s, **CROSSFADE** hides the seam, then
-**CONVERT AND IMPORT** (a bar shows how far it is).
+**CONVERT AND IMPORT** (a bar shows how far it is). This window is in **BETA**.
 
 - **⋯** on a media opens its menu: **PUT ON THE TAB**, **PUT ON THE SCREEN**, **CROP IMAGE…**, **PREVIEW**, **RENAME**,
   **DELETE**, **FILE IN…**.

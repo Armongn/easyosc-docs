@@ -53,8 +53,10 @@ hand, **B** the one that reaches the computer.
 
 - B's own messages go first: relaying never makes them wait.
 - With one address on B, what your program sends back to B is not passed on to A.
-- The same message sent to B by two machines less than a quarter of a second apart: the second is taken for an echo and
-  not passed on. Two relays facing each other never loop.
+- The same message sent to B by two machines less than a second apart: the second is taken for an echo and not passed on.
+  Two relays facing each other do not loop.
+- Give B the computer's own address, not one that ends in .255: with that one, A gets its own messages back.
+- What reaches B through easyOSCNode is not passed on.
 
 !!! tip "No network for A"
     A can join B's hotspot when B reaches the computer another way: on a cable (USB to Ethernet adapter), or on Wi-Fi if
