@@ -42,7 +42,8 @@ El **UNIVERSO** ajustado aquí es el que usa cada elemento cuando su propio patc
 
 Una luz se mueve y no sabes por qué: **¿QUIÉN ENVÍA EN ESTE CANAL?** Escribe un **UNIVERSO** y un **CANAL**: cada
 elemento de tus pestañas que escribe ahí, por pestaña, con sus canales; **SE MUEVE SOLO** marca un [LFO](../elements/lfo.md)
-o un elemento que mueve un sensor. Toca una línea para verlo en EDIT; no se envía nada. Ninguno: si se mueve, otra consola
+o un elemento que mueve un sensor. Toca una línea para verlo en EDIT; no se envía nada. Un elemento
+guardado en un [STACK](../elements/stack.md) dice en cuál, y su línea abre ese STACK. Ninguno: si se mueve, otra consola
 envía en él.
 
 ## Cuando se detiene

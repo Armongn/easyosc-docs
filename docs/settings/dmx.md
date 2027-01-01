@@ -41,7 +41,8 @@ The **UNIVERSE** set here is the one every element uses when its own DMX patch l
 
 A light moves and you do not know why: **WHO SENDS ON THIS CHANNEL?** Type a **UNIVERSE** and a **CHANNEL**: every
 element of your tabs that writes there, by tab, with its channels; **MOVES BY ITSELF** marks an [LFO](../elements/lfo.md)
-or an element a sensor drives. Touch a line to see it in EDIT; nothing is sent. None: if it moves, another console sends on it.
+or an element a sensor drives. Touch a line to see it in EDIT; nothing is sent.
+An element kept in a [STACK](../elements/stack.md) says which one, and its line opens that STACK. None: if it moves, another console sends on it.
 
 ## When it stops
 

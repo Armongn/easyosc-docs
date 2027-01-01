@@ -42,8 +42,9 @@ L'**UNIVERS** réglé ici est celui qu'utilise chaque élément quand son propre
 
 Une lumière bouge et vous ne savez pas pourquoi : **QUI ENVOIE SUR CE CANAL ?** Tapez un **UNIVERS** et un **CANAL** :
 chaque élément de vos onglets qui y écrit, par onglet, avec ses canaux ; **BOUGE TOUT SEUL** marque un [LFO](../elements/lfo.md)
-ou un élément piloté par un capteur. Touchez une ligne pour le voir dans EDIT ; rien n'est envoyé. Aucun : s'il bouge, une
-autre console envoie dessus.
+ou un élément piloté par un capteur. Touchez une ligne pour le voir dans EDIT ; rien n'est envoyé. Un élément
+gardé dans un [STACK](../elements/stack.md) dit lequel, et sa ligne ouvre ce STACK. Aucun : s'il bouge, une autre
+console envoie dessus.
 
 ## Quand il s'arrête { #when-it-stops }
 
