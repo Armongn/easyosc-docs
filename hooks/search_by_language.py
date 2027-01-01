@@ -25,7 +25,7 @@ def headings(docs):
 
 def short(text, rows):
     """A section's text as one plain paragraph: the line every tip and tutorial starts with left out, a table without its headings."""
-    text = re.sub(r"^\s*<p>(Tip|Tutorial|Astuce|Tutoriel|Consejo)</p>\s*<p>.*?</p>", "", text, flags=re.S)
+    text = re.sub(r"^\s*<p>(Tip|Tutorial|Astuce|Tutoriel|Consejo|ヒント|チュートリアル)</p>\s*<p>.*?</p>", "", text, flags=re.S)
     text = html.unescape(re.sub(r"\s+", " ", re.sub(r"<[^>]+>", "", re.sub(r"</(li|p|pre)>", " ", text))).strip())
     for row in rows:
         text = text.replace(row + " ", "", 1) if text.startswith(row) else text
