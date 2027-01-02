@@ -42,3 +42,10 @@ Le programme gratuit par lequel le téléphone envoie, depuis un ordinateur : [e
 --8<-- "_includes/node-downloads.fr.md"
 
 Une nouvelle version pose problème ? La précédente est dans [Anciennes versions](older-versions.md).
+
+## ![](../images/en/icons/easysplat.svg){ .add-icon .app-icon } easySplat
+
+Un autre programme gratuit, indépendant d'easyOSC : il transforme une vidéo ou des photos en une scène 3D dans laquelle on se déplace, un
+**gaussian splat**. Pour Windows 11, avec une carte graphique NVIDIA.
+
+[:material-tray-arrow-down: Obtenir easySplat](https://armongn.github.io/gaussian-splatter-docs/fr/downloads/){ .md-button .md-button--primary } [Ce qu'il fait](https://armongn.github.io/gaussian-splatter-docs/fr/){ .md-button }
