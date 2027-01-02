@@ -26,6 +26,8 @@
         
           <link rel="alternate" href="./" hreflang="es">
         
+          <link rel="alternate" href="../../../ja/elements/trigger/" hreflang="ja">
+        
       
       
       <link rel="icon" href="../../../assets/favicon.png">
@@ -178,6 +180,8 @@
             <li><a href="../../../fr/elements/trigger/" hreflang="fr"><img class="vlm-flag" width="24" height="16" src="../../../assets/flags/fr.png" alt="">Français</a></li>
           
             <li><a href="./" hreflang="es"><img class="vlm-flag" width="24" height="16" src="../../../assets/flags/es.png" alt="">Español</a></li>
+          
+            <li><a href="../../../ja/elements/trigger/" hreflang="ja"><img class="vlm-flag" width="24" height="16" src="../../../assets/flags/ja.png" alt="">日本語</a></li>
           
         </ul>
       </details>
@@ -414,6 +418,8 @@
             <li><a href="../../../fr/elements/trigger/" hreflang="fr"><img class="vlm-flag" width="24" height="16" src="../../../assets/flags/fr.png" alt="">Français</a></li>
           
             <li><a href="./" hreflang="es"><img class="vlm-flag" width="24" height="16" src="../../../assets/flags/es.png" alt="">Español</a></li>
+          
+            <li><a href="../../../ja/elements/trigger/" hreflang="ja"><img class="vlm-flag" width="24" height="16" src="../../../assets/flags/ja.png" alt="">日本語</a></li>
           
         </ul>
       </details>
@@ -1185,6 +1191,8 @@
       
         
       
+        
+      
     
     
     
@@ -1319,6 +1327,17 @@
     <span class="md-ellipsis">
       
         Lo que envía
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#release" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Soltar suavemente: LIBERACIÓN
       
     </span>
   </a>
@@ -1964,6 +1983,33 @@
     
   
     NAVIGATION
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../memory/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    MEMORY
   
 
     
@@ -3222,6 +3268,8 @@
       
         
       
+        
+      
     
     
     
@@ -3551,6 +3599,33 @@
   
   
     <li class="md-nav__item">
+      <a href="../../tutorials/relay/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Un teléfono reenvía el OSC de otro
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
       <a href="../../tutorials/bluetooth/" class="md-nav__link">
         
   
@@ -3670,6 +3745,8 @@
       
         
           
+        
+      
         
       
         
@@ -3817,6 +3894,33 @@
     
   
     Copiar un color
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../tips/change-to/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Cambiar un elemento por otro
   
 
     
@@ -4198,12 +4302,6 @@
           <li class="md-nav__item">
             <a href="../../downloads/software/#easyoscnode" class="md-nav__link">
               <span class="md-ellipsis">easyOSCNode</span>
-            </a>
-          </li>
-        
-          <li class="md-nav__item">
-            <a href="../../downloads/software/#easysplat" class="md-nav__link">
-              <span class="md-ellipsis">easySplat</span>
             </a>
           </li>
         
@@ -5050,6 +5148,17 @@
 </li>
       
         <li class="md-nav__item">
+  <a href="#release" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Soltar suavemente: LIBERACIÓN
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#dmx-midi-y-sensores" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -5134,6 +5243,10 @@ presionar - nada al soltar</em>.</p>
 <p><strong>+ MENSAJE</strong> agrega un segundo mensaje, enviado en los mismos momentos. A partir del segundo, cada mensaje tiene su
 <strong>SUFIJO</strong>, agregado al final de la dirección (<code>/easyOSC/TRIGGER/led</code>); vacío, sale hacia la misma dirección. Un mensaje
 nuevo empieza con los argumentos de un TRIGGER nuevo; ✕ lo quita.</p>
+<h2 id="release">Soltar suavemente: LIBERACIÓN<a class="headerlink" href="#release" title="Permanent link">&para;</a></h2>
+<p>En <strong>AJUSTES VARIOS</strong>, <strong>LIBERACIÓN</strong>: al soltarlo, su VALOR baja de MAX a MIN en este tiempo (hasta 10 s), según la
+<strong>CURVA</strong>, en OSC y DMX; 0 = al instante. Una nueva pulsación sube al instante; la nota MIDI se detiene al soltar. No en un
+TRIGGER que hace una acción de la app (RESET, <a href="../navigation/">NAVEGACIÓN</a>, <a href="../memory/">MEMORIA</a>).</p>
 <h2 id="dmx-midi-y-sensores">DMX, MIDI y sensores<a class="headerlink" href="#dmx-midi-y-sensores" title="Permanent link">&para;</a></h2>
 <table>
 <thead>

@@ -26,6 +26,8 @@
         
           <link rel="alternate" href="./" hreflang="es">
         
+          <link rel="alternate" href="../../../ja/settings/lock/" hreflang="ja">
+        
       
       
       <link rel="icon" href="../../../assets/favicon.png">
@@ -178,6 +180,8 @@
             <li><a href="../../../fr/settings/lock/" hreflang="fr"><img class="vlm-flag" width="24" height="16" src="../../../assets/flags/fr.png" alt="">Français</a></li>
           
             <li><a href="./" hreflang="es"><img class="vlm-flag" width="24" height="16" src="../../../assets/flags/es.png" alt="">Español</a></li>
+          
+            <li><a href="../../../ja/settings/lock/" hreflang="ja"><img class="vlm-flag" width="24" height="16" src="../../../assets/flags/ja.png" alt="">日本語</a></li>
           
         </ul>
       </details>
@@ -414,6 +418,8 @@
             <li><a href="../../../fr/settings/lock/" hreflang="fr"><img class="vlm-flag" width="24" height="16" src="../../../assets/flags/fr.png" alt="">Français</a></li>
           
             <li><a href="./" hreflang="es"><img class="vlm-flag" width="24" height="16" src="../../../assets/flags/es.png" alt="">Español</a></li>
+          
+            <li><a href="../../../ja/settings/lock/" hreflang="ja"><img class="vlm-flag" width="24" height="16" src="../../../assets/flags/ja.png" alt="">日本語</a></li>
           
         </ul>
       </details>
@@ -1247,6 +1253,8 @@
       
         
       
+        
+      
     
     
     
@@ -1935,6 +1943,33 @@
     
   
     NAVIGATION
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../elements/memory/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    MEMORY
   
 
     
@@ -3193,6 +3228,8 @@
       
         
       
+        
+      
     
     
     
@@ -3522,6 +3559,33 @@
   
   
     <li class="md-nav__item">
+      <a href="../../tutorials/relay/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Un teléfono reenvía el OSC de otro
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
       <a href="../../tutorials/bluetooth/" class="md-nav__link">
         
   
@@ -3641,6 +3705,8 @@
       
         
           
+        
+      
         
       
         
@@ -3788,6 +3854,33 @@
     
   
     Copiar un color
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../tips/change-to/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Cambiar un elemento por otro
   
 
     
@@ -4169,12 +4262,6 @@
           <li class="md-nav__item">
             <a href="../../downloads/software/#easyoscnode" class="md-nav__link">
               <span class="md-ellipsis">easyOSCNode</span>
-            </a>
-          </li>
-        
-          <li class="md-nav__item">
-            <a href="../../downloads/software/#easysplat" class="md-nav__link">
-              <span class="md-ellipsis">easySplat</span>
             </a>
           </li>
         
@@ -5127,6 +5214,16 @@ PIN lo desbloquea.</p>
 <p>El mosaico se abre con todo lo que conserva el bloqueo; <strong>BLOQUEAR</strong>, al final, bloquea. <strong>‹ VOLVER</strong> sale sin bloquear, con tus elecciones guardadas para la próxima vez.</p>
 <h2 id="the-locks-window">Lo que conserva<a class="headerlink" href="#the-locks-window" title="Permanent link">&para;</a></h2>
 <p>Arriba, un aviso: <strong>SIEMPRE, MIENTRAS ESTÁ BLOQUEADO</strong>: sin EDIT, sin menú de pestaña, sin + AGREGAR; pantalla completa.</p>
+<p>Debajo, un grupo sobre un fondo propio. Arriba <strong>PESTAÑAS</strong> o <strong>PRESENTACIÓN</strong>, un icono cada uno: la elección solo cambia
+lo que contiene el grupo.</p>
+<ul>
+<li><strong>PESTAÑAS</strong>: <strong>LAS PESTAÑAS QUE CONSERVA</strong>, al menos una; se quedan en su orden, con sus colores, y las demás salen del
+  encabezado mientras está bloqueado. Luego <strong>MOSTRAR ⚙️</strong>: sin marcar, nada de ⚙️; marcado, solo lo que marques
+  (BLUETOOTH, SENSORES, AJUSTES VARIOS: cada uno con toda su sección).</li>
+<li><strong>PRESENTACIÓN</strong>: tus layouts sin ninguna pestaña, de uno a otro con botones <a href="../../elements/navigation/">NAVEGACIÓN</a>
+  (<a href="#presentation">más abajo</a>).</li>
+</ul>
+<p>Después del grupo, para los dos:</p>
 <table>
 <thead>
 <tr>
@@ -5135,14 +5232,6 @@ PIN lo desbloquea.</p>
 </tr>
 </thead>
 <tbody>
-<tr>
-<td><strong>PESTAÑAS</strong> o <strong>PRESENTACIÓN</strong></td>
-<td>lo que muestra: las pestañas que conservas, o tus layouts sin ninguna pestaña, de uno a otro con botones <a href="../../elements/navigation/">NAVEGACIÓN</a> (<a href="#presentation">más abajo</a>)</td>
-</tr>
-<tr>
-<td><strong>LAS PESTAÑAS QUE CONSERVA</strong> (PESTAÑAS)</td>
-<td>al menos una; se quedan en su orden, con sus colores. Las demás salen del encabezado mientras está bloqueado.</td>
-</tr>
 <tr>
 <td><strong>LO QUE ENVÍA</strong></td>
 <td>OSC, DMX, Bluetooth, seguir conectado, el NODE.<br>Marcado: se activa al bloquear y cada vez que la app se inicia.<br>Sin marcar: se desactiva.<br>Desbloquear lo regresa todo.</td>
@@ -5158,10 +5247,6 @@ PIN lo desbloquea.</p>
 <tr>
 <td><strong>CONECTAR AL NODE AUTOMÁTICAMENTE</strong></td>
 <td>el NODE se enciende al iniciar, vinculado a las computadoras ya emparejadas, y se reintenta cada 15 s</td>
-</tr>
-<tr>
-<td><strong>MOSTRAR ⚙️</strong> (PESTAÑAS)</td>
-<td>Sin marcar: nada de ⚙️.<br>Marcado: solo lo que marques (BLUETOOTH, SENSORES, AJUSTES VARIOS: cada uno con toda su sección).</td>
 </tr>
 <tr>
 <td><strong>AL INICIAR EL TELÉFONO</strong> · <strong>EASYOSC COMO APP DE INICIO</strong></td>

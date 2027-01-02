@@ -26,6 +26,8 @@
         
           <link rel="alternate" href="../../es/settings/lock/" hreflang="es">
         
+          <link rel="alternate" href="../../ja/settings/lock/" hreflang="ja">
+        
       
       
       <link rel="icon" href="../../assets/favicon.png">
@@ -178,6 +180,8 @@
             <li><a href="../../fr/settings/lock/" hreflang="fr"><img class="vlm-flag" width="24" height="16" src="../../assets/flags/fr.png" alt="">Français</a></li>
           
             <li><a href="../../es/settings/lock/" hreflang="es"><img class="vlm-flag" width="24" height="16" src="../../assets/flags/es.png" alt="">Español</a></li>
+          
+            <li><a href="../../ja/settings/lock/" hreflang="ja"><img class="vlm-flag" width="24" height="16" src="../../assets/flags/ja.png" alt="">日本語</a></li>
           
         </ul>
       </details>
@@ -414,6 +418,8 @@
             <li><a href="../../fr/settings/lock/" hreflang="fr"><img class="vlm-flag" width="24" height="16" src="../../assets/flags/fr.png" alt="">Français</a></li>
           
             <li><a href="../../es/settings/lock/" hreflang="es"><img class="vlm-flag" width="24" height="16" src="../../assets/flags/es.png" alt="">Español</a></li>
+          
+            <li><a href="../../ja/settings/lock/" hreflang="ja"><img class="vlm-flag" width="24" height="16" src="../../assets/flags/ja.png" alt="">日本語</a></li>
           
         </ul>
       </details>
@@ -1247,6 +1253,8 @@
       
         
       
+        
+      
     
     
     
@@ -1935,6 +1943,33 @@
     
   
     NAVIGATION
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../elements/memory/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    MEMORY
   
 
     
@@ -3193,6 +3228,8 @@
       
         
       
+        
+      
     
     
     
@@ -3522,6 +3559,33 @@
   
   
     <li class="md-nav__item">
+      <a href="../../tutorials/relay/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    One phone relays another
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
       <a href="../../tutorials/bluetooth/" class="md-nav__link">
         
   
@@ -3641,6 +3705,8 @@
       
         
           
+        
+      
         
       
         
@@ -3788,6 +3854,33 @@
     
   
     Copy a colour
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../tips/change-to/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Change an element into another
   
 
     
@@ -4169,12 +4262,6 @@
           <li class="md-nav__item">
             <a href="../../downloads/software/#easyoscnode" class="md-nav__link">
               <span class="md-ellipsis">easyOSCNode</span>
-            </a>
-          </li>
-        
-          <li class="md-nav__item">
-            <a href="../../downloads/software/#easysplat" class="md-nav__link">
-              <span class="md-ellipsis">easySplat</span>
             </a>
           </li>
         
@@ -5126,6 +5213,16 @@
 <p>The tile opens on everything the lock keeps; <strong>LOCK</strong>, at the foot, locks. <strong>‹ BACK</strong> leaves without locking, your choices kept for the next time.</p>
 <h2 id="the-locks-window">What it keeps<a class="headerlink" href="#the-locks-window" title="Permanent link">&para;</a></h2>
 <p>At the top, a warning: <strong>ALWAYS, WHILE LOCKED</strong>: no EDIT, no tab menu, no + ADD; full screen.</p>
+<p>Under it, one group on a ground of its own. At its top <strong>TABS</strong> or <strong>PRESENTATION</strong>, an icon each: the choice changes only
+what the group holds.</p>
+<ul>
+<li><strong>TABS</strong>: <strong>THE TABS IT KEEPS</strong>, one at least; they stay in their order, with their colours, and the others leave the
+  header while it is locked. Then <strong>SHOW ⚙️</strong>: unticked, no ⚙️ at all; ticked, only what you tick (BLUETOOTH, SENSORS,
+  MISC SETTINGS: each its whole section).</li>
+<li><strong>PRESENTATION</strong>: your layouts with no tabs at all, from one to the next by <a href="../../elements/navigation/">NAVIGATION</a>
+  buttons (<a href="#presentation">below</a>).</li>
+</ul>
+<p>After the group, for both:</p>
 <table>
 <thead>
 <tr>
@@ -5134,14 +5231,6 @@
 </tr>
 </thead>
 <tbody>
-<tr>
-<td><strong>TABS</strong> or <strong>PRESENTATION</strong></td>
-<td>what it shows: the tabs you keep, or your layouts with no tabs at all, from one to the next by <a href="../../elements/navigation/">NAVIGATION</a> buttons (<a href="#presentation">below</a>)</td>
-</tr>
-<tr>
-<td><strong>THE TABS IT KEEPS</strong> (TABS)</td>
-<td>one at least; they stay in their order, with their colours. The others leave the header while it is locked.</td>
-</tr>
 <tr>
 <td><strong>WHAT IT SENDS</strong></td>
 <td>OSC, DMX, Bluetooth, staying connected, the NODE.<br>Ticked: switched on when you lock and every time the app starts.<br>Unticked: switched off.<br>Unlocking puts everything back.</td>
@@ -5157,10 +5246,6 @@
 <tr>
 <td><strong>AUTO CONNECT TO THE NODE</strong></td>
 <td>the NODE switched on as it starts, linked to the computers already paired, and tried again every 15 s</td>
-</tr>
-<tr>
-<td><strong>SHOW ⚙️</strong> (TABS)</td>
-<td>Unticked: no ⚙️ at all.<br>Ticked: only what you tick (BLUETOOTH, SENSORS, MISC SETTINGS: each its whole section).</td>
 </tr>
 <tr>
 <td><strong>AT THE PHONE'S START</strong> · <strong>EASYOSC AS THE HOME APP</strong></td>

@@ -26,6 +26,8 @@
         
           <link rel="alternate" href="./" hreflang="es">
         
+          <link rel="alternate" href="../../../ja/settings/osc/" hreflang="ja">
+        
       
       
       <link rel="icon" href="../../../assets/favicon.png">
@@ -178,6 +180,8 @@
             <li><a href="../../../fr/settings/osc/" hreflang="fr"><img class="vlm-flag" width="24" height="16" src="../../../assets/flags/fr.png" alt="">Français</a></li>
           
             <li><a href="./" hreflang="es"><img class="vlm-flag" width="24" height="16" src="../../../assets/flags/es.png" alt="">Español</a></li>
+          
+            <li><a href="../../../ja/settings/osc/" hreflang="ja"><img class="vlm-flag" width="24" height="16" src="../../../assets/flags/ja.png" alt="">日本語</a></li>
           
         </ul>
       </details>
@@ -414,6 +418,8 @@
             <li><a href="../../../fr/settings/osc/" hreflang="fr"><img class="vlm-flag" width="24" height="16" src="../../../assets/flags/fr.png" alt="">Français</a></li>
           
             <li><a href="./" hreflang="es"><img class="vlm-flag" width="24" height="16" src="../../../assets/flags/es.png" alt="">Español</a></li>
+          
+            <li><a href="../../../ja/settings/osc/" hreflang="ja"><img class="vlm-flag" width="24" height="16" src="../../../assets/flags/ja.png" alt="">日本語</a></li>
           
         </ul>
       </details>
@@ -967,6 +973,17 @@
 </li>
       
         <li class="md-nav__item">
+  <a href="#relay" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Reenviar lo que llega
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#verificarlo" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -1246,6 +1263,8 @@
       
         
           
+        
+      
         
       
         
@@ -1996,6 +2015,33 @@
     
   
     NAVIGATION
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../elements/memory/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    MEMORY
   
 
     
@@ -3254,6 +3300,8 @@
       
         
       
+        
+      
     
     
     
@@ -3583,6 +3631,33 @@
   
   
     <li class="md-nav__item">
+      <a href="../../tutorials/relay/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Un teléfono reenvía el OSC de otro
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
       <a href="../../tutorials/bluetooth/" class="md-nav__link">
         
   
@@ -3702,6 +3777,8 @@
       
         
           
+        
+      
         
       
         
@@ -3849,6 +3926,33 @@
     
   
     Copiar un color
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../tips/change-to/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Cambiar un elemento por otro
   
 
     
@@ -4233,12 +4337,6 @@
             </a>
           </li>
         
-          <li class="md-nav__item">
-            <a href="../../downloads/software/#easysplat" class="md-nav__link">
-              <span class="md-ellipsis">easySplat</span>
-            </a>
-          </li>
-        
       </ul>
     </nav>
   </li>
@@ -4591,6 +4689,17 @@
     <span class="md-ellipsis">
       
         Puerto y ruta raíz
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#relay" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Reenviar lo que llega
       
     </span>
   </a>
@@ -5267,6 +5376,17 @@
 </li>
       
         <li class="md-nav__item">
+  <a href="#relay" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Reenviar lo que llega
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#verificarlo" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -5373,6 +5493,12 @@ dirección, hasta cuatro. <strong>✕</strong> quita una.</p>
 <p>El teléfono escucha en su PUERTO DE RECEPCIÓN mientras ENVIAR OSC está activado y una pestaña tiene un RECEIVER, o un
 elemento con RECIBIR FEEDBACK OSC marcado. Configura tu programa para que envíe su OSC a la dirección del teléfono en ese
 puerto.</p>
+<h2 id="relay">Reenviar lo que llega<a class="headerlink" href="#relay" title="Permanent link">&para;</a></h2>
+<p>Marca <strong>REENVIAR LO QUE LLEGA</strong>, al final de los ajustes OSC: cada mensaje OSC recibido sigue tal cual hacia las
+direcciones de arriba, nunca hacia quien lo envió. Así un teléfono puede pasar lo que otro le envía. Activa primero el
+<strong>PUERTO DE RECEPCIÓN</strong>: puede tener el mismo número que el PUERTO DE ENVÍO. Reenvía mientras ENVIAR OSC está activado; su
+línea dice <code>de → a · mensajes reenviados: n</code>. Está en <strong>BETA</strong>. Paso a paso:
+<a href="../../tutorials/relay/">Un teléfono reenvía el OSC de otro</a>.</p>
 <h2 id="verificarlo">Verificarlo<a class="headerlink" href="#verificarlo" title="Permanent link">&para;</a></h2>
 <p><strong>VERIFICAR LAS CONEXIONES</strong>, arriba en ⚙️, dice en una línea si easyOSC envía y si hay una máquina en la dirección que
 escribiste: verde cuando funciona, amarillo cuando podría estar mejor, rojo cuando falla.</p>

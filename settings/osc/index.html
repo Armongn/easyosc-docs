@@ -26,6 +26,8 @@
         
           <link rel="alternate" href="../../es/settings/osc/" hreflang="es">
         
+          <link rel="alternate" href="../../ja/settings/osc/" hreflang="ja">
+        
       
       
       <link rel="icon" href="../../assets/favicon.png">
@@ -178,6 +180,8 @@
             <li><a href="../../fr/settings/osc/" hreflang="fr"><img class="vlm-flag" width="24" height="16" src="../../assets/flags/fr.png" alt="">Français</a></li>
           
             <li><a href="../../es/settings/osc/" hreflang="es"><img class="vlm-flag" width="24" height="16" src="../../assets/flags/es.png" alt="">Español</a></li>
+          
+            <li><a href="../../ja/settings/osc/" hreflang="ja"><img class="vlm-flag" width="24" height="16" src="../../assets/flags/ja.png" alt="">日本語</a></li>
           
         </ul>
       </details>
@@ -414,6 +418,8 @@
             <li><a href="../../fr/settings/osc/" hreflang="fr"><img class="vlm-flag" width="24" height="16" src="../../assets/flags/fr.png" alt="">Français</a></li>
           
             <li><a href="../../es/settings/osc/" hreflang="es"><img class="vlm-flag" width="24" height="16" src="../../assets/flags/es.png" alt="">Español</a></li>
+          
+            <li><a href="../../ja/settings/osc/" hreflang="ja"><img class="vlm-flag" width="24" height="16" src="../../assets/flags/ja.png" alt="">日本語</a></li>
           
         </ul>
       </details>
@@ -967,6 +973,17 @@
 </li>
       
         <li class="md-nav__item">
+  <a href="#relay" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Relay what comes in
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#check-it" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -1246,6 +1263,8 @@
       
         
           
+        
+      
         
       
         
@@ -1996,6 +2015,33 @@
     
   
     NAVIGATION
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../elements/memory/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    MEMORY
   
 
     
@@ -3254,6 +3300,8 @@
       
         
       
+        
+      
     
     
     
@@ -3583,6 +3631,33 @@
   
   
     <li class="md-nav__item">
+      <a href="../../tutorials/relay/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    One phone relays another
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
       <a href="../../tutorials/bluetooth/" class="md-nav__link">
         
   
@@ -3702,6 +3777,8 @@
       
         
           
+        
+      
         
       
         
@@ -3849,6 +3926,33 @@
     
   
     Copy a colour
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../tips/change-to/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Change an element into another
   
 
     
@@ -4233,12 +4337,6 @@
             </a>
           </li>
         
-          <li class="md-nav__item">
-            <a href="../../downloads/software/#easysplat" class="md-nav__link">
-              <span class="md-ellipsis">easySplat</span>
-            </a>
-          </li>
-        
       </ul>
     </nav>
   </li>
@@ -4591,6 +4689,17 @@
     <span class="md-ellipsis">
       
         Port and root path
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#relay" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Relay what comes in
       
     </span>
   </a>
@@ -5267,6 +5376,17 @@
 </li>
       
         <li class="md-nav__item">
+  <a href="#relay" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Relay what comes in
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#check-it" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -5371,6 +5491,11 @@ and warns when the computer's address is not in the cable's range.</p>
 </table>
 <p>The phone listens on its RECEIVE PORT while SEND OSC is on and a tab has a RECEIVER, or an element with GET OSC FEEDBACK
 ticked. Set your program to send its OSC to the phone's address on that port.</p>
+<h2 id="relay">Relay what comes in<a class="headerlink" href="#relay" title="Permanent link">&para;</a></h2>
+<p>Tick <strong>RELAY WHAT COMES IN</strong>, at the end of the OSC settings: each OSC message that comes in goes on, as it is, to the
+addresses above - never to its sender. One phone can so pass on what another sends it. Turn <strong>RECEIVE PORT</strong> on first: it
+can have the same number as SENDING PORT. It relays while SEND OSC is on; its line says <code>from → to · messages relayed: n</code>. It is in <strong>BETA</strong>. Step by step:
+<a href="../../tutorials/relay/">One phone relays another</a>.</p>
 <h2 id="check-it">Check it<a class="headerlink" href="#check-it" title="Permanent link">&para;</a></h2>
 <p><strong>CHECK THE CONNECTIONS</strong>, at the top of ⚙️, says in one line whether easyOSC sends and whether a machine is at the address
 you typed: green when it works, yellow when it could be better, red when it fails.</p>

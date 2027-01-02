@@ -1,12 +1,12 @@
 
 <!doctype html>
-<html lang="es" class="no-js">
+<html lang="ja" class="no-js">
   <head>
     
       <meta charset="utf-8">
       <meta name="viewport" content="width=device-width,initial-scale=1">
       
-        <meta name="description" content="Cómo usar easyOSC, el control remoto en el teléfono que envía OSC, DMX y más.">
+        <meta name="description" content="スマートフォンから OSC や DMX などで機器やソフトを操作する easyOSC の使い方を紹介します。">
       
       
       
@@ -20,6 +20,8 @@
         
           <link rel="alternate" href="/easyosc-docs/es/tutorials/wheel-on-compass/" hreflang="es">
         
+          <link rel="alternate" href="/easyosc-docs/ja/tutorials/wheel-on-compass/" hreflang="ja">
+        
       
       
       <link rel="icon" href="/easyosc-docs/assets/favicon.png">
@@ -27,7 +29,7 @@
     
     
       
-        <title>Documentación de easyOSC</title>
+        <title>easyOSC マニュアル</title>
       
     
     
@@ -66,7 +68,7 @@
     (function () {
       var open = XMLHttpRequest.prototype.open;
       XMLHttpRequest.prototype.open = function (method, url) {
-        arguments[1] = String(url).replace(/search\/search_index\.json$/, "search/search_index.es.json");
+        arguments[1] = String(url).replace(/search\/search_index\.json$/, "search/search_index.ja.json");
         return open.apply(this, arguments);
       };
     })();
@@ -101,8 +103,8 @@
   
 
 <header class="md-header md-header--shadow md-header--lifted" data-md-component="header">
-  <nav class="md-header__inner md-grid" aria-label="Cabecera">
-    <a href="/easyosc-docs/es/" title="Documentación de easyOSC" class="md-header__button md-logo" aria-label="Documentación de easyOSC" data-md-component="logo">
+  <nav class="md-header__inner md-grid" aria-label="ヘッダー">
+    <a href="/easyosc-docs/ja/" title="easyOSC マニュアル" class="md-header__button md-logo" aria-label="easyOSC マニュアル" data-md-component="logo">
       
   <img src="/easyosc-docs/assets/easyosc.png" alt="logo">
 
@@ -115,7 +117,7 @@
       <div class="md-header__ellipsis">
         <div class="md-header__topic">
           <span class="md-ellipsis">
-            Documentación de easyOSC
+            easyOSC マニュアル
           </span>
         </div>
         <div class="md-header__topic" data-md-component="header-topic">
@@ -158,7 +160,7 @@
       <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
     
       <details class="vlm-lang vlm-lang--header">
-        <summary aria-label="Seleccionar idioma"><img class="vlm-flag" width="24" height="16" src="/easyosc-docs/assets/flags/es.png" alt=""><span>Español</span> ▾
+        <summary aria-label="言語切り替え"><img class="vlm-flag" width="24" height="16" src="/easyosc-docs/assets/flags/ja.png" alt=""><span>日本語</span> ▾
         </summary>
         <ul>
           
@@ -167,6 +169,8 @@
             <li><a href="/easyosc-docs/fr/tutorials/wheel-on-compass/" hreflang="fr"><img class="vlm-flag" width="24" height="16" src="/easyosc-docs/assets/flags/fr.png" alt="">Français</a></li>
           
             <li><a href="/easyosc-docs/es/tutorials/wheel-on-compass/" hreflang="es"><img class="vlm-flag" width="24" height="16" src="/easyosc-docs/assets/flags/es.png" alt="">Español</a></li>
+          
+            <li><a href="/easyosc-docs/ja/tutorials/wheel-on-compass/" hreflang="ja"><img class="vlm-flag" width="24" height="16" src="/easyosc-docs/assets/flags/ja.png" alt="">日本語</a></li>
           
         </ul>
       </details>
@@ -182,16 +186,16 @@
   <label class="md-search__overlay" for="__search"></label>
   <div class="md-search__inner" role="search">
     <form class="md-search__form" name="search">
-      <input type="text" class="md-search__input" name="query" aria-label="Búsqueda" placeholder="Búsqueda" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <input type="text" class="md-search__input" name="query" aria-label="検索" placeholder="検索" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
       <label class="md-search__icon md-icon" for="__search">
         
         <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
         
         <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
       </label>
-      <nav class="md-search__options" aria-label="Buscar">
+      <nav class="md-search__options" aria-label="検索">
         
-        <button type="reset" class="md-search__icon md-icon" title="Limpiar" aria-label="Limpiar" tabindex="-1">
+        <button type="reset" class="md-search__icon md-icon" title="クリア" aria-label="クリア" tabindex="-1">
           
           <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
         </button>
@@ -204,7 +208,7 @@
       <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
         <div class="md-search-result" data-md-component="search-result">
           <div class="md-search-result__meta">
-            Inicializando búsqueda
+            検索を初期化
           </div>
           <ol class="md-search-result__list" role="presentation"></ol>
         </div>
@@ -221,7 +225,7 @@
   
     
       
-<nav class="md-tabs" aria-label="Pestañas" data-md-component="tabs">
+<nav class="md-tabs" aria-label="タブ" data-md-component="tabs">
   <div class="md-grid">
     <ul class="md-tabs__list">
       
@@ -233,7 +237,7 @@
     
     
       <li class="md-tabs__item">
-        <a href="/easyosc-docs/es/" class="md-tabs__link">
+        <a href="/easyosc-docs/ja/" class="md-tabs__link">
           
   
   
@@ -241,7 +245,7 @@
   <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 21.5c-1.35-.85-3.8-1.5-5.5-1.5-1.65 0-3.35.3-4.75 1.05-.1.05-.15.05-.25.05-.25 0-.5-.25-.5-.5V6c.6-.45 1.25-.75 2-1 1.11-.35 2.33-.5 3.5-.5 1.95 0 4.05.4 5.5 1.5 1.45-1.1 3.55-1.5 5.5-1.5 1.17 0 2.39.15 3.5.5.75.25 1.4.55 2 1v14.6c0 .25-.25.5-.5.5-.1 0-.15 0-.25-.05-1.4-.75-3.1-1.05-4.75-1.05-1.7 0-4.15.65-5.5 1.5m-1-14c-1.36-.6-3.16-1-4.5-1-1.2 0-2.4.15-3.5.5v11.5c1.1-.35 2.3-.5 3.5-.5 1.34 0 3.14.4 4.5 1zM13 19c1.36-.6 3.16-1 4.5-1 1.2 0 2.4.15 3.5.5V7c-1.1-.35-2.3-.5-3.5-.5-1.34 0-3.14.4-4.5 1zm1-2.65c.96-.35 2.12-.52 3.5-.52 1.04 0 1.88.08 2.5.24v-1.5a13.9 13.9 0 0 0-6 .19zm0-2.66c.96-.35 2.12-.53 3.5-.53 1.04 0 1.88.08 2.5.24v-1.5c-.87-.16-1.71-.23-2.5-.23-1.28 0-2.45.15-3.5.45zM14 11c.96-.33 2.12-.5 3.5-.5.91 0 1.76.09 2.5.28V9.23c-.87-.15-1.71-.23-2.5-.23-1.32 0-2.5.15-3.5.46z"/></svg>
   
 
-  <span>Documentación</span>
+  <span>マニュアル</span>
 
         </a>
       </li>
@@ -257,7 +261,7 @@
     
     
       <li class="md-tabs__item">
-        <a href="/easyosc-docs/es/tutorials/" class="md-tabs__link">
+        <a href="/easyosc-docs/ja/tutorials/" class="md-tabs__link">
           
   
   
@@ -265,7 +269,7 @@
   <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 3 1 9l4 2.18v6L12 21l7-3.82v-6l2-1.09V17h2V9zm6.82 6L12 12.72 5.18 9 12 5.28zM17 16l-5 2.72L7 16v-3.73L12 15l5-2.73z"/></svg>
   
 
-  <span>Tutoriales</span>
+  <span>チュートリアル</span>
 
         </a>
       </li>
@@ -281,7 +285,7 @@
     
     
       <li class="md-tabs__item">
-        <a href="/easyosc-docs/es/tips/" class="md-tabs__link">
+        <a href="/easyosc-docs/ja/tips/" class="md-tabs__link">
           
   
   
@@ -289,7 +293,7 @@
   <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 2a7 7 0 0 1 7 7c0 2.38-1.19 4.47-3 5.74V17a1 1 0 0 1-1 1H9a1 1 0 0 1-1-1v-2.26C6.19 13.47 5 11.38 5 9a7 7 0 0 1 7-7M9 21v-1h6v1a1 1 0 0 1-1 1h-4a1 1 0 0 1-1-1m3-17a5 5 0 0 0-5 5c0 2.05 1.23 3.81 3 4.58V16h4v-2.42c1.77-.77 3-2.53 3-4.58a5 5 0 0 0-5-5"/></svg>
   
 
-  <span>Consejos</span>
+  <span>ヒント</span>
 
         </a>
       </li>
@@ -305,7 +309,7 @@
     
     
       <li class="md-tabs__item">
-        <a href="/easyosc-docs/es/downloads/" class="md-tabs__link">
+        <a href="/easyosc-docs/ja/downloads/" class="md-tabs__link">
           
   
   
@@ -313,7 +317,7 @@
   <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M2 12h2v5h16v-5h2v5c0 1.11-.89 2-2 2H4a2 2 0 0 1-2-2zm10 3 5.55-5.46-1.42-1.41L13 11.25V2h-2v9.25L7.88 8.13 6.46 9.55z"/></svg>
   
 
-  <span>Descargas</span>
+  <span>ダウンロード</span>
 
         </a>
       </li>
@@ -329,7 +333,7 @@
     
     
       <li class="md-tabs__item">
-        <a href="/easyosc-docs/es/settings/" class="md-tabs__link">
+        <a href="/easyosc-docs/ja/settings/" class="md-tabs__link">
           
   
   
@@ -337,7 +341,7 @@
   <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a4 4 0 0 1 4 4 4 4 0 0 1-4 4 4 4 0 0 1-4-4 4 4 0 0 1 4-4m0 2a2 2 0 0 0-2 2 2 2 0 0 0 2 2 2 2 0 0 0 2-2 2 2 0 0 0-2-2m-2 12c-.25 0-.46-.18-.5-.42l-.37-2.65c-.63-.25-1.17-.59-1.69-.99l-2.49 1.01c-.22.08-.49 0-.61-.22l-2-3.46a.493.493 0 0 1 .12-.64l2.11-1.66L4.5 12l.07-1-2.11-1.63a.493.493 0 0 1-.12-.64l2-3.46c.12-.22.39-.31.61-.22l2.49 1c.52-.39 1.06-.73 1.69-.98l.37-2.65c.04-.24.25-.42.5-.42h4c.25 0 .46.18.5.42l.37 2.65c.63.25 1.17.59 1.69.98l2.49-1c.22-.09.49 0 .61.22l2 3.46c.13.22.07.49-.12.64L19.43 11l.07 1-.07 1 2.11 1.63c.19.15.25.42.12.64l-2 3.46c-.12.22-.39.31-.61.22l-2.49-1c-.52.39-1.06.73-1.69.98l-.37 2.65c-.04.24-.25.42-.5.42zm1.25-18-.37 2.61c-1.2.25-2.26.89-3.03 1.78L5.44 7.35l-.75 1.3L6.8 10.2a5.55 5.55 0 0 0 0 3.6l-2.12 1.56.75 1.3 2.43-1.04c.77.88 1.82 1.52 3.01 1.76l.37 2.62h1.52l.37-2.61c1.19-.25 2.24-.89 3.01-1.77l2.43 1.04.75-1.3-2.12-1.55c.4-1.17.4-2.44 0-3.61l2.11-1.55-.75-1.3-2.41 1.04a5.42 5.42 0 0 0-3.03-1.77L12.75 4z"/></svg>
   
 
-  <span>Ajustes</span>
+  <span>設定</span>
 
         </a>
       </li>
@@ -353,7 +357,7 @@
     
     
       <li class="md-tabs__item">
-        <a href="/easyosc-docs/es/node/" class="md-tabs__link">
+        <a href="/easyosc-docs/ja/node/" class="md-tabs__link">
           
   
   
@@ -375,7 +379,7 @@
   
   
     <li class="md-tabs__item">
-      <a href="/easyosc-docs/es/about/" class="md-tabs__link">
+      <a href="/easyosc-docs/ja/about/" class="md-tabs__link">
         
   
   
@@ -383,7 +387,7 @@
   <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M11 9h2V7h-2m1 13c-4.41 0-8-3.59-8-8s3.59-8 8-8 8 3.59 8 8-3.59 8-8 8m0-18A10 10 0 0 0 2 12a10 10 0 0 0 10 10 10 10 0 0 0 10-10A10 10 0 0 0 12 2m-1 15h2v-6h-2z"/></svg>
   
 
-  <span>Acerca de</span>
+  <span>easyOSC について</span>
 
       </a>
     </li>
@@ -392,7 +396,7 @@
       
     </ul>
       <details class="vlm-lang vlm-lang--tabs">
-        <summary aria-label="Seleccionar idioma"><img class="vlm-flag" width="24" height="16" src="/easyosc-docs/assets/flags/es.png" alt=""><span>Español</span> ▾
+        <summary aria-label="言語切り替え"><img class="vlm-flag" width="24" height="16" src="/easyosc-docs/assets/flags/ja.png" alt=""><span>日本語</span> ▾
         </summary>
         <ul>
           
@@ -401,6 +405,8 @@
             <li><a href="/easyosc-docs/fr/tutorials/wheel-on-compass/" hreflang="fr"><img class="vlm-flag" width="24" height="16" src="/easyosc-docs/assets/flags/fr.png" alt="">Français</a></li>
           
             <li><a href="/easyosc-docs/es/tutorials/wheel-on-compass/" hreflang="es"><img class="vlm-flag" width="24" height="16" src="/easyosc-docs/assets/flags/es.png" alt="">Español</a></li>
+          
+            <li><a href="/easyosc-docs/ja/tutorials/wheel-on-compass/" hreflang="ja"><img class="vlm-flag" width="24" height="16" src="/easyosc-docs/assets/flags/ja.png" alt="">日本語</a></li>
           
         </ul>
       </details>
@@ -429,18 +435,18 @@
 
   
 
-<nav class="md-nav md-nav--primary md-nav--lifted" aria-label="Navegación" data-md-level="0">
+<nav class="md-nav md-nav--primary md-nav--lifted" aria-label="ナビゲーション" data-md-level="0">
   <label class="md-nav__title" for="__drawer">
-    <a href="/easyosc-docs/es/" title="Documentación de easyOSC" class="md-nav__button md-logo" aria-label="Documentación de easyOSC" data-md-component="logo">
+    <a href="/easyosc-docs/ja/" title="easyOSC マニュアル" class="md-nav__button md-logo" aria-label="easyOSC マニュアル" data-md-component="logo">
       
   <img src="/easyosc-docs/assets/easyosc.png" alt="logo">
 
     </a>
-    Documentación de easyOSC
+    easyOSC マニュアル
   </label>
   
     <div class="md-nav__source">
-      <a href="https://github.com/Armongn/easyosc-docs" title="Ir al repositorio" class="md-source" data-md-component="source">
+      <a href="https://github.com/Armongn/easyosc-docs" title="リポジトリへ" class="md-source" data-md-component="source">
   <div class="md-source__icon md-icon">
     
     <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M439.6 236.1 244 40.5c-5.4-5.5-12.8-8.5-20.4-8.5s-15 3-20.4 8.4L162.5 81l51.5 51.5c27.1-9.1 52.7 16.8 43.4 43.7l49.7 49.7c34.2-11.8 61.2 31 35.5 56.7-26.5 26.5-70.2-2.9-56-37.3L240.3 199v121.9c25.3 12.5 22.3 41.8 9.1 55-6.4 6.4-15.2 10.1-24.3 10.1s-17.8-3.6-24.3-10.1c-17.6-17.6-11.1-46.9 11.2-56v-123c-20.8-8.5-24.6-30.7-18.6-45L142.6 101 8.5 235.1C3 240.6 0 247.9 0 255.5s3 15 8.5 20.4l195.6 195.7c5.4 5.4 12.7 8.4 20.4 8.4s15-3 20.4-8.4l194.7-194.7c5.4-5.4 8.4-12.8 8.4-20.4s-3-15-8.4-20.4"/></svg>
@@ -505,14 +511,14 @@
         
           
           <div class="md-nav__link md-nav__container">
-            <a href="/easyosc-docs/es/" class="md-nav__link ">
+            <a href="/easyosc-docs/ja/" class="md-nav__link ">
               
   
   
   <span class="md-ellipsis">
     
   
-    Documentación
+    マニュアル
   
 
     
@@ -534,7 +540,7 @@
             <span class="md-nav__icon md-icon"></span>
             
   
-    Documentación
+    マニュアル
   
 
           </label>
@@ -578,14 +584,14 @@
         
           
           <div class="md-nav__link md-nav__container">
-            <a href="/easyosc-docs/es/getting-started/" class="md-nav__link ">
+            <a href="/easyosc-docs/ja/getting-started/" class="md-nav__link ">
               
   
   
   <span class="md-ellipsis">
     
   
-    Primeros pasos
+    はじめに
   
 
     
@@ -607,7 +613,7 @@
             <span class="md-nav__icon md-icon"></span>
             
   
-    Primeros pasos
+    はじめに
   
 
           </label>
@@ -622,14 +628,14 @@
   
   
     <li class="md-nav__item">
-      <a href="/easyosc-docs/es/getting-started/install/" class="md-nav__link">
+      <a href="/easyosc-docs/ja/getting-started/install/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    Instalar easyOSC
+    easyOSC のインストール
   
 
     
@@ -649,14 +655,14 @@
   
   
     <li class="md-nav__item">
-      <a href="/easyosc-docs/es/getting-started/connect/" class="md-nav__link">
+      <a href="/easyosc-docs/ja/getting-started/connect/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    Enviar OSC a un programa
+    パソコンのソフトに OSC を送る
   
 
     
@@ -676,14 +682,14 @@
   
   
     <li class="md-nav__item">
-      <a href="/easyosc-docs/es/getting-started/first-layout/" class="md-nav__link">
+      <a href="/easyosc-docs/ja/getting-started/first-layout/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    Tu primer layout
+    最初のレイアウト
   
 
     
@@ -703,14 +709,14 @@
   
   
     <li class="md-nav__item">
-      <a href="/easyosc-docs/es/getting-started/windows/" class="md-nav__link">
+      <a href="/easyosc-docs/ja/getting-started/windows/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    easyOSC para Windows
+    Windows 版 easyOSC
   
 
     
@@ -778,14 +784,14 @@
         
           
           <div class="md-nav__link md-nav__container">
-            <a href="/easyosc-docs/es/settings/" class="md-nav__link ">
+            <a href="/easyosc-docs/ja/settings/" class="md-nav__link ">
               
   
   
   <span class="md-ellipsis">
     
   
-    ⚙️ Ajustes
+    ⚙️ 設定
   
 
     
@@ -807,7 +813,7 @@
             <span class="md-nav__icon md-icon"></span>
             
   
-    ⚙️ Ajustes
+    ⚙️ 設定
   
 
           </label>
@@ -822,7 +828,7 @@
   
   
     <li class="md-nav__item">
-      <a href="/easyosc-docs/es/settings/osc/" class="md-nav__link">
+      <a href="/easyosc-docs/ja/settings/osc/" class="md-nav__link">
         
   
   
@@ -849,7 +855,7 @@
   
   
     <li class="md-nav__item">
-      <a href="/easyosc-docs/es/settings/dmx/" class="md-nav__link">
+      <a href="/easyosc-docs/ja/settings/dmx/" class="md-nav__link">
         
   
   
@@ -876,7 +882,7 @@
   
   
     <li class="md-nav__item">
-      <a href="/easyosc-docs/es/settings/node/" class="md-nav__link">
+      <a href="/easyosc-docs/ja/settings/node/" class="md-nav__link">
         
   
   
@@ -903,14 +909,14 @@
   
   
     <li class="md-nav__item">
-      <a href="/easyosc-docs/es/settings/bluetooth/" class="md-nav__link">
+      <a href="/easyosc-docs/ja/settings/bluetooth/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    BLUETOOTH
+    Bluetooth
   
 
     
@@ -930,14 +936,14 @@
   
   
     <li class="md-nav__item">
-      <a href="/easyosc-docs/es/settings/misc/" class="md-nav__link">
+      <a href="/easyosc-docs/ja/settings/misc/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    MISC
+    その他
   
 
     
@@ -957,14 +963,14 @@
   
   
     <li class="md-nav__item">
-      <a href="/easyosc-docs/es/settings/layouts/" class="md-nav__link">
+      <a href="/easyosc-docs/ja/settings/layouts/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    LAYOUTS
+    レイアウト
   
 
     
@@ -984,7 +990,7 @@
   
   
     <li class="md-nav__item">
-      <a href="/easyosc-docs/es/settings/sensors/" class="md-nav__link">
+      <a href="/easyosc-docs/ja/settings/sensors/" class="md-nav__link">
         
   
   
@@ -1011,14 +1017,14 @@
   
   
     <li class="md-nav__item">
-      <a href="/easyosc-docs/es/settings/theme/" class="md-nav__link">
+      <a href="/easyosc-docs/ja/settings/theme/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    THEME
+    テーマ
   
 
     
@@ -1038,14 +1044,14 @@
   
   
     <li class="md-nav__item">
-      <a href="/easyosc-docs/es/settings/lock/" class="md-nav__link">
+      <a href="/easyosc-docs/ja/settings/lock/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    LOCK
+    ロック
   
 
     
@@ -1065,14 +1071,14 @@
   
   
     <li class="md-nav__item">
-      <a href="/easyosc-docs/es/settings/about/" class="md-nav__link">
+      <a href="/easyosc-docs/ja/settings/about/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    ACERCA DE
+    このアプリについて
   
 
     
@@ -1103,6 +1109,8 @@
       
         
           
+        
+      
         
       
         
@@ -1180,14 +1188,14 @@
         
           
           <div class="md-nav__link md-nav__container">
-            <a href="/easyosc-docs/es/elements/" class="md-nav__link ">
+            <a href="/easyosc-docs/ja/elements/" class="md-nav__link ">
               
   
   
   <span class="md-ellipsis">
     
   
-    Elementos
+    エレメント
   
 
     
@@ -1209,7 +1217,7 @@
             <span class="md-nav__icon md-icon"></span>
             
   
-    Elementos
+    エレメント
   
 
           </label>
@@ -1224,7 +1232,7 @@
   
   
     <li class="md-nav__item">
-      <a href="/easyosc-docs/es/elements/trigger/" class="md-nav__link">
+      <a href="/easyosc-docs/ja/elements/trigger/" class="md-nav__link">
         
   
   
@@ -1251,7 +1259,7 @@
   
   
     <li class="md-nav__item">
-      <a href="/easyosc-docs/es/elements/toggle/" class="md-nav__link">
+      <a href="/easyosc-docs/ja/elements/toggle/" class="md-nav__link">
         
   
   
@@ -1278,7 +1286,7 @@
   
   
     <li class="md-nav__item">
-      <a href="/easyosc-docs/es/elements/fader/" class="md-nav__link">
+      <a href="/easyosc-docs/ja/elements/fader/" class="md-nav__link">
         
   
   
@@ -1305,7 +1313,7 @@
   
   
     <li class="md-nav__item">
-      <a href="/easyosc-docs/es/elements/knob/" class="md-nav__link">
+      <a href="/easyosc-docs/ja/elements/knob/" class="md-nav__link">
         
   
   
@@ -1332,7 +1340,7 @@
   
   
     <li class="md-nav__item">
-      <a href="/easyosc-docs/es/elements/wheel/" class="md-nav__link">
+      <a href="/easyosc-docs/ja/elements/wheel/" class="md-nav__link">
         
   
   
@@ -1359,7 +1367,7 @@
   
   
     <li class="md-nav__item">
-      <a href="/easyosc-docs/es/elements/encoder/" class="md-nav__link">
+      <a href="/easyosc-docs/ja/elements/encoder/" class="md-nav__link">
         
   
   
@@ -1386,7 +1394,7 @@
   
   
     <li class="md-nav__item">
-      <a href="/easyosc-docs/es/elements/xy-pad/" class="md-nav__link">
+      <a href="/easyosc-docs/ja/elements/xy-pad/" class="md-nav__link">
         
   
   
@@ -1413,7 +1421,7 @@
   
   
     <li class="md-nav__item">
-      <a href="/easyosc-docs/es/elements/polar-pad/" class="md-nav__link">
+      <a href="/easyosc-docs/ja/elements/polar-pad/" class="md-nav__link">
         
   
   
@@ -1440,7 +1448,7 @@
   
   
     <li class="md-nav__item">
-      <a href="/easyosc-docs/es/elements/colour/" class="md-nav__link">
+      <a href="/easyosc-docs/ja/elements/colour/" class="md-nav__link">
         
   
   
@@ -1467,7 +1475,7 @@
   
   
     <li class="md-nav__item">
-      <a href="/easyosc-docs/es/elements/sphere/" class="md-nav__link">
+      <a href="/easyosc-docs/ja/elements/sphere/" class="md-nav__link">
         
   
   
@@ -1494,7 +1502,7 @@
   
   
     <li class="md-nav__item">
-      <a href="/easyosc-docs/es/elements/piano/" class="md-nav__link">
+      <a href="/easyosc-docs/ja/elements/piano/" class="md-nav__link">
         
   
   
@@ -1521,7 +1529,7 @@
   
   
     <li class="md-nav__item">
-      <a href="/easyosc-docs/es/elements/timecode/" class="md-nav__link">
+      <a href="/easyosc-docs/ja/elements/timecode/" class="md-nav__link">
         
   
   
@@ -1548,7 +1556,7 @@
   
   
     <li class="md-nav__item">
-      <a href="/easyosc-docs/es/elements/raw-text/" class="md-nav__link">
+      <a href="/easyosc-docs/ja/elements/raw-text/" class="md-nav__link">
         
   
   
@@ -1575,7 +1583,7 @@
   
   
     <li class="md-nav__item">
-      <a href="/easyosc-docs/es/elements/lfo/" class="md-nav__link">
+      <a href="/easyosc-docs/ja/elements/lfo/" class="md-nav__link">
         
   
   
@@ -1602,7 +1610,7 @@
   
   
     <li class="md-nav__item">
-      <a href="/easyosc-docs/es/elements/keyboard/" class="md-nav__link">
+      <a href="/easyosc-docs/ja/elements/keyboard/" class="md-nav__link">
         
   
   
@@ -1629,7 +1637,7 @@
   
   
     <li class="md-nav__item">
-      <a href="/easyosc-docs/es/elements/trackpad/" class="md-nav__link">
+      <a href="/easyosc-docs/ja/elements/trackpad/" class="md-nav__link">
         
   
   
@@ -1656,7 +1664,7 @@
   
   
     <li class="md-nav__item">
-      <a href="/easyosc-docs/es/elements/keys/" class="md-nav__link">
+      <a href="/easyosc-docs/ja/elements/keys/" class="md-nav__link">
         
   
   
@@ -1683,7 +1691,7 @@
   
   
     <li class="md-nav__item">
-      <a href="/easyosc-docs/es/elements/tcp/" class="md-nav__link">
+      <a href="/easyosc-docs/ja/elements/tcp/" class="md-nav__link">
         
   
   
@@ -1710,7 +1718,7 @@
   
   
     <li class="md-nav__item">
-      <a href="/easyosc-docs/es/elements/ip/" class="md-nav__link">
+      <a href="/easyosc-docs/ja/elements/ip/" class="md-nav__link">
         
   
   
@@ -1737,7 +1745,7 @@
   
   
     <li class="md-nav__item">
-      <a href="/easyosc-docs/es/elements/fixture-test/" class="md-nav__link">
+      <a href="/easyosc-docs/ja/elements/fixture-test/" class="md-nav__link">
         
   
   
@@ -1764,7 +1772,7 @@
   
   
     <li class="md-nav__item">
-      <a href="/easyosc-docs/es/elements/infrared/" class="md-nav__link">
+      <a href="/easyosc-docs/ja/elements/infrared/" class="md-nav__link">
         
   
   
@@ -1791,7 +1799,7 @@
   
   
     <li class="md-nav__item">
-      <a href="/easyosc-docs/es/elements/feed/" class="md-nav__link">
+      <a href="/easyosc-docs/ja/elements/feed/" class="md-nav__link">
         
   
   
@@ -1818,7 +1826,7 @@
   
   
     <li class="md-nav__item">
-      <a href="/easyosc-docs/es/elements/receiver/" class="md-nav__link">
+      <a href="/easyosc-docs/ja/elements/receiver/" class="md-nav__link">
         
   
   
@@ -1845,7 +1853,7 @@
   
   
     <li class="md-nav__item">
-      <a href="/easyosc-docs/es/elements/navigation/" class="md-nav__link">
+      <a href="/easyosc-docs/ja/elements/navigation/" class="md-nav__link">
         
   
   
@@ -1872,7 +1880,34 @@
   
   
     <li class="md-nav__item">
-      <a href="/easyosc-docs/es/elements/reset/" class="md-nav__link">
+      <a href="/easyosc-docs/ja/elements/memory/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    MEMORY
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="/easyosc-docs/ja/elements/reset/" class="md-nav__link">
         
   
   
@@ -1899,7 +1934,7 @@
   
   
     <li class="md-nav__item">
-      <a href="/easyosc-docs/es/elements/enlarge/" class="md-nav__link">
+      <a href="/easyosc-docs/ja/elements/enlarge/" class="md-nav__link">
         
   
   
@@ -1926,7 +1961,7 @@
   
   
     <li class="md-nav__item">
-      <a href="/easyosc-docs/es/elements/sensors/" class="md-nav__link">
+      <a href="/easyosc-docs/ja/elements/sensors/" class="md-nav__link">
         
   
   
@@ -1953,14 +1988,14 @@
   
   
     <li class="md-nav__item">
-      <a href="/easyosc-docs/es/elements/grid/" class="md-nav__link">
+      <a href="/easyosc-docs/ja/elements/grid/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    CUADRÍCULA DE CONTROLES
+    コントロールのグリッド
   
 
     
@@ -1980,7 +2015,7 @@
   
   
     <li class="md-nav__item">
-      <a href="/easyosc-docs/es/elements/groups/" class="md-nav__link">
+      <a href="/easyosc-docs/ja/elements/groups/" class="md-nav__link">
         
   
   
@@ -2007,7 +2042,7 @@
   
   
     <li class="md-nav__item">
-      <a href="/easyosc-docs/es/elements/stack/" class="md-nav__link">
+      <a href="/easyosc-docs/ja/elements/stack/" class="md-nav__link">
         
   
   
@@ -2098,14 +2133,14 @@
         
           
           <div class="md-nav__link md-nav__container">
-            <a href="/easyosc-docs/es/sensors/" class="md-nav__link ">
+            <a href="/easyosc-docs/ja/sensors/" class="md-nav__link ">
               
   
   
   <span class="md-ellipsis">
     
   
-    Sensores
+    センサー
   
 
     
@@ -2127,7 +2162,7 @@
             <span class="md-nav__icon md-icon"></span>
             
   
-    Sensores
+    センサー
   
 
           </label>
@@ -2142,14 +2177,14 @@
   
   
     <li class="md-nav__item">
-      <a href="/easyosc-docs/es/sensors/accelerometer-x/" class="md-nav__link">
+      <a href="/easyosc-docs/ja/sensors/accelerometer-x/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    ACCELEROMETER X
+    加速度センサー X
   
 
     
@@ -2169,14 +2204,14 @@
   
   
     <li class="md-nav__item">
-      <a href="/easyosc-docs/es/sensors/accelerometer-y/" class="md-nav__link">
+      <a href="/easyosc-docs/ja/sensors/accelerometer-y/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    ACCELEROMETER Y
+    加速度センサー Y
   
 
     
@@ -2196,14 +2231,14 @@
   
   
     <li class="md-nav__item">
-      <a href="/easyosc-docs/es/sensors/accelerometer-z/" class="md-nav__link">
+      <a href="/easyosc-docs/ja/sensors/accelerometer-z/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    ACCELEROMETER Z
+    加速度センサー Z
   
 
     
@@ -2223,14 +2258,14 @@
   
   
     <li class="md-nav__item">
-      <a href="/easyosc-docs/es/sensors/gyroscope-x/" class="md-nav__link">
+      <a href="/easyosc-docs/ja/sensors/gyroscope-x/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    GYROSCOPE X
+    ジャイロスコープ X
   
 
     
@@ -2250,14 +2285,14 @@
   
   
     <li class="md-nav__item">
-      <a href="/easyosc-docs/es/sensors/gyroscope-y/" class="md-nav__link">
+      <a href="/easyosc-docs/ja/sensors/gyroscope-y/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    GYROSCOPE Y
+    ジャイロスコープ Y
   
 
     
@@ -2277,14 +2312,14 @@
   
   
     <li class="md-nav__item">
-      <a href="/easyosc-docs/es/sensors/gyroscope-z/" class="md-nav__link">
+      <a href="/easyosc-docs/ja/sensors/gyroscope-z/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    GYROSCOPE Z
+    ジャイロスコープ Z
   
 
     
@@ -2304,14 +2339,14 @@
   
   
     <li class="md-nav__item">
-      <a href="/easyosc-docs/es/sensors/heading/" class="md-nav__link">
+      <a href="/easyosc-docs/ja/sensors/heading/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    HEADING
+    方位 (相対)
   
 
     
@@ -2331,14 +2366,14 @@
   
   
     <li class="md-nav__item">
-      <a href="/easyosc-docs/es/sensors/compass/" class="md-nav__link">
+      <a href="/easyosc-docs/ja/sensors/compass/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    COMPASS
+    コンパス
   
 
     
@@ -2358,14 +2393,14 @@
   
   
     <li class="md-nav__item">
-      <a href="/easyosc-docs/es/sensors/magnetic-field/" class="md-nav__link">
+      <a href="/easyosc-docs/ja/sensors/magnetic-field/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    MAGNETIC FIELD
+    磁場
   
 
     
@@ -2385,14 +2420,14 @@
   
   
     <li class="md-nav__item">
-      <a href="/easyosc-docs/es/sensors/light/" class="md-nav__link">
+      <a href="/easyosc-docs/ja/sensors/light/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    LIGHT
+    照度
   
 
     
@@ -2412,14 +2447,14 @@
   
   
     <li class="md-nav__item">
-      <a href="/easyosc-docs/es/sensors/ultrasound-doppler/" class="md-nav__link">
+      <a href="/easyosc-docs/ja/sensors/ultrasound-doppler/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    ULTRASOUND DOPPLER
+    超音波 DOPPLER
   
 
     
@@ -2439,14 +2474,14 @@
   
   
     <li class="md-nav__item">
-      <a href="/easyosc-docs/es/sensors/sound/" class="md-nav__link">
+      <a href="/easyosc-docs/ja/sensors/sound/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    SOUND
+    音
   
 
     
@@ -2466,7 +2501,7 @@
   
   
     <li class="md-nav__item">
-      <a href="/easyosc-docs/es/sensors/feed/" class="md-nav__link">
+      <a href="/easyosc-docs/ja/sensors/feed/" class="md-nav__link">
         
   
   
@@ -2493,7 +2528,7 @@
   
   
     <li class="md-nav__item">
-      <a href="/easyosc-docs/es/sensors/lfo/" class="md-nav__link">
+      <a href="/easyosc-docs/ja/sensors/lfo/" class="md-nav__link">
         
   
   
@@ -2520,14 +2555,14 @@
   
   
     <li class="md-nav__item">
-      <a href="/easyosc-docs/es/sensors/tilt/" class="md-nav__link">
+      <a href="/easyosc-docs/ja/sensors/tilt/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    TILT
+    傾き
   
 
     
@@ -2547,14 +2582,14 @@
   
   
     <li class="md-nav__item">
-      <a href="/easyosc-docs/es/sensors/aim/" class="md-nav__link">
+      <a href="/easyosc-docs/ja/sensors/aim/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    AIM
+    エイム
   
 
     
@@ -2574,14 +2609,14 @@
   
   
     <li class="md-nav__item">
-      <a href="/easyosc-docs/es/sensors/rotation/" class="md-nav__link">
+      <a href="/easyosc-docs/ja/sensors/rotation/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    ROTATION
+    回転
   
 
     
@@ -2601,14 +2636,14 @@
   
   
     <li class="md-nav__item">
-      <a href="/easyosc-docs/es/sensors/phone-clock/" class="md-nav__link">
+      <a href="/easyosc-docs/ja/sensors/phone-clock/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    PHONE CLOCK
+    時計
   
 
     
@@ -2668,14 +2703,14 @@
         
           
           <div class="md-nav__link md-nav__container">
-            <a href="/easyosc-docs/es/editors/" class="md-nav__link ">
+            <a href="/easyosc-docs/ja/editors/" class="md-nav__link ">
               
   
   
   <span class="md-ellipsis">
     
   
-    Editores
+    エディター
   
 
     
@@ -2697,7 +2732,7 @@
             <span class="md-nav__icon md-icon"></span>
             
   
-    Editores
+    エディター
   
 
           </label>
@@ -2712,14 +2747,14 @@
   
   
     <li class="md-nav__item">
-      <a href="/easyosc-docs/es/layouts/edit-window/" class="md-nav__link">
+      <a href="/easyosc-docs/ja/layouts/edit-window/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    La ventana EDIT
+    EDIT ウィンドウ
   
 
     
@@ -2739,14 +2774,14 @@
   
   
     <li class="md-nav__item">
-      <a href="/easyosc-docs/es/layouts/edit-bar/" class="md-nav__link">
+      <a href="/easyosc-docs/ja/layouts/edit-bar/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    La barra de edición
+    編集バー
   
 
     
@@ -2766,14 +2801,14 @@
   
   
     <li class="md-nav__item">
-      <a href="/easyosc-docs/es/layouts/colour-picker/" class="md-nav__link">
+      <a href="/easyosc-docs/ja/layouts/colour-picker/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    El selector de color
+    カラーピッカー
   
 
     
@@ -2793,14 +2828,14 @@
   
   
     <li class="md-nav__item">
-      <a href="/easyosc-docs/es/layouts/media/" class="md-nav__link">
+      <a href="/easyosc-docs/ja/layouts/media/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    MULTIMEDIA
+    メディア
   
 
     
@@ -2820,14 +2855,14 @@
   
   
     <li class="md-nav__item">
-      <a href="/easyosc-docs/es/layouts/layout-organiser/" class="md-nav__link">
+      <a href="/easyosc-docs/ja/layouts/layout-organiser/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    El organizador de layouts
+    レイアウトの管理
   
 
     
@@ -2847,14 +2882,14 @@
   
   
     <li class="md-nav__item">
-      <a href="/easyosc-docs/es/editors/theme-editor/" class="md-nav__link">
+      <a href="/easyosc-docs/ja/editors/theme-editor/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    El EDITOR DE TEMAS
+    テーマエディター
   
 
     
@@ -2881,14 +2916,14 @@
   
   
     <li class="md-nav__item">
-      <a href="/easyosc-docs/es/osc/messages/" class="md-nav__link">
+      <a href="/easyosc-docs/ja/osc/messages/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    Los mensajes OSC
+    OSC メッセージ
   
 
     
@@ -2908,14 +2943,14 @@
   
   
     <li class="md-nav__item">
-      <a href="/easyosc-docs/es/layouts/edit/" class="md-nav__link">
+      <a href="/easyosc-docs/ja/layouts/edit/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    Los layouts y EDIT
+    レイアウトと EDIT モード
   
 
     
@@ -2935,14 +2970,14 @@
   
   
     <li class="md-nav__item">
-      <a href="/easyosc-docs/es/glossary/" class="md-nav__link">
+      <a href="/easyosc-docs/ja/glossary/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    Glosario
+    用語集
   
 
     
@@ -2962,14 +2997,14 @@
   
   
     <li class="md-nav__item">
-      <a href="/easyosc-docs/es/changelogs/" class="md-nav__link">
+      <a href="/easyosc-docs/ja/changelogs/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    Changelogs Android app
+    Android 版の変更履歴
   
 
     
@@ -2989,14 +3024,14 @@
   
   
     <li class="md-nav__item">
-      <a href="/easyosc-docs/es/changelogs-windows/" class="md-nav__link">
+      <a href="/easyosc-docs/ja/changelogs-windows/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    Changelogs Windows app
+    Windows 版の変更履歴
   
 
     
@@ -3016,14 +3051,14 @@
   
   
     <li class="md-nav__item">
-      <a href="/easyosc-docs/es/licence/" class="md-nav__link">
+      <a href="/easyosc-docs/ja/licence/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    Licence
+    ライセンス
   
 
     
@@ -3043,14 +3078,14 @@
   
   
     <li class="md-nav__item">
-      <a href="/easyosc-docs/es/privacy/" class="md-nav__link">
+      <a href="/easyosc-docs/ja/privacy/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    Privacidad
+    プライバシーポリシー
   
 
     
@@ -3081,6 +3116,8 @@
       
         
           
+        
+      
         
       
         
@@ -3126,14 +3163,14 @@
         
           
           <div class="md-nav__link md-nav__container">
-            <a href="/easyosc-docs/es/tutorials/" class="md-nav__link ">
+            <a href="/easyosc-docs/ja/tutorials/" class="md-nav__link ">
               
   
   
   <span class="md-ellipsis">
     
   
-    Tutoriales
+    チュートリアル
   
 
     
@@ -3155,7 +3192,7 @@
             <span class="md-nav__icon md-icon"></span>
             
   
-    Tutoriales
+    チュートリアル
   
 
           </label>
@@ -3170,14 +3207,14 @@
   
   
     <li class="md-nav__item">
-      <a href="/easyosc-docs/es/tutorials/send-osc/" class="md-nav__link">
+      <a href="/easyosc-docs/ja/tutorials/send-osc/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    Enviar OSC a otra máquina
+    別の機器に OSC を送る
   
 
     
@@ -3197,14 +3234,14 @@
   
   
     <li class="md-nav__item">
-      <a href="/easyosc-docs/es/tutorials/feedback/" class="md-nav__link">
+      <a href="/easyosc-docs/ja/tutorials/feedback/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    El feedback en un toggle y un fader
+    トグルとフェーダーでフィードバックを受け取る
   
 
     
@@ -3224,14 +3261,14 @@
   
   
     <li class="md-nav__item">
-      <a href="/easyosc-docs/es/tutorials/set-feedback/" class="md-nav__link">
+      <a href="/easyosc-docs/ja/tutorials/set-feedback/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    Ajustar el feedback con APRENDER
+    「学習」でフィードバックを設定する
   
 
     
@@ -3251,14 +3288,14 @@
   
   
     <li class="md-nav__item">
-      <a href="/easyosc-docs/es/tutorials/fader-three-arguments/" class="md-nav__link">
+      <a href="/easyosc-docs/ja/tutorials/fader-three-arguments/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    Un fader con tres argumentos
+    フェーダーから 3 つの引数を送る
   
 
     
@@ -3278,14 +3315,14 @@
   
   
     <li class="md-nav__item">
-      <a href="/easyosc-docs/es/tutorials/wheel-on-compass/" class="md-nav__link">
+      <a href="/easyosc-docs/ja/tutorials/wheel-on-compass/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    Asignar un sensor a un elemento (una brújula en la rueda)
+    ホイールにコンパスを割り当てる
   
 
     
@@ -3305,14 +3342,14 @@
   
   
     <li class="md-nav__item">
-      <a href="/easyosc-docs/es/tutorials/osc-and-dmx/" class="md-nav__link">
+      <a href="/easyosc-docs/ja/tutorials/osc-and-dmx/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    La misma señal en OSC y en DMX
+    同じ信号を OSC と DMX で送る
   
 
     
@@ -3332,14 +3369,14 @@
   
   
     <li class="md-nav__item">
-      <a href="/easyosc-docs/es/tutorials/background-image/" class="md-nav__link">
+      <a href="/easyosc-docs/ja/tutorials/background-image/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    Tu propia imagen de fondo
+    自分の画像を背景にする
   
 
     
@@ -3359,14 +3396,14 @@
   
   
     <li class="md-nav__item">
-      <a href="/easyosc-docs/es/tutorials/dmx-artnet/" class="md-nav__link">
+      <a href="/easyosc-docs/ja/tutorials/dmx-artnet/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    Enviar DMX por Art-Net
+    Art-Net で DMX を送る
   
 
     
@@ -3386,14 +3423,14 @@
   
   
     <li class="md-nav__item">
-      <a href="/easyosc-docs/es/tutorials/dmx-sacn/" class="md-nav__link">
+      <a href="/easyosc-docs/ja/tutorials/dmx-sacn/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    Enviar DMX por sACN
+    sACN で DMX を送る
   
 
     
@@ -3413,14 +3450,14 @@
   
   
     <li class="md-nav__item">
-      <a href="/easyosc-docs/es/tutorials/connect-node/" class="md-nav__link">
+      <a href="/easyosc-docs/ja/tutorials/connect-node/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    Conectar el NODE
+    NODE に接続する
   
 
     
@@ -3440,14 +3477,14 @@
   
   
     <li class="md-nav__item">
-      <a href="/easyosc-docs/es/tutorials/bluetooth/" class="md-nav__link">
+      <a href="/easyosc-docs/ja/tutorials/relay/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    Un teclado y un gamepad Bluetooth
+    別の端末からの OSC を中継する
   
 
     
@@ -3467,14 +3504,14 @@
   
   
     <li class="md-nav__item">
-      <a href="/easyosc-docs/es/tutorials/obs/" class="md-nav__link">
+      <a href="/easyosc-docs/ja/tutorials/bluetooth/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    Controlar OBS desde el teléfono
+    Bluetooth キーボードとゲームパッド
   
 
     
@@ -3494,14 +3531,14 @@
   
   
     <li class="md-nav__item">
-      <a href="/easyosc-docs/es/tutorials/mx2-preset/" class="md-nav__link">
+      <a href="/easyosc-docs/ja/tutorials/obs/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    Recuperar un preset de una matriz MX2
+    端末から OBS を操作する
   
 
     
@@ -3521,14 +3558,41 @@
   
   
     <li class="md-nav__item">
-      <a href="/easyosc-docs/es/tutorials/lock-installation/" class="md-nav__link">
+      <a href="/easyosc-docs/ja/tutorials/mx2-preset/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    Bloquear la app para una instalación
+    MX2 マトリクスのプリセットを呼び出す
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="/easyosc-docs/ja/tutorials/lock-installation/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    常設用にアプリをロックする
   
 
     
@@ -3585,6 +3649,8 @@
       
         
       
+        
+      
     
     
     
@@ -3600,14 +3666,14 @@
         
           
           <div class="md-nav__link md-nav__container">
-            <a href="/easyosc-docs/es/tips/" class="md-nav__link ">
+            <a href="/easyosc-docs/ja/tips/" class="md-nav__link ">
               
   
   
   <span class="md-ellipsis">
     
   
-    Consejos
+    ヒント
   
 
     
@@ -3629,7 +3695,7 @@
             <span class="md-nav__icon md-icon"></span>
             
   
-    Consejos
+    ヒント
   
 
           </label>
@@ -3644,14 +3710,14 @@
   
   
     <li class="md-nav__item">
-      <a href="/easyosc-docs/es/tips/change-a-value/" class="md-nav__link">
+      <a href="/easyosc-docs/ja/tips/change-a-value/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    Cambiar un valor deslizando
+    スライドで値を変える
   
 
     
@@ -3671,14 +3737,14 @@
   
   
     <li class="md-nav__item">
-      <a href="/easyosc-docs/es/tips/organise-tabs/" class="md-nav__link">
+      <a href="/easyosc-docs/ja/tips/organise-tabs/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    Elegir y ordenar las pestañas
+    タブを選んで並べ替える
   
 
     
@@ -3698,14 +3764,14 @@
   
   
     <li class="md-nav__item">
-      <a href="/easyosc-docs/es/tips/copy-colour/" class="md-nav__link">
+      <a href="/easyosc-docs/ja/tips/copy-colour/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    Copiar un color
+    色をコピーする
   
 
     
@@ -3725,14 +3791,14 @@
   
   
     <li class="md-nav__item">
-      <a href="/easyosc-docs/es/tips/multiple-selection/" class="md-nav__link">
+      <a href="/easyosc-docs/ja/tips/change-to/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    Editar varios elementos a la vez
+    エレメントの種類を変更する
   
 
     
@@ -3752,14 +3818,14 @@
   
   
     <li class="md-nav__item">
-      <a href="/easyosc-docs/es/tips/element-defaults/" class="md-nav__link">
+      <a href="/easyosc-docs/ja/tips/multiple-selection/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    Los valores predeterminados de un elemento
+    複数のエレメントをまとめて編集する
   
 
     
@@ -3779,14 +3845,14 @@
   
   
     <li class="md-nav__item">
-      <a href="/easyosc-docs/es/tips/rounded-corners/" class="md-nav__link">
+      <a href="/easyosc-docs/ja/tips/element-defaults/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    Las esquinas redondeadas
+    エレメントのデフォルト設定
   
 
     
@@ -3806,14 +3872,14 @@
   
   
     <li class="md-nav__item">
-      <a href="/easyosc-docs/es/tips/sweep-a-row/" class="md-nav__link">
+      <a href="/easyosc-docs/ja/tips/rounded-corners/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    Barrer una fila
+    角を丸める
   
 
     
@@ -3833,14 +3899,14 @@
   
   
     <li class="md-nav__item">
-      <a href="/easyosc-docs/es/tips/undo/" class="md-nav__link">
+      <a href="/easyosc-docs/ja/tips/sweep-a-row/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    Deshacer y rehacer
+    指を滑らせて一列まとめて操作する
   
 
     
@@ -3860,14 +3926,14 @@
   
   
     <li class="md-nav__item">
-      <a href="/easyosc-docs/es/tips/check-connections/" class="md-nav__link">
+      <a href="/easyosc-docs/ja/tips/undo/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    Verificar antes del show
+    元に戻す・やり直す
   
 
     
@@ -3887,14 +3953,14 @@
   
   
     <li class="md-nav__item">
-      <a href="/easyosc-docs/es/tips/keyboard-shortcuts/" class="md-nav__link">
+      <a href="/easyosc-docs/ja/tips/check-connections/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    Atajos de teclado
+    本番前の接続チェック
   
 
     
@@ -3914,14 +3980,14 @@
   
   
     <li class="md-nav__item">
-      <a href="/easyosc-docs/es/tips/learn/" class="md-nav__link">
+      <a href="/easyosc-docs/ja/tips/keyboard-shortcuts/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    Tomar una dirección de tu programa (APRENDER)
+    キーボードショートカット
   
 
     
@@ -3941,14 +4007,41 @@
   
   
     <li class="md-nav__item">
-      <a href="/easyosc-docs/es/tips/drop-onto/" class="md-nav__link">
+      <a href="/easyosc-docs/ja/tips/learn/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    Soltar un elemento sobre un STACK, un IP o GROUPS
+    「学習」でソフトからアドレスを取得する
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="/easyosc-docs/ja/tips/drop-onto/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    STACK、IP、GROUPS にエレメントをドロップする
   
 
     
@@ -4002,14 +4095,14 @@
         
           
           <div class="md-nav__link md-nav__container">
-            <a href="/easyosc-docs/es/downloads/" class="md-nav__link ">
+            <a href="/easyosc-docs/ja/downloads/" class="md-nav__link ">
               
   
   
   <span class="md-ellipsis">
     
   
-    Descargas
+    ダウンロード
   
 
     
@@ -4031,7 +4124,7 @@
             <span class="md-nav__icon md-icon"></span>
             
   
-    Descargas
+    ダウンロード
   
 
           </label>
@@ -4052,7 +4145,7 @@
     
   
   <li class="md-nav__item md-nav__item--category">
-    <a href="/easyosc-docs/es/downloads/software/" class="md-nav__link">
+    <a href="/easyosc-docs/ja/downloads/software/" class="md-nav__link">
       <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M8 17v-2h8v2zm8-7-4 4-4-4h2.5V7h3v3zM5 3h14a2 2 0 0 1 2 2v14c0 1.11-.89 2-2 2H5a2 2 0 0 1-2-2V5c0-1.1.9-2 2-2m0 2v14h14V5z"/></svg>
       
   
@@ -4060,7 +4153,7 @@
   <span class="md-ellipsis">
     
   
-    Programas
+    ソフトウェア
   
 
     
@@ -4069,30 +4162,24 @@
   
 
     </a>
-    <nav class="md-nav md-nav--category" aria-label="Programas">
+    <nav class="md-nav md-nav--category" aria-label="ソフトウェア">
       <ul class="md-nav__list">
         
           <li class="md-nav__item">
-            <a href="/easyosc-docs/es/downloads/software/#easyosc-para-android" class="md-nav__link">
-              <span class="md-ellipsis">easyOSC para Android</span>
+            <a href="/easyosc-docs/ja/downloads/software/#easyosc-for-android" class="md-nav__link">
+              <span class="md-ellipsis">Android 版 easyOSC</span>
             </a>
           </li>
         
           <li class="md-nav__item">
-            <a href="/easyosc-docs/es/downloads/software/#easyosc-para-windows" class="md-nav__link">
-              <span class="md-ellipsis">easyOSC para Windows</span>
+            <a href="/easyosc-docs/ja/downloads/software/#easyosc-for-windows" class="md-nav__link">
+              <span class="md-ellipsis">Windows 版 easyOSC</span>
             </a>
           </li>
         
           <li class="md-nav__item">
-            <a href="/easyosc-docs/es/downloads/software/#easyoscnode" class="md-nav__link">
+            <a href="/easyosc-docs/ja/downloads/software/#easyoscnode" class="md-nav__link">
               <span class="md-ellipsis">easyOSCNode</span>
-            </a>
-          </li>
-        
-          <li class="md-nav__item">
-            <a href="/easyosc-docs/es/downloads/software/#easysplat" class="md-nav__link">
-              <span class="md-ellipsis">easySplat</span>
             </a>
           </li>
         
@@ -4116,7 +4203,7 @@
     
   
   <li class="md-nav__item md-nav__item--category">
-    <a href="/easyosc-docs/es/downloads/layouts/" class="md-nav__link">
+    <a href="/easyosc-docs/ja/downloads/layouts/" class="md-nav__link">
       <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 5v2h-4V5zM9 5v6H5V5zm10 8v6h-4v-6zM9 17v2H5v-2zM21 3h-8v6h8zM11 3H3v10h8zm10 8h-8v10h8zm-10 4H3v6h8z"/></svg>
       
   
@@ -4124,7 +4211,7 @@
   <span class="md-ellipsis">
     
   
-    Layouts
+    レイアウト
   
 
     
@@ -4133,35 +4220,35 @@
   
 
     </a>
-    <nav class="md-nav md-nav--category" aria-label="Layouts">
+    <nav class="md-nav md-nav--category" aria-label="レイアウト">
       <ul class="md-nav__list">
         
           <li class="md-nav__item">
-            <a href="/easyosc-docs/es/downloads/layouts/#importar-un-layout" class="md-nav__link">
-              <span class="md-ellipsis">Importar un layout</span>
+            <a href="/easyosc-docs/ja/downloads/layouts/#import-a-layout" class="md-nav__link">
+              <span class="md-ellipsis">レイアウトをインポートする</span>
             </a>
           </li>
         
           <li class="md-nav__item">
-            <a href="/easyosc-docs/es/downloads/layouts/#madrix-deck" class="md-nav__link">
+            <a href="/easyosc-docs/ja/downloads/layouts/#madrix-deck" class="md-nav__link">
               <span class="md-ellipsis">MADRIX DECK</span>
             </a>
           </li>
         
           <li class="md-nav__item">
-            <a href="/easyosc-docs/es/downloads/layouts/#obs-remote" class="md-nav__link">
+            <a href="/easyosc-docs/ja/downloads/layouts/#obs-remote" class="md-nav__link">
               <span class="md-ellipsis">OBS REMOTE</span>
             </a>
           </li>
         
           <li class="md-nav__item">
-            <a href="/easyosc-docs/es/downloads/layouts/#media-player" class="md-nav__link">
+            <a href="/easyosc-docs/ja/downloads/layouts/#media-player" class="md-nav__link">
               <span class="md-ellipsis">MEDIA PLAYER</span>
             </a>
           </li>
         
           <li class="md-nav__item">
-            <a href="/easyosc-docs/es/downloads/layouts/#band-filter" class="md-nav__link">
+            <a href="/easyosc-docs/ja/downloads/layouts/#band-filter" class="md-nav__link">
               <span class="md-ellipsis">BAND FILTER</span>
             </a>
           </li>
@@ -4186,7 +4273,7 @@
     
   
   <li class="md-nav__item md-nav__item--category">
-    <a href="/easyosc-docs/es/downloads/older-versions/" class="md-nav__link">
+    <a href="/easyosc-docs/ja/downloads/older-versions/" class="md-nav__link">
       <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13.5 8H12v5l4.28 2.54.72-1.21-3.5-2.08zM13 3a9 9 0 0 0-9 9H1l3.96 4.03L9 12H6a7 7 0 0 1 7-7 7 7 0 0 1 7 7 7 7 0 0 1-7 7c-1.93 0-3.68-.79-4.94-2.06l-1.42 1.42A8.9 8.9 0 0 0 13 21a9 9 0 0 0 9-9 9 9 0 0 0-9-9"/></svg>
       
   
@@ -4194,7 +4281,7 @@
   <span class="md-ellipsis">
     
   
-    Versiones anteriores
+    旧バージョン
   
 
     
@@ -4203,11 +4290,11 @@
   
 
     </a>
-    <nav class="md-nav md-nav--category" aria-label="Versiones anteriores">
+    <nav class="md-nav md-nav--category" aria-label="旧バージョン">
       <ul class="md-nav__list">
         
           <li class="md-nav__item">
-            <a href="/easyosc-docs/es/downloads/older-versions/#easyoscnode-200" class="md-nav__link">
+            <a href="/easyosc-docs/ja/downloads/older-versions/#easyoscnode-200" class="md-nav__link">
               <span class="md-ellipsis">easyOSCNode 2.0.0</span>
             </a>
           </li>
@@ -4274,14 +4361,14 @@
         
           
           <div class="md-nav__link md-nav__container">
-            <a href="/easyosc-docs/es/settings/" class="md-nav__link ">
+            <a href="/easyosc-docs/ja/settings/" class="md-nav__link ">
               
   
   
   <span class="md-ellipsis">
     
   
-    ⚙️ Ajustes
+    ⚙️ 設定
   
 
     
@@ -4303,7 +4390,7 @@
             <span class="md-nav__icon md-icon"></span>
             
   
-    ⚙️ Ajustes
+    ⚙️ 設定
   
 
           </label>
@@ -4318,7 +4405,7 @@
   
   
     <li class="md-nav__item">
-      <a href="/easyosc-docs/es/settings/osc/" class="md-nav__link">
+      <a href="/easyosc-docs/ja/settings/osc/" class="md-nav__link">
         
   
   
@@ -4345,7 +4432,7 @@
   
   
     <li class="md-nav__item">
-      <a href="/easyosc-docs/es/settings/dmx/" class="md-nav__link">
+      <a href="/easyosc-docs/ja/settings/dmx/" class="md-nav__link">
         
   
   
@@ -4372,7 +4459,7 @@
   
   
     <li class="md-nav__item">
-      <a href="/easyosc-docs/es/settings/node/" class="md-nav__link">
+      <a href="/easyosc-docs/ja/settings/node/" class="md-nav__link">
         
   
   
@@ -4399,14 +4486,14 @@
   
   
     <li class="md-nav__item">
-      <a href="/easyosc-docs/es/settings/bluetooth/" class="md-nav__link">
+      <a href="/easyosc-docs/ja/settings/bluetooth/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    BLUETOOTH
+    Bluetooth
   
 
     
@@ -4426,14 +4513,14 @@
   
   
     <li class="md-nav__item">
-      <a href="/easyosc-docs/es/settings/misc/" class="md-nav__link">
+      <a href="/easyosc-docs/ja/settings/misc/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    MISC
+    その他
   
 
     
@@ -4453,14 +4540,14 @@
   
   
     <li class="md-nav__item">
-      <a href="/easyosc-docs/es/settings/layouts/" class="md-nav__link">
+      <a href="/easyosc-docs/ja/settings/layouts/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    LAYOUTS
+    レイアウト
   
 
     
@@ -4480,7 +4567,7 @@
   
   
     <li class="md-nav__item">
-      <a href="/easyosc-docs/es/settings/sensors/" class="md-nav__link">
+      <a href="/easyosc-docs/ja/settings/sensors/" class="md-nav__link">
         
   
   
@@ -4507,14 +4594,14 @@
   
   
     <li class="md-nav__item">
-      <a href="/easyosc-docs/es/settings/theme/" class="md-nav__link">
+      <a href="/easyosc-docs/ja/settings/theme/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    THEME
+    テーマ
   
 
     
@@ -4534,14 +4621,14 @@
   
   
     <li class="md-nav__item">
-      <a href="/easyosc-docs/es/settings/lock/" class="md-nav__link">
+      <a href="/easyosc-docs/ja/settings/lock/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    LOCK
+    ロック
   
 
     
@@ -4561,14 +4648,14 @@
   
   
     <li class="md-nav__item">
-      <a href="/easyosc-docs/es/settings/about/" class="md-nav__link">
+      <a href="/easyosc-docs/ja/settings/about/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    ACERCA DE
+    このアプリについて
   
 
     
@@ -4630,7 +4717,7 @@
         
           
           <div class="md-nav__link md-nav__container">
-            <a href="/easyosc-docs/es/node/" class="md-nav__link ">
+            <a href="/easyosc-docs/ja/node/" class="md-nav__link ">
               
   
   
@@ -4674,14 +4761,14 @@
   
   
     <li class="md-nav__item">
-      <a href="/easyosc-docs/es/node/routing/" class="md-nav__link">
+      <a href="/easyosc-docs/ja/node/routing/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    ENRUTAMIENTO MIDI
+    MIDI ルーティング
   
 
     
@@ -4701,14 +4788,14 @@
   
   
     <li class="md-nav__item">
-      <a href="/easyosc-docs/es/node/scan/" class="md-nav__link">
+      <a href="/easyosc-docs/ja/node/scan/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    ESCANEO DE RED
+    ネットワークスキャン
   
 
     
@@ -4728,14 +4815,14 @@
   
   
     <li class="md-nav__item">
-      <a href="/easyosc-docs/es/node/monitor/" class="md-nav__link">
+      <a href="/easyosc-docs/ja/node/monitor/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    MONITOR
+    モニター
   
 
     
@@ -4755,7 +4842,7 @@
   
   
     <li class="md-nav__item">
-      <a href="/easyosc-docs/es/node/gamepad/" class="md-nav__link">
+      <a href="/easyosc-docs/ja/node/gamepad/" class="md-nav__link">
         
   
   
@@ -4782,14 +4869,14 @@
   
   
     <li class="md-nav__item">
-      <a href="/easyosc-docs/es/node/settings/" class="md-nav__link">
+      <a href="/easyosc-docs/ja/node/settings/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    AJUSTES
+    設定
   
 
     
@@ -4809,14 +4896,14 @@
   
   
     <li class="md-nav__item">
-      <a href="/easyosc-docs/es/node/about/" class="md-nav__link">
+      <a href="/easyosc-docs/ja/node/about/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    ACERCA DE
+    このアプリについて
   
 
     
@@ -4836,14 +4923,14 @@
   
   
     <li class="md-nav__item">
-      <a href="/easyosc-docs/es/node/changelogs/" class="md-nav__link">
+      <a href="/easyosc-docs/ja/node/changelogs/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    Changelogs Node
+    NODE の変更履歴
   
 
     
@@ -4870,14 +4957,14 @@
   
   
     <li class="md-nav__item">
-      <a href="/easyosc-docs/es/about/" class="md-nav__link">
+      <a href="/easyosc-docs/ja/about/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    Acerca de
+    easyOSC について
   
 
     
@@ -4903,7 +4990,7 @@
                   <div class="md-sidebar__inner">
                     
 
-<nav class="md-nav md-nav--secondary" aria-label="Tabla de contenidos">
+<nav class="md-nav md-nav--secondary" aria-label="目次">
   
   
   
@@ -4931,7 +5018,7 @@
           <button type="button" class="md-top md-icon" data-md-component="top" hidden>
   
   <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
-  Volver al principio
+  ページトップへ戻る
 </button>
         
       </main>
@@ -4945,7 +5032,7 @@
       <div class="md-copyright">
   
     <div class="md-copyright__highlight">
-      © 2026 Vincent Le Moigne. Todos los derechos reservados. · <a href="/easyosc-docs/es/licence/">Licencia</a> · <a href="/easyosc-docs/es/privacy/">Privacidad</a>
+      © 2026 Vincent Le Moigne. All rights reserved. · <a href="/easyosc-docs/ja/licence/">ライセンス</a> · <a href="/easyosc-docs/ja/privacy/">プライバシー</a>
     </div>
   
   
@@ -4969,7 +5056,7 @@
     
       
       
-      <script id="__config" type="application/json">{"annotate": null, "base": "/easyosc-docs/", "features": ["navigation.tabs", "navigation.tabs.sticky", "navigation.indexes", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "content.code.copy", "content.action.edit"], "search": "/easyosc-docs/assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "Copiado al portapapeles", "clipboard.copy": "Copiar al portapapeles", "search.result.more.one": "1 m\u00e1s en esta p\u00e1gina", "search.result.more.other": "# m\u00e1s en esta p\u00e1gina", "search.result.none": "No se encontraron documentos", "search.result.one": "1 documento encontrado", "search.result.other": "# documentos encontrados", "search.result.placeholder": "Teclee para comenzar b\u00fasqueda", "search.result.term.missing": "Falta", "select.version": "Seleccionar versi\u00f3n"}, "version": null}</script>
+      <script id="__config" type="application/json">{"annotate": null, "base": "/easyosc-docs/", "features": ["navigation.tabs", "navigation.tabs.sticky", "navigation.indexes", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "content.code.copy", "content.action.edit"], "search": "/easyosc-docs/assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "\u30b3\u30d4\u30fc\u3057\u307e\u3057\u305f", "clipboard.copy": "\u30af\u30ea\u30c3\u30d7\u30dc\u30fc\u30c9\u3078\u30b3\u30d4\u30fc", "search.result.more.one": "\u3053\u306e\u30da\u30fc\u30b8\u5185\u306b\u3082\u30461\u4ef6\u898b\u3064\u304b\u308a\u307e\u3057\u305f", "search.result.more.other": "\u3053\u306e\u30da\u30fc\u30b8\u5185\u306b\u3042\u3068#\u4ef6\u898b\u3064\u304b\u308a\u307e\u3057\u305f", "search.result.none": "\u4f55\u3082\u898b\u3064\u304b\u308a\u307e\u305b\u3093\u3067\u3057\u305f", "search.result.one": "1\u4ef6\u898b\u3064\u304b\u308a\u307e\u3057\u305f", "search.result.other": "#\u4ef6\u898b\u3064\u304b\u308a\u307e\u3057\u305f", "search.result.placeholder": "\u691c\u7d22\u30ad\u30fc\u30ef\u30fc\u30c9\u3092\u5165\u529b\u3057\u3066\u304f\u3060\u3055\u3044", "search.result.term.missing": "\u691c\u7d22\u306b\u542b\u307e\u308c\u306a\u3044", "select.version": "\u30d0\u30fc\u30b8\u30e7\u30f3\u5207\u308a\u66ff\u3048"}, "version": null}</script>
     
     
       <script src="/easyosc-docs/assets/javascripts/bundle.a5f9d56c.min.js"></script>
