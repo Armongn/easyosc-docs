@@ -1,3 +1,16 @@
+## 2.0.3 { #v2-0-3 }
+
+*janvier 2027*
+
+- Nouveau bouton MEMORY : garde les valeurs d'un layout, ou de certains éléments, et les rappelle toutes, avec une transition
+- CHANGER EN : un FADER devient un POTARD, un TRIGGER un TOGGLE...
+- Un RELÂCHÉ sur le TRIGGER
+- QUI ENVOIE SUR CE CANAL ?, dans les réglages DMX
+- INFRAROUGE : bien plus de marques de TV, et une recherche
+- Bêta : le téléphone relaie l'OSC reçu ; vidéos jusqu'à 30 s
+- Corrigé : SNIFF et INTERROGER d'un Videohub
+- L'app s'ouvre plus vite
+
 ## 2.0.2 { #v2-0-2 }
 
 *décembre 2026*

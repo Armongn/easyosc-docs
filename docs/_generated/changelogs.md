@@ -1,3 +1,16 @@
+## 2.0.3 { #v2-0-3 }
+
+*January 2027*
+
+- New MEMORY button: keeps the values of a layout, or of some of its elements, and brings them all back, with a transition
+- CHANGE TO: a FADER becomes a KNOB, a TRIGGER becomes a TOGGLE...
+- A RELEASE on the TRIGGER
+- WHO SENDS ON THIS CHANNEL?, in the DMX settings
+- INFRARED: many more TV brands, and a search
+- Beta: the phone relays the OSC it receives; videos up to 30 s
+- Fixed: SNIFF and QUERY NOW on a Videohub
+- The app opens faster
+
 ## 2.0.2 { #v2-0-2 }
 
 *December 2026*
