@@ -42,3 +42,9 @@ translated: 3fc3402b
 --8<-- "_includes/node-downloads.ja.md"
 
 最新版で問題がある場合は「[旧バージョン](older-versions.md)」をご覧ください。
+
+## ![](../images/en/icons/easysplat.svg){ .add-icon .app-icon } easySplat { #easysplat }
+
+easyOSC とは独立した無料ソフトです。動画や写真を、中を自由に移動できる 3D シーン（**Gaussian Splatting**）に変換します。Windows 11 と NVIDIA 製グラフィックカードが必要です。ドキュメントは英語とフランス語です。
+
+[:material-tray-arrow-down: easySplat を入手](https://armongn.github.io/gaussian-splatter-docs/downloads/){ .md-button .md-button--primary } [できること](https://armongn.github.io/gaussian-splatter-docs/){ .md-button }

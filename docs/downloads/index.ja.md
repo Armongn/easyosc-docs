@@ -20,6 +20,7 @@ translated: 3fc3402b
 - [**Android 版 easyOSC**](software.md#easyosc-for-android) はスマートフォンやタブレット用のコントローラーです。
 - [**Windows 版 easyOSC**](software.md#easyosc-for-windows) は同じコントローラーを PC で使えます。
 - [**easyOSCNode**](software.md#easyoscnode) は PC で端末の送信内容を中継する無料ソフトです。
+- [**easySplat**](software.md#easysplat) は動画や写真を 3D シーンに変換する、別の無料ソフトです。
 
 [ソフトウェアを見る](software.md){ .md-button .md-button--primary }
 </div>
